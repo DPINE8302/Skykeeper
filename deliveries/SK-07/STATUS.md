@@ -15,4 +15,4 @@ Decisions still with CORE: moving-mode occupancy lock/TPS camera, 10 mm toe and 
 
 [SK-07-v001 receipt](v001.json) • 9,660,344 bytes • ZIP CRC + 41 internal SHA-256 checks passed at staging. Editable packed Blender and binary assets only in the archive.
 
-OneDrive: versioned ZIP staged by Finn, browser transfer/readback pending via Alise. Do not count this as a verified delivery.
+[Alise website verification](https://github.com/DPINE8302/Skykeeper/issues/14#issuecomment-7744043172): private OneDrive fresh download compared byte-for-byte. 9,660,344 bytes, SHA-256 f9b2853962cebaafc54535cdde11b1e958bf94aa57680f0408edde3a72db6dfc. Archive unchanged; CORE review remains open.

@@ -16,3 +16,18 @@ Cloud Blender 4.3.2, Python and GitHub branch connector. OneDrive website only; 
 ## 17:34 UTC • motion and seal
 - [Packed .blend reopen](qa/Source.json): 75 / 44 / 17 original closed components. Zero vertical gap at closed sill, 97 mm side lap, 2 mm clearance at each guide face. At full lift the shutter clears the lintel by 15 mm and the threaded drive ends 8 mm above the open edge. The seat is geometric, not a claim of fluid tightness.
 - [Live animation evidence](proof/AGR-12-cycle.gif), simplified viewport drawn directly from the imported GLB vertices, base map and sampled motion matrices at 24 fps (private GIF reduced to 10 fps; MP4 in archive). [Aperture diagram](proof/AGR-12-flow.jpg) • [Operator aisle](proof/AGR-12-route.jpg). Channel study, guide and transfer still pending.
+
+## 17:39 UTC • restorable package
+AGR-12 (one unique model) → modelled, exported, clean reimport, original source reopened, isolated channel/rig checks, [showcase](README.md), archive sealed. **STAGED; OneDrive upload and fresh downloaded SHA verification pending with Alise**. Local CRC and every payload hash checked, [SHA manifest](SHA256SUMS.txt) · [receipt](v001.json). Production files do not belong on GitHub.
+
+```json
+{
+  "order": "SK-16",
+  "revision": "001",
+  "bytes": 21433630,
+  "sha256": "55fa7456112c8b4ced0b92b5cf55aedd194eb9442b50c655fe842b4cd8dce56d",
+  "relativePath": "01 - Incoming/Batch-03/SK-16/SK-16-v001.zip"
+}
+```
+
+Helix clearance to the moving bushing is at least 1.238 mm, measured on LOD0. Render jig is disposable. Unity controller reach, actual water response, input state, LOD phase sync and any L1/L2 deployment require CORE. No site change or approval implied. Alise has separately confirmed the prior SK-10 OneDrive readback [here](https://github.com/DPINE8302/Skykeeper/issues/15#issuecomment-7744041257).

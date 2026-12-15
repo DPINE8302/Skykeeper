@@ -1,0 +1,29 @@
+{
+  "LOD0": {
+    "posts": 25,
+    "minimum_axial_overlap_m": {
+      "bulwark": 0.141873,
+      "socket": 0.039352,
+      "lowerGrip": 0.105758,
+      "upperGrip": 0.113
+    }
+  },
+  "LOD1": {
+    "posts": 20,
+    "minimum_axial_overlap_m": {
+      "bulwark": 0.141695,
+      "socket": 0.035195,
+      "lowerGrip": 0.093975,
+      "upperGrip": 0.113
+    }
+  },
+  "LOD2": {
+    "posts": 11,
+    "minimum_axial_overlap_m": {
+      "bulwark": 0.141664,
+      "socket": 0.028572,
+      "lowerGrip": 0.061316,
+      "upperGrip": 0.085316
+    }
+  }
+}

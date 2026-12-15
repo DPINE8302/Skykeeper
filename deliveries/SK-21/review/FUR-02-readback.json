@@ -1,0 +1,476 @@
+[
+  {
+    "sha256": "a6435db2d7d68a558d21d97d03805f5e7f13c47fabccec45f04bf941566990d9",
+    "bytes": 892476,
+    "mapCount": 11,
+    "materialIDs": [
+      "MAT-10_Indigo",
+      "MAT-10_GoldThread",
+      "MAT-03_Lapis",
+      "MAT-04_Brass",
+      "MAT-12_Straw",
+      "MAT-12_Rush",
+      "MAT-05_EndGrain",
+      "MAT-05_HandWornOak",
+      "MAT-08_Bronze",
+      "MAT-05_Oak",
+      "MAT-12_Hemp"
+    ],
+    "primitives": 18,
+    "nodes": {
+      "BackPad": [
+        0,
+        0,
+        0
+      ],
+      "BackWarp": [
+        0,
+        0,
+        0
+      ],
+      "BackWeft": [
+        0,
+        0,
+        0
+      ],
+      "COL_Box": [
+        0,
+        0.23800000548362732,
+        0
+      ],
+      "PeggedOak": [
+        0,
+        0,
+        0
+      ],
+      "SeatWarp": [
+        0,
+        0,
+        0
+      ],
+      "SeatWeft": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Pull": [
+        0,
+        0.824999988079071,
+        -0.2290000021457672
+      ],
+      "SOCKET_Sit": [
+        0,
+        0.46299999952316284,
+        0.02500000037252903
+      ],
+      "FUR-02_LOD0": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "BackPad": {
+        "triangles": 224,
+        "boundsMin": [
+          -0.125174,
+          0.091,
+          0.460012
+        ],
+        "boundsMax": [
+          0.147174,
+          0.206607,
+          0.652058
+        ]
+      },
+      "BackWarp": {
+        "triangles": 192,
+        "boundsMin": [
+          -0.203356,
+          0.223198,
+          0.5455
+        ],
+        "boundsMax": [
+          0.203356,
+          0.238802,
+          0.8205
+        ]
+      },
+      "BackWeft": {
+        "triangles": 182,
+        "boundsMin": [
+          -0.217,
+          0.222831,
+          0.559283
+        ],
+        "boundsMax": [
+          0.217,
+          0.239169,
+          0.806717
+        ]
+      },
+      "PeggedOak": {
+        "triangles": 1444,
+        "boundsMin": [
+          -0.275,
+          -0.275,
+          0.0
+        ],
+        "boundsMax": [
+          0.275,
+          0.275,
+          0.9
+        ]
+      },
+      "SeatWarp": {
+        "triangles": 288,
+        "boundsMin": [
+          -0.206318,
+          -0.221,
+          0.4498
+        ],
+        "boundsMax": [
+          0.206318,
+          0.221,
+          0.4622
+        ]
+      },
+      "SeatWeft": {
+        "triangles": 286,
+        "boundsMin": [
+          -0.22,
+          -0.20706,
+          0.4498
+        ],
+        "boundsMax": [
+          0.22,
+          0.20706,
+          0.4622
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 2616,
+    "minimumXYZ": [
+      -0.275,
+      -0.275,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.275,
+      0.275,
+      0.9
+    ],
+    "boundsXYZ_glTF": [
+      0.55,
+      0.9,
+      0.55
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "5078a1b71e3ccc00e72f1ec03664527483877b8e0ea1990ead70e091bc2c8367",
+    "bytes": 638664,
+    "mapCount": 7,
+    "materialIDs": [
+      "MAT-10_Indigo",
+      "MAT-12_Straw",
+      "MAT-12_Rush",
+      "MAT-05_EndGrain",
+      "MAT-05_HandWornOak",
+      "MAT-04_Brass",
+      "MAT-05_Oak"
+    ],
+    "primitives": 13,
+    "nodes": {
+      "BackPad": [
+        0,
+        0,
+        0
+      ],
+      "BackWarp": [
+        0,
+        0,
+        0
+      ],
+      "BackWeft": [
+        0,
+        0,
+        0
+      ],
+      "COL_Box": [
+        0,
+        0.23800000548362732,
+        0
+      ],
+      "PeggedOak": [
+        0,
+        0,
+        0
+      ],
+      "SeatWarp": [
+        0,
+        0,
+        0
+      ],
+      "SeatWeft": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Pull": [
+        0,
+        0.824999988079071,
+        -0.2290000021457672
+      ],
+      "SOCKET_Sit": [
+        0,
+        0.46299999952316284,
+        0.02500000037252903
+      ],
+      "FUR-02_LOD1": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "BackPad": {
+        "triangles": 44,
+        "boundsMin": [
+          -0.125388,
+          0.100499,
+          0.45813
+        ],
+        "boundsMax": [
+          0.147388,
+          0.205675,
+          0.652449
+        ]
+      },
+      "BackWarp": {
+        "triangles": 70,
+        "boundsMin": [
+          -0.201468,
+          0.223523,
+          0.5455
+        ],
+        "boundsMax": [
+          0.201468,
+          0.238477,
+          0.8205
+        ]
+      },
+      "BackWeft": {
+        "triangles": 64,
+        "boundsMin": [
+          -0.217,
+          0.222881,
+          0.56137
+        ],
+        "boundsMax": [
+          0.217,
+          0.239119,
+          0.80463
+        ]
+      },
+      "PeggedOak": {
+        "triangles": 240,
+        "boundsMin": [
+          -0.275,
+          -0.275,
+          0.0
+        ],
+        "boundsMax": [
+          0.275,
+          0.275,
+          0.9
+        ]
+      },
+      "SeatWarp": {
+        "triangles": 112,
+        "boundsMin": [
+          -0.204402,
+          -0.221,
+          0.4498
+        ],
+        "boundsMax": [
+          0.204402,
+          0.221,
+          0.4622
+        ]
+      },
+      "SeatWeft": {
+        "triangles": 112,
+        "boundsMin": [
+          -0.22,
+          -0.20538,
+          0.4498
+        ],
+        "boundsMax": [
+          0.22,
+          0.20538,
+          0.4622
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 642,
+    "minimumXYZ": [
+      -0.275,
+      -0.275,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.275,
+      0.275,
+      0.9
+    ],
+    "boundsXYZ_glTF": [
+      0.55,
+      0.9,
+      0.55
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "57398c08cf1b6c86f4c5e410960f4d1660efdf8f1508cdcdda1aba5ea8af7939",
+    "bytes": 572896,
+    "mapCount": 6,
+    "materialIDs": [
+      "MAT-10_Indigo",
+      "MAT-12_Rush",
+      "MAT-05_EndGrain",
+      "MAT-05_HandWornOak",
+      "MAT-05_Oak",
+      "MAT-12_Straw"
+    ],
+    "primitives": 6,
+    "nodes": {
+      "BackPad": [
+        0,
+        0,
+        0
+      ],
+      "BackWarp": [
+        0,
+        0,
+        0
+      ],
+      "COL_Box": [
+        0,
+        0.23800000548362732,
+        0
+      ],
+      "PeggedOak": [
+        0,
+        0,
+        0
+      ],
+      "SeatWarp": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Pull": [
+        0,
+        0.824999988079071,
+        -0.2290000021457672
+      ],
+      "SOCKET_Sit": [
+        0,
+        0.46299999952316284,
+        0.02500000037252903
+      ],
+      "FUR-02_LOD2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "BackPad": {
+        "triangles": 12,
+        "boundsMin": [
+          -0.1315,
+          0.0835,
+          0.461
+        ],
+        "boundsMax": [
+          0.1315,
+          0.2005,
+          0.633
+        ]
+      },
+      "BackWarp": {
+        "triangles": 12,
+        "boundsMin": [
+          -0.2125,
+          0.2205,
+          0.5515
+        ],
+        "boundsMax": [
+          0.2125,
+          0.2415,
+          0.8105
+        ]
+      },
+      "PeggedOak": {
+        "triangles": 120,
+        "boundsMin": [
+          -0.275,
+          -0.275,
+          0.0
+        ],
+        "boundsMax": [
+          0.275,
+          0.275,
+          0.9
+        ]
+      },
+      "SeatWarp": {
+        "triangles": 12,
+        "boundsMin": [
+          -0.212,
+          -0.2095,
+          0.448
+        ],
+        "boundsMax": [
+          0.212,
+          0.2095,
+          0.468
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 156,
+    "minimumXYZ": [
+      -0.275,
+      -0.275,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.275,
+      0.275,
+      0.9
+    ],
+    "boundsXYZ_glTF": [
+      0.55,
+      0.9,
+      0.55
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  }
+]

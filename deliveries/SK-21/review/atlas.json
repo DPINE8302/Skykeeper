@@ -1,0 +1,197 @@
+{
+  "size": [
+    2048,
+    1024
+  ],
+  "pad": 10,
+  "region_xywh": {
+    "oak": [
+      0,
+      0,
+      543,
+      903
+    ],
+    "honey": [
+      544,
+      0,
+      431,
+      788
+    ],
+    "crest": [
+      976,
+      0,
+      212,
+      479
+    ],
+    "denim": [
+      1188,
+      0,
+      250,
+      276
+    ],
+    "grove": [
+      1440,
+      0,
+      180,
+      180
+    ],
+    "straw": [
+      1620,
+      0,
+      153,
+      165
+    ],
+    "reed": [
+      1776,
+      0,
+      148,
+      160
+    ],
+    "braid": [
+      1776,
+      160,
+      150,
+      154
+    ],
+    "cut": [
+      1440,
+      180,
+      177,
+      148
+    ],
+    "clay": [
+      1188,
+      276,
+      169,
+      148
+    ],
+    "ivory": [
+      1620,
+      314,
+      168,
+      148
+    ],
+    "cobalt": [
+      1788,
+      314,
+      168,
+      148
+    ],
+    "bronze": [
+      1360,
+      328,
+      157,
+      147
+    ],
+    "thread": [
+      1188,
+      424,
+      146,
+      144
+    ],
+    "gold": [
+      1520,
+      462,
+      149,
+      122
+    ],
+    "blue": [
+      1672,
+      462,
+      155,
+      101
+    ]
+  },
+  "results": [
+    {
+      "file": "FUR-01_LOD0.glb",
+      "sha256": "2ee49b170326453a3cc1476d860fa1b4d96362b1e96b12167e508ec985fa24e0",
+      "bytes": 1836320,
+      "triangles": 2560,
+      "sourcePrimitives": 18,
+      "runtimePrimitives": 4,
+      "uvSamples": 3975,
+      "maxTexelDrift": 6.103515625e-05
+    },
+    {
+      "file": "FUR-01_LOD1.glb",
+      "sha256": "2258adb5007f53d80b0e3d0feef31384a1567e9580597c0e3475a79ee535d318",
+      "bytes": 1687252,
+      "triangles": 600,
+      "sourcePrimitives": 12,
+      "runtimePrimitives": 4,
+      "uvSamples": 1117,
+      "maxTexelDrift": 6.103515625e-05
+    },
+    {
+      "file": "FUR-01_LOD2.glb",
+      "sha256": "a997cbb039f9b2320c5ef05b88a757f91ed9af71b5f28e076cf081fd89e8fe01",
+      "bytes": 1650740,
+      "triangles": 204,
+      "sourcePrimitives": 7,
+      "runtimePrimitives": 4,
+      "uvSamples": 408,
+      "maxTexelDrift": 6.103515625e-05
+    },
+    {
+      "file": "FUR-02_LOD0.glb",
+      "sha256": "b8dc5c8afeea47ab436e1919ebe2ba68280415ec28291c82722754fa3f82093c",
+      "bytes": 1839796,
+      "triangles": 2616,
+      "sourcePrimitives": 18,
+      "runtimePrimitives": 6,
+      "uvSamples": 4001,
+      "maxTexelDrift": 6.103515625e-05
+    },
+    {
+      "file": "FUR-02_LOD1.glb",
+      "sha256": "1208b8244690800b3a2a40ff18f3db43b7951daf6482f03682c87ea314d20c88",
+      "bytes": 1690328,
+      "triangles": 642,
+      "sourcePrimitives": 13,
+      "runtimePrimitives": 6,
+      "uvSamples": 1136,
+      "maxTexelDrift": 6.103515625e-05
+    },
+    {
+      "file": "FUR-02_LOD2.glb",
+      "sha256": "12f20da8df81d03f2a186da3bc7d832c40cd18e336b8fd7de647e729ff4ffef5",
+      "bytes": 1645756,
+      "triangles": 156,
+      "sourcePrimitives": 6,
+      "runtimePrimitives": 4,
+      "uvSamples": 312,
+      "maxTexelDrift": 6.103515625e-05
+    },
+    {
+      "file": "KIT-04_LOD0.glb",
+      "sha256": "5fef299d7b249c8b9140f1d09f3fe9f5f7557df8d02d48642b054a0ffb8bdc60",
+      "bytes": 1939968,
+      "triangles": 2948,
+      "sourcePrimitives": 5,
+      "runtimePrimitives": 1,
+      "uvSamples": 6153,
+      "maxTexelDrift": 6.103515625e-05
+    },
+    {
+      "file": "KIT-04_LOD1.glb",
+      "sha256": "53e7c2a97d155a723c92ae7c7368fd76995fd0cd87ad8a29e754373c4cef889e",
+      "bytes": 1714224,
+      "triangles": 796,
+      "sourcePrimitives": 5,
+      "runtimePrimitives": 1,
+      "uvSamples": 1719,
+      "maxTexelDrift": 6.103515625e-05
+    },
+    {
+      "file": "KIT-04_LOD2.glb",
+      "sha256": "c35a1d11c103d6dce96f7211d4b7878dca665f2cac6fdd611d122dff80e88283",
+      "bytes": 1650760,
+      "triangles": 212,
+      "sourcePrimitives": 5,
+      "runtimePrimitives": 1,
+      "uvSamples": 470,
+      "maxTexelDrift": 6.103515625e-05
+    }
+  ]
+}

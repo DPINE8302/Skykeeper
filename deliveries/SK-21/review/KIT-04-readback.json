@@ -1,0 +1,233 @@
+[
+  {
+    "sha256": "88ac46eaacb27854387ddaeb80ddc0ccaa509db8a69c72e21800d8b6912ebd69",
+    "bytes": 400432,
+    "mapCount": 5,
+    "materialIDs": [
+      "MAT-06_FiredFoot",
+      "MAT-31_Slip",
+      "MAT-04_Brass",
+      "MAT-31_Cobalt",
+      "MAT-31_Laurel"
+    ],
+    "primitives": 5,
+    "nodes": {
+      "ServingWare": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Grip_L": [
+        -0.14000000059604645,
+        0.11999999731779099,
+        0
+      ],
+      "SOCKET_Grip_R": [
+        0.14000000059604645,
+        0.11999999731779099,
+        0
+      ],
+      "SOCKET_Serve": [
+        0,
+        0.03200000151991844,
+        0
+      ],
+      "KIT-04_LOD0": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "ServingWare": {
+        "triangles": 2948,
+        "boundsMin": [
+          -0.15,
+          -0.15,
+          0.0
+        ],
+        "boundsMax": [
+          0.15,
+          0.15,
+          0.14
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 2948,
+    "minimumXYZ": [
+      -0.15,
+      -0.15,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.15,
+      0.15,
+      0.14
+    ],
+    "boundsXYZ_glTF": [
+      0.3,
+      0.14,
+      0.3
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "ea0b0b7b6dd60fbb13ff55dc61c3a2091e412f20aa8e178a932e3c37b0e34bd6",
+    "bytes": 201672,
+    "mapCount": 5,
+    "materialIDs": [
+      "MAT-06_FiredFoot",
+      "MAT-31_Slip",
+      "MAT-04_Brass",
+      "MAT-31_Laurel",
+      "MAT-31_Cobalt"
+    ],
+    "primitives": 5,
+    "nodes": {
+      "ServingWare": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Grip_L": [
+        -0.14000000059604645,
+        0.11999999731779099,
+        0
+      ],
+      "SOCKET_Grip_R": [
+        0.14000000059604645,
+        0.11999999731779099,
+        0
+      ],
+      "SOCKET_Serve": [
+        0,
+        0.03200000151991844,
+        0
+      ],
+      "KIT-04_LOD1": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "ServingWare": {
+        "triangles": 796,
+        "boundsMin": [
+          -0.15,
+          -0.15,
+          0.0
+        ],
+        "boundsMax": [
+          0.15,
+          0.15,
+          0.14
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 796,
+    "minimumXYZ": [
+      -0.15,
+      -0.15,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.15,
+      0.15,
+      0.14
+    ],
+    "boundsXYZ_glTF": [
+      0.3,
+      0.14,
+      0.3
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "18d5889811ee9bbb3424169a02b8f45a8ccdcbe0148d220df01c370c40f987b4",
+    "bytes": 146424,
+    "mapCount": 5,
+    "materialIDs": [
+      "MAT-06_FiredFoot",
+      "MAT-31_Slip",
+      "MAT-31_Laurel",
+      "MAT-31_Cobalt",
+      "MAT-04_Brass"
+    ],
+    "primitives": 5,
+    "nodes": {
+      "ServingWare": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Grip_L": [
+        -0.14000000059604645,
+        0.11999999731779099,
+        0
+      ],
+      "SOCKET_Grip_R": [
+        0.14000000059604645,
+        0.11999999731779099,
+        0
+      ],
+      "SOCKET_Serve": [
+        0,
+        0.03200000151991844,
+        0
+      ],
+      "KIT-04_LOD2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "ServingWare": {
+        "triangles": 212,
+        "boundsMin": [
+          -0.15,
+          -0.15,
+          0.0
+        ],
+        "boundsMax": [
+          0.15,
+          0.15,
+          0.14
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 212,
+    "minimumXYZ": [
+      -0.15,
+      -0.15,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.15,
+      0.15,
+      0.14
+    ],
+    "boundsXYZ_glTF": [
+      0.3,
+      0.14,
+      0.3
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  }
+]

@@ -8,8 +8,15 @@ No shared system, native or public changes. Browser-only storage by Alise when s
 
 ## First QA • 18:00 UTC
 
-All three imported GLBs measure the reserved 1.400 × 1.600 × 1.400 m. 17,436 / 6,044 / 1,228 triangles. Removed first-pass 2 mm radial overshoot and trimmed hidden tessellation. First collision study caught seven close-pass failures in the simulated proxies and two front register screws obscured a read ray. Adjusted orbit spacing and moved fasteners between scale marks. Then reran all tests: 14,400 independent relative-angle surface checks clear across the three visuals plus the proxy assembly. Separate analytical tests bound every continuous pair of independent rotations. Player contact review and context stage follow.
+All three imported GLBs measure the reserved 1.400 × 1.600 × 1.400 m. 17,436 / 6,044 / 1,228 triangles. Removed first-pass 2 mm radial overshoot and trimmed hidden tessellation. First collision study caught seven close-pass failures in the simulated proxies and the central front screw occluded a read ray. Adjusted orbit spacing and moved fasteners between scale marks. Then reran all tests: 14,400 independent relative-angle surface checks clear across the three visuals plus the proxy assembly. Separate analytical tests bound every continuous pair of independent rotations. Player contact review and context stage follow.
 
 ![First studio render](preview/beauty.jpg)
 ![Wireframe](preview/wire.jpg)
 [Three LODs, materials and parked state](preview/views.jpg) · [Movement](qa/travel.json) · [Swept bounds](qa/envelope.json)
+
+## Keeper station • 18:02 UTC
+LOD0 front marker: eye at 1.612 m, 52° vertical field, calculated zero-glyph height 35.4 px at 1080p. Moving observer around the register: 24/24 parked-orbit pointer depth wins. At a fixed station the front tip has a continuous run of visible integer samples from −67° to +67°; use a different station for far marks. The standing body leaves 95 mm and a 52 mm hand proxy at the static rim clears all moving envelopes by at least 42 mm. CORE must still validate reach and actual sightlines.
+
+![Approach](preview/station.jpg)
+![Numbered stops](preview/register.jpg)
+![Diagnostic poses](preview/motion.jpg)

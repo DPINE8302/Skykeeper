@@ -1,0 +1,32 @@
+{
+  "batch": "05",
+  "order": "SK-26",
+  "version": "v001",
+  "owner": "Theo",
+  "consumer": "L-02 / L-03 isolated datum trial",
+  "source": "Atlas 1.2",
+  "assets": {
+    "TRM-02": {
+      "status": "clean GLB reimport in Blender 4.3.2",
+      "onedrive": "pending external receipt",
+      "nativeUnity": "pending CORE",
+      "sourceBlendSHA256": "dfff0041867f291fd5618e8fcce1b52059d925a768b1d712a3adcc7c76a1abe8",
+      "files": {
+        "TRM-02_LOD0.glb": "b5df6c345562b1ddf419ee7bc7b3ac1273b4b8c91d214c6fc0b9957221442760",
+        "TRM-02_LOD1.glb": "6908ecd6de96c2f5659021bda8d0310f1c878d5eacdb79f76695d7cb1d70e5b2",
+        "TRM-02_LOD2.glb": "164e9c3b983116ac535708db3cc6bfdfe10caa80a5421e38a6b0410eddcdf7ae"
+      }
+    },
+    "TRS-02": {
+      "status": "clean GLB reimport in Blender 4.3.2",
+      "onedrive": "pending external receipt",
+      "nativeUnity": "pending CORE",
+      "sourceBlendSHA256": "8706b2ab329504e5785a07267afed8a381f83dd1187a69a0304212c3a57b6029",
+      "files": {
+        "TRS-02_LOD0.glb": "c186ae8f7479ef0522ef356a5eb91df6be0a9f7180c9c959e027d2b9b18825b0",
+        "TRS-02_LOD1.glb": "789ef25af39093e1f698f972b353e104f32297f067014d257ae5f746b5f11578",
+        "TRS-02_LOD2.glb": "7578194e8495fae1223008d269642fb27221c8e7f1aed56d5d7e104c6a2ac10f"
+      }
+    }
+  }
+}

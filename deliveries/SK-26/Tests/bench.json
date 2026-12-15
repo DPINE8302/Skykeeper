@@ -1,0 +1,14 @@
+{
+  "blender": "4.3.2",
+  "bench_sha256": "7e569210ea0b6546716b44a61df933606e73a81828cc0b58f69632b8053c1f44",
+  "roots": [
+    "TRM-02",
+    "TRM-02.001",
+    "TRS-02",
+    "TRS-02.001"
+  ],
+  "has_blind_sets": 1,
+  "embedded_images": 32,
+  "external_libraries": 0,
+  "camera": "View"
+}

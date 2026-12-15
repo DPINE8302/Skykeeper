@@ -1,0 +1,41 @@
+{
+  "method": "Clip triangles at wall face and wall top. Static new parts only, no controller test. Compare with 2.4 m aperture and 1.83 m mannequin.",
+  "levels": [
+    {
+      "lod": 0,
+      "apron_to_wall_mm": 5.0,
+      "heel_to_bed_min_delta_mm": -0.0,
+      "rear_cut_to_wall_mm": 7.0,
+      "top_peak_relative_to_pitch_mm": 0.0003,
+      "low_m": 3.535,
+      "new_geometry_over_entrance_head_m": 1.135,
+      "over_1_83m_m": 1.705,
+      "full_cornice": 2388,
+      "eave_cornice": 2096
+    },
+    {
+      "lod": 1,
+      "apron_to_wall_mm": 5.0,
+      "heel_to_bed_min_delta_mm": -0.0,
+      "rear_cut_to_wall_mm": 7.0,
+      "top_peak_relative_to_pitch_mm": 0.0003,
+      "low_m": 3.535,
+      "new_geometry_over_entrance_head_m": 1.135,
+      "over_1_83m_m": 1.705,
+      "full_cornice": 1064,
+      "eave_cornice": 852
+    },
+    {
+      "lod": 2,
+      "apron_to_wall_mm": 5.0,
+      "heel_to_bed_min_delta_mm": -0.0,
+      "rear_cut_to_wall_mm": 7.0,
+      "top_peak_relative_to_pitch_mm": 0.0003,
+      "low_m": 3.535,
+      "new_geometry_over_entrance_head_m": 1.135,
+      "over_1_83m_m": 1.705,
+      "full_cornice": 632,
+      "eave_cornice": 452
+    }
+  ]
+}

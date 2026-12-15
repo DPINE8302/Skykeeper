@@ -22,3 +22,7 @@ AST-02 parked measures 1.800 × 2.200 × 3.000 m in each of three fresh imports.
 AST-02 has a 1.539 m swept radius, not the parked 0.900 m half-width. The player control sits **inside** it. Keep yaw at zero on the last approach and while occupied; restore free yaw only after body centre clears 1.859 m. Projected cowl-to-cradle margin >89 mm over the continuous candidate range. Proxy and visual tests combine to 4,660 contact-free group-pair samples; see the bounds separately. CORE owns approval of room, reach, range, URP, runtime colliders and native performance.
 
 [LOD views and material swatches](preview/AST-02-views.jpg) · [motion](preview/motion.jpg) · [standing and limit](preview/standing.jpg) · [two schematic rooms](preview/room-reserve.jpg) · [continuous bounds](qa/envelope.json) · [proxy tests](qa/proxies.json).
+
+## v001 • Staged for CORE review
+
+[Private delivery receipt](v001.json) • 23,491,530 bytes • SHA-256 `08ddd971b1d6a02ca8f687a591c5c5ee760abdd693f28665d715826228194558`. ZIP members read back byte-for-byte locally; 216 motion frames decoded; packed asset and stage reopened. No browser transfer or native acceptance claimed.

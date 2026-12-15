@@ -28,3 +28,9 @@ Avoided a coplanar hub and cut the dial's third level back from 2,320 triangles.
 The reopened fixture places the interaction points within 564 mm / 449 mm of the proposed standing line (horizontal, equal height). The counter is tighter than the instruments: 41 mm spare to a radius 320 mm body. [Measured positions](qa/stage.json). No native character test.
 
 [Visual support calculation](qa/support.json): all parent triangles separated against ideal rotational envelopes. Minimum lower bounds approximately 3 mm at the dial and 1 mm at the sextant. [Instructions, remaining work and test limitations](README.md). Both original masters and the review scene [opened independently](qa/source-check.json). No CORE acceptance or upload claim.
+
+## v001 • Staged for CORE review
+
+![Both instruments at the review counter](preview/Still-Pool.jpg)
+
+[Private delivery receipt](v001.json) • 32,591,988 bytes • SHA-256 `a58b44961ff500d901550ff051582edf443673aa6ef78542462528b979e6b226`. ZIP members read back byte-for-byte locally; 144 motion frames decoded. No browser transfer or native acceptance claimed.

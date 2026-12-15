@@ -19,3 +19,5 @@ The imported 5% grade covers a 0.20 m rise. It cannot bridge the **1.30 m** diff
 ![Relief and proposed survey cuts](proof/B5-survey.jpg)
 
 [Grid samples](qa/B5-survey.json) · [Options for CORE](https://github.com/DPINE8302/Skykeeper/issues/7#issuecomment-7743310737). Orientations are analytical only. No grade, footing, shared system, world placement or site changes. No Unity approval.
+
+[Camera on ramp](proof/B5-eye.jpg) · [Receipt](v001.json) · [Archive checksums](SHA256SUMS.txt)

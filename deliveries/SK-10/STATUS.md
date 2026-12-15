@@ -15,3 +15,8 @@ The current [QUA-04](qa/QUA-04.json) prototype matches the 2 × .4 × 4 m envelo
 - Reopened [packed source](qa/Source.json) in a separate Blender 4.3.2 process. Verified four packed maps; all 157/71/42 individually editable timber parts are closed, consistent manifold members with positive signed volume. Six sockets; three collider nodes. 
 - [Walk](qa/Walk.json) • QUA-04 dry fit on QUA-01 v001. 9,367 vertical support locations on the combined surface; 69,426 static sampled capsule distances against actual imported visuals and collider triangles, no intersection greater than 0.01 mm tolerance for the tested three lanes; two off-lane controls correctly obstructed. [Section](proof/B5-scale.jpg) • [Survey map](proof/B5-survey.jpg).
 - [Question #7](https://github.com/DPINE8302/Skykeeper/issues/7#issuecomment-7743310737) remains open. The shortest of the sampled headings reaches bilinear relief Y364.9 near 33.75 m. A half-bay and this 4 m ramp address 5.50 m only. No change to B5, grades, foundations or the separate SHP-10.
+
+## Review handoff • 2026-12-15 17:24 UTC
+Private OneDrive web • 01 - Incoming/Batch-02/SK-10/SK-10-v001.zip • UI row key row-288163 (not a Graph ID) • upload confirmed; **fresh readback pending** after browser timeout. Original verified locally: 25353012 bytes, SHA-256 be6ec137418d578b915e6a01f8b4be046ff620b091da179fe7b3be77563663c0.
+
+QUA-04 assigned → in production → modelled → exported → clean reimport → private web upload seen, fresh checksum pending. One isolated prototype. Not approved, not an integrated approach, no buildings or rooms. CORE to verify endpoint continuity, native walk controller, performance, materials, bank survey and placement.

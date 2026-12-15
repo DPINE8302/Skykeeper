@@ -1,10 +1,19 @@
-# SK-19 • Finn • Batch 04 • B5/RF-02
+# SK-19 • The split sun • Finn / Batch 04
+#37 • B5 / RF-02 • /root/finn • main e7e2098b4c35fec88a01bbbb3818b49659bfbf70 • claim b19f20c765b0e53388d910513dd4fde859d432c1
 
-#37 • /root/finn • work/SK-19 • building. Source e7e2098b4c35fec88a01bbbb3818b49659bfbf70. Prerequisite: #42 private helm and stern lamp candidates sent to Alise with immutable v001 and clean reimport proof. Website transfer separate.
+**Review candidates, not approval.** Two assets on the original SK-01 foot and wheel station from SK-13. One existing waterline root. No edits to the hull, helm, player or controller.
 
-- SHP-04 pine mast, .28 × 10 × .28 m. Keep Cutter_WL (+Z bow), existing mast foot, heel and camera gates.
-- SHP-05 cream sail, 6 × 8 × .2 m. Separate joint, one split solar print, reinforce battens, neutral and reefed tests. No hull/controller change.
+| ID | Design size (m) | LOD0 / 1 / 2 | Evidence |
+|---|---|---|---|
+| SHP-04 pine mast | .28 × 10 × .28 | 6,796 / 3,220 / 340 | [Register](previews/MastPerspective.webp) / [Mast](previews/MastFull.webp) / [Front](previews/MastFront.webp) / [Side](previews/MastSide.webp) / [Rear](previews/MastRear.webp) / [Wire](previews/MastWire.webp) / [Materials](previews/MastMaterials.webp) |
+| SHP-05 cream sail | 6 × 8 × .20 | 16,868 / 6,088 / 1,700 | [Study](previews/SailPerspective.webp) / [Front](previews/SailFront.webp) / [Side](previews/SailSide.webp) / [Rear](previews/SailRear.webp) / [Wire](previews/SailWire.webp) / [Materials](previews/SailMaterials.webp) |
 
-Family-13, Sheet-09 and Atlas checked. Validate against actual SK-01 hull / deck / cabin, SK-13 helm and crew path. OneDrive receipt and Unity acceptance not yet claimed.
+[Set](previews/Reef1.webp) · [Halfway](previews/Reef31.webp) · [Reefed](previews/Reef61.webp) · [Wheel stance](previews/BridgeScale.webp) · [Helm eye](previews/Eye.webp)
 
-WIP: [full](previews/Reef1.webp), [mid](previews/Reef31.webp), [reef](previews/Reef61.webp). Real first binary imports. Next: stay routing, traveller contact, route and lens checks before accepting any count.
+Repaired an LOD pivot problem: Blender suffixed alternate socket names and the fallback fit pointed the sail athwartships. Now the three mast LODs and collision expose SKT_Sail without a suffix, no guessed transform. The test fails closed on missing sail socket or swapped axes.
+
+- [Actual fit](qa/fit.json): 841 existing + 307 foredeck positions, 3 visible LODs and collision, no sampled penetration, 39 mm least visual margin, 40 mm collision. Single root. Eye forward and shoulder rays clear through 61 poses. The mast occludes bearings −22° through −14° on a 1° fan. Do not promise an unobstructed panorama.
+- In 1,891 pose/roll samples the rig swept X −2.839 to +3.039 m. This is a proposed ±15° free-sail envelope, not the pier clearance. Moor level. CORE must verify safe roll, camera, pole occlusion, draw budget, blend shapes and native Unity on Mac.
+- [Clean import](qa/reimport.json) · [Editable reopening](qa/editable.json) · [Actual density and UV1 overlap](qa/uv.json) · [Binary & key checks](qa/audit.json) · [Source](source/build.py)
+
+Final proofs and archive in preparation. Website readback pending.

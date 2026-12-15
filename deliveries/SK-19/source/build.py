@@ -276,14 +276,15 @@ def mast():
             for j in [1,2,3]:
                 theta=j*pi/2
                 F0=V((cos(theta),0,sin(theta)));p=V((0,h,0))
-                G.rod(p*.999999+F0*.134,p+F0*.14,.031,'b',8)
+                G.rod(p+F0*.134,p+F0*.139,.031,'b',8)
     traveler(F,B)
     # Masthead cap, ringed socket, smooth finial.
     turn(F,1,(0,0,0),profile([(9.713,.068),(9.736,.101),(9.79,.112),(9.812,.104),(9.833,.058),(9.865,.071)],[(9.71,.061),(9.77,.111),(9.82,.060),(9.864,.063)],[(9.71,.095),(9.818,.071),(9.86,.061)]),'g',n)
     ball(F,(0,9.912,.0),.088,'g')
+    if LOD==2:F.rod((.055,9.769,0),(.128,9.769,0),.023,'b',6)
     if LOD<2:
         for j in range(4):
-            a=tau*j/4;P=V((cos(a),0,sin(a)));p=V((0,9.769,0));F.rod(p+.085*P,p+.112*P,.016,'b',8)
+            a=tau*j/4;P=V((cos(a),0,sin(a)));p=V((0,9.769,0));F.rod(p+.085*P,p+.128*P,.021,'b',8)
     T=Build('SHP-04_Sleeve_'+s);traveler(T,0)
     return [root,joint,headrunner,F.finish(root),T.finish(headrunner)]
 def spar(F,r0,r1,upper=False):
@@ -294,7 +295,10 @@ def spar(F,r0,r1,upper=False):
     turn(F,0,(0,0,0),profile0,'p',n)
     for h,dt in [(r0,1),(r1,-1)]:
         if dt==1 and upper:continue
-        ball(F,(h,0,0),.085,'g',n)
+        start=len(F.v);ball(F,(h,0,0),.085,'g',n)
+        q=-(AH if upper else A)
+        for i in range(start,len(F.v)):
+            X,Y,Z=F.v[i];F.v[i]=V((h+(X-h)*cos(q)-Y*sin(q),(X-h)*sin(q)+Y*cos(q),Z))
         if LOD!=2:
             turn(F,0,(0,0,0),sorted([(h+dt*.067,.052),(h+dt*.079,.076),(h+dt*.148,.072),(h+dt*.164,.056)]),'b',n)
             turn(F,0,(0,0,0),sorted([(h+dt*.100,.076),(h+dt*.134,.076)]),'g',n)
@@ -359,6 +363,18 @@ def fabric(t):
     if not LOD:
         for u in [.012,.987]:
             band(u,.00125,.0059,'i')
+    # Thin tarred leech stay and halyard. Their endpoints follow the same reef field and eye.
+    def stay(a,b,sag,sway):
+        rows=[]
+        for k in line(0,1,lvl(24,14,8)):
+            c=a.lerp(b,k)+V((sway,-sag,0))*sin(pi*k)
+            d=(b-a+V((sway,-sag,0))*pi*cos(pi*k)).normalized()
+            u=d.cross(V((0,0,1))).normalized();q=d.cross(u)
+            r=.0092 if k<.08 or k>.92 else .0077
+            rows.append([c+r*(cos(tau*i/lvl(6,5,4))*u+sin(tau*i/lvl(6,5,4))*q) for i in range(lvl(6,5,4))])
+        F.sweep(rows,'d',True)
+    stay(V((0,9.769-B,-.089)),V((L*cos(angle),H0+L*sin(angle),-.018)),.197-.101*t,0.)
+    stay(V((0,9.769-B,-.089)),V((-1.095,2.085-B,-.051)),.024,-.045)
     return F
 def sail():
     root=node('SHP-05_SailPivot');root['consumer']='SKT_Sail on SHP-04';root['power']='pose samples only'
@@ -391,11 +407,13 @@ def animate(obs,stem):
     scene.frame_set(1)
 def collisions():
     root=node('UCX_SHP-04_MastFoot')
-    G=Build('UCX_SHP-04_Step');G.rod((0,0,0),(0,10,0),.14,'x',12)
-    obs=[root,G.finish(root,coll=True)];finish(obs,'SHP-04_Collision');hide(obs)
+    G=Build('UCX_SHP-04_Step');turn(G,1,(0,0,0),[(0,.14),(10,.14)],'x',12)
+    sk=node('SKT_Sail',(D,B,0),root);sk.rotation_euler.z=pi/2
+    obs=[root,sk,G.finish(root,coll=True)];finish(obs,'SHP-04_Collision');sk.name='SKT_Sail_UCX';hide(obs)
     root=node('UCX_SHP-05_SailPivot');boom=node('UCX_SHP-05_Boom',(0,0,0),root);boom.rotation_euler.y=-A
     G=Build('UCX_SHP-05_Foot');G.rod((-1.095/cos(A)-.084,0,0),(4.735/cos(A)+.084,0,0),.086,'x',10)
     obs=[root,boom,G.finish(boom,coll=True)];finish(obs,'SHP-05_Collision');hide(obs)
+canonical=[]
 for LOD in range(3):
     scene.frame_set(1)
     for stem,f in [('SHP-04',mast),('SHP-05',sail)]:
@@ -405,7 +423,12 @@ for LOD in range(3):
             if stem=='SHP-04':socket=parts[1]
             else:parts[0].parent=socket
         else:hide(parts)
+        for ob in parts:
+            if ob.type=='EMPTY':
+                if LOD==0:canonical.append((ob,ob.name))
+                ob.name+='_AuthorLOD'+str(LOD)
 collisions()
+for ob,name in canonical:ob.name=name
 scene.frame_set(1)
 bpy.ops.file.pack_all();bpy.context.preferences.filepaths.save_version=0
 bpy.ops.wm.save_as_mainfile(filepath=str(HERE/'source/SK-19.blend'),compress=True)

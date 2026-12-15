@@ -1,0 +1,197 @@
+{
+  "version": "4.3.2",
+  "packed_textures": {
+    "brass.jpg": {
+      "packed": true,
+      "size": [
+        205,
+        205
+      ],
+      "space": "sRGB"
+    },
+    "pine.jpg": {
+      "packed": true,
+      "size": [
+        768,
+        768
+      ],
+      "space": "sRGB"
+    },
+    "sailprint.jpg": {
+      "packed": true,
+      "size": [
+        3072,
+        4096
+      ],
+      "space": "sRGB"
+    }
+  },
+  "meshes": {
+    "SHP-04_Pine_L0": {
+      "triangles": 6040,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 75,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "SHP-04_Sleeve_L0": {
+      "triangles": 756,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 4,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "SHP-05_Silk_L0": {
+      "triangles": 11720,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 13,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "SHP-05_Foot_L0": {
+      "triangles": 3080,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 38,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "SHP-05_Head_L0": {
+      "triangles": 2068,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 27,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "SHP-04_Pine_L1": {
+      "triangles": 2880,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 63,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "SHP-04_Sleeve_L1": {
+      "triangles": 340,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 4,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "SHP-05_Silk_L1": {
+      "triangles": 4324,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 9,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "SHP-05_Foot_L1": {
+      "triangles": 1100,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 15,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "SHP-05_Head_L1": {
+      "triangles": 664,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 10,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "SHP-04_Pine_L2": {
+      "triangles": 276,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 6,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "SHP-04_Sleeve_L2": {
+      "triangles": 64,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "SHP-05_Silk_L2": {
+      "triangles": 1280,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 5,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "SHP-05_Foot_L2": {
+      "triangles": 248,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 6,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "SHP-05_Head_L2": {
+      "triangles": 172,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 5,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-04_Step": {
+      "triangles": 44,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-05_Foot": {
+      "triangles": 36,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    }
+  },
+  "geometry_hashes": {
+    "SHP-04_Collision.glb": "2f1c8a2898e9c1848b858f21cf59e4c9155af37742ef3252f6401e5b9606857e",
+    "SHP-04_LOD0.glb": "cd025f37c7496a9d2f6f4d0675126bbf16cd5fc5dabb7d51304ce31d56c0d1a8",
+    "SHP-04_LOD1.glb": "b4d9a37636898400ba7b33e8f711e60bf5b36477a1aa2000141088881b311139",
+    "SHP-04_LOD2.glb": "dd6399310bb99645584766eebdcd7f050bdf46ede682a042c49f49073f48baa5",
+    "SHP-04_Motion.glb": "579228a6a19bd921b8a36569c70624cf9300841721230f7e35eba3934931018f",
+    "SHP-05_Collision.glb": "b490431db7bd09070281367bc7524ae7fbaae91a4e55a9c3c7dc65cd8e56212d",
+    "SHP-05_LOD0.glb": "f0b5eb76a08f69332fe526834900e681a4b18f9be7d25851078a7063c2d7f889",
+    "SHP-05_LOD1.glb": "f8ea270aa88b8db3a957b1780b71f30430b4d521feda8895e6e343c44b2ead9a",
+    "SHP-05_LOD2.glb": "9ecf4d72276d91c091cc66528ab700025ba43ba7870ae8fbeb13a8488de19fe5",
+    "SHP-05_Motion.glb": "1cafd4ef4e74cff82e99755a554c66553a069822ca7a5724053c01b4f9504e6a"
+  },
+  "sources": {}
+}

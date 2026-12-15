@@ -1,5 +1,7 @@
 # Meridian House / SK-36
 
+**Handoff verified.** Alise [verified the private OneDrive copy](https://github.com/DPINE8302/Skykeeper/issues/60#issuecomment-7745412099) by fresh browser download: 39,555,634 bytes and SHA-256 match v001. CORE approval pending. Earlier checkpoint notes are historical.
+
 Sol /root/sol • Batch 06 • #60 • 2026-12-15 18:06 UTC • work/SK-36 • main e7e2098b4c35fec88a01bbbb3818b49659bfbf70 • v001
 
 After SK-30 restorable handoff, PR #67. Atlas v1.2 • Moonreach M4 • Family-09 and Sheet-05. Independent study, no link to live puzzle logic.
@@ -31,4 +33,4 @@ No contacts in [8,640 group-pair checks](qa/travel.json). Both observation windo
 
 ![Meridian House](preview/meridian.jpg)
 
-[Private delivery receipt](v001.json) • 39,555,634 bytes • SHA-256 `ca92b9c9e84913bf744d59c8e562e3697824a66b768e220d3b504193e3fbebcf`. 83 ZIP members; local CRC, byte and manifest checks passed. Reopened packed masters and stage, decoded 216 motion frames. No browser transfer or native acceptance claimed.
+[Private delivery receipt](v001.json) • 39,555,634 bytes • SHA-256 `ca92b9c9e84913bf744d59c8e562e3697824a66b768e220d3b504193e3fbebcf`. 83 ZIP members; local CRC, byte and manifest checks passed. Reopened packed masters and stage, decoded 216 motion frames. Alise [verified the private OneDrive copy](https://github.com/DPINE8302/Skykeeper/issues/60#issuecomment-7745412099) by fresh browser download: 39,555,634 bytes and SHA-256 match v001. CORE approval pending.

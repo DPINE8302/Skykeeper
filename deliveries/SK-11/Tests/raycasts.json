@@ -1,0 +1,32 @@
+{
+  "FLR2-03_LOD0": {
+    "placements": 4,
+    "rootAndContactRays": 924,
+    "maximumHeightError_m": 2.46e-07
+  },
+  "FLR2-04_LOD0": {
+    "placements": 16,
+    "rootAndContactRays": 1312,
+    "maximumHeightError_m": 2.31e-07
+  },
+  "FLR2-03_LOD1": {
+    "placements": 4,
+    "rootAndContactRays": 524,
+    "maximumHeightError_m": 2.31e-07
+  },
+  "FLR2-04_LOD1": {
+    "placements": 16,
+    "rootAndContactRays": 640,
+    "maximumHeightError_m": 2.16e-07
+  },
+  "FLR2-03_LOD2": {
+    "placements": 4,
+    "rootAndContactRays": 244,
+    "maximumHeightError_m": 2.83e-07
+  },
+  "FLR2-04_LOD2": {
+    "placements": 16,
+    "rootAndContactRays": 480,
+    "maximumHeightError_m": 2.16e-07
+  }
+}

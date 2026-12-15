@@ -1,0 +1,94 @@
+{
+  "radius": 0.32,
+  "shell": 1.539,
+  "wall_half": 0.1,
+  "max_height": 3.017,
+  "fixtures": [
+    {
+      "id": "M-08",
+      "centre": [
+        7.5,
+        4.5
+      ],
+      "entry_records": [
+        [
+          10.5,
+          0
+        ],
+        [
+          10.5,
+          7.15
+        ],
+        [
+          4.5,
+          7.15
+        ],
+        [
+          4.5,
+          9
+        ]
+      ],
+      "approach": [
+        [
+          10.5,
+          4.428
+        ],
+        [
+          8.78,
+          4.428
+        ]
+      ],
+      "last_segment_mode": "yaw must remain locked at 0 until player leaves",
+      "min_wall_body_margin": 0.33,
+      "free_path_min_body_to_sweep": 0.7910000000000004,
+      "locked_path_min_body_to_fixed_x": 0.05999999999999933,
+      "sweep_to_wall": 2.8610000000000007,
+      "top_to_wall_datum": 0.5830000000000002
+    },
+    {
+      "id": "K-15",
+      "centre": [
+        3,
+        10.5
+      ],
+      "entry_records": [
+        [
+          1.5,
+          0
+        ],
+        [
+          1.5,
+          4.5
+        ],
+        [
+          6,
+          4.5
+        ]
+      ],
+      "approach": [
+        [
+          3,
+          4.5
+        ],
+        [
+          5.2,
+          4.5
+        ],
+        [
+          5.2,
+          10.428
+        ],
+        [
+          4.28,
+          10.428
+        ]
+      ],
+      "last_segment_mode": "yaw must remain locked at 0 until player leaves",
+      "min_wall_body_margin": 0.33,
+      "free_path_min_body_to_sweep": 0.3421778665069302,
+      "locked_path_min_body_to_fixed_x": 0.06000000000000022,
+      "sweep_to_wall": 1.361,
+      "top_to_wall_datum": 0.5830000000000002
+    }
+  ]
+}

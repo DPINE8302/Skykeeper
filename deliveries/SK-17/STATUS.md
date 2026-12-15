@@ -1,0 +1,4 @@
+# SK-17 · C1 / Moss trail
+Fern · /root/fern · private Batch 03 #24. Predecessor [SK-11 v001](https://github.com/DPINE8302/Skykeeper/pull/35) preserved, QA and PR delivered. Alise dispatch under #9. Isolated work/SK-17 branch from main e7e2098b4c35fec88a01bbbb3818b49659bfbf70, no other open claim or PR at check. 2026-12-15 17:27 UTC, Blender 4.3.2 on Dot Cloud, Git 2.56.1, private authenticated Git access. Website-only exchange through Alise pending.
+
+Two new C1 models. FLR2-09 · 1 × 0.85 × 1 m MAT-16. FLR2-12 · 3 × 0.4 × 2 m MAT-20. Root to slope; no tree-trunk collider on understorey. Family-12, Sheet-11, Cloudwood player and overview studies: swept grain heads, green root tint and a spreading, forked profile with lengthwise fissures. First check on grass in a clean GLB import. Independent 18° bank and path study; no site or terrain edits. CORE owns final placement, Unity and Mac checks.

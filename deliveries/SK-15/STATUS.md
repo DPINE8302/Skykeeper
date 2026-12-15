@@ -1,2 +1,5 @@
 # SK-15 • Batch 03 • Pippa
 17:22 UTC, 15 Dec 2026 • #29 • /root/pippa • work/SK-15 from 2f31fcb594b84e46dde4944a71524c92b0061c56 • prerequisite SK-09 v001 handed to Alise, PR #30. Independent props only for L-02 sleeping zone (6 × 6) and pantry (6 × 9). No changes to installed rooms. Reviewed Atlas Refresh 1.2 and Family 06 / Sheet 10. Oak furniture, ceramic pitcher. Keep x=12 z=3.75..5.25 and z=9 x=12.75..14.25 clear, wall and door swing reserved, one motion envelope around the lid. CORE controls exact placement, native import, performance and signoff. Alise coordinates private OneDrive website readback.
+
+### 17:27 UTC • First proof
+[FUR-04](review/FUR-04.jpg) 2,928 / 720 / 204 triangles. [FUR-06](review/FUR-06.jpg) 2,972 / 796 / 168 triangles. All LODs reimported at designated dimensions, short fringe and hinge break fixed. [Hinge sweep](review/sweep.json) 627 placements, zero collisions with body, ring or linen. Rack and milk pitcher next. No placement, web upload, or Unity approval yet.

@@ -1,0 +1,535 @@
+{
+  "version": "1.2 • production planning",
+  "assets": [
+    {
+      "id": "TRM-02",
+      "name": "Shadow cornice",
+      "group": "Masonry trims",
+      "site": "A",
+      "material": "MAT-02",
+      "dims": [
+        3,
+        0.3,
+        0.45
+      ],
+      "basis": "family envelope",
+      "pivot": "Join left end along +X",
+      "kind": "structure",
+      "owner": "IRIS",
+      "sheet": 7,
+      "uses": [],
+      "primaryMaterial": "Gold limestone",
+      "collision": "Compound boxes or simplified static hull. Leave every opening clear.",
+      "triangles": "12k / 5k / 1k",
+      "texture": "512 px/m • shared trim strips",
+      "familyPlate": "Family-01.png",
+      "dressingIn": []
+    },
+    {
+      "id": "TRS-02",
+      "name": "Rafter",
+      "group": "Timber framing",
+      "site": "A",
+      "material": "MAT-05",
+      "dims": [
+        0.2,
+        0.28,
+        3.6
+      ],
+      "basis": "individual target",
+      "pivot": "Local X along grain • mate shoulder",
+      "kind": "structure",
+      "owner": "IRIS",
+      "sheet": 7,
+      "uses": [],
+      "primaryMaterial": "Oak",
+      "collision": "Compound boxes or simplified static hull. Leave every opening clear.",
+      "triangles": "12k / 5k / 1k",
+      "texture": "512 px/m • shared trim strips",
+      "familyPlate": "Family-02.png",
+      "dressingIn": []
+    }
+  ],
+  "buildings": [
+    {
+      "layout": "hearth passage",
+      "id": "L-02",
+      "site": "L1",
+      "name": "Orchard cottage",
+      "main": "Grafting bench",
+      "story": "A surviving scion matches the Heart Tree nursery tags",
+      "role": "home",
+      "roof": "Terracotta gable",
+      "hero": false,
+      "centre": [
+        -2674.74,
+        -676.5
+      ],
+      "radius": 11.715,
+      "doorXZ": [
+        -2680.82,
+        -670.21
+      ],
+      "y": 321,
+      "terrain": 321,
+      "yawIn": 105,
+      "width": 18,
+      "depth": 15,
+      "entry": 0,
+      "doorX": 4.5,
+      "rooms": [
+        {
+          "label": "Grafting bench",
+          "rect": [
+            0,
+            0,
+            12,
+            15
+          ]
+        },
+        {
+          "label": "Pantry",
+          "rect": [
+            12,
+            0,
+            6,
+            9
+          ]
+        },
+        {
+          "label": "Sleeping",
+          "rect": [
+            12,
+            9,
+            6,
+            6
+          ]
+        }
+      ],
+      "openings": [
+        [
+          1,
+          0,
+          12,
+          4.5
+        ],
+        [
+          2,
+          1,
+          13.5,
+          9
+        ]
+      ],
+      "foundation": "Stone plinth",
+      "maxRelief": 0.9,
+      "feature": "AGR-04",
+      "height": 5.4,
+      "kit": {
+        "WAL-02": 1,
+        "DOR-01": 1,
+        "WAL-03": 8,
+        "WIN-01": 8,
+        "WAL-01": 13,
+        "FLR-01": 30,
+        "LMP-01": 1,
+        "AGR-04": 1
+      },
+      "front": "offset canopy",
+      "wallHeight": 3.6,
+      "exteriorBays": 22,
+      "mainRoom": [
+        0,
+        0,
+        12,
+        15
+      ],
+      "frontBays": [
+        "WAL-03",
+        "WAL-02",
+        "WAL-03",
+        "WAL-01",
+        "WAL-03",
+        "WAL-01"
+      ],
+      "walls": [
+        [
+          "WAL-03",
+          "WAL-02",
+          "WAL-03",
+          "WAL-01",
+          "WAL-03",
+          "WAL-01"
+        ],
+        [
+          "WAL-03",
+          "WAL-03",
+          "WAL-03",
+          "WAL-03",
+          "WAL-03"
+        ],
+        [
+          "WAL-01",
+          "WAL-01",
+          "WAL-01",
+          "WAL-01",
+          "WAL-01",
+          "WAL-01"
+        ],
+        [
+          "WAL-01",
+          "WAL-01",
+          "WAL-01",
+          "WAL-01",
+          "WAL-01"
+        ]
+      ],
+      "segments": [
+        [
+          0,
+          0,
+          3.75,
+          0
+        ],
+        [
+          5.25,
+          0,
+          18,
+          0
+        ],
+        [
+          0,
+          15,
+          18,
+          15
+        ],
+        [
+          0,
+          0,
+          0,
+          15
+        ],
+        [
+          18,
+          0,
+          18,
+          15
+        ],
+        [
+          12,
+          9,
+          12.75,
+          9
+        ],
+        [
+          14.25,
+          9,
+          15,
+          9
+        ],
+        [
+          15,
+          9,
+          18,
+          9
+        ],
+        [
+          12,
+          0,
+          12,
+          3
+        ],
+        [
+          12,
+          3,
+          12,
+          3.75
+        ],
+        [
+          12,
+          5.25,
+          12,
+          6
+        ],
+        [
+          12,
+          6,
+          12,
+          9
+        ],
+        [
+          12,
+          9,
+          12,
+          12
+        ],
+        [
+          12,
+          12,
+          12,
+          15
+        ]
+      ],
+      "status": "Plan clearance checked • unfurnished",
+      "gradeReview": "Blockout",
+      "dressing": [
+        "FUR-04",
+        "FUR-06",
+        "HOM-03",
+        "KIT-05"
+      ]
+    },
+    {
+      "layout": "work wings",
+      "id": "L-03",
+      "site": "L3",
+      "name": "Cider press",
+      "main": "Press bed",
+      "story": "The final barrel bears a Bellwake customs seal",
+      "role": "trade",
+      "roof": "Terracotta gable",
+      "hero": false,
+      "centre": [
+        -2519,
+        -478.5
+      ],
+      "radius": 15,
+      "doorXZ": [
+        -2528,
+        -480
+      ],
+      "y": 319,
+      "terrain": 319,
+      "yawIn": 90,
+      "width": 24,
+      "depth": 18,
+      "entry": 1,
+      "doorX": 13.5,
+      "rooms": [
+        {
+          "label": "Supply",
+          "rect": [
+            0,
+            0,
+            6,
+            6
+          ]
+        },
+        {
+          "label": "Receiving",
+          "rect": [
+            6,
+            0,
+            18,
+            6
+          ]
+        },
+        {
+          "label": "Press bed",
+          "rect": [
+            0,
+            6,
+            24,
+            12
+          ]
+        }
+      ],
+      "openings": [
+        [
+          2,
+          1,
+          13.5,
+          6
+        ],
+        [
+          1,
+          0,
+          6,
+          1.5
+        ]
+      ],
+      "foundation": "Stone plinth",
+      "maxRelief": 1.1,
+      "feature": "AGR-01",
+      "height": 5.4,
+      "kit": {
+        "WAL-02": 1,
+        "DOR-01": 1,
+        "WAL-03": 11,
+        "WIN-01": 11,
+        "WAL-01": 16,
+        "FLR-01": 48,
+        "LMP-01": 1,
+        "AGR-01": 1
+      },
+      "front": "walled forecourt",
+      "wallHeight": 3.6,
+      "exteriorBays": 28,
+      "mainRoom": [
+        0,
+        6,
+        24,
+        12
+      ],
+      "frontBays": [
+        "WAL-01",
+        "WAL-03",
+        "WAL-01",
+        "WAL-03",
+        "WAL-02",
+        "WAL-03",
+        "WAL-01",
+        "WAL-03"
+      ],
+      "walls": [
+        [
+          "WAL-01",
+          "WAL-03",
+          "WAL-01",
+          "WAL-03",
+          "WAL-02",
+          "WAL-03",
+          "WAL-01",
+          "WAL-03"
+        ],
+        [
+          "WAL-03",
+          "WAL-03",
+          "WAL-03",
+          "WAL-03",
+          "WAL-03",
+          "WAL-03"
+        ],
+        [
+          "WAL-01",
+          "WAL-03",
+          "WAL-01",
+          "WAL-01",
+          "WAL-01",
+          "WAL-01",
+          "WAL-01",
+          "WAL-01"
+        ],
+        [
+          "WAL-01",
+          "WAL-01",
+          "WAL-01",
+          "WAL-01",
+          "WAL-01",
+          "WAL-01"
+        ]
+      ],
+      "segments": [
+        [
+          0,
+          0,
+          12.75,
+          0
+        ],
+        [
+          14.25,
+          0,
+          24,
+          0
+        ],
+        [
+          0,
+          18,
+          24,
+          18
+        ],
+        [
+          0,
+          0,
+          0,
+          18
+        ],
+        [
+          24,
+          0,
+          24,
+          18
+        ],
+        [
+          0,
+          6,
+          3,
+          6
+        ],
+        [
+          3,
+          6,
+          6,
+          6
+        ],
+        [
+          6,
+          6,
+          9,
+          6
+        ],
+        [
+          9,
+          6,
+          12,
+          6
+        ],
+        [
+          12,
+          6,
+          12.75,
+          6
+        ],
+        [
+          14.25,
+          6,
+          15,
+          6
+        ],
+        [
+          15,
+          6,
+          18,
+          6
+        ],
+        [
+          18,
+          6,
+          21,
+          6
+        ],
+        [
+          21,
+          6,
+          24,
+          6
+        ],
+        [
+          6,
+          0,
+          6,
+          0.75
+        ],
+        [
+          6,
+          2.25,
+          6,
+          3
+        ],
+        [
+          6,
+          3,
+          6,
+          6
+        ]
+      ],
+      "status": "Plan clearance checked • unfurnished",
+      "gradeReview": "Blockout",
+      "dressing": [
+        "FUR-01",
+        "FUR-07",
+        "FUR-09",
+        "LMP-03"
+      ]
+    }
+  ]
+}

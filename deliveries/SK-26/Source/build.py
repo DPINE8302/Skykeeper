@@ -252,6 +252,24 @@ def cornice(k):
                 x=k.rng.uniform(u+.049,v-.049);w=k.rng.uniform(.009,.032);y=cap-k.rng.uniform(.024,.038)
                 pr([(x-w,y),(x+.006,y-.003),(x+w,y+.001),(x,y+.004)],-.3000,-.299,0,2,.64)
 
+    # Removable blind stones seal the empty pockets on a gable return. Disable this
+    # entire child, including colliders, when rafter pairs and the truss are fitted.
+    k.p=empty('OPT_BlindSlots',(0,0,0),k.root,enabled_on='gable return',disable_on='rafter and truss eave')
+    k.group='BlindInfill'
+    for j,x in enumerate((.75,2.25)):
+        u=x-.10225;v=x+.10225
+        pr([(.012,.15),(.235,.15),(.235,-.284),(.223,-.2995),(.189,-.2995),(.171,-.274),(.171,-.251),(.05,-.251),(.04,-.268),(.012,-.268)],u,v,0,2,.95,0)
+        k.col('COL_Blind_%d'%j,(x,.1235,-.05),(.2045,.223,.40),parent=k.p)
+        box(u+.001,v-.001,.052,.142,-.259,-.249,0,3,.86)
+        if mid:
+            pr([(.141,-.263),(.141,-.249),(.162,-.249),(.162,-.272),(.153,-.272)],u+.001,v-.001,.001 if f else 0,2,1,0)
+        for span,r,z,m in [(.071,.043,-.264,4),(.059,.034,-.267,3),(.026,.022,-.270,4)]:
+            pr([(x-span,.095),(x,.095+r),(x+span,.095),(x,.095-r)],z,z+.006,0,m)
+    k.group='BlindCap'
+    pr([(.223,.15),(.235,.15),(.235,-.284),(.223,-.296)],1.37175,1.62825,0,2,.95,0)
+    k.col('COL_Blind_Shoe',(1.50,.229,-.05),(.2565,.012,.40),parent=k.p)
+    k.p=k.root
+
 if __name__=="__main__":
     ids=sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else []
     parts={'TRM-02':cornice,'TRS-02':rafter}

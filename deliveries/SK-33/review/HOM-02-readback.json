@@ -1,0 +1,556 @@
+[
+  {
+    "sha256": "e284d6bd5dd2692fc03b6aa872e1b1da668cdd497da3e25585925aee746102ac",
+    "bytes": 1587512,
+    "mapCount": 19,
+    "materialIDs": [
+      "MAT-32_Plinth",
+      "MAT-32_LimeWash",
+      "MAT-01_Shell",
+      "MAT-31_FlameDarkened",
+      "MAT-31_Alabaster",
+      "MAT-05_Cedar",
+      "MAT-06_FireBrick",
+      "MAT-06_BareClay",
+      "MAT-32_HoodShade",
+      "MAT-30_Char",
+      "MAT-31_Sheaf",
+      "MAT-31_Baum\u00e9",
+      "MAT-31_Floret",
+      "MAT-31_Cobalt",
+      "MAT-04_Brass",
+      "MAT-05_Firewood",
+      "MAT-01_DustyStone",
+      "MAT-31_Frieze",
+      "MAT-08_Bronze"
+    ],
+    "primitives": 34,
+    "nodes": {
+      "BakerPlinth": [
+        0,
+        0,
+        0
+      ],
+      "BrickReveal": [
+        0,
+        0,
+        0
+      ],
+      "COL_Box": [
+        0,
+        1.0499999523162842,
+        0.8999999761581421
+      ],
+      "Flue": [
+        0,
+        0,
+        0
+      ],
+      "GuildMark": [
+        0,
+        0,
+        0
+      ],
+      "LimeVault": [
+        0,
+        0,
+        0
+      ],
+      "LogBin": [
+        0,
+        0,
+        0
+      ],
+      "OvenApron": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Crock": [
+        0.7699999809265137,
+        0.925000011920929,
+        1.5499999523162842
+      ],
+      "SOCKET_Mouth": [
+        -0.2199999988079071,
+        1.1200000047683716,
+        1.2999999523162842
+      ],
+      "SOCKET_ParkLid": [
+        0.30799999833106995,
+        0.925000011920929,
+        1.5499999523162842
+      ],
+      "SOCKET_Work": [
+        0.7699999809265137,
+        0,
+        2.259999990463257
+      ],
+      "HOM-02_LOD0": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "BakerPlinth": {
+        "triangles": 468,
+        "boundsMin": [
+          -1.1445,
+          -1.711,
+          0.0
+        ],
+        "boundsMax": [
+          1.1445,
+          -0.013,
+          0.8245
+        ]
+      },
+      "BrickReveal": {
+        "triangles": 244,
+        "boundsMin": [
+          -0.775996,
+          -1.332,
+          0.927
+        ],
+        "boundsMax": [
+          0.335996,
+          -1.148,
+          1.702768
+        ]
+      },
+      "Flue": {
+        "triangles": 336,
+        "boundsMin": [
+          0.4745,
+          -1.0925,
+          0.917
+        ],
+        "boundsMax": [
+          1.0915,
+          -0.006,
+          2.1
+        ]
+      },
+      "GuildMark": {
+        "triangles": 202,
+        "boundsMin": [
+          -1.0325,
+          -1.706,
+          0.424
+        ],
+        "boundsMax": [
+          0.979,
+          -0.761,
+          1.881497
+        ]
+      },
+      "LimeVault": {
+        "triangles": 668,
+        "boundsMin": [
+          -1.095,
+          -1.2085,
+          0.925
+        ],
+        "boundsMax": [
+          0.655,
+          0.0,
+          1.935
+        ]
+      },
+      "LogBin": {
+        "triangles": 440,
+        "boundsMin": [
+          -0.667,
+          -1.616522,
+          0.195713
+        ],
+        "boundsMax": [
+          0.211821,
+          -0.96,
+          0.651134
+        ]
+      },
+      "OvenApron": {
+        "triangles": 170,
+        "boundsMin": [
+          -1.2,
+          -1.8,
+          0.7605
+        ],
+        "boundsMax": [
+          1.2,
+          0.0,
+          0.925
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 2528,
+    "minimumXYZ": [
+      -1.2,
+      -1.8,
+      0.0
+    ],
+    "maximumXYZ": [
+      1.2,
+      0.0,
+      2.1
+    ],
+    "boundsXYZ_glTF": [
+      2.4,
+      2.1,
+      1.8
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "f640f4d694540b40d3c4bc47648cca5357dfbf4980eeac2da6d0527ad1d50205",
+    "bytes": 1306492,
+    "mapCount": 14,
+    "materialIDs": [
+      "MAT-32_Plinth",
+      "MAT-32_LimeWash",
+      "MAT-01_Shell",
+      "MAT-31_Alabaster",
+      "MAT-06_FireBrick",
+      "MAT-32_HoodShade",
+      "MAT-06_BareClay",
+      "MAT-31_Sheaf",
+      "MAT-31_Floret",
+      "MAT-31_Baum\u00e9",
+      "MAT-31_FlameDarkened",
+      "MAT-05_Cedar",
+      "MAT-01_DustyStone",
+      "MAT-31_Frieze"
+    ],
+    "primitives": 23,
+    "nodes": {
+      "BakerPlinth": [
+        0,
+        0,
+        0
+      ],
+      "BrickReveal": [
+        0,
+        0,
+        0
+      ],
+      "COL_Box": [
+        0,
+        1.0499999523162842,
+        0.8999999761581421
+      ],
+      "Flue": [
+        0,
+        0,
+        0
+      ],
+      "GuildMark": [
+        0,
+        0,
+        0
+      ],
+      "LimeVault": [
+        0,
+        0,
+        0
+      ],
+      "LogBin": [
+        0,
+        0,
+        0
+      ],
+      "OvenApron": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Crock": [
+        0.7699999809265137,
+        0.925000011920929,
+        1.5499999523162842
+      ],
+      "SOCKET_Mouth": [
+        -0.2199999988079071,
+        1.1200000047683716,
+        1.2999999523162842
+      ],
+      "SOCKET_ParkLid": [
+        0.30799999833106995,
+        0.925000011920929,
+        1.5499999523162842
+      ],
+      "SOCKET_Work": [
+        0.7699999809265137,
+        0,
+        2.259999990463257
+      ],
+      "HOM-02_LOD1": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "BakerPlinth": {
+        "triangles": 120,
+        "boundsMin": [
+          -1.1445,
+          -1.711,
+          0.0
+        ],
+        "boundsMax": [
+          1.1445,
+          -0.013,
+          0.8245
+        ]
+      },
+      "BrickReveal": {
+        "triangles": 108,
+        "boundsMin": [
+          -0.775996,
+          -1.332,
+          0.927
+        ],
+        "boundsMax": [
+          0.335996,
+          -1.148,
+          1.696357
+        ]
+      },
+      "Flue": {
+        "triangles": 60,
+        "boundsMin": [
+          0.4745,
+          -1.0925,
+          0.917
+        ],
+        "boundsMax": [
+          1.0915,
+          -0.006,
+          2.1
+        ]
+      },
+      "GuildMark": {
+        "triangles": 6,
+        "boundsMin": [
+          -0.2865,
+          -1.706,
+          0.424
+        ],
+        "boundsMax": [
+          0.906,
+          -0.739,
+          1.857
+        ]
+      },
+      "LimeVault": {
+        "triangles": 116,
+        "boundsMin": [
+          -1.095,
+          -1.2,
+          0.925
+        ],
+        "boundsMax": [
+          0.655,
+          0.0,
+          1.935
+        ]
+      },
+      "LogBin": {
+        "triangles": 80,
+        "boundsMin": [
+          -0.619127,
+          -1.600522,
+          0.185118
+        ],
+        "boundsMax": [
+          0.140524,
+          -0.97,
+          0.636427
+        ]
+      },
+      "OvenApron": {
+        "triangles": 26,
+        "boundsMin": [
+          -1.2,
+          -1.8,
+          0.7605
+        ],
+        "boundsMax": [
+          1.2,
+          0.0,
+          0.925
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 516,
+    "minimumXYZ": [
+      -1.2,
+      -1.8,
+      0.0
+    ],
+    "maximumXYZ": [
+      1.2,
+      0.0,
+      2.1
+    ],
+    "boundsXYZ_glTF": [
+      2.4,
+      2.1,
+      1.8
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "226673e77ae33fece8e9af9623511571234b6e5fa6a6bd6eb89ae3821634eff9",
+    "bytes": 928688,
+    "mapCount": 5,
+    "materialIDs": [
+      "MAT-32_Plinth",
+      "MAT-32_LimeWash",
+      "MAT-01_Shell",
+      "MAT-31_FlameDarkened",
+      "MAT-01_DustyStone"
+    ],
+    "primitives": 9,
+    "nodes": {
+      "BakerPlinth": [
+        0,
+        0,
+        0
+      ],
+      "COL_Box": [
+        0,
+        1.0499999523162842,
+        0.8999999761581421
+      ],
+      "Flue": [
+        0,
+        0,
+        0
+      ],
+      "LimeVault": [
+        0,
+        0,
+        0
+      ],
+      "OvenApron": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Crock": [
+        0.7699999809265137,
+        0.925000011920929,
+        1.5499999523162842
+      ],
+      "SOCKET_Mouth": [
+        -0.2199999988079071,
+        1.1200000047683716,
+        1.2999999523162842
+      ],
+      "SOCKET_ParkLid": [
+        0.30799999833106995,
+        0.925000011920929,
+        1.5499999523162842
+      ],
+      "SOCKET_Work": [
+        0.7699999809265137,
+        0,
+        2.259999990463257
+      ],
+      "HOM-02_LOD2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "BakerPlinth": {
+        "triangles": 48,
+        "boundsMin": [
+          -1.1445,
+          -1.699,
+          0.0
+        ],
+        "boundsMax": [
+          1.1445,
+          -0.013,
+          0.8245
+        ]
+      },
+      "Flue": {
+        "triangles": 36,
+        "boundsMin": [
+          0.4745,
+          -1.0925,
+          0.917
+        ],
+        "boundsMax": [
+          1.0915,
+          -0.006,
+          2.1
+        ]
+      },
+      "LimeVault": {
+        "triangles": 84,
+        "boundsMin": [
+          -1.095,
+          -1.2,
+          0.925
+        ],
+        "boundsMax": [
+          0.655,
+          0.0,
+          1.935
+        ]
+      },
+      "OvenApron": {
+        "triangles": 12,
+        "boundsMin": [
+          -1.2,
+          -1.8,
+          0.791
+        ],
+        "boundsMax": [
+          1.2,
+          0.0,
+          0.925
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 180,
+    "minimumXYZ": [
+      -1.2,
+      -1.8,
+      0.0
+    ],
+    "maximumXYZ": [
+      1.2,
+      0.0,
+      2.1
+    ],
+    "boundsXYZ_glTF": [
+      2.4,
+      2.1,
+      1.8
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "lod": 0,
+    "coincident": {
+      "HOM-02_LOD0": 0,
+      "KIT-02_LOD0": 0
+    }
+  },
+  {
+    "lod": 1,
+    "coincident": {
+      "HOM-02_LOD1": 0,
+      "KIT-02_LOD1": 0
+    }
+  },
+  {
+    "lod": 2,
+    "coincident": {
+      "HOM-02_LOD2": 0,
+      "KIT-02_LOD2": 0
+    }
+  }
+]

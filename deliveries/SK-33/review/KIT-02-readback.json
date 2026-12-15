@@ -1,0 +1,333 @@
+[
+  {
+    "sha256": "e846bb844fa1e6ed47302176be46fecb0f0c2be077c2d5d61a94d5aa19d2c31e",
+    "bytes": 454448,
+    "mapCount": 9,
+    "materialIDs": [
+      "MAT-06_BareClay",
+      "MAT-31_InsideSlip",
+      "MAT-31_FlameDarkened",
+      "MAT-31_Cobalt",
+      "MAT-04_Brass",
+      "MAT-31_WheatSlip",
+      "MAT-31_Baum\u00e9",
+      "MAT-08_Bronze",
+      "MAT-31_MilkBlue"
+    ],
+    "primitives": 14,
+    "nodes": {
+      "BreadJar": [
+        0,
+        0,
+        0
+      ],
+      "PullHandle": [
+        0,
+        -0.18000000715255737,
+        0
+      ],
+      "SOCKET_Grip": [
+        0,
+        0.08799999952316284,
+        0
+      ],
+      "BreadLid": [
+        0,
+        0.18000000715255737,
+        0
+      ],
+      "SOCKET_Crumb": [
+        0,
+        0.035999998450279236,
+        0
+      ],
+      "KIT-02_LOD0": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "BreadJar": {
+        "triangles": 1564,
+        "boundsMin": [
+          -0.19,
+          -0.19,
+          0.0
+        ],
+        "boundsMax": [
+          0.19,
+          0.19,
+          0.18
+        ]
+      },
+      "BreadLid": {
+        "triangles": 836,
+        "boundsMin": [
+          -0.19,
+          -0.19,
+          0.166
+        ],
+        "boundsMax": [
+          0.19,
+          0.19,
+          0.219
+        ]
+      },
+      "PullHandle": {
+        "triangles": 260,
+        "boundsMin": [
+          -0.097,
+          -0.024,
+          0.205202
+        ],
+        "boundsMax": [
+          0.097,
+          0.024,
+          0.28
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 2660,
+    "minimumXYZ": [
+      -0.19,
+      -0.19,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.19,
+      0.19,
+      0.28
+    ],
+    "boundsXYZ_glTF": [
+      0.38,
+      0.28,
+      0.38
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "c02e60d11848b341f17da002e838250afa908c85d6f2761355f85780319c8269",
+    "bytes": 243652,
+    "mapCount": 7,
+    "materialIDs": [
+      "MAT-06_BareClay",
+      "MAT-31_InsideSlip",
+      "MAT-31_Cobalt",
+      "MAT-31_Baum\u00e9",
+      "MAT-04_Brass",
+      "MAT-31_MilkBlue",
+      "MAT-31_WheatSlip"
+    ],
+    "primitives": 11,
+    "nodes": {
+      "BreadJar": [
+        0,
+        0,
+        0
+      ],
+      "PullHandle": [
+        0,
+        -0.18000000715255737,
+        0
+      ],
+      "SOCKET_Grip": [
+        0,
+        0.08799999952316284,
+        0
+      ],
+      "BreadLid": [
+        0,
+        0.18000000715255737,
+        0
+      ],
+      "SOCKET_Crumb": [
+        0,
+        0.035999998450279236,
+        0
+      ],
+      "KIT-02_LOD1": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "BreadJar": {
+        "triangles": 380,
+        "boundsMin": [
+          -0.19,
+          -0.19,
+          0.0
+        ],
+        "boundsMax": [
+          0.19,
+          0.19,
+          0.18
+        ]
+      },
+      "BreadLid": {
+        "triangles": 220,
+        "boundsMin": [
+          -0.19,
+          -0.19,
+          0.166
+        ],
+        "boundsMax": [
+          0.19,
+          0.19,
+          0.219
+        ]
+      },
+      "PullHandle": {
+        "triangles": 80,
+        "boundsMin": [
+          -0.083985,
+          -0.012,
+          0.203056
+        ],
+        "boundsMax": [
+          0.083985,
+          0.012,
+          0.28
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 680,
+    "minimumXYZ": [
+      -0.19,
+      -0.19,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.19,
+      0.19,
+      0.28
+    ],
+    "boundsXYZ_glTF": [
+      0.38,
+      0.28,
+      0.38
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "e7eda63b47506475466ad0c8b02b0a5a08feddbb46940f2e0c05a9e30c4e7359",
+    "bytes": 155564,
+    "mapCount": 6,
+    "materialIDs": [
+      "MAT-06_BareClay",
+      "MAT-31_InsideSlip",
+      "MAT-31_WheatSlip",
+      "MAT-31_Cobalt",
+      "MAT-04_Brass",
+      "MAT-31_MilkBlue"
+    ],
+    "primitives": 9,
+    "nodes": {
+      "BreadJar": [
+        0,
+        0,
+        0
+      ],
+      "PullHandle": [
+        0,
+        -0.18000000715255737,
+        0
+      ],
+      "SOCKET_Grip": [
+        0,
+        0.08799999952316284,
+        0
+      ],
+      "BreadLid": [
+        0,
+        0.18000000715255737,
+        0
+      ],
+      "SOCKET_Crumb": [
+        0,
+        0.035999998450279236,
+        0
+      ],
+      "KIT-02_LOD2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "BreadJar": {
+        "triangles": 92,
+        "boundsMin": [
+          -0.19,
+          -0.19,
+          0.0
+        ],
+        "boundsMax": [
+          0.19,
+          0.19,
+          0.18
+        ]
+      },
+      "BreadLid": {
+        "triangles": 76,
+        "boundsMin": [
+          -0.19,
+          -0.19,
+          0.166
+        ],
+        "boundsMax": [
+          0.19,
+          0.19,
+          0.218
+        ]
+      },
+      "PullHandle": {
+        "triangles": 36,
+        "boundsMin": [
+          -0.084158,
+          -0.012,
+          0.199611
+        ],
+        "boundsMax": [
+          0.084158,
+          0.012,
+          0.28
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 204,
+    "minimumXYZ": [
+      -0.19,
+      -0.19,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.19,
+      0.19,
+      0.28
+    ],
+    "boundsXYZ_glTF": [
+      0.38,
+      0.28,
+      0.38
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  }
+]

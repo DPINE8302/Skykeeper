@@ -1,3 +1,3 @@
 # SK-150 · Fern
 
-CAV-09 · CAV-10 · Authoring. Isolated bench studies; review pending.
+CAV-09 · CAV-10 · Candidate v001 built. Independent visual review and CORE acceptance pending. No site placement.

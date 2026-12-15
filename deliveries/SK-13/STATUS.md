@@ -25,4 +25,4 @@ Existing 841-point perimeter/cabin route, 0.60 × 1.80 m proxy, 39 mm minimum vi
 
 [SK-13-v001 manifest](v001.json) • 10035494 B, ZIP CRC and all internal SHA-256 checks verified.
 
-OneDrive browser verification pending. Staged original remains untouched for Alise; do not count it as uploaded.
+[Alise website verification](https://github.com/DPINE8302/Skykeeper/issues/28#issuecomment-7744397093): private OneDrive fresh download compared byte-for-byte. 10,035,494 bytes, SHA-256 415d97096b0ba4c85be9a314d4eef68877f3dd1d17e80c3d4e0f9419b0777649. Archive unchanged; CORE review remains open.

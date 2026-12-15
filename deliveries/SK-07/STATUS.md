@@ -1,8 +1,14 @@
-# SK-07 / Finn / Batch 02 / B5 ship-carried boarding plank
+# SK-07 • Finn • Batch 02 • B5 ship-carried boarding plank
+Session /root/finn • order #14, claim 70570af6 • cutter #17 + berth #23 read-only • reference SHP-10 / Family-13.
 
-- ACK: /root/finn • 2026-12-15 17:03 UTC • base 41ae84cd4b199ec6bfe628617dfa96798dff52be • Blender 4.3.2 / Python 3.12 • GitHub private branch work/SK-07 / #14.
-- Prototype interface for RF-02 with read-only SK-01 #17 (assembly 48297551), QUA-01 / QUA-03 #4. No editing either kit or scene. CORE reviews fit, motion, camera and collision state.
-- References: Blueprint 1.2 SHP-10, Family-13 / Sheet-09 / Arrival. Follow the cutter's burnished bronze pins and longitudinal oak with weathering at load and foot contact. Preserve rectangular overall envelope 1.50 × .12 × 3 metres and 1.40 m existing side opening; neck down at the hinge rather than modifying either peer's datum.
-- First proof: visible deployment from the existing vessel anchor; verify geometry and limits in clean import. GitHub previews and OneDrive website receipt pending. Never self-approve.
+| Catalogue ID | State | Measured evidence |
+|---|---|---|
+| SHP-10 | Authored, clean reimport and geometric fit complete. CORE review pending. | 1.50 × .12 × 3.00 m, 12,112 / 6,552 / 2,972 triangles, 61 pose samples, 10,080 floor/step probes, 1,755 support positions. |
 
-First import, not final: 1.50 × 0.12 × 3 m. All three reduced mesh sets reload. Initial independent animation checks exposed coincident faces between fully folded leaves; adjusting stop and checking the real B5 opening next. No Unity claims.
+Initial 90° leaf coincidence fixed with 89.3° stop, alternating bored knuckles, asymmetric pitch and inward-cleared guard. The 56 exact-edge rays at X5 read the lower deck at the toe boundary, not a missing floor. Additional ±1 mm checks on both ends document both sides of each lip. A fully boxed guard initially touched the cutter; the inset two-piece guard now blocks 48/48 corridor rays with zero sampled overhead contacts. No shared transforms changed.
+
+[Readme](README.md) • [Clean import](qa/reimport.json) • [Cutter + berth](qa/docking.json) • [Clip/export audit](qa/audit.json) • [Perspective](previews/Perspective.webp) • [Stowed](previews/Deploy1.webp) • [Halfway](previews/Deploy31.webp) • [Assembly](previews/Berth.webp)
+
+Decisions still with CORE: moving-mode occupancy lock/TPS camera, 10 mm toe and pin relief, docked state alignment, stowed overhang, LOD/material binding and actual Unity/URP performance. No shore elevation, pilings or world changes.
+
+Proof renders finishing. OneDrive transfer pending.

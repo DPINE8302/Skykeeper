@@ -42,7 +42,7 @@ def grain(name,n,rgb,strength):
     v=np.clip(1.0+f*strength,.58,1.37)
     arr=np.empty((n,n,4),dtype='f')
     arr[:,:,:3]=np.clip(v[:,:,None]*np.array(color(rgb)),0,1);arr[:,:,3]=1
-    # Float image, then encode to sRGB PNG once and use the file that travels in GLB.
+    # Float image, then encode to sRGB JPEG once and use the file that travels in GLB.
     img=bpy.data.images.new(name+'_lin',width=n,height=n,float_buffer=True,alpha=False)
     img.pixels.foreach_set(arr.ravel())
     img.filepath_raw=str(HERE/'maps'/(name+'.jpg'))
@@ -74,8 +74,6 @@ mat('g','MAT-04 • Brushed brass','ce973f',1,.66,'brass',.4)
 mat('b','MAT-08 • Bronze','886136',1,.44)
 mat('d','MAT-05 • Keel tar','2B191D',0,.48)
 mat('l','MAT-03 • Lapis enamel','244788',0,.68,'slate',1.5)
-mat('w','MAT-09 • Lit amber glass','FDB25D',0,.89,emiss='ff9f39')
-mat('i','MAT-10 • Inlay','ead8ae',0,.30)
 mat('r','MAT-05 • Burnished rim','663419',0,.46)
 mat('x','Collision only','B34860',0,.1)
 stats={}
@@ -188,7 +186,11 @@ def clamp(x):return max(0,min(1,x))
 
 # SHP-10 • B5 • 3 leaves, two alternating hinge axes, stow scene 1, deploy 61.
 # Local X across, +Z outboard, Y from the underside on the berth plane.
-base_pts=[(0,0,0),(0,0,1),(0,.12,2)]
+breaks=[0.,1.007,1.993,3.]
+base_pts=[(0,0,0),(0,.010,breaks[1]),(0,.110,breaks[2])]
+STOP=radians(89.3)
+def grade(z):
+    return .010+.095*min(1,z/.47,(3-z)/.47)
 def height(z):
     return .010+.110*min(1,z/.47,(3-z)/.47)
 def outline(z,i):
@@ -201,7 +203,7 @@ def finish(GLBs,name,animated=False):
     bpy.ops.export_scene.gltf(filepath=str(HERE/'exports'/(name+'.glb')),export_format='GLB',export_yup=True,export_texcoords=True,export_tangents=True,export_extras=True,use_selection=True,export_cameras=False,export_lights=False,export_animations=animated,export_animation_mode='SCENE',export_anim_scene_split_object=False,export_force_sampling=True,export_frame_range=True)
 def panel(i):
     F=Build('SHP-10_Leaf'+str(i+1)+'_LOD'+str(LOD));R=F.rod; B=F.box
-    a=i+.003;b=i+1-.003
+    a=breaks[i]+(.003 if i==0 else .014);b=breaks[i+1]-(.003 if i==2 else .014)
     cuts=sorted(set([a,b]+[z for z in [.47,1.34,2.53] if a<z<b]))
     def rib(z,h0,h1,w):
         return [(x,y,z) for x,y in rect(0,(h0+h1)*.5,2*w,h1-h0,.002 if LOD==0 else 0)]
@@ -213,10 +215,14 @@ def panel(i):
             half=outline(z,i)-.083
             width=2*half/count-.004; x=(k-(count-1)*.5)*2*half/count
             return [(p,y,z) for p,y in rect(x,height(z)*.793,width,height(z)*.357,.004 if LOD==0 else 0)]
+        start=len(F.uv)
         F.sweep([tread(z) for z in cuts],'o',True)
+        # Adjacent oak timbers use independent parts of the same grain map.
+        for face in range(start,len(F.uv)):
+            F.uv[face]=[(u+.19*i+.32*k,v+.23*k+.37*i) for u,v in F.uv[face]]
     # Flush radiused ferrules, dark teal margins and two-directional gold warning lines.
     for side in [-1,1]:
-        for j,(delta,w,mat) in enumerate([(.0415,.083,'t'),(.066,.013,'g'),(.007,.014,'r')]):
+        for j,(delta,w,mat) in enumerate([(.042,.082,'t'),(.066,.013,'g'),(.011,.014,'r')]):
             if LOD==2 and j>0:continue
             def edge(z):
                 h=height(z); lo=0 if j==0 else .56*h
@@ -233,7 +239,7 @@ def panel(i):
     # Piano-style joint shells nested inside the prescribed bounding volume. Pitch lines remain
     # at the plate surfaces; no rigid knuckle crosses the neighbour's swept half-space.
     for end in [-1,1]:
-        z=i+(1 if end>0 else 0)
+        z=breaks[i+(1 if end>0 else 0)]
         if z in (0,3):
             direction=1 if z==0 else -1
             F.sweep([rib(Z,0,height(Z),outline(Z,i)) for Z in (z,z+direction*.046)],'g',True)
@@ -248,13 +254,10 @@ def panel(i):
         for side in [-1,1]:
             X=side*.413
             B((X,.065,z-end*.107),(.175,.103,.188),'b',.009 if not LOD else 0)
-            B((X,.112,z-end*.113),(.112,.016,.177),'g',.005 if not LOD else 0)
+            B((X,.110,z-end*.113),(.112,.016,.177),'g',.005 if not LOD else 0)
             if LOD<2:
                 for off in [.086,.170]:
                     R((X,.108,z-end*off),(X,.120,z-end*off),.016,'d',lvl(12,6,5))
-            if LOD==0:
-                for dx in [-.059,0,.059]:
-                    R((X+dx-.027,.078,zc),(X+dx+.027,.078,zc),.042,'g' if dx else 'b',12)
         # Twin recessed bronze wear bands across each pivot.
         for offset,shade in [(.034,'g'),(.068,'b')]:
             B((0,.110,z-end*offset),(width,.018,.022),shade,.003 if not LOD else 0)
@@ -273,6 +276,63 @@ def panel(i):
             F.sweep([[(s*(.012+.107*cos(t)),y,1.5+.122*sin(t)) for t in line(-pi/2,pi/2,lvl(18,10,5))] for y in [.1179,.12]],'g',True)
         if LOD<2:
             for z in [1.239,1.761]:B((0,.108,z),(.024,.024,.113),'g')
+    # Leave a 10 mm bearing shoulder around the actual turning axes. Foot lands flush.
+    for v in F.v:
+        u=min(1,max(0,v.z/.47),max(0,(3-v.z)/.47))
+        v.y=.015*u+(grade(v.z)-.015*u)*(v.y/height(v.z))
+    # The outward face in stow is the underside of leaf 3. A segmented oak shield
+    # and directional braces distribute the pin load; edges thin out at the bronze shoe.
+    if i==2:
+        def strap(x1,z1,x2,z2,w,y0,y1,key):
+            d=hypot(z2-z1,x2-x1);dx=.5*w*(z2-z1)/d;dz=.5*w*(x1-x2)/d
+            def pt(x,Z,y):
+                return (x,y*min(1,max(.04,(3-Z)/.47)),Z)
+            def ring(x,Z):
+                return [pt(x+dx*u,Z+dz*u,y) for u,y in [(-1,y0),(1,y0),(1,y1),(-1,y1)]]
+            ts=[0,1]
+            if min(z1,z2)<2.53<max(z1,z2):ts=[0,(2.53-z1)/(z2-z1),1]
+            F.sweep([ring(x1+(x2-x1)*t,z1+(z2-z1)*t) for t in ts],key,True)
+        for n in line(-.594,.594,lvl(8,8,4)):
+            strap(n,2.021,n,2.950,lvl(.142,.142,.26),.011,.021,'o')
+        for s in [-1,1]:
+            strap(s*.612,2.020,s*.612,2.939,.087,.006,.020,'t')
+            if LOD!=2:strap(s*.561,2.043,s*.561,2.931,.016,.007,.017,'g')
+            for zb in [2.076,2.883]:
+                strap(s*.581,zb,s*.094,2.467,.072,.006,.022,'b')
+                if LOD!=2:
+                    strap(s*.581,zb,s*.094,2.467,.024,.004,.022,'g')
+            if LOD<2:
+                for Z in line(2.07,2.893,5):
+                    ratio=min(1,(3-Z)/.47)
+                    R((s*.614,.014*ratio,Z),(s*.614,.003*ratio,Z),.014,'g',lvl(12,8,6))
+        if LOD<2:
+            R((0,.021,2.436),(0,.005,2.436),.175,'b',lvl(36,24,8))
+            R((0,.014,2.436),(0,.003,2.436),.146,'g',lvl(36,24,8))
+            R((0,.010,2.436),(0,.002,2.436),.128,'l',lvl(36,24,8))
+            for s in [-1,1]:
+                F.sweep([[(s*(.009+.084*cos(t)),y,2.436+.094*sin(t)) for t in line(-pi/2,pi/2,lvl(16,8,5))] for y in [.001,.004]],'g',True)
+    # Alternating hollow hinge knuckles with through-pins. Axial gaps 2 mm, 0.6 mm radial clearance.
+    for end in [-1,1]:
+        z=breaks[i+(1 if end>0 else 0)]
+        if z in (0,3):continue
+        low=z==breaks[1];axis=.010 if low else .110;sign=1 if low else -1
+        for side in [-1,1]:
+            mid=side*.413
+            if end==1:
+                R((mid-.121,axis,z),(mid+.121,axis,z),.004,'b',lvl(12,8,6))
+                if LOD!=2:
+                    for s in [-1,1]:
+                        R((mid+s*.120,axis,z),(mid+s*.126,axis,z),.009,'g',lvl(12,8,6))
+            for seg in [-2,-1,0,1,2]:
+                if (seg%2==0)!=(end==1):continue
+                x=mid+seg*.048
+                loops=[]
+                for t in line(0,tau,lvl(12,8,8))[:-1]:
+                    loops.append([(x+dx,axis+r*cos(t),z+r*sin(t)) for dx,r in ((-.023,.0046),(-.023,.010),(.023,.010),(.023,.0046))])
+                F.sweep(loops,'g' if end==1 else 'b',True,False,True)
+                B((x,axis+sign*.006,z-end*.019),(.036,.008,.026),'b')
+                if not LOD:
+                    B((x,axis+sign*.007,z-end*.038),(.027,.009,.035),'g',.002)
     return F.finish(None,base_pts[i])
 def group():
     global LOD
@@ -293,23 +353,30 @@ def motion(obs):
     scene.frame_start=1;scene.frame_end=61;scene.render.fps=30
     for frame in range(1,62):
         t=(frame-1)/60
-        pose(pivots,.5*pi*(1-t*t*(3-2*t)))
+        pose(pivots,STOP*(1-t*t*(3-2*t)))
         for ob in pivots:ob.keyframe_insert(data_path='rotation_euler',frame=frame)
     scene.frame_set(61)
 def colliders():
     root=node('UCX_SHP-10_DeployOnly')
     obs=[root]
-    for j,(a,b,w) in enumerate([(0,.47,.619),(.47,1,.619),(1,1.34,.619),(1.34,2.53,.75),(2.53,3,.75)]):
+    for j,(a,b,w) in enumerate([(0,.47,.619),(.47,breaks[1],.619),(breaks[1],1.34,.619),(1.34,2.53,.75),(2.53,3,.75)]):
         F=Build('UCX_SHP-10_'+str(j))
-        F.sweep([[(x,y,z) for x,y in rect(0,height(z)/2,2*w,height(z))] for z in (a,b)],'x',True)
+        F.sweep([[(x,y,z) for x,y in rect(0,grade(z)/2,2*w,grade(z))] for z in (a,b)],'x',True)
         obs.append(F.finish(root,coll=True))
     finish(obs,'SHP-10_Collision')
+    for obj in obs:obj.hide_set(True)
+    # Two convex guards. Keep the inboard part inside the actual gate width.
+    root=node('UCX_SHP-10_StowedOnly');obs=[root]
+    for index,(width,z1,z2) in enumerate([(1.204,-.094,.071),(1.484,.071,.232)]):
+        F=Build('UCX_SHP-10_Guard_'+str(index));F.box((0,.516,(z1+z2)/2),(width,1.012,z2-z1),'x')
+        obs.append(F.finish(root,coll=True))
+    finish(obs,'SHP-10_StowedCollision')
     for obj in obs:obj.hide_set(True)
 for LOD in [0,1,2]:
     pieces=group();pose(pieces[1:4],0)
     finish(pieces,'SHP-10_LOD'+str(LOD))
     if LOD==0:
-        main=pieces;pose(main[1:4],pi/2);finish(main,'SHP-10_Stowed')
+        main=pieces;pose(main[1:4],STOP);finish(main,'SHP-10_Stowed')
         motion(main);finish(main,'SHP-10_Motion',True)
     else:
         for p in pieces:p.hide_set(True);p.hide_render=True

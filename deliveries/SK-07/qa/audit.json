@@ -1,0 +1,63 @@
+{
+  "SHP-10_Collision.glb": {
+    "triangles": 60,
+    "primitives": 5,
+    "material_count": 1,
+    "embedded_images": 0
+  },
+  "SHP-10_LOD0.glb": {
+    "triangles": 12112,
+    "primitives": 20,
+    "material_count": 7,
+    "embedded_images": 4
+  },
+  "SHP-10_LOD1.glb": {
+    "triangles": 6552,
+    "primitives": 20,
+    "material_count": 7,
+    "embedded_images": 4
+  },
+  "SHP-10_LOD2.glb": {
+    "triangles": 2972,
+    "primitives": 19,
+    "material_count": 7,
+    "embedded_images": 4
+  },
+  "SHP-10_Motion.glb": {
+    "triangles": 12112,
+    "primitives": 20,
+    "material_count": 7,
+    "embedded_images": 4,
+    "clip": {
+      "name": "Scene",
+      "start_s": 0.03333333507180214,
+      "end_s": 2.0333333015441895,
+      "tracks": {
+        "A_Seat": {
+          "keys": 61,
+          "max_angle_error_deg": 2.236386423182289e-05
+        },
+        "B_Lower": {
+          "keys": 61,
+          "max_angle_error_deg": 1.9910725484114848e-05
+        },
+        "C_Upper": {
+          "keys": 61,
+          "max_angle_error_deg": 1.5457528187209334e-05
+        }
+      }
+    }
+  },
+  "SHP-10_Stowed.glb": {
+    "triangles": 12112,
+    "primitives": 20,
+    "material_count": 7,
+    "embedded_images": 4
+  },
+  "SHP-10_StowedCollision.glb": {
+    "triangles": 24,
+    "primitives": 2,
+    "material_count": 1,
+    "embedded_images": 0
+  }
+}

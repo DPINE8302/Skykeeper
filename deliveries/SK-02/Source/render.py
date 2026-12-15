@@ -64,8 +64,57 @@ def exterior():
     light((-.8,2.,-2.),115,2.,(.6,.76,1.))
     light((2,5.,3.),840,2.0,(1,.71,.43))
     ground()
-if __name__=='__main__':
+def wireframe():
+    for m in bpy.data.materials:
+        if m.use_nodes and m.name.startswith('MAT'):
+            n=m.node_tree.nodes;lk=m.node_tree.links.new
+            w=n.new('ShaderNodeWireframe');w.use_pixel_size=True;w.inputs['Size'].default_value=.77
+            e=n.new('ShaderNodeEmission')
+            c=n.new('ShaderNodeMixRGB');c.inputs[1].default_value=(.040,.084,.144,1);c.inputs[2].default_value=(.79,.925,1.0,1)
+            lk(w.outputs['Fac'],c.inputs[0]);lk(c.outputs['Color'],e.inputs[0]);lk(e.outputs[0],next(q for q in n if q.type=='OUTPUT_MATERIAL').inputs['Surface'])
+def elevation(id):
+    for kind in ['Front','Side','Rear','Perspective','Wireframe']:
+        s=reset();obj=load(id)
+        leaf=id=='DOR-01'
+        w,h=((.813,1.22) if leaf else (1.5,1.80))
+        a=(w,h,0);r=2.86 if leaf else 4.20
+        space=-1 if kind=='Front' else 1
+        if kind in ['Perspective','Wireframe']:
+            o=(w-2.7,h+1.25,-7.0) if leaf else (w+4.4,h+2.25,10.5)
+            camera(o,a,r,lens=89,ortho=kind=='Wireframe')
+            if leaf:exterior()
+            else:studio()
+            if kind=='Wireframe':
+                wireframe();s.world.node_tree.nodes['Background'].inputs['Color'].default_value=(.006,.025,.049,1)
+                s.cycles.max_bounces=0
+            do(id+'-'+kind,820,900,6 if kind=='Wireframe' else 20)
+        else:
+            if kind=='Side':o=(w+10,h,0)
+            else:o=(w,h,space*10)
+            if kind=='Front':exterior()
+            else:studio()
+            camera(o,a,r)
+            s.cycles.max_bounces=2
+            do(id+'-'+kind,540,600,9)
+def source_render():
+    s=reset();load('WAL-02');studio();camera((5.5,4.1,11),(1.5,1.75,0),4.5)
+    do('WAL-02-WIP',800,888,20)
     s=reset();entry();exterior();camera((-.95,3.07,-10),(1.5,1.77,.05),4.38)
     do('DOR-01-WIP',740,840,14)
     s=reset();entry();studio();camera((5.,2.94,10),(1.5,1.75,.05),4.38)
     do('DOR-01-Inside',740,840,12)
+def row(l=0,angle=0):
+    entry(l,angle)
+    load('WAL-01',l,-3);load('WAL-01',l,3)
+    bpy.context.view_layer.update()
+def repeats():
+    for i in [0,1,2]:
+        reset();row(i,100);exterior()
+        camera((1.5,1.65,-9),(1.5,1.70,0),9.55)
+        do('Joint-LOD%d'%i,1120,505,12 if not i else 6)
+if __name__=='__main__':
+    actions=sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else []
+    for id in actions or ['WAL-01','WAL-02','DOR-01','row']:
+        if id=='row':repeats()
+        elif id=='wip':source_render()
+        else:elevation(id)

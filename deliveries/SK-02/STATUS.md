@@ -18,3 +18,8 @@ Next DOR-01, moving fit tests; storage pending.
 [Door WIP](previews/DOR-01-WIP.jpg) · clean Blender import. Carried basket test uses Pippa’s AGR-02: see Tests/basket.json. 202 positions, 0 triangle overlaps. Player envelope and sweep: Tests/sweep.json. 401 angles per LOD, 0.25° step, 100° inward. Physical leaf staves 1.4866 x 2.376 m with running clearance. Fixed pintles, keeper and stops extend outside leaf envelope onto the surrounding wall; no claim that the stationary hardware fits within the aperture.
 Subtract .133 from Latch_X.localPosition.x, then turn Hinge_Y -100° around Y in native GLB axes at WAL-02 SOCKET_Hinge. Blender: set rotation_mode='XYZ' before setting Hinge_Y.rotation_euler.z. Leave Pull_Ring at rest during the swing. Move the leaf only after the player clears the travel sector. No Unity mapping assumed.
 Next: solid bay and full repeat check. OneDrive receipt pending.
+
+## 2026-12-15 17:00 UTC · WAL-01 and repeat fit
+Three candidates reimported, none Unity approved. [WAL-01 wire](previews/WAL-01-Wire.jpg), [three-bay WIP](previews/Three-bay-WIP.jpg).
+WAL-01 LODs 4,324 / 1,188 / 156. The first seam scan detected a slender daylight slit near the cap. Extended bedding within the same envelope, then reimported and cast 11,488 rays per LOD across both seams with zero misses. The latest WAL-02 LOD2 retains the brass motif (624 triangles). Ledger in Tests/reimport.json. Door and basket checks repeated after the fix. This is a private threshold bench, not the final L-02 frontage: actual neighbouring openings are WAL-03. No building or room claimed.
+Next: remaining presentation renders, archive SHA, PR and OneDrive website readback.

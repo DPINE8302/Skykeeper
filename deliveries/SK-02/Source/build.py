@@ -150,12 +150,12 @@ def wall(k):
     if door:
         for x0,x1,y0,y1,id in [(0,.75,0,2.4,'Left'),(2.25,3,0,2.4,'Right'),(0,3,2.4,3.6,'Head')]:
             k.col('COL_'+id,[(x0+x1)/2,(y0+y1)/2,0],[x1-x0,y1-y0,.30])
-            ash(x0,x1,y0,min(3.585,y1),.075,0,(.42,.34,.27))
+            ash(x0,x1,y0,min(3.5999,y1),.075,0,(.42,.34,.27))
         empty('SOCKET_Threshold',(1.5,0,0),k.root,clear_xyz=[1.5,2.4,.3])
         empty('SOCKET_Hinge',(.667,0,.248),k.root,open_degrees=100)
     else:
         k.col('COL_Solid',[1.5,1.8,0],[3,3.6,.3])
-        ash(0,3,0,3.581,.075,0,(.42,.34,.27))
+        ash(0,3,0,3.5999,.075,0,(.42,.34,.27))
     empty('SOCKET_Join_R',(3,0,0),k.root)
     k.group='RunningBond'
     if M:
@@ -235,9 +235,15 @@ def wall(k):
                 trim([xy(.007,.069),xy(.092,.075),xy(.165,.154),xy(.162,.193),xy(.066,.178)],.127,1,4,.001 if F else 0)
             trim([(x,2.47),(x+.052,2.605),(x,2.69),(x-.052,2.605)],.132)
             trim([(x-.749,h+.001),(x+.749,h+.001),(x+.749,h+.033),(x-.749,h+.033)],.125,.91,4)
+    if not M:
+        for sign in [-1,1]:
+            for i in (1,2,3):
+                ax=pi*i/4
+                px,py=arc(ax,-.01)
+                pr([(x-.021,h+.01),(px-.013,py),(px+.013,py),(x+.021,h+.01)],sign*.106,sign*.116,0,4)
     # A relieved keystone lozenge kept wholly within the 30 cm depth.
     for s in [-1,1]:
-        if M:
+        if True:
             pr([(x,2.941),(x-.095,3.056),(x,3.176),(x+.095,3.056)],s*.139,s*.146,0,3)
             pr([(x,2.971),(x-.044,3.059),(x,3.145),(x+.044,3.059)],s*.145,s*.149,0,4)
 

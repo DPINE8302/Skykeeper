@@ -1,0 +1,14 @@
+{
+  "FLR2-05_LOD0": {
+    "catkinPhases": 10,
+    "irisPhases": 1,
+    "cycleSamples": 24,
+    "maximumTerminalMotionMismatch_m": 0
+  },
+  "FLR2-05_LOD1": {
+    "catkinPhases": 7,
+    "irisPhases": 1,
+    "cycleSamples": 24,
+    "maximumTerminalMotionMismatch_m": 0
+  }
+}

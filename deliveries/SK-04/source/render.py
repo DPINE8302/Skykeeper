@@ -61,7 +61,7 @@ if key!='B5':
     y={'QUA-01':0,'QUA-02':0,'QUA-03':-1.625}[key]
     c=(0,y,(z0+z1)/2)
     studio()
-    if mode in ('front','side'):sky.inputs[0].default_value=(1.30,1.2,1.1,1)
+    if mode in ('front','side','rear'):sky.inputs[0].default_value=(1.30,1.2,1.1,1)
     else:plane(z0-.007,ivory)
     if key=='QUA-02':
         light((2.6,-4,-1.7),(1.,.84,.66),530,4)
@@ -70,6 +70,7 @@ if key!='B5':
     if mode=='snap':
         for x in [-3,3]:at(master,(x,0,0))
         view((4.8,-12,8.4),(0,0,.5),10.9)
+    elif mode=='rear':view((0,y+14,c[2]),c,7.5 if key=='QUA-02' else 3.8)
     elif mode=='front':view((0,y-14,c[2]),c,7.5 if key=='QUA-02' else 3.8)
     elif mode=='side':view((14,y,c[2]),c,7.5 if key=='QUA-02' else 3.8)
     elif mode=='detail':view((1.8,-2.1,1.15),(.91,-1.00,.69),None,58)

@@ -1,7 +1,7 @@
 # SK-04 • Bellwake pier • B5
 
-**Kai · /root/kai · 2026-12-15 16:41 UTC · BUILDING**  
-Base f7062820bedb3c67f37333b9d51c5dc89fa27748; version candidate v001. Scope **QUA-01 → QUA-02 → QUA-03**, exclusively here. Consumer CORE / B5. GitHub connector with isolated work branch and cloud directory (local gh unauthenticated); Blender 4.3.2, Git 2.56.1. Authenticated OneDrive website lists the empty SK-04 target; upload/readback not yet verified.
+**Kai · /root/kai · 2026-12-15 17:06 UTC · AWAITING REVIEW • historical checkpoints below**  
+Base f7062820bedb3c67f37333b9d51c5dc89fa27748; version candidate v001. Scope **QUA-01 → QUA-02 → QUA-03**, exclusively here. Consumer CORE / B5. GitHub connector with isolated work branch and cloud directory (local gh unauthenticated); Blender 4.3.2, Git 2.56.1. OneDrive verified below.
 
 ## Intake
 - Reviewed SK-04, #4/#7/#8/#9, AGENTS, TEAM, HUB, batch/world handoff, Atlas source (index, app, blueprint and assembly), actual player art, Family-05 and Sheet-02. B1 stays the catalogue source; B5 is the consumer.
@@ -17,3 +17,11 @@ Four keyed and braced posts per cluster. At 1.500 × 4.000 × 1.500 m for all LO
 
 ## 16:57 UTC • QUA-03 clean import and actual cutter fit
 3 × 0.25 × 0.25 m, 2224 / 472 / 192 triangles. [Fresh import](qa/QUA-03.json) · [Mating](qa/Mating.json). Bounding proxy analytical only and removed from exported content. Five paired hull and rubbing-rail probes at +0.53 m met at X 2.00. 825 vertical collider rays traverse the centre 1 m section; zero support misses, no step above ±3 mm. Both Finn SK-01 inputs identified by hash. This is a static fit check, not a moving boat, walk controller, loading or Unity test. The kit has no building, foliage or unrelated asset. All three IDs at cloud fit stage, transfer still pending.
+
+## 17:06 UTC · v001 handoff to Alise and CORE
+- Direct cloud OneDrive website: Private • `01 - Incoming/Batch-01/SK-04/SK-04-v001.zip` • OneDrive UI row key `row-288152` (web row identifier, no Graph ID exposed). Downloaded a fresh copy, 47,747,729 B. `python3 tools/manifest.py /fresh/SK-04-v001.zip --check deliveries/SK-04/v001.json` (working copy of manifest.py) and binary `cmp` both passed. SHA-256 57b66e46e7782d31ca6676106b20e26ca78a934663e01156c5d3afed2d39ba72. Original archive unchanged. [Receipt](v001.json). [Contents](SHA256SUMS.txt).
+- **QUA-01** assigned → built → modelled → exported → reimported → verified upload → awaiting CORE.
+- **QUA-02** assigned → built → modelled → exported → reimported → verified upload → awaiting CORE. Footings not mated.
+- **QUA-03** assigned → built → modelled → exported → reimported → verified upload → awaiting CORE. Still-water interface only.
+- Re-ran actual mating with cutter 48297551, unchanged UCX 898e1055. No interference in conservative 1.80 × 0.60 m swept box (2 mm sole allowance) against 74,464 visual + 740 collision triangles. No claim of dynamic motion, full width, live placement or engine acceptance. See [boarding](qa/BoardingClearance.json) and [gallery](README.md).
+- Downstream retest: CORE to resolve [site levels](https://github.com/DPINE8302/Skykeeper/issues/7#issuecomment-7742457299), import the kit and ship under the same handedness conversion and review approach/boarding with current character controller, materials, native profiling and transitions. No change to shared data. 0 buildings / 0 rooms. No acceptance.

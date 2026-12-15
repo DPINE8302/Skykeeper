@@ -1,0 +1,92 @@
+[
+  {
+    "name": "COL_Track",
+    "parent": "DOR-03",
+    "centre": [
+      1.603,
+      2.505,
+      -0.045
+    ],
+    "size": [
+      3.164,
+      0.2,
+      0.133
+    ],
+    "role": "static"
+  },
+  {
+    "name": "COL_Stop",
+    "parent": "DOR-03",
+    "centre": [
+      0.011,
+      0.929,
+      -0.039
+    ],
+    "size": [
+      0.08,
+      0.165,
+      0.136
+    ],
+    "role": "static"
+  },
+  {
+    "name": "COL_Leaf",
+    "parent": "Slide_X",
+    "centre": [
+      0.833,
+      1.2,
+      -0.032
+    ],
+    "size": [
+      1.492,
+      2.38,
+      0.12
+    ],
+    "role": "moving"
+  },
+  {
+    "name": "TRG_Use",
+    "parent": "Slide_X",
+    "centre": [
+      0.182,
+      1.1,
+      -0.031
+    ],
+    "size": [
+      0.46,
+      0.66,
+      0.6
+    ],
+    "role": "trigger"
+  },
+  {
+    "name": "COL_Hanger",
+    "parent": "Slide_X",
+    "centre": [
+      0.833,
+      2.5,
+      -0.003
+    ],
+    "size": [
+      1.33,
+      0.212,
+      0.071
+    ],
+    "role": "moving"
+  },
+  {
+    "name": "COL_Bolt",
+    "parent": "Latch_X",
+    "centre": [
+      0.163,
+      0.93,
+      0.0135
+    ],
+    "size": [
+      0.35800000000000004,
+      0.02,
+      0.009
+    ],
+    "role": "moving"
+  }
+]

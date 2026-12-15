@@ -1,0 +1,32 @@
+{
+  "batch": "07",
+  "order": "SK-38",
+  "version": "v001",
+  "owner": "Theo",
+  "consumer": "Bellwake architecture lab; slider catalogue only",
+  "source": "Atlas 1.2",
+  "assets": {
+    "DOR-02": {
+      "status": "clean GLB reimport in Blender 4.3.2",
+      "onedrive": "pending external receipt",
+      "nativeUnity": "pending CORE",
+      "sourceBlendSHA256": "f3aef5128bafbaf745a29252436fd1360e2525e3385d11244d6f2d7349e846ed",
+      "files": {
+        "DOR-02_LOD0.glb": "b1841e0bcca19e911cc87eace7ba62a9825ef05f592d29af91416d95bb538d9f",
+        "DOR-02_LOD1.glb": "e2e4b262a7485f86427be874ecee107fd6ca4088edfd765bf3f1780597eeab42",
+        "DOR-02_LOD2.glb": "d746eda5396c0d7155fcb9d5b5b9bbf743d3e546625f2569bc6aedb0fdd53b01"
+      }
+    },
+    "DOR-03": {
+      "status": "clean GLB reimport in Blender 4.3.2",
+      "onedrive": "pending external receipt",
+      "nativeUnity": "pending CORE",
+      "sourceBlendSHA256": "92f7875435dd484e702234c4870033f2c36575bdca4b9177fc85b2b738370172",
+      "files": {
+        "DOR-03_LOD0.glb": "30564ec843c776c5bd140976add4408081f9e97f25e59b83267530983c319c67",
+        "DOR-03_LOD1.glb": "1feb4c8f6c4269fe89d41e0494e1c7cd431bb604944412d22b8b7f0365cf5787",
+        "DOR-03_LOD2.glb": "1b792064aedfdc8995ca471ebda488e103ec968ed6404fde5de3eaf1e6bcbac2"
+      }
+    }
+  }
+}

@@ -7,3 +7,8 @@ Keep the same wall Hinge socket (.667,0,.248), threshold, and 1.50 × 2.40 m ape
 
 ## WIP · 18:31 UTC
 [First assembled forms and wires](previews/Geometry.jpg) · [elevations](previews/Orthos.jpg). Six GLBs reimported. An over-wide bevel pinched the back brace on DOR-03; tightened from 5 to 2.7 mm, after which the triangle and UV checks passed. Both editable action rigs reopen; checked 168 frames each with a separate latch and timed return. Checking full motion and operating space against the frozen bay now.
+
+## Restorable handoff · 18:36 UTC
+DOR-02 two-leaf full travel and DOR-03 hanging leaf: four packed Blender reopens, six GLB audits, [rig measurements](Tests/sweep.json), [contact plan](bench/Measured.jpg), [scale and clearance](bench/Fit.jpg), [hardware](bench/Materials.jpg), [336-frame readback](bench/Motion.jpg). Verified 322 full-open positions for player and basket envelopes each per device/level. The carriage requires a .852 m solid extension beyond the wall module. Use the inside pull after crossing. No automatic actuation through walls.
+
+[Manifest](v001.json): 32367817 bytes, 73 payload hashes and inventory, `89966e10fed20e6e0cbddc0241d591e6ef9767965efba041d72981bf141d1467`. OneDrive fresh browser readback pending. [CORE handoff and exclusions](README.md). All checklist changes are parked until independently cleared. No Unity/site change or placement.

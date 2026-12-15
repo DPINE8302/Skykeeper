@@ -1,0 +1,1214 @@
+{
+  "notes": "Coordinates: Atlas/world unless leaf_core_xyz, which is relative to Hinge anchor. Mechanism probes analytic and sampled, not integrated. Reach is shoulder-to-grip endpoint distance, not arm IK.",
+  "records": [
+    {
+      "id": "DOR-02",
+      "lod": 0,
+      "sha256": {
+        "DOR-02_LOD0.glb": "b1841e0bcca19e911cc87eace7ba62a9825ef05f592d29af91416d95bb538d9f",
+        "WAL-02_LOD0.glb": "ae485a72b2c21bd2f4b16fcf34306cbac36c54db3a74b564469478439a7b7991"
+      },
+      "mounted_xyz": [
+        [
+          0.623,
+          0.012,
+          0.147
+        ],
+        [
+          2.377,
+          2.388,
+          0.277
+        ]
+      ],
+      "anchor": [
+        0.6669999957084656,
+        0.0,
+        0.24799999594688416
+      ],
+      "leaf_core_xyz": [
+        [
+          0.089,
+          0.012,
+          -0.035
+        ],
+        [
+          1.577,
+          2.388,
+          -0.009
+        ]
+      ],
+      "min_wall_z_gap_m": 0.005999988466501238,
+      "max_z": 1.0801003573727,
+      "withdrawn_bolt_clear_m": 0.06900002145767214,
+      "min_knob_guide_x_m": 0.11399997901916503,
+      "bolt_probes": 101,
+      "mechanism": {
+        "swing_degrees": 100,
+        "samples": 401,
+        "min_gap_m": 0.012761061938302287,
+        "at_deg": 2.25,
+        "min_box_gap_m": 0.0017993153566246978,
+        "at_box_deg": 6.25,
+        "radial_bound_m": 0.001796852938371618,
+        "parked_inner_x": [
+          0.7087269396669573,
+          2.291273060333043
+        ],
+        "parked_box_inner_x": [
+          0.7424949212196437,
+          2.257505083955475
+        ],
+        "schedule": "Interlock: release; left leads right by two frames; both park; reverse. No passage until both are open.",
+        "hold_clear": [
+          {
+            "xz": [
+              1.5,
+              -0.44
+            ],
+            "margin": 0.246
+          },
+          {
+            "xz": [
+              1.5,
+              1.54
+            ],
+            "margin": 0.35426
+          }
+        ]
+      },
+      "shoulder_to_grip": [
+        {
+          "tag": "Closed exterior L",
+          "body_gap_m": 0.246,
+          "wall_ray_gap_m": 0.57925,
+          "shoulder": [
+            1.5,
+            1.24,
+            -0.44
+          ],
+          "target": [
+            1.329,
+            1.051,
+            0.167
+          ],
+          "distance_m": 0.65834
+        },
+        {
+          "tag": "Closed interior L",
+          "body_gap_m": 0.079,
+          "wall_ray_gap_m": 0.59051,
+          "shoulder": [
+            1.5,
+            1.24,
+            0.705
+          ],
+          "target": [
+            1.329,
+            1.051,
+            0.266
+          ],
+          "distance_m": 0.50762
+        },
+        {
+          "tag": "Parked return L",
+          "body_gap_m": 0.13051,
+          "wall_ray_gap_m": 0.65201,
+          "shoulder": [
+            1.223,
+            1.24,
+            0.96
+          ],
+          "target": [
+            0.63181,
+            1.051,
+            0.91401
+          ],
+          "distance_m": 0.62236
+        },
+        {
+          "tag": "Closed exterior R",
+          "body_gap_m": 0.246,
+          "wall_ray_gap_m": 0.57925,
+          "shoulder": [
+            1.5,
+            1.24,
+            -0.44
+          ],
+          "target": [
+            1.671,
+            1.051,
+            0.167
+          ],
+          "distance_m": 0.65834
+        },
+        {
+          "tag": "Closed interior R",
+          "body_gap_m": 0.079,
+          "wall_ray_gap_m": 0.59051,
+          "shoulder": [
+            1.5,
+            1.24,
+            0.705
+          ],
+          "target": [
+            1.671,
+            1.051,
+            0.266
+          ],
+          "distance_m": 0.50762
+        },
+        {
+          "tag": "Parked return R",
+          "body_gap_m": 0.13051,
+          "wall_ray_gap_m": 0.65201,
+          "shoulder": [
+            1.777,
+            1.24,
+            0.96
+          ],
+          "target": [
+            2.36819,
+            1.051,
+            0.91401
+          ],
+          "distance_m": 0.62236
+        }
+      ],
+      "open_passage": [
+        {
+          "id": "Player",
+          "checks": 322,
+          "minimum_signed_axis_margin_m": 0.4
+        },
+        {
+          "id": "Basket envelope",
+          "checks": 322,
+          "minimum_signed_axis_margin_m": 0.5
+        }
+      ],
+      "aperture_m": [
+        1.5,
+        2.4
+      ],
+      "trace": [
+        [
+          0.0,
+          1.4929999709129333,
+          1.5070000290870667
+        ],
+        [
+          10.0,
+          1.4865859556847125,
+          1.5134140443152875
+        ],
+        [
+          20.0,
+          1.4566976231934496,
+          1.5433023768065504
+        ],
+        [
+          30.0,
+          1.403104930146819,
+          1.596895069853181
+        ],
+        [
+          40.0,
+          1.3271460611543484,
+          1.6728539388456516
+        ],
+        [
+          50.0,
+          1.2311289880133325,
+          1.7688710119866675
+        ],
+        [
+          60.0,
+          1.1179711409041766,
+          1.8820288590958234
+        ],
+        [
+          70.0,
+          1.000216960129919,
+          1.999783039870081
+        ],
+        [
+          80.0,
+          0.8817054704909943,
+          2.1182945295090057
+        ],
+        [
+          90.0,
+          0.7577492743730545,
+          2.2422507256269455
+        ],
+        [
+          100.0,
+          0.7087269396669573,
+          2.291273060333043
+        ]
+      ]
+    },
+    {
+      "id": "DOR-02",
+      "lod": 1,
+      "sha256": {
+        "DOR-02_LOD1.glb": "e2e4b262a7485f86427be874ecee107fd6ca4088edfd765bf3f1780597eeab42",
+        "WAL-02_LOD1.glb": "39efb6dbf71f38b514271b34fa6c7cf715cb87a895f52ac21d48fd9ce71c17f2"
+      },
+      "mounted_xyz": [
+        [
+          0.623,
+          0.012,
+          0.147
+        ],
+        [
+          2.377,
+          2.388,
+          0.277
+        ]
+      ],
+      "anchor": [
+        0.6669999957084656,
+        0.0,
+        0.24799999594688416
+      ],
+      "leaf_core_xyz": [
+        [
+          0.089,
+          0.012,
+          -0.035
+        ],
+        [
+          1.577,
+          2.388,
+          -0.009
+        ]
+      ],
+      "min_wall_z_gap_m": 0.005999988466501238,
+      "max_z": 1.0801003573727,
+      "withdrawn_bolt_clear_m": 0.06900002145767214,
+      "min_knob_guide_x_m": 0.11399997901916503,
+      "bolt_probes": 101,
+      "mechanism": {
+        "swing_degrees": 100,
+        "samples": 401,
+        "min_gap_m": 0.012761061938302287,
+        "at_deg": 2.25,
+        "min_box_gap_m": 0.0017993153566246978,
+        "at_box_deg": 6.25,
+        "radial_bound_m": 0.001796852938371618,
+        "parked_inner_x": [
+          0.7072435355346911,
+          2.2927564644653087
+        ],
+        "parked_box_inner_x": [
+          0.7424949212196437,
+          2.257505083955475
+        ],
+        "schedule": "Interlock: release; left leads right by two frames; both park; reverse. No passage until both are open.",
+        "hold_clear": [
+          {
+            "xz": [
+              1.5,
+              -0.44
+            ],
+            "margin": 0.246
+          },
+          {
+            "xz": [
+              1.5,
+              1.54
+            ],
+            "margin": 0.35426
+          }
+        ]
+      },
+      "shoulder_to_grip": [
+        {
+          "tag": "Closed exterior L",
+          "body_gap_m": 0.246,
+          "wall_ray_gap_m": 0.57925,
+          "shoulder": [
+            1.5,
+            1.24,
+            -0.44
+          ],
+          "target": [
+            1.329,
+            1.051,
+            0.167
+          ],
+          "distance_m": 0.65834
+        },
+        {
+          "tag": "Closed interior L",
+          "body_gap_m": 0.079,
+          "wall_ray_gap_m": 0.59051,
+          "shoulder": [
+            1.5,
+            1.24,
+            0.705
+          ],
+          "target": [
+            1.329,
+            1.051,
+            0.266
+          ],
+          "distance_m": 0.50762
+        },
+        {
+          "tag": "Parked return L",
+          "body_gap_m": 0.13051,
+          "wall_ray_gap_m": 0.65201,
+          "shoulder": [
+            1.223,
+            1.24,
+            0.96
+          ],
+          "target": [
+            0.63181,
+            1.051,
+            0.91401
+          ],
+          "distance_m": 0.62236
+        },
+        {
+          "tag": "Closed exterior R",
+          "body_gap_m": 0.246,
+          "wall_ray_gap_m": 0.57925,
+          "shoulder": [
+            1.5,
+            1.24,
+            -0.44
+          ],
+          "target": [
+            1.671,
+            1.051,
+            0.167
+          ],
+          "distance_m": 0.65834
+        },
+        {
+          "tag": "Closed interior R",
+          "body_gap_m": 0.079,
+          "wall_ray_gap_m": 0.59051,
+          "shoulder": [
+            1.5,
+            1.24,
+            0.705
+          ],
+          "target": [
+            1.671,
+            1.051,
+            0.266
+          ],
+          "distance_m": 0.50762
+        },
+        {
+          "tag": "Parked return R",
+          "body_gap_m": 0.13051,
+          "wall_ray_gap_m": 0.65201,
+          "shoulder": [
+            1.777,
+            1.24,
+            0.96
+          ],
+          "target": [
+            2.36819,
+            1.051,
+            0.91401
+          ],
+          "distance_m": 0.62236
+        }
+      ],
+      "open_passage": [
+        {
+          "id": "Player",
+          "checks": 322,
+          "minimum_signed_axis_margin_m": 0.4
+        },
+        {
+          "id": "Basket envelope",
+          "checks": 322,
+          "minimum_signed_axis_margin_m": 0.5
+        }
+      ],
+      "aperture_m": [
+        1.5,
+        2.4
+      ],
+      "trace": [
+        [
+          0.0,
+          1.4929999709129333,
+          1.5070000290870667
+        ],
+        [
+          10.0,
+          1.4869332520969727,
+          1.5130667479030273
+        ],
+        [
+          20.0,
+          1.4569532633172915,
+          1.5430467366827085
+        ],
+        [
+          30.0,
+          1.403104930146819,
+          1.596895069853181
+        ],
+        [
+          40.0,
+          1.3271460611543484,
+          1.6728539388456516
+        ],
+        [
+          50.0,
+          1.2311289880133325,
+          1.7688710119866675
+        ],
+        [
+          60.0,
+          1.1179711409041766,
+          1.8820288590958234
+        ],
+        [
+          70.0,
+          1.0007315905285514,
+          1.9992684094714486
+        ],
+        [
+          80.0,
+          0.882393383699538,
+          2.117606616300462
+        ],
+        [
+          90.0,
+          0.7575105577707291,
+          2.242489442229271
+        ],
+        [
+          100.0,
+          0.7072435355346911,
+          2.2927564644653087
+        ]
+      ]
+    },
+    {
+      "id": "DOR-02",
+      "lod": 2,
+      "sha256": {
+        "DOR-02_LOD2.glb": "d746eda5396c0d7155fcb9d5b5b9bbf743d3e546625f2569bc6aedb0fdd53b01",
+        "WAL-02_LOD2.glb": "c5b90f27a5b8c28355748727104b3c3434510e49d42a12d40bf0481367d619cb"
+      },
+      "mounted_xyz": [
+        [
+          0.623,
+          0.012,
+          0.147
+        ],
+        [
+          2.377,
+          2.388,
+          0.276
+        ]
+      ],
+      "anchor": [
+        0.6669999957084656,
+        0.0,
+        0.24799999594688416
+      ],
+      "leaf_core_xyz": [
+        [
+          0.089,
+          0.012,
+          -0.035
+        ],
+        [
+          1.577,
+          2.388,
+          -0.009
+        ]
+      ],
+      "min_wall_z_gap_m": 0.005999988466501238,
+      "max_z": 1.0801003573727,
+      "withdrawn_bolt_clear_m": 0.06900002145767214,
+      "min_knob_guide_x_m": 0.11799998712539672,
+      "bolt_probes": 101,
+      "mechanism": {
+        "swing_degrees": 100,
+        "samples": 401,
+        "min_gap_m": 0.012519038945131289,
+        "at_deg": 2.5,
+        "min_box_gap_m": 0.0017993153566246978,
+        "at_box_deg": 6.25,
+        "radial_bound_m": 0.001796852938371618,
+        "parked_inner_x": [
+          0.7046107650243996,
+          2.2953892349756004
+        ],
+        "parked_box_inner_x": [
+          0.7424949212196437,
+          2.257505083955475
+        ],
+        "schedule": "Interlock: release; left leads right by two frames; both park; reverse. No passage until both are open.",
+        "hold_clear": [
+          {
+            "xz": [
+              1.5,
+              -0.44
+            ],
+            "margin": 0.246
+          },
+          {
+            "xz": [
+              1.5,
+              1.54
+            ],
+            "margin": 0.35426
+          }
+        ]
+      },
+      "shoulder_to_grip": [
+        {
+          "tag": "Closed exterior L",
+          "body_gap_m": 0.246,
+          "wall_ray_gap_m": 0.57925,
+          "shoulder": [
+            1.5,
+            1.24,
+            -0.44
+          ],
+          "target": [
+            1.329,
+            1.051,
+            0.167
+          ],
+          "distance_m": 0.65834
+        },
+        {
+          "tag": "Closed interior L",
+          "body_gap_m": 0.079,
+          "wall_ray_gap_m": 0.59051,
+          "shoulder": [
+            1.5,
+            1.24,
+            0.705
+          ],
+          "target": [
+            1.329,
+            1.051,
+            0.266
+          ],
+          "distance_m": 0.50762
+        },
+        {
+          "tag": "Parked return L",
+          "body_gap_m": 0.13051,
+          "wall_ray_gap_m": 0.65201,
+          "shoulder": [
+            1.223,
+            1.24,
+            0.96
+          ],
+          "target": [
+            0.63181,
+            1.051,
+            0.91401
+          ],
+          "distance_m": 0.62236
+        },
+        {
+          "tag": "Closed exterior R",
+          "body_gap_m": 0.246,
+          "wall_ray_gap_m": 0.57925,
+          "shoulder": [
+            1.5,
+            1.24,
+            -0.44
+          ],
+          "target": [
+            1.671,
+            1.051,
+            0.167
+          ],
+          "distance_m": 0.65834
+        },
+        {
+          "tag": "Closed interior R",
+          "body_gap_m": 0.079,
+          "wall_ray_gap_m": 0.59051,
+          "shoulder": [
+            1.5,
+            1.24,
+            0.705
+          ],
+          "target": [
+            1.671,
+            1.051,
+            0.266
+          ],
+          "distance_m": 0.50762
+        },
+        {
+          "tag": "Parked return R",
+          "body_gap_m": 0.13051,
+          "wall_ray_gap_m": 0.65201,
+          "shoulder": [
+            1.777,
+            1.24,
+            0.96
+          ],
+          "target": [
+            2.36819,
+            1.051,
+            0.91401
+          ],
+          "distance_m": 0.62236
+        }
+      ],
+      "open_passage": [
+        {
+          "id": "Player",
+          "checks": 322,
+          "minimum_signed_axis_margin_m": 0.4
+        },
+        {
+          "id": "Basket envelope",
+          "checks": 322,
+          "minimum_signed_axis_margin_m": 0.5
+        }
+      ],
+      "aperture_m": [
+        1.5,
+        2.4
+      ],
+      "trace": [
+        [
+          0.0,
+          1.4929999709129333,
+          1.5070000290870667
+        ],
+        [
+          10.0,
+          1.4869332520969727,
+          1.5130667479030273
+        ],
+        [
+          20.0,
+          1.4569532633172915,
+          1.5430467366827085
+        ],
+        [
+          30.0,
+          1.4029709442369571,
+          1.5970290557630429
+        ],
+        [
+          40.0,
+          1.326626520304854,
+          1.673373479695146
+        ],
+        [
+          50.0,
+          1.2302396782100165,
+          1.7697603217899835
+        ],
+        [
+          60.0,
+          1.116739083375401,
+          1.883260916624599
+        ],
+        [
+          70.0,
+          1.0001345984032362,
+          1.9998654015967638
+        ],
+        [
+          80.0,
+          0.8823387760692701,
+          2.11766122393073
+        ],
+        [
+          90.0,
+          0.7579999938607216,
+          2.2420000061392784
+        ],
+        [
+          100.0,
+          0.7046107650243996,
+          2.2953892349756004
+        ]
+      ]
+    },
+    {
+      "id": "DOR-03",
+      "lod": 0,
+      "sha256": {
+        "DOR-03_LOD0.glb": "30564ec843c776c5bd140976add4408081f9e97f25e59b83267530983c319c67",
+        "WAL-02_LOD0.glb": "ae485a72b2c21bd2f4b16fcf34306cbac36c54db3a74b564469478439a7b7991",
+        "WAL-01_LOD0.glb": "762f40fa47613f4110ac8125103350d5a0ee49b85399eb3e5f6717509fa10c2c"
+      },
+      "mounted_xyz": [
+        [
+          0.638,
+          0.012,
+          0.141
+        ],
+        [
+          3.852,
+          2.611,
+          0.286
+        ]
+      ],
+      "anchor": [
+        0.6669999957084656,
+        0.0,
+        0.24799999594688416
+      ],
+      "leaf_core_xyz": [
+        [
+          0.089,
+          0.012,
+          -0.044
+        ],
+        [
+          1.577,
+          2.388,
+          -0.002
+        ]
+      ],
+      "min_wall_z_gap_m": 0.005999988466501238,
+      "max_z": 0.28599999472498894,
+      "withdrawn_bolt_clear_m": 0.05699999924004078,
+      "min_knob_guide_x_m": 0.06400000417232513,
+      "bolt_probes": 101,
+      "mechanism": {
+        "travel_x_m": 1.532,
+        "samples": 767,
+        "wheel_radius_m": 0.0625,
+        "turns": 3.901205965068539,
+        "radial_top_gap_to_guide_m": 0.013000066757202333,
+        "parked_face_x": 2.28714,
+        "parked_box_x": 2.286,
+        "track_end_world_x": 3.8519999384880066,
+        "extension_beyond_wal02_m": 0.8519999384880066,
+        "closed_exterior_pull_at_park": [
+          2.4139999992847443,
+          1.2450000047683716,
+          0.16599999368190765
+        ],
+        "restriction": "The exterior pull parks behind the solid right return of WAL-02 from the outside. Follow through the opening and use the inside pull; no through-wall use. Hanger and overhead track are one drive pair: ignore their intentional internal broad-box overlap. LOD2 omits upper guide strip.",
+        "hold_clear": [
+          {
+            "xz": [
+              1.5,
+              -0.44
+            ],
+            "margin": 0.246
+          },
+          {
+            "xz": [
+              1.5,
+              0.77
+            ],
+            "margin": 0.135
+          }
+        ]
+      },
+      "shoulder_to_grip": [
+        {
+          "tag": "Closed exterior",
+          "body_gap_m": 0.07,
+          "wall_ray_gap_m": 0.13297,
+          "shoulder": [
+            1.17,
+            1.25,
+            -0.44
+          ],
+          "target": [
+            0.882,
+            1.245,
+            0.166
+          ],
+          "distance_m": 0.67097
+        },
+        {
+          "tag": "Closed interior",
+          "body_gap_m": 0.08,
+          "wall_ray_gap_m": 0.17639,
+          "shoulder": [
+            1.17,
+            1.25,
+            0.706
+          ],
+          "target": [
+            0.882,
+            1.245,
+            0.267
+          ],
+          "distance_m": 0.52506
+        },
+        {
+          "tag": "Parked interior only",
+          "body_gap_m": 0.144,
+          "wall_ray_gap_m": 0.117,
+          "shoulder": [
+            2.14,
+            1.25,
+            0.77
+          ],
+          "target": [
+            2.414,
+            1.245,
+            0.267
+          ],
+          "distance_m": 0.57281
+        }
+      ],
+      "open_passage": [
+        {
+          "id": "Player",
+          "checks": 322,
+          "minimum_signed_axis_margin_m": 0.4
+        },
+        {
+          "id": "Basket envelope",
+          "checks": 322,
+          "minimum_signed_axis_margin_m": 0.5
+        }
+      ],
+      "aperture_m": [
+        1.5,
+        2.4
+      ],
+      "trace": [
+        [
+          0.0,
+          0.754
+        ],
+        [
+          0.766,
+          1.52
+        ],
+        [
+          1.532,
+          2.286
+        ]
+      ]
+    },
+    {
+      "id": "DOR-03",
+      "lod": 1,
+      "sha256": {
+        "DOR-03_LOD1.glb": "1feb4c8f6c4269fe89d41e0494e1c7cd431bb604944412d22b8b7f0365cf5787",
+        "WAL-02_LOD1.glb": "39efb6dbf71f38b514271b34fa6c7cf715cb87a895f52ac21d48fd9ce71c17f2",
+        "WAL-01_LOD1.glb": "a97ee0e875665954cdfbdd952da3317b3e461d1297e5a8e9a2b242ac400a0324"
+      },
+      "mounted_xyz": [
+        [
+          0.638,
+          0.012,
+          0.141
+        ],
+        [
+          3.852,
+          2.604,
+          0.284
+        ]
+      ],
+      "anchor": [
+        0.6669999957084656,
+        0.0,
+        0.24799999594688416
+      ],
+      "leaf_core_xyz": [
+        [
+          0.089,
+          0.012,
+          -0.043
+        ],
+        [
+          1.577,
+          2.388,
+          -0.002
+        ]
+      ],
+      "min_wall_z_gap_m": 0.005999988466501238,
+      "max_z": 0.2839999943971634,
+      "withdrawn_bolt_clear_m": 0.05699999924004078,
+      "min_knob_guide_x_m": 0.06400000417232513,
+      "bolt_probes": 101,
+      "mechanism": {
+        "travel_x_m": 1.532,
+        "samples": 767,
+        "wheel_radius_m": 0.0625,
+        "turns": 3.901205965068539,
+        "radial_top_gap_to_guide_m": 0.013000066757202333,
+        "parked_face_x": 2.285,
+        "parked_box_x": 2.286,
+        "track_end_world_x": 3.8519999384880066,
+        "extension_beyond_wal02_m": 0.8519999384880066,
+        "closed_exterior_pull_at_park": [
+          2.4139999992847443,
+          1.2450000047683716,
+          0.16599999368190765
+        ],
+        "restriction": "The exterior pull parks behind the solid right return of WAL-02 from the outside. Follow through the opening and use the inside pull; no through-wall use. Hanger and overhead track are one drive pair: ignore their intentional internal broad-box overlap. LOD2 omits upper guide strip.",
+        "hold_clear": [
+          {
+            "xz": [
+              1.5,
+              -0.44
+            ],
+            "margin": 0.246
+          },
+          {
+            "xz": [
+              1.5,
+              0.77
+            ],
+            "margin": 0.135
+          }
+        ]
+      },
+      "shoulder_to_grip": [
+        {
+          "tag": "Closed exterior",
+          "body_gap_m": 0.07,
+          "wall_ray_gap_m": 0.13297,
+          "shoulder": [
+            1.17,
+            1.25,
+            -0.44
+          ],
+          "target": [
+            0.882,
+            1.245,
+            0.166
+          ],
+          "distance_m": 0.67097
+        },
+        {
+          "tag": "Closed interior",
+          "body_gap_m": 0.08,
+          "wall_ray_gap_m": 0.17639,
+          "shoulder": [
+            1.17,
+            1.25,
+            0.706
+          ],
+          "target": [
+            0.882,
+            1.245,
+            0.267
+          ],
+          "distance_m": 0.52506
+        },
+        {
+          "tag": "Parked interior only",
+          "body_gap_m": 0.144,
+          "wall_ray_gap_m": 0.117,
+          "shoulder": [
+            2.14,
+            1.25,
+            0.77
+          ],
+          "target": [
+            2.414,
+            1.245,
+            0.267
+          ],
+          "distance_m": 0.57281
+        }
+      ],
+      "open_passage": [
+        {
+          "id": "Player",
+          "checks": 322,
+          "minimum_signed_axis_margin_m": 0.4
+        },
+        {
+          "id": "Basket envelope",
+          "checks": 322,
+          "minimum_signed_axis_margin_m": 0.5
+        }
+      ],
+      "aperture_m": [
+        1.5,
+        2.4
+      ],
+      "trace": [
+        [
+          0.0,
+          0.754
+        ],
+        [
+          0.766,
+          1.52
+        ],
+        [
+          1.532,
+          2.286
+        ]
+      ]
+    },
+    {
+      "id": "DOR-03",
+      "lod": 2,
+      "sha256": {
+        "DOR-03_LOD2.glb": "1b792064aedfdc8995ca471ebda488e103ec968ed6404fde5de3eaf1e6bcbac2",
+        "WAL-02_LOD2.glb": "c5b90f27a5b8c28355748727104b3c3434510e49d42a12d40bf0481367d619cb",
+        "WAL-01_LOD2.glb": "91b98cdcd7925316c8dfe2f34861c774694da59afc936749d2635075bb5bf5e2"
+      },
+      "mounted_xyz": [
+        [
+          0.638,
+          0.012,
+          0.141
+        ],
+        [
+          3.852,
+          2.604,
+          0.28
+        ]
+      ],
+      "anchor": [
+        0.6669999957084656,
+        0.0,
+        0.24799999594688416
+      ],
+      "leaf_core_xyz": [
+        [
+          0.089,
+          0.012,
+          -0.043
+        ],
+        [
+          1.577,
+          2.388,
+          -0.002
+        ]
+      ],
+      "min_wall_z_gap_m": 0.005999988466501238,
+      "max_z": 0.2804999959208071,
+      "withdrawn_bolt_clear_m": 0.05699999924004078,
+      "min_knob_guide_x_m": 0.06799999737739562,
+      "bolt_probes": 101,
+      "mechanism": {
+        "travel_x_m": 1.532,
+        "samples": 767,
+        "wheel_radius_m": 0.0625,
+        "turns": 3.901205965068539,
+        "radial_top_gap_to_guide_m": 0.013000066757202333,
+        "parked_face_x": 2.285,
+        "parked_box_x": 2.286,
+        "track_end_world_x": 3.8519999384880066,
+        "extension_beyond_wal02_m": 0.8519999384880066,
+        "closed_exterior_pull_at_park": [
+          2.4139999992847443,
+          1.2450000047683716,
+          0.16599999368190765
+        ],
+        "restriction": "The exterior pull parks behind the solid right return of WAL-02 from the outside. Follow through the opening and use the inside pull; no through-wall use. Hanger and overhead track are one drive pair: ignore their intentional internal broad-box overlap. LOD2 omits upper guide strip.",
+        "hold_clear": [
+          {
+            "xz": [
+              1.5,
+              -0.44
+            ],
+            "margin": 0.246
+          },
+          {
+            "xz": [
+              1.5,
+              0.77
+            ],
+            "margin": 0.135
+          }
+        ]
+      },
+      "shoulder_to_grip": [
+        {
+          "tag": "Closed exterior",
+          "body_gap_m": 0.07,
+          "wall_ray_gap_m": 0.13297,
+          "shoulder": [
+            1.17,
+            1.25,
+            -0.44
+          ],
+          "target": [
+            0.882,
+            1.245,
+            0.166
+          ],
+          "distance_m": 0.67097
+        },
+        {
+          "tag": "Closed interior",
+          "body_gap_m": 0.08,
+          "wall_ray_gap_m": 0.17639,
+          "shoulder": [
+            1.17,
+            1.25,
+            0.706
+          ],
+          "target": [
+            0.882,
+            1.245,
+            0.267
+          ],
+          "distance_m": 0.52506
+        },
+        {
+          "tag": "Parked interior only",
+          "body_gap_m": 0.144,
+          "wall_ray_gap_m": 0.117,
+          "shoulder": [
+            2.14,
+            1.25,
+            0.77
+          ],
+          "target": [
+            2.414,
+            1.245,
+            0.267
+          ],
+          "distance_m": 0.57281
+        }
+      ],
+      "open_passage": [
+        {
+          "id": "Player",
+          "checks": 322,
+          "minimum_signed_axis_margin_m": 0.4
+        },
+        {
+          "id": "Basket envelope",
+          "checks": 322,
+          "minimum_signed_axis_margin_m": 0.5
+        }
+      ],
+      "aperture_m": [
+        1.5,
+        2.4
+      ],
+      "trace": [
+        [
+          0.0,
+          0.754
+        ],
+        [
+          0.766,
+          1.52
+        ],
+        [
+          1.532,
+          2.286
+        ]
+      ]
+    }
+  ]
+}

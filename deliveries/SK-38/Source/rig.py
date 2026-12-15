@@ -80,3 +80,4 @@ def bake(name):
     validate(name)
 if __name__=='__main__':
     for name in ['DOR-02','DOR-03']:bake(name)
+

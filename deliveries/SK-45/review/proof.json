@@ -1,0 +1,79 @@
+{
+  "reopened": [
+    {
+      "file": "HOM-04_LOD0.blend",
+      "imagesPacked": 18,
+      "meshes": 5
+    },
+    {
+      "file": "HOM-04_LOD1.blend",
+      "imagesPacked": 16,
+      "meshes": 5
+    },
+    {
+      "file": "HOM-04_LOD2.blend",
+      "imagesPacked": 12,
+      "meshes": 5
+    },
+    {
+      "file": "HOM-05_LOD0.blend",
+      "imagesPacked": 10,
+      "meshes": 3
+    },
+    {
+      "file": "HOM-05_LOD1.blend",
+      "imagesPacked": 10,
+      "meshes": 3
+    },
+    {
+      "file": "HOM-05_LOD2.blend",
+      "imagesPacked": 7,
+      "meshes": 3
+    },
+    {
+      "file": "HOM-06_LOD0.blend",
+      "imagesPacked": 12,
+      "meshes": 3
+    },
+    {
+      "file": "HOM-06_LOD1.blend",
+      "imagesPacked": 11,
+      "meshes": 3
+    },
+    {
+      "file": "HOM-06_LOD2.blend",
+      "imagesPacked": 9,
+      "meshes": 3
+    },
+    {
+      "file": "Proof-Entry.blend",
+      "imagesPacked": 40,
+      "meshes": 28
+    }
+  ],
+  "results": {
+    "frames": 1533,
+    "walkFrames": 1293,
+    "motionFrames": 240,
+    "heldFrames": {
+      "CarryBasin": 12,
+      "WashBar": 12,
+      "Move_StormBoot_L": 12,
+      "Move_StormBoot_R": 12,
+      "ReleaseLoop": 12
+    },
+    "walkKeys": {
+      "1": 305,
+      "2": 350,
+      "3": 374,
+      "4": 419,
+      "5": 584,
+      "6": 739,
+      "7": 922,
+      "8": 1118,
+      "9": 1273,
+      "10": 1456,
+      "11": 1533
+    }
+  }
+}

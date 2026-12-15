@@ -1,0 +1,29 @@
+{
+  "file": "AST-02_COL.glb",
+  "sky_elevation_deg": [
+    -8,
+    36
+  ],
+  "altitude_poses": 89,
+  "angle_step_deg": 0.5,
+  "control_angles": 360,
+  "azimuth_angles": 360,
+  "group_pair_checks": 1165,
+  "failed_poses": 0,
+  "first": [],
+  "tube_y_sampled": [
+    0.856160581111908,
+    3.0167436599731445
+  ],
+  "tube_pan_radius_sampled": 1.538050715168999,
+  "nearest_control_station_point_gap_m": 0.5114686489105225,
+  "hood_sample_to_fork_m": null,
+  "tube_sample_to_fork_m": null,
+  "sight_midpoint_residual_m": null,
+  "roles": {
+    "Motion": 29,
+    "Fixed": 2,
+    "Trigger": 1
+  },
+  "triangles": 1072
+}

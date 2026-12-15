@@ -1,0 +1,83 @@
+[
+  {
+    "file": "AST-02_LOD0.glb",
+    "pages": [
+      {
+        "page": "LOD0_Altitude_X.png",
+        "pixels": 4096,
+        "triangles": 8904,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.1346
+      },
+      {
+        "page": "LOD0_Azimuth_Y.png",
+        "pixels": 2048,
+        "triangles": 3884,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.518
+      },
+      {
+        "page": "LOD0_Vernier_X.png",
+        "pixels": 512,
+        "triangles": 768,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.3054
+      }
+    ],
+    "expanded_geometry_normal_uv0_sha": "5648b31c4f7f7a639b722516457073df7691c38c89066337aa593a982f504c17"
+  },
+  {
+    "file": "AST-02_LOD1.glb",
+    "pages": [
+      {
+        "page": "LOD1_Altitude_X.png",
+        "pixels": 2048,
+        "triangles": 2256,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.5298
+      },
+      {
+        "page": "LOD1_Azimuth_Y.png",
+        "pixels": 2048,
+        "triangles": 1964,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.5028
+      },
+      {
+        "page": "LOD1_Vernier_X.png",
+        "pixels": 512,
+        "triangles": 284,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.3025
+      }
+    ],
+    "expanded_geometry_normal_uv0_sha": "7965a64cd34df9890bb5acc470a3f14a7cd3f6c07d953760756b111e10e72087"
+  },
+  {
+    "file": "AST-02_LOD2.glb",
+    "pages": [
+      {
+        "page": "LOD2_Altitude_X.png",
+        "pixels": 2048,
+        "triangles": 264,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.3536
+      },
+      {
+        "page": "LOD2_Azimuth_Y.png",
+        "pixels": 2048,
+        "triangles": 632,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.4301
+      },
+      {
+        "page": "LOD2_Vernier_X.png",
+        "pixels": 512,
+        "triangles": 204,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.2978
+      }
+    ],
+    "expanded_geometry_normal_uv0_sha": "b08483c50cd98aa57582ffd78379ff75da533153d3b2b53a9af10e76d1339e9c"
+  }
+]

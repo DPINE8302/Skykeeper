@@ -1,0 +1,71 @@
+[
+  {
+    "file": "AST-02_LOD0.glb",
+    "sky_elevation_deg": [
+      -8,
+      36
+    ],
+    "altitude_poses": 89,
+    "angle_step_deg": 0.5,
+    "control_angles": 360,
+    "azimuth_angles": 360,
+    "group_pair_checks": 1165,
+    "failed_poses": 0,
+    "first": [],
+    "tube_y_sampled": [
+      0.895789384841919,
+      2.994995594024658
+    ],
+    "tube_pan_radius_sampled": 1.5274888013749097,
+    "nearest_control_station_point_gap_m": 0.5105057954788208,
+    "hood_sample_to_fork_m": 0.5918381214141846,
+    "tube_sample_to_fork_m": 0.013999998569488525,
+    "sight_midpoint_residual_m": 1.1920928955078125e-07
+  },
+  {
+    "file": "AST-02_LOD1.glb",
+    "sky_elevation_deg": [
+      -8,
+      36
+    ],
+    "altitude_poses": 89,
+    "angle_step_deg": 0.5,
+    "control_angles": 360,
+    "azimuth_angles": 360,
+    "group_pair_checks": 1165,
+    "failed_poses": 0,
+    "first": [],
+    "tube_y_sampled": [
+      0.8844761848449707,
+      3.0167436599731445
+    ],
+    "tube_pan_radius_sampled": 1.538050715168999,
+    "nearest_control_station_point_gap_m": 0.5197222232818604,
+    "hood_sample_to_fork_m": 0.5790778994560242,
+    "tube_sample_to_fork_m": 0.013999998569488525,
+    "sight_midpoint_residual_m": 1.1920928955078125e-07
+  },
+  {
+    "file": "AST-02_LOD2.glb",
+    "sky_elevation_deg": [
+      -8,
+      36
+    ],
+    "altitude_poses": 89,
+    "angle_step_deg": 0.5,
+    "control_angles": 360,
+    "azimuth_angles": 360,
+    "group_pair_checks": 1165,
+    "failed_poses": 0,
+    "first": [],
+    "tube_y_sampled": [
+      0.8836671710014343,
+      3.0167436599731445
+    ],
+    "tube_pan_radius_sampled": 1.538050715168999,
+    "nearest_control_station_point_gap_m": 0.5197222232818604,
+    "hood_sample_to_fork_m": 0.8306290507316589,
+    "tube_sample_to_fork_m": 0.013999998569488525,
+    "sight_midpoint_residual_m": 1.1920928955078125e-07
+  }
+]

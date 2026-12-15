@@ -1,0 +1,263 @@
+[
+  {
+    "file": "AST-02_LOD0.glb",
+    "bounds": [
+      [
+        -0.9,
+        0.9
+      ],
+      [
+        0.0,
+        2.2
+      ],
+      [
+        -1.5,
+        1.5
+      ]
+    ],
+    "dimensions": [
+      1.8,
+      2.2,
+      3.0
+    ],
+    "triangles": 16756,
+    "meshes": [
+      "Turn | transit barrel",
+      "Turn | azimuth cradle",
+      "Turn | vernier",
+      "Fixed | stone drum"
+    ],
+    "nodes": {
+      "AST-02_LOD0": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Azimuth_Y": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Altitude_X": [
+        0.0,
+        1.86,
+        -0.0
+      ],
+      "Sight_Front": [
+        0.0,
+        1.86,
+        1.5
+      ],
+      "Sight_Ocular": [
+        0.0,
+        1.86,
+        -1.5
+      ],
+      "Socket_Eye": [
+        0.0,
+        1.86,
+        -1.565
+      ],
+      "Sight_Centre": [
+        0.0,
+        1.86,
+        -0.0
+      ],
+      "Socket_Use": [
+        0.773,
+        1.307,
+        -0.072
+      ],
+      "Vernier_X": [
+        0.638,
+        1.307,
+        -0.072
+      ],
+      "Socket_Floor": [
+        0.0,
+        0.0,
+        -0.0
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 12,
+    "missingImages": []
+  },
+  {
+    "file": "AST-02_LOD1.glb",
+    "bounds": [
+      [
+        -0.9,
+        0.9
+      ],
+      [
+        0.0,
+        2.2
+      ],
+      [
+        -1.5,
+        1.5
+      ]
+    ],
+    "dimensions": [
+      1.8,
+      2.2,
+      3.0
+    ],
+    "triangles": 5424,
+    "meshes": [
+      "Turn | transit barrel",
+      "Turn | azimuth cradle",
+      "Turn | vernier",
+      "Fixed | stone drum"
+    ],
+    "nodes": {
+      "AST-02_LOD1": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Azimuth_Y": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Altitude_X": [
+        0.0,
+        1.86,
+        -0.0
+      ],
+      "Sight_Front": [
+        0.0,
+        1.86,
+        1.5
+      ],
+      "Sight_Ocular": [
+        0.0,
+        1.86,
+        -1.5
+      ],
+      "Socket_Eye": [
+        0.0,
+        1.86,
+        -1.565
+      ],
+      "Sight_Centre": [
+        0.0,
+        1.86,
+        -0.0
+      ],
+      "Socket_Use": [
+        0.773,
+        1.307,
+        -0.072
+      ],
+      "Vernier_X": [
+        0.638,
+        1.307,
+        -0.072
+      ],
+      "Socket_Floor": [
+        0.0,
+        0.0,
+        -0.0
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 12,
+    "missingImages": []
+  },
+  {
+    "file": "AST-02_LOD2.glb",
+    "bounds": [
+      [
+        -0.9,
+        0.9
+      ],
+      [
+        0.0,
+        2.2
+      ],
+      [
+        -1.5,
+        1.5
+      ]
+    ],
+    "dimensions": [
+      1.8,
+      2.2,
+      3.0
+    ],
+    "triangles": 1260,
+    "meshes": [
+      "Turn | transit barrel",
+      "Turn | azimuth cradle",
+      "Turn | vernier",
+      "Fixed | stone drum"
+    ],
+    "nodes": {
+      "AST-02_LOD2": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Azimuth_Y": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Altitude_X": [
+        0.0,
+        1.86,
+        -0.0
+      ],
+      "Sight_Front": [
+        0.0,
+        1.86,
+        1.5
+      ],
+      "Sight_Ocular": [
+        0.0,
+        1.86,
+        -1.5
+      ],
+      "Socket_Eye": [
+        0.0,
+        1.86,
+        -1.565
+      ],
+      "Sight_Centre": [
+        0.0,
+        1.86,
+        -0.0
+      ],
+      "Socket_Use": [
+        0.773,
+        1.307,
+        -0.072
+      ],
+      "Vernier_X": [
+        0.638,
+        1.307,
+        -0.072
+      ],
+      "Socket_Floor": [
+        0.0,
+        0.0,
+        -0.0
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 10,
+    "missingImages": []
+  }
+]

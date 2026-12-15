@@ -11,4 +11,4 @@ STR-01, STR-04 and STR-11 measured and reimported; four packed .blend files incl
 
 Support by .35 m radius lower hemisphere plus .002 m removes the sampled player intersections. Nominal chase clear; retract the free orbit .035 m before the expanded boxes. CORE owns native motor, camera, ceiling, side guards, underflight closure and approvals. No house or site edited. See [handoff](README.md), [motion](Tests/motion.json) and [state](Tests/state.json).
 
-[Manifest](v001.json), 72 payload hashes plus inventory. 53857848 bytes. SHA-256 `9c56b726aa9af67eaa181a7338f93fe484782911be0d6c372f0bd2fa411159a2`. OneDrive fresh browser readback pending.
+[Manifest](v001.json), 72 payload hashes plus inventory. 53857848 bytes. SHA-256 `9c56b726aa9af67eaa181a7338f93fe484782911be0d6c372f0bd2fa411159a2`. [Alise verified the private OneDrive browser transfer and exact fresh-download SHA-256](https://github.com/DPINE8302/Skykeeper/issues/64#issuecomment-7745411295).

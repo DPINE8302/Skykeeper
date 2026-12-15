@@ -1,0 +1,490 @@
+[
+  {
+    "sha256": "f21552945e6213f9ffe7345046a9fe680a3a3b730104bbb5efa6c31ff2ecdb1f",
+    "bytes": 947656,
+    "mapCount": 7,
+    "materialIDs": [
+      "MAT-01_Ashlar",
+      "MAT-07_Cut",
+      "MAT-07_Heartwood",
+      "MAT-04_Brass",
+      "MAT-08_Bronze",
+      "MAT-07_Pine",
+      "MAT-03_Lapis"
+    ],
+    "primitives": 23,
+    "nodes": {
+      "COL_Box": [
+        0,
+        0.9179999828338623,
+        -0.17000000178813934
+      ],
+      "Cradle": [
+        0,
+        0,
+        0
+      ],
+      "Frame": [
+        0,
+        0,
+        0
+      ],
+      "Platen": [
+        0,
+        1.350000023841858,
+        -0.17000000178813934
+      ],
+      "Screw": [
+        0,
+        2.299999952316284,
+        -0.17000000178813934
+      ],
+      "SOCKET_Feed": [
+        0,
+        1.1469999551773071,
+        0.19200000166893005
+      ],
+      "SOCKET_Runoff": [
+        0,
+        0.4300000071525574,
+        1
+      ],
+      "SOCKET_ServiceStep": [
+        0.7699999809265137,
+        0.550000011920929,
+        0.48500001430511475
+      ],
+      "SOCKET_Wind": [
+        0,
+        2.299999952316284,
+        -0.17000000178813934
+      ],
+      "Vat": [
+        0,
+        0,
+        0
+      ],
+      "AGR-01_LOD0": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "Cradle": {
+        "triangles": 612,
+        "boundsMin": [
+          -1.0,
+          -1.0,
+          0.0
+        ],
+        "boundsMax": [
+          1.0,
+          1.0,
+          0.517
+        ]
+      },
+      "Frame": {
+        "triangles": 676,
+        "boundsMin": [
+          -1.0,
+          -0.591,
+          0.363661
+        ],
+        "boundsMax": [
+          1.0,
+          0.931,
+          1.841
+        ]
+      },
+      "Platen": {
+        "triangles": 152,
+        "boundsMin": [
+          -0.432,
+          -0.251169,
+          1.35
+        ],
+        "boundsMax": [
+          0.432,
+          0.591169,
+          1.495
+        ]
+      },
+      "Screw": {
+        "triangles": 686,
+        "boundsMin": [
+          -0.76,
+          0.048265,
+          1.462
+        ],
+        "boundsMax": [
+          0.76,
+          0.291735,
+          2.4
+        ]
+      },
+      "Vat": {
+        "triangles": 828,
+        "boundsMin": [
+          -0.573,
+          -0.429145,
+          0.497912
+        ],
+        "boundsMax": [
+          0.573,
+          0.751,
+          1.028056
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 2954,
+    "minimumXYZ": [
+      -1.0,
+      -1.0,
+      0.0
+    ],
+    "maximumXYZ": [
+      1.0,
+      1.0,
+      2.4
+    ],
+    "boundsXYZ_glTF": [
+      2.0,
+      2.4,
+      2.0
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "test": {
+      "samples": 289,
+      "stroke_m": 0.356,
+      "pitch_m": 0.089,
+      "turns": 4,
+      "handle_swept_radius_m": 0.76127,
+      "handle_frame_min_vertical_gap_m": 0.015,
+      "platen_vat_intersections": 0,
+      "handle_frame_intersections": 0,
+      "scope": "Transformed mesh sweep, exact samples, no Unity simulation; spindle bore represented by socket, not a threaded cutout."
+    },
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "6382ad96cc3a8afe6e34099ddbc8ab14f35ab6dcd7507adf89b53c01d7ec5536",
+    "bytes": 708220,
+    "mapCount": 5,
+    "materialIDs": [
+      "MAT-01_Ashlar",
+      "MAT-07_Heartwood",
+      "MAT-07_Pine",
+      "MAT-04_Brass",
+      "MAT-08_Bronze"
+    ],
+    "primitives": 13,
+    "nodes": {
+      "COL_Box": [
+        0,
+        0.9179999828338623,
+        -0.17000000178813934
+      ],
+      "Cradle": [
+        0,
+        0,
+        0
+      ],
+      "Frame": [
+        0,
+        0,
+        0
+      ],
+      "Platen": [
+        0,
+        1.350000023841858,
+        -0.17000000178813934
+      ],
+      "Screw": [
+        0,
+        2.299999952316284,
+        -0.17000000178813934
+      ],
+      "SOCKET_Feed": [
+        0,
+        1.1469999551773071,
+        0.19200000166893005
+      ],
+      "SOCKET_Runoff": [
+        0,
+        0.4300000071525574,
+        1
+      ],
+      "SOCKET_ServiceStep": [
+        0.7699999809265137,
+        0.550000011920929,
+        0.48500001430511475
+      ],
+      "SOCKET_Wind": [
+        0,
+        2.299999952316284,
+        -0.17000000178813934
+      ],
+      "Vat": [
+        0,
+        0,
+        0
+      ],
+      "AGR-01_LOD1": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "Cradle": {
+        "triangles": 176,
+        "boundsMin": [
+          -1.0,
+          -1.0,
+          0.0
+        ],
+        "boundsMax": [
+          1.0,
+          1.0,
+          0.51
+        ]
+      },
+      "Frame": {
+        "triangles": 96,
+        "boundsMin": [
+          -1.0,
+          -0.545378,
+          0.369315
+        ],
+        "boundsMax": [
+          1.0,
+          0.885378,
+          1.841
+        ]
+      },
+      "Platen": {
+        "triangles": 80,
+        "boundsMin": [
+          -0.419,
+          -0.228493,
+          1.35
+        ],
+        "boundsMax": [
+          0.419,
+          0.568493,
+          1.495
+        ]
+      },
+      "Screw": {
+        "triangles": 314,
+        "boundsMin": [
+          -0.743,
+          0.046,
+          1.462
+        ],
+        "boundsMax": [
+          0.743,
+          0.294,
+          2.4
+        ]
+      },
+      "Vat": {
+        "triangles": 152,
+        "boundsMin": [
+          -0.57,
+          -0.385709,
+          0.51
+        ],
+        "boundsMax": [
+          0.57,
+          0.725709,
+          1.023
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 818,
+    "minimumXYZ": [
+      -1.0,
+      -1.0,
+      0.0
+    ],
+    "maximumXYZ": [
+      1.0,
+      1.0,
+      2.4
+    ],
+    "boundsXYZ_glTF": [
+      2.0,
+      2.4,
+      2.0
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true
+  },
+  {
+    "sha256": "4536118a18228cc98cd250b7b60c9bb4445dc26e460220dfa64aa1afc9fa28fe",
+    "bytes": 649944,
+    "mapCount": 5,
+    "materialIDs": [
+      "MAT-01_Ashlar",
+      "MAT-07_Pine",
+      "MAT-07_Heartwood",
+      "MAT-08_Bronze",
+      "MAT-04_Brass"
+    ],
+    "primitives": 8,
+    "nodes": {
+      "COL_Box": [
+        0,
+        0.9179999828338623,
+        -0.17000000178813934
+      ],
+      "Cradle": [
+        0,
+        0,
+        0
+      ],
+      "Frame": [
+        0,
+        0,
+        0
+      ],
+      "Platen": [
+        0,
+        1.350000023841858,
+        -0.17000000178813934
+      ],
+      "Screw": [
+        0,
+        2.299999952316284,
+        -0.17000000178813934
+      ],
+      "SOCKET_Feed": [
+        0,
+        1.1469999551773071,
+        0.19200000166893005
+      ],
+      "SOCKET_Runoff": [
+        0,
+        0.4300000071525574,
+        1
+      ],
+      "SOCKET_ServiceStep": [
+        0.7699999809265137,
+        0.550000011920929,
+        0.48500001430511475
+      ],
+      "SOCKET_Wind": [
+        0,
+        2.299999952316284,
+        -0.17000000178813934
+      ],
+      "Vat": [
+        0,
+        0,
+        0
+      ],
+      "AGR-01_LOD2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "Cradle": {
+        "triangles": 48,
+        "boundsMin": [
+          -1.0,
+          -1.0,
+          0.0
+        ],
+        "boundsMax": [
+          1.0,
+          1.0,
+          0.484
+        ]
+      },
+      "Frame": {
+        "triangles": 60,
+        "boundsMin": [
+          -1.0,
+          -0.546967,
+          0.101371
+        ],
+        "boundsMax": [
+          1.0,
+          0.886967,
+          1.83
+        ]
+      },
+      "Platen": {
+        "triangles": 20,
+        "boundsMin": [
+          -0.419,
+          -0.192865,
+          1.35
+        ],
+        "boundsMax": [
+          0.419,
+          0.532865,
+          1.445
+        ]
+      },
+      "Screw": {
+        "triangles": 52,
+        "boundsMin": [
+          -0.743,
+          0.099,
+          1.462
+        ],
+        "boundsMax": [
+          0.743,
+          0.241,
+          2.4
+        ]
+      },
+      "Vat": {
+        "triangles": 68,
+        "boundsMin": [
+          -0.57,
+          -0.4,
+          0.475
+        ],
+        "boundsMax": [
+          0.57,
+          0.74,
+          1.025
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 248,
+    "minimumXYZ": [
+      -1.0,
+      -1.0,
+      0.0
+    ],
+    "maximumXYZ": [
+      1.0,
+      1.0,
+      2.4
+    ],
+    "boundsXYZ_glTF": [
+      2.0,
+      2.4,
+      2.0
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true
+  }
+]

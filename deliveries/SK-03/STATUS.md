@@ -8,3 +8,7 @@ Building AGR-01 screw press → AGR-02 loaded harvest basket → AGR-03 pruning 
 - Risk: a 2 m-wide press cannot come through a 1.5 m doorway assembled. Assemble at L-03 inside, preserve work aisle. Verify handle sweep and model a feasible loading path rather than tipping through the platen.
 
 Hold for independent review after issue evidence, ZIP verification and PR. No Unity acceptance implied.
+
+## First fit · 16:50 UTC
+[Fresh GLB render and wireframe](review/First-fit.jpg) · [readback](review/AGR-01-readback.json).
+AGR-01 at 2 × 2.4 × 2 m. 2954, 818, 248 triangles; 289 positions, four turns, 356 mm travel; 15 mm minimum vertical gap between handle and frame. Separate screw/platen. Integration requires a reachable operator position, e.g. 550 mm step or pull aid at the side; not included in this order. OneDrive via coordinated browser slot pending. Next: load and tip AGR-02.

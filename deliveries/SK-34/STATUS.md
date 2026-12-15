@@ -17,6 +17,6 @@ Both candidates passed fresh Blender reimport, packed source reopening and isola
 ## 2026-12-15 18:19 UTC · Handed to Alise for transfer
 Two candidates; [gallery](README.md), [measurements](qa/Fit.json), [assembly](ASSEMBLY.md), [rebuild](REBUILD.md), [member hashes](SHA256SUMS.txt) and [receipt](v001.json). Packed sources, eight GLBs, source textures, renders, drawings, clip and QA restored from the local ZIP stream. 62458914 B • c27f9169df46d5b9f7f9fca892efd1dcf983677f120f7383a69cf24fef51a6c7.
 
-**STAGED; OneDrive upload and fresh downloaded SHA verification pending with Alise**.
+[Alise’s fresh browser download](https://github.com/DPINE8302/Skykeeper/issues/62#issuecomment-7745413481) of the private parent folder contained the byte-identical archive at `01 - Incoming/Batch-06/SK-34/SK-34-v001.zip`. **Verified**: 62458914 bytes, SHA-256 `c27f9169df46d5b9f7f9fca892efd1dcf983677f120f7383a69cf24fef51a6c7`.
 
 Explicit limits: bearing-to-bearing dry bench, off-channel inspection strip, no site integration, containment or native acceptance. CORE retains the decision on real waterways, supporting structure, collision, level thresholds and URP.

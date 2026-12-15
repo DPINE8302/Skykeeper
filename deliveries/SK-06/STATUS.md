@@ -1,5 +1,7 @@
 # SK-06 · Sunspire lower mirror | v001
 
+**Current state · 2026-12-15 17:10 UTC · Sent for CORE review.** Alise [verified the private OneDrive copy](https://github.com/DPINE8302/Skykeeper/issues/6#issuecomment-7743213840) by a fresh browser download. All 40,767,494 bytes and the SHA-256 matched v001. Checkpoints below are historical. No Unity acceptance.
+
 Sol • session /root/sol • started 2026-12-15 16:42 UTC • base f7062820bedb3c67f37333b9d51c5dc89fa27748 • work/SK-06 • #6
 
 **Building / not yet handed off.** OPT-01 → OPT-02 → OPT-04 for S2 / CORE. No delivery or Unity sign-off implied. GitHub private branch via authenticated app (not shell gh). Blender 4.3.2; Python 3.12.16; Git 2.56.1. Cloud directory isolated. OneDrive web probe and delivery still pending. No local Mac or storage connector.
@@ -36,13 +38,13 @@ A byte-level audit removed eight coincident bolt shells from OPT-02; its measure
 
 ![Front / side / rear by ID](preview/views.jpg)
 
-## v001 · for CORE / OneDrive readback pending
+## v001 · for CORE / OneDrive readback verified
 
 - **OPT-01:** editable and exportable, aim centre and rear flange tested; 12,080 / 4,032 / 1,096 triangles.
 - **OPT-02:** editable, pivot assembly and discrete sweep checked; 12,492 / 4,828 / 1,536 triangles.
 - **OPT-04:** editable, removable crystal and guard check complete; 8,416 / 2,496 / 1,184 triangles.
-- **Transport:** [v001 receipt](v001.json), 40767494 bytes, SHA-256 `4392405e8dff2ed6e3656cfbc65d387a951ef65c636026056d48349fd6b75c5e`. Local integrity verified, remote readback is not implied. No public service or site changes.
+- **Transport:** [v001 receipt](v001.json), 40767494 bytes, SHA-256 `4392405e8dff2ed6e3656cfbc65d387a951ef65c636026056d48349fd6b75c5e`. Private browser readback verified by Alise. No public service or site changes.
 - **Evidence:** [turnarounds](preview/views.jpg), [LOD and palette](preview/family.jpg), [ray section](preview/calibration.png), [collision](qa/proxies.json), [editable sources reopened](qa/source-check.json), [QA and instructions](README.md).
-- **Next:** Alise verifies the browser transfer. CORE reviews the proposed pivot limits, target sockets and S2 terrain/roof clearance in native Unity before marking any ID accepted.
+- **Next:** CORE reviews the proposed pivot limits, target sockets and S2 terrain/roof clearance in native Unity before marking any ID accepted.
 
 ![Player-eye calibration study](preview/Sunspire.jpg)

@@ -35,3 +35,14 @@ OPT-04 2 × 2 × 2 m, 8,416 / 2,496 / 1,184 triangles. The removable lens and gu
 A byte-level audit removed eight coincident bolt shells from OPT-02; its measured LOD0 count is now **12,492**. No other LOD count changed. [Final dimensions and geometry](qa/audit.json) and [test report](README.md) supersede the older checkpoint. Nine visible GLBs have zero missing images, zero open or coincident edges in the per-mesh positional weld audit, zero degenerate triangles, zero rejected normals and zero rejected tangents. Fourteen labelled proxy meshes, including two triggers, reopened separately. All 38 sampled elevations cleared the checked frame proxies. [Views](preview/views.jpg) · [Material tiles and scale](preview/family.jpg) · [Collision test](qa/proxies.json). Context render and remote receipt pending.
 
 ![Front / side / rear by ID](preview/views.jpg)
+
+## v001 · for CORE / OneDrive readback pending
+
+- **OPT-01:** editable and exportable, aim centre and rear flange tested; 12,080 / 4,032 / 1,096 triangles.
+- **OPT-02:** editable, pivot assembly and discrete sweep checked; 12,492 / 4,828 / 1,536 triangles.
+- **OPT-04:** editable, removable crystal and guard check complete; 8,416 / 2,496 / 1,184 triangles.
+- **Transport:** [v001 receipt](v001.json), 40767494 bytes, SHA-256 `4392405e8dff2ed6e3656cfbc65d387a951ef65c636026056d48349fd6b75c5e`. Local integrity verified, remote readback is not implied. No public service or site changes.
+- **Evidence:** [turnarounds](preview/views.jpg), [LOD and palette](preview/family.jpg), [ray section](preview/calibration.png), [collision](qa/proxies.json), [editable sources reopened](qa/source-check.json), [QA and instructions](README.md).
+- **Next:** Alise verifies the browser transfer. CORE reviews the proposed pivot limits, target sockets and S2 terrain/roof clearance in native Unity before marking any ID accepted.
+
+![Player-eye calibration study](preview/Sunspire.jpg)

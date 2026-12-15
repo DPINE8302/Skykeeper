@@ -1,0 +1,23 @@
+{
+  "order": "SK-06",
+  "revision": "v001",
+  "consumer": "S2",
+  "brief": "SK-06.md @ f7062820bedb3c67f37333b9d51c5dc89fa27748",
+  "production_source": "d887a04aa0a6dd741d00fe1fd2201492341408bc",
+  "tools": {
+    "blender": "4.3.2",
+    "python_external": "3.12.16",
+    "numpy": "2.3.5",
+    "Pillow": "13.0.0",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "renderer": "Blender Cycles CPU, plus custom lit GLB z-buffer (diagnostic plate only)"
+  },
+  "assets": [
+    "OPT-01",
+    "OPT-02",
+    "OPT-04"
+  ],
+  "provenance": "Original analytic meshes, palettes and generated maps, directed by the Skykeeper Atlas 1.2 brief. References consulted only: Sunspire player, Family-09, Sheet-04. No copied references or external assets in this package.",
+  "tests": "Offline Linux reimport and scripted geometry measurements; Unity, gameplay and Mac checks not performed."
+}

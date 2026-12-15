@@ -1,0 +1,83 @@
+[
+  {
+    "file": "FUR-01_LOD0.glb",
+    "triangles": 2560,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK21_Service_PBR"
+    ],
+    "sha256": "946b50b8fc00050b8320c1cf93222e4f0feff724d82509c53f88a6e513b7df0d"
+  },
+  {
+    "file": "FUR-01_LOD1.glb",
+    "triangles": 592,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK21_Service_PBR"
+    ],
+    "sha256": "c726c53ce9c328a2ebbb6e90b47e773e4e58cfb4f453be34d4c2907bd772b5c3"
+  },
+  {
+    "file": "FUR-01_LOD2.glb",
+    "triangles": 204,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK21_Service_PBR"
+    ],
+    "sha256": "36dbf511ebc873fcbdecb1cd183a574a5a0ffcedb3de6d05d42c9fa0e5184a76"
+  },
+  {
+    "file": "FUR-02_LOD0.glb",
+    "triangles": 2616,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK21_Service_PBR"
+    ],
+    "sha256": "cc5e11e1f2c96032eea7a420af7821988cac3c81496e460180ca8adab99c1863"
+  },
+  {
+    "file": "FUR-02_LOD1.glb",
+    "triangles": 642,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK21_Service_PBR"
+    ],
+    "sha256": "ef1d38cff131037c5ab9821dcfdad00e8716b996f9da80e9c1e47806c2bbfeda"
+  },
+  {
+    "file": "FUR-02_LOD2.glb",
+    "triangles": 156,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK21_Service_PBR"
+    ],
+    "sha256": "31b28536d93961850efb563ea45ad977ca351d71965e597a2e32195fa68be6c5"
+  },
+  {
+    "file": "KIT-04_LOD0.glb",
+    "triangles": 2948,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK21_Service_PBR"
+    ],
+    "sha256": "fa43cfd1633a82d6030d79d27e454fd506c26054c1ee829122b0c260cb2609f7"
+  },
+  {
+    "file": "KIT-04_LOD1.glb",
+    "triangles": 796,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK21_Service_PBR"
+    ],
+    "sha256": "7c5172cc3ff5a8fbbce2a73b231111a8e3b507e706c297e188289ff176dfcdc8"
+  },
+  {
+    "file": "KIT-04_LOD2.glb",
+    "triangles": 212,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK21_Service_PBR"
+    ],
+    "sha256": "2eaef6091ebf0987ca15d61dca2e69d88358faaf7468aeab2d5e88bf17baa798"
+  }
+]

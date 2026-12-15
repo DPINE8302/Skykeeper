@@ -1,0 +1,188 @@
+{
+  "stats": [
+    {
+      "lod": 0,
+      "groundSamples": {
+        "FUR-01_LOD0": [
+          24,
+          24,
+          24,
+          24
+        ],
+        "FUR-02_LOD0": [
+          24,
+          24,
+          24,
+          24
+        ]
+      },
+      "woven": {
+        "Seat": {
+          "checkerboard": 132,
+          "centerGapMin": 0.0124,
+          "overlaps": 0
+        },
+        "Back": {
+          "checkerboard": 84,
+          "centerGapMin": 0.0104,
+          "overlaps": 0
+        }
+      },
+      "chairSlideSteps": 121,
+      "travelM": 0.6,
+      "minChairToTableM": 0.025,
+      "chairHits": 0,
+      "footContactVertices": 288,
+      "maxGapM": 0.0,
+      "dishDepthM": 0.116,
+      "bowlLiftSteps": 120,
+      "bowlHits": 0,
+      "legClearanceBoxes": [
+        [
+          [
+            -0.288,
+            -0.59,
+            0.458
+          ],
+          [
+            0.072,
+            -0.202,
+            0.609
+          ]
+        ],
+        [
+          [
+            -0.288,
+            -0.45,
+            0.004
+          ],
+          [
+            0.072,
+            -0.166,
+            0.453
+          ]
+        ]
+      ]
+    },
+    {
+      "lod": 1,
+      "groundSamples": {
+        "FUR-01_LOD1": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "FUR-02_LOD1": [
+          12,
+          12,
+          12,
+          12
+        ]
+      },
+      "woven": {
+        "Seat": {
+          "checkerboard": 49,
+          "centerGapMin": 0.0124,
+          "overlaps": 0
+        },
+        "Back": {
+          "checkerboard": 28,
+          "centerGapMin": 0.0104,
+          "overlaps": 0
+        }
+      },
+      "chairSlideSteps": 121,
+      "travelM": 0.6,
+      "minChairToTableM": 0.025,
+      "chairHits": 0,
+      "footContactVertices": 160,
+      "maxGapM": 0.0,
+      "dishDepthM": 0.116,
+      "bowlLiftSteps": 120,
+      "bowlHits": 0,
+      "legClearanceBoxes": [
+        [
+          [
+            -0.288,
+            -0.59,
+            0.458
+          ],
+          [
+            0.072,
+            -0.202,
+            0.609
+          ]
+        ],
+        [
+          [
+            -0.288,
+            -0.45,
+            0.004
+          ],
+          [
+            0.072,
+            -0.166,
+            0.453
+          ]
+        ]
+      ]
+    },
+    {
+      "lod": 2,
+      "groundSamples": {
+        "FUR-01_LOD2": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "FUR-02_LOD2": [
+          12,
+          12,
+          12,
+          12
+        ]
+      },
+      "woven": {
+        "note": "Distance geometry only; solid seats instead of individual splints."
+      },
+      "chairSlideSteps": 121,
+      "travelM": 0.6,
+      "minChairToTableM": 0.025,
+      "chairHits": 0,
+      "footContactVertices": 36,
+      "maxGapM": 0.0,
+      "dishDepthM": 0.113,
+      "bowlLiftSteps": 120,
+      "bowlHits": 0,
+      "legClearanceBoxes": [
+        [
+          [
+            -0.288,
+            -0.59,
+            0.458
+          ],
+          [
+            0.072,
+            -0.202,
+            0.609
+          ]
+        ],
+        [
+          [
+            -0.288,
+            -0.45,
+            0.004
+          ],
+          [
+            0.072,
+            -0.166,
+            0.453
+          ]
+        ]
+      ]
+    }
+  ],
+  "scope": "Mesh geometry only in local Blender XYZ. No IK, collider import or gameplay claim. Weave test is over/under at intersections and all-triangle warp-vs-weft exclusion. The far LOD uses filled seats."
+}

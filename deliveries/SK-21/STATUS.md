@@ -2,4 +2,4 @@
 17:38 UTC, 15 Dec 2026 • #39 • work/SK-21 from e7e2098b4c35fec88a01bbbb3818b49659bfbf70. Prerequisite SK-15 v001 archived and handed to Alise, PR #44. Read Family-06, Sheet-10 and current Atlas. FUR-01 serves L-03 and B-12. KIT-04 is registered to B-12. FUR-02 has no registered consumer yet. No fixture placement; use an isolated L-03 yardstick for table, chair pull and bowl contact only. Preserve aisle and press clearances. Alise handles OneDrive browser verification; CORE decides actual placement and integration.
 
 
-Source checkpoint • three unique models, nine packed editable sources + nine standard GLBs clean-reimported to budget. FUR-01 and FUR-02 [table](review/FUR-01.jpg) / [chair](review/FUR-02.jpg) compact boards, wire from LOD0. KIT-04 board rendering. Mobility, woven crossing proof, bowl support, route, atlas, storage and integration pending.
+3/3 unique models pass measured GLB geometry and contact checks. [Table](review/FUR-01.jpg) • [chair](review/FUR-02.jpg) • [bowl](review/KIT-04.jpg) • [measurements](review/service.json). Isolated route, assembly proof, archive, remote readback and CORE pending.

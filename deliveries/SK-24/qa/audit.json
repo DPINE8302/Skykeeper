@@ -1,0 +1,127 @@
+[
+  {
+    "file": "AST-02_LOD0.glb",
+    "sha256": "68f3362e0680b15d2d957c3b0024c23585a25c40cf4b1ad993afd2649f941e2c",
+    "triangles": 16756,
+    "surfaces": {
+      "MAT-04 | Brass": 8132,
+      "MAT-08 | Bronze": 2016,
+      "MAT-04 | Burnish": 4608,
+      "MAT-27 | Crystal": 160,
+      "MAT-03 | Lapis": 1400,
+      "MAT-01 | Ashlar": 440
+    },
+    "images": 12,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 512.58,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "Turn | transit barrel",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | azimuth cradle",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | vernier",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Fixed | stone drum",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  },
+  {
+    "file": "AST-02_LOD1.glb",
+    "sha256": "b044df47cf74e1970609a5ba7c8abc05ccfa14779f923e1f53427646cb091f57",
+    "triangles": 5424,
+    "surfaces": {
+      "MAT-04 | Brass": 2608,
+      "MAT-08 | Bronze": 376,
+      "MAT-04 | Burnish": 1300,
+      "MAT-27 | Crystal": 80,
+      "MAT-03 | Lapis": 864,
+      "MAT-01 | Ashlar": 196
+    },
+    "images": 12,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 512.5,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "Turn | transit barrel.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | azimuth cradle.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | vernier.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Fixed | stone drum.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  },
+  {
+    "file": "AST-02_LOD2.glb",
+    "sha256": "79caf17057c31b13485457bb66466279dab45758589d6966eed52e55c5d37479",
+    "triangles": 1260,
+    "surfaces": {
+      "MAT-04 | Brass": 682,
+      "MAT-08 | Bronze": 174,
+      "MAT-04 | Burnish": 252,
+      "MAT-03 | Lapis": 104,
+      "MAT-01 | Ashlar": 48
+    },
+    "images": 10,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 512.96,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "Turn | transit barrel.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | azimuth cradle.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | vernier.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Fixed | stone drum.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  }
+]

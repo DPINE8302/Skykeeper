@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="790" viewBox="0 0 900 790">
+<rect width="900" height="790" fill="#142e37"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#ffe3af"><text x="46" y="48" font-size="24">L-02   /   Workbench and return path</text></g>
+<rect x="50" y="80" width="480" height="600" fill="#e7dec6"/>
+<text x="71" y="118" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#354442">Grafting bench</text>
+<rect x="530" y="320" width="240" height="360" fill="#e7dec6"/>
+<text x="551" y="358" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#354442">Pantry</text>
+<rect x="530" y="80" width="240" height="240" fill="#e7dec6"/>
+<text x="551" y="118" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#354442">Sleeping</text>
+<polyline points="50,680 200.0,680" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<polyline points="260.0,680 770,680" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<polyline points="50,80 770,80" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<polyline points="50,680 50,80" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<polyline points="770,680 770,80" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<polyline points="530,320 560.0,320" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<polyline points="620.0,320 650,320" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<polyline points="650,320 770,320" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<polyline points="530,680 530,560" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<polyline points="530,560 530,530.0" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<polyline points="530,470.0 530,440" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<polyline points="530,440 530,320" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<polyline points="530,320 530,200" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<polyline points="530,200 530,80" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<rect x="320.0" y="173.2" width="60" height="40" fill="#cd9c56"/><rect x="320.0" y="173.2" width="60" height="28" rx="3" fill="#8a502e"/><circle cx="369.5" cy="182.0" r="5" fill="#ffd257"/>
+<polyline points="230.0,720 230.0,588.0 230.0,300.0 350.0,231.2 418.0,231.2 450.0,360.0 450.0,500.0 590.0,500.0 590.0,260.0 590.0,500.0 230.0,500.0 230.0,720" stroke="#8bb9b0" stroke-width="24.0" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<polyline points="230.0,720 230.0,588.0 230.0,300.0 350.0,231.2 418.0,231.2 450.0,360.0 450.0,500.0 590.0,500.0 590.0,260.0 590.0,500.0 230.0,500.0 230.0,720" stroke="#225865" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="230.0" cy="720" r="4" fill="#225865"/>
+<circle cx="230.0" cy="588.0" r="4" fill="#225865"/>
+<circle cx="230.0" cy="300.0" r="4" fill="#225865"/>
+<circle cx="350.0" cy="231.2" r="4" fill="#225865"/>
+<circle cx="418.0" cy="231.2" r="4" fill="#225865"/>
+<circle cx="450.0" cy="360.0" r="4" fill="#225865"/>
+<circle cx="450.0" cy="500.0" r="4" fill="#225865"/>
+<circle cx="590.0" cy="500.0" r="4" fill="#225865"/>
+<circle cx="590.0" cy="260.0" r="4" fill="#225865"/>
+<circle cx="590.0" cy="500.0" r="4" fill="#225865"/>
+<circle cx="230.0" cy="500.0" r="4" fill="#225865"/>
+<circle cx="230.0" cy="720" r="4" fill="#225865"/>
+<text font-family="DejaVu Sans,sans-serif" x="46" y="764" font-size="17" fill="#ffe3af">Proxy only   /   2118 samples   /   R 0.30 m   /   0.156 m extra clearance   /   drawer reserved</text></svg>

@@ -1,0 +1,569 @@
+[
+  {
+    "sha256": "169a36d87dec059f32154a89185684d5d47ff4b79639ad1333f629ae44918f7b",
+    "bytes": 458032,
+    "mapCount": 6,
+    "materialIDs": [
+      "MAT-04_Brass",
+      "MAT-08_Bronze",
+      "MAT-03_Lapis",
+      "MAT-38_Charcoal",
+      "MAT-42_Light",
+      "MAT-09_Glazing"
+    ],
+    "primitives": 16,
+    "nodes": {
+      "CarryLoop": [
+        0,
+        0.40400001406669617,
+        0
+      ],
+      "Crown": [
+        0,
+        0,
+        0
+      ],
+      "Flame": [
+        0,
+        0.14399999380111694,
+        0
+      ],
+      "Glazing": [
+        0,
+        0,
+        0
+      ],
+      "Mullions": [
+        0,
+        0,
+        0
+      ],
+      "Reservoir": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Carry": [
+        0,
+        0.42399999499320984,
+        0
+      ],
+      "SOCKET_Hang": [
+        0,
+        0.4399999976158142,
+        0
+      ],
+      "SOCKET_Wick": [
+        0,
+        0.14399999380111694,
+        0
+      ],
+      "Wheel": [
+        0,
+        0.11100000143051147,
+        0.07599999755620956
+      ],
+      "LMP-01_LOD0": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "CarryLoop": {
+        "triangles": 320,
+        "boundsMin": [
+          -0.046,
+          -0.01,
+          0.358
+        ],
+        "boundsMax": [
+          0.046,
+          0.01,
+          0.45
+        ]
+      },
+      "Crown": {
+        "triangles": 1028,
+        "boundsMin": [
+          -0.12,
+          -0.12,
+          0.265
+        ],
+        "boundsMax": [
+          0.12,
+          0.12,
+          0.381
+        ]
+      },
+      "Flame": {
+        "triangles": 116,
+        "boundsMin": [
+          -0.018052,
+          -0.020923,
+          0.144
+        ],
+        "boundsMax": [
+          0.025948,
+          0.020923,
+          0.233
+        ]
+      },
+      "Glazing": {
+        "triangles": 18,
+        "boundsMin": [
+          -0.087769,
+          -0.087769,
+          0.065
+        ],
+        "boundsMax": [
+          0.087769,
+          0.087769,
+          0.272
+        ]
+      },
+      "Mullions": {
+        "triangles": 588,
+        "boundsMin": [
+          -0.100616,
+          -0.099143,
+          0.062
+        ],
+        "boundsMax": [
+          0.100616,
+          0.099143,
+          0.273
+        ]
+      },
+      "Reservoir": {
+        "triangles": 720,
+        "boundsMin": [
+          -0.12,
+          -0.12,
+          0.0
+        ],
+        "boundsMax": [
+          0.12,
+          0.12,
+          0.152
+        ]
+      },
+      "Wheel": {
+        "triangles": 160,
+        "boundsMin": [
+          -0.019,
+          -0.105,
+          0.09293
+        ],
+        "boundsMax": [
+          0.019,
+          -0.026,
+          0.12907
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 2950,
+    "minimumXYZ": [
+      -0.12,
+      -0.12,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.12,
+      0.12,
+      0.45
+    ],
+    "boundsXYZ_glTF": [
+      0.24,
+      0.45,
+      0.24
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "test": {
+      "wick": [
+        0,
+        0.14399999380111694,
+        0
+      ],
+      "flamePivot": [
+        0,
+        0.14399999380111694,
+        0
+      ],
+      "emissionStrength": [
+        12.0
+      ],
+      "dedicatedFlameNode": true
+    },
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "879738e306c4f43075e26d7be6cc7cd8f04d83c87a0502ab1c3a5b547a43c394",
+    "bytes": 305488,
+    "mapCount": 6,
+    "materialIDs": [
+      "MAT-04_Brass",
+      "MAT-08_Bronze",
+      "MAT-03_Lapis",
+      "MAT-42_Light",
+      "MAT-09_Glazing",
+      "MAT-38_Charcoal"
+    ],
+    "primitives": 13,
+    "nodes": {
+      "CarryLoop": [
+        0,
+        0.40400001406669617,
+        0
+      ],
+      "Crown": [
+        0,
+        0,
+        0
+      ],
+      "Flame": [
+        0,
+        0.14399999380111694,
+        0
+      ],
+      "Glazing": [
+        0,
+        0,
+        0
+      ],
+      "Mullions": [
+        0,
+        0,
+        0
+      ],
+      "Reservoir": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Carry": [
+        0,
+        0.42399999499320984,
+        0
+      ],
+      "SOCKET_Hang": [
+        0,
+        0.4399999976158142,
+        0
+      ],
+      "SOCKET_Wick": [
+        0,
+        0.14399999380111694,
+        0
+      ],
+      "Wheel": [
+        0,
+        0.11100000143051147,
+        0.07599999755620956
+      ],
+      "LMP-01_LOD1": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "CarryLoop": {
+        "triangles": 192,
+        "boundsMin": [
+          -0.046,
+          -0.01,
+          0.358
+        ],
+        "boundsMax": [
+          0.046,
+          0.01,
+          0.45
+        ]
+      },
+      "Crown": {
+        "triangles": 148,
+        "boundsMin": [
+          -0.12,
+          -0.12,
+          0.265
+        ],
+        "boundsMax": [
+          0.12,
+          0.12,
+          0.381
+        ]
+      },
+      "Flame": {
+        "triangles": 44,
+        "boundsMin": [
+          -0.016486,
+          -0.016454,
+          0.144
+        ],
+        "boundsMax": [
+          0.021514,
+          0.016454,
+          0.228
+        ]
+      },
+      "Glazing": {
+        "triangles": 18,
+        "boundsMin": [
+          -0.087769,
+          -0.087769,
+          0.065
+        ],
+        "boundsMax": [
+          0.087769,
+          0.087769,
+          0.272
+        ]
+      },
+      "Mullions": {
+        "triangles": 108,
+        "boundsMin": [
+          -0.097216,
+          -0.097216,
+          0.062
+        ],
+        "boundsMax": [
+          0.097216,
+          0.097216,
+          0.273
+        ]
+      },
+      "Reservoir": {
+        "triangles": 156,
+        "boundsMin": [
+          -0.12,
+          -0.12,
+          0.0
+        ],
+        "boundsMax": [
+          0.12,
+          0.12,
+          0.152
+        ]
+      },
+      "Wheel": {
+        "triangles": 36,
+        "boundsMin": [
+          -0.017,
+          -0.102,
+          0.096278
+        ],
+        "boundsMax": [
+          0.017,
+          -0.026,
+          0.125722
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 702,
+    "minimumXYZ": [
+      -0.12,
+      -0.12,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.12,
+      0.12,
+      0.45
+    ],
+    "boundsXYZ_glTF": [
+      0.24,
+      0.45,
+      0.24
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "test": {
+      "wick": [
+        0,
+        0.14399999380111694,
+        0
+      ],
+      "flamePivot": [
+        0,
+        0.14399999380111694,
+        0
+      ],
+      "emissionStrength": [
+        12.0
+      ],
+      "dedicatedFlameNode": true
+    },
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "7f47dc979c8e6a911d6ec2e4bc9940eed5ee4aaa373665788c28e9b713989fe3",
+    "bytes": 162368,
+    "mapCount": 3,
+    "materialIDs": [
+      "MAT-04_Brass",
+      "MAT-42_Light",
+      "MAT-08_Bronze"
+    ],
+    "primitives": 6,
+    "nodes": {
+      "CarryLoop": [
+        0,
+        0.40400001406669617,
+        0
+      ],
+      "Crown": [
+        0,
+        0,
+        0
+      ],
+      "Flame": [
+        0,
+        0.14399999380111694,
+        0
+      ],
+      "Mullions": [
+        0,
+        0,
+        0
+      ],
+      "Reservoir": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Carry": [
+        0,
+        0.42399999499320984,
+        0
+      ],
+      "SOCKET_Hang": [
+        0,
+        0.4399999976158142,
+        0
+      ],
+      "SOCKET_Wick": [
+        0,
+        0.14399999380111694,
+        0
+      ],
+      "LMP-01_LOD2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "CarryLoop": {
+        "triangles": 64,
+        "boundsMin": [
+          -0.046,
+          -0.01,
+          0.358
+        ],
+        "boundsMax": [
+          0.046,
+          0.01,
+          0.45
+        ]
+      },
+      "Crown": {
+        "triangles": 56,
+        "boundsMin": [
+          -0.12,
+          -0.12,
+          0.263
+        ],
+        "boundsMax": [
+          0.12,
+          0.12,
+          0.377
+        ]
+      },
+      "Flame": {
+        "triangles": 20,
+        "boundsMin": [
+          -0.013052,
+          -0.017,
+          0.144
+        ],
+        "boundsMax": [
+          0.020948,
+          0.017,
+          0.234
+        ]
+      },
+      "Mullions": {
+        "triangles": 48,
+        "boundsMin": [
+          -0.072761,
+          -0.072761,
+          0.054
+        ],
+        "boundsMax": [
+          0.072761,
+          0.072761,
+          0.28
+        ]
+      },
+      "Reservoir": {
+        "triangles": 60,
+        "boundsMin": [
+          -0.12,
+          -0.12,
+          0.0
+        ],
+        "boundsMax": [
+          0.12,
+          0.12,
+          0.138
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 248,
+    "minimumXYZ": [
+      -0.12,
+      -0.12,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.12,
+      0.12,
+      0.45
+    ],
+    "boundsXYZ_glTF": [
+      0.24,
+      0.45,
+      0.24
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "test": {
+      "wick": [
+        0,
+        0.14399999380111694,
+        0
+      ],
+      "flamePivot": [
+        0,
+        0.14399999380111694,
+        0
+      ],
+      "emissionStrength": [
+        12.0
+      ],
+      "dedicatedFlameNode": true
+    },
+    "withinBudget": true,
+    "meetsEnvelope": true
+  }
+]

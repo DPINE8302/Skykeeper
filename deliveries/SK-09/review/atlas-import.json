@@ -1,0 +1,61 @@
+[
+  {
+    "file": "AGR-04_LOD0.glb",
+    "triangles": 2992,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK09_Orchard_PBR"
+    ],
+    "sha256": "4e79c2265f09916156522f085b37b8312225153984f6d4e8be5264b59f6e427d"
+  },
+  {
+    "file": "AGR-04_LOD1.glb",
+    "triangles": 988,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK09_Orchard_PBR"
+    ],
+    "sha256": "cc1ae8a2fb9e91a62b67cb4eca5a06b1c6223b97b5edf0b9463bb2891bf7afcb"
+  },
+  {
+    "file": "AGR-04_LOD2.glb",
+    "triangles": 228,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK09_Orchard_PBR"
+    ],
+    "sha256": "540254f837e0b7fa3f16b6fb9789baf5232e4f3e9145fc5319d87d2eef84fa19"
+  },
+  {
+    "file": "LMP-01_LOD0.glb",
+    "triangles": 2950,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK09_Orchard_PBR",
+      "MAT-42_Light",
+      "MAT-09_Glazing"
+    ],
+    "sha256": "5f79597dc02987bafa40b7a9f26a98602c1802d545b77d2f24b122e488e3e48a"
+  },
+  {
+    "file": "LMP-01_LOD1.glb",
+    "triangles": 702,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK09_Orchard_PBR",
+      "MAT-42_Light",
+      "MAT-09_Glazing"
+    ],
+    "sha256": "6859e30810ba1247fb32912d86039bdc913a73c8098a8454a27c065a3b9ea27b"
+  },
+  {
+    "file": "LMP-01_LOD2.glb",
+    "triangles": 248,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK09_Orchard_PBR",
+      "MAT-42_Light"
+    ],
+    "sha256": "46958bab850f517bb28abbc004b9cece912a717625c02aa3a7daedc7d914517b"
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "file": "out/Proof-Bench.blend",
+  "verifiedFrames": 96,
+  "markers": [
+    {
+      "frame": 1,
+      "drawer_m": 0.0,
+      "lit": false
+    },
+    {
+      "frame": 17,
+      "drawer_m": 0.0,
+      "lit": true
+    },
+    {
+      "frame": 24,
+      "drawer_m": 0.0,
+      "lit": true
+    },
+    {
+      "frame": 48,
+      "drawer_m": 0.294,
+      "lit": true
+    },
+    {
+      "frame": 72,
+      "drawer_m": 0.294,
+      "lit": true
+    },
+    {
+      "frame": 92,
+      "drawer_m": 0.02178,
+      "lit": false
+    },
+    {
+      "frame": 96,
+      "drawer_m": 0.0,
+      "lit": false
+    }
+  ]
+}

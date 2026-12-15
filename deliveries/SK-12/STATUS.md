@@ -26,3 +26,11 @@ The shaft hierarchy crosses Sight_Centre (0,3.40,0). Each of the three concentri
 - Adjacent pivots: [3,240 sampled angles](qa/arcs.json), 360 per pivot per LOD. No triangle contacts. Four unique UV1 paint atlases per level; [no overlapping UV1 triangles detected](qa/atlas.json). Runtime still uses the shared UV0 textures. The additional channel leaves expanded triangle, material, position, normal and UV0 signatures unchanged.
 - [Reimported proxy study](qa/proxies.json): 29 fixed, 64 moving, one nonblocking control. Minimum conservative concentric-layer gap 20.2 mm. [Route bound](qa/envelope.json) includes arbitrary concentric ring orientations and a turning dial: about 41 mm at the interaction stop and ≥195 mm around the perimeter including proxy volumes.
 - [Rig and test notes](README.md). The original 9 s review of the actual GLB axes is in the delivery package, not a Unity recording. CORE still owns mounting, input, collider fitting and native performance tests. Night review in progress.
+
+## 17:21 UTC • Night terrace
+
+![Standalone Moonreach armillary • Cycles](preview/Moonreach.jpg)
+
+[Geometric support bound](qa/support.json) supplements the angle checks. Every tested parent triangle admits a separating plane against the child's complete ideal rigid revolution. The smallest adjacent-layer lower bounds are 8.34 / 6.76 / 2.00 mm by LOD. No world physics claim.
+
+One commissioned candidate. All exported view and material comparisons, player-scale approach, motion proof and terrace study are available; native acceptance remains separate.

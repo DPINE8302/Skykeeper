@@ -1,6 +1,7 @@
 # SK-65 · Fern
 
-GEO-02 · Limestone cliff
-GEO-04 · Talus fan
+GEO-02 · Limestone cliff · prototype built
 
-Claimed for prototype production. Isolated study only. No world placement.
+GEO-04 · Talus fan · prototype built
+
+Individual stills indexed. Independent visual review and CORE acceptance pending. No world placement.

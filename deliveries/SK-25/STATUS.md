@@ -18,4 +18,8 @@
 
 The first close-up caught coplanar pad faces behind the pack. Offset their edges, added stitch runs and raised the D-tabs, then repeated clean imports, checks and rear view. On the rudder, the dry contact becomes clearance when tested 0.1 mm aft and overlap when moved 0.1 mm forward. No original vessel or lamp bytes changed.
 
-Final poses and archive in preparation. Website readback pending.
+[Kit on inspection board](previews/Sets.webp) · [Folded linen](previews/PackDetail.webp) · [Pack wire](previews/PackWire.webp) · [Partial](previews/Harness16.webp) · [Service](previews/Harness31.webp) · [Side / garment reference](previews/HarnessSide.webp)
+
+[SK-25-v001 receipt](v001.json) • 10066636 B, ZIP CRC and all internal SHA-256 checks verified.
+
+Private OneDrive website transfer and fresh readback pending; the staged version is reserved for Alise.

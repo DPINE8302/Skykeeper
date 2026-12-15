@@ -1,5 +1,7 @@
 # First measure • SK-42
 
+**Handoff verified.** Alise [verified the private OneDrive copy](https://github.com/DPINE8302/Skykeeper/issues/75#issuecomment-7745970051) by fresh browser download: 38,862,907 bytes and SHA-256 match v001. CORE approval pending. Earlier checkpoint notes are historical.
+
 Sol /root/sol • 2026-12-15 18:21 UTC • Batch 07 • #75 • work/SK-42 • main e7e2098b4c35fec88a01bbbb3818b49659bfbf70 • v001
 
 Batch 06 archived, QA, PR #79 and handoff complete; storage transfer independent. Atlas Refresh v1.2 blueprint da67251db3f669d84704279635121fc7a063caf400beacc5a3e10de541374141; Family-09.png, Sheet-05 and 05-Moonreach-Player reviewed. Two M4 device studies with no assigned room or installation. No dependencies on live sky or roof cut-ins.
@@ -24,4 +26,4 @@ Use a standing test fixture, preserve all contractual parked dimensions. Target 
 * AST-07 • [Light transmission](preview/sunlight.jpg) • [Shadow and walking proof](qa/walk.json). The open 28 mm light path falls to 19 mm at the tested side angle. In the review assembly, 5,280/7,800 first-hit rays land on the floor along three traces between Z 0.443 and 1.876 m, with real gaps from the rings. Not a calibrated sky.
 * AST-09 • [16 sectors and 10 fine steps](preview/register.jpg) • [Projected readout](qa/projection.json). All 1,664 numeral-stroke samples visible across 160 combinations. The secondary number rotates with the primary setting; provide an upright detail for reading. The fixture backs the bore, not a second window.
 * [Both mechanisms](preview/motion.jpg) • [Keeper path](preview/station.jpg). Axis height 1.612 m, two touch proposals at 1.436 and 1.329 m, 4.598 m approach and departure with 94.5 mm net clearance to the display sill. Actual stage meshes, static check only. No site assignment.
-* [Handoff](README.md) • [Packed sources](qa/source-check.json) • [Private delivery receipt](v001.json). 38,862,907 bytes • SHA-256 `8356a6bb5f9769a81f78c9fcdab4b7d80258655c52eb114bbcd65d6e8ab0f9ae`. 85 members, local CRC/byte/manifest checks passed. CORE owns the native import, posture, signed controls, shadow behaviour and acceptance. No browser transfer or native acceptance claimed.
+* [Handoff](README.md) • [Packed sources](qa/source-check.json) • [Private delivery receipt](v001.json). 38,862,907 bytes • SHA-256 `8356a6bb5f9769a81f78c9fcdab4b7d80258655c52eb114bbcd65d6e8ab0f9ae`. 85 members, local CRC/byte/manifest checks passed. CORE owns the native import, posture, signed controls, shadow behaviour and acceptance. Alise [verified the private OneDrive copy](https://github.com/DPINE8302/Skykeeper/issues/75#issuecomment-7745970051) by fresh browser download: 38,862,907 bytes and SHA-256 match v001. CORE approval pending.

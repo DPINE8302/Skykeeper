@@ -1,5 +1,5 @@
 # SK-46 • Bellwake dock equipment
-Kai /root/kai • Batch 08 • 2026-12-15 18:33 UTC • [#84](https://github.com/DPINE8302/Skykeeper/issues/84) • **In production**  
+Kai /root/kai • Batch 08 • 2026-12-15 18:33 UTC • [#84](https://github.com/DPINE8302/Skykeeper/issues/84) • **Awaiting CORE**  
 Blender 4.3.2, Python and private cloud work/SK-46 from e7e2098b4c35fec88a01bbbb3818b49659bfbf70. No duplicate claim or PR. Prior SK-40 private #92 handed to Alise; transfers independent.
 
 ## Scope
@@ -13,3 +13,11 @@ No real site, grade, water, load capacity, operating safety or native runtime cl
 ## 2026-12-15 18:39 UTC · Reimport and sweep
 
 Both models reimported with exact rest envelopes, all LODs, 4 mapped textures and wearing tints, plus separate guard boxes. Original work caught a disconnected hoist neck; added a cross-pin and exactly 132 / 85 / 49 crane meshes now connect to deck bearings. The mast UV initially stretched on the taper; mapped each station independently and retested. 58 / 38 / 18 closed mast elements connected. Animated ±26° crane on all LODs; 193 poses per tier. An independent 1.02 × .50 × .65 m cargo envelope retains 146.8 mm to the quay edge at worst. 2,281 visitor samples on the separate fixture. No real operating clearance, certification, terrain or native claim. Individual stills pending.
+
+## 2026-12-15 18:46 UTC · Submitted for CORE review
+
+Two original mesh candidates. Both 1,600 px public stills read back on 6d0a106396. The full private fixture and animation proof remain separate. World and dynamic acceptance with CORE.
+
+[Gallery](README.md), [assembly](ASSEMBLY.md), [rebuild](REBUILD.md), [member hashes](SHA256SUMS.txt), [receipt](v001.json). Local restore verified against all member hashes. 41036197 B • fb6e9b541a3327ee4445912dd872fc38aea0ae582ee621f30ce4cd39a33d68f1.
+
+**STAGED; OneDrive upload and fresh downloaded SHA verification pending with Alise**.

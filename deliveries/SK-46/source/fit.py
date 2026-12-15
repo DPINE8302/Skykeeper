@@ -42,6 +42,15 @@ for i,suffix in enumerate(['','_LOD1','_LOD2']):
     # Heads are rigid: verify orientation against the actual reimported LOAD animation.
     E=[];barrel=[];trajectory=[];contact=0
     raw=np.array([X(v.co)for v in H.data.vertices])
+    # Partition all triangles, not just their vertices. A whole moving triangle must
+    # clear the fixed top, lie toward open water, or be in the bearing interface.
+    faces=np.array([t.vertices[:]for t in H.data.polygons],dtype='i')
+    low_faces=faces[raw[faces,1].min(1)<=fixed_top+.001]
+    rel=np.linalg.norm(raw[low_faces][:,:,[0,2]],axis=2)
+    at_joint=(rel.max(1)<1.018)&(raw[low_faces,1].min(1)>=4.0129)
+    distal=low_faces[~at_joint];assert len(distal)>0
+    bearing_count=int(at_joint.sum());assert bearing_count>0
+    gap_faces=[]
     for frame in range(1,194):
         scene.frame_set(frame)
         pos=X(eye.matrix_world.translation);a=math.atan2(pos[0],pos[2]);c=math.cos(a);s=math.sin(a)
@@ -52,9 +61,12 @@ for i,suffix in enumerate(['','_LOD1','_LOD2']):
         if frame in (1,49,97,145,193):
             err=np.linalg.norm(w-pts(H),axis=1).max();assert err<1.e-5
         # The cap is the only interface to static timber. A 4 mm intentional overlap seats it.
-        v=w[(w[:,1]<=fixed_top+.001)&(w[:,1]>=4.0129)&(np.linalg.norm(w[:,[0,2]],axis=1)<1.1)];radius=np.linalg.norm(v[:,[0,2]],axis=1)
+        v=w[(w[:,1]<=fixed_top+.001)&(w[:,2]<=lip)];radius=np.linalg.norm(v[:,[0,2]],axis=1)
         assert radius.max()<1.018 and v[:,1].min()>=4.0129,(radius.max(),v[:,1].min())
-        # Detached tackle and lower eye also reach this elevation; all these vertices must stay outboard.
+        # The connected tackle and lower eye also reach this elevation; they must stay outboard.
+        fixed_gap=w[distal,2].min()-deck[:,2].max()
+        assert fixed_gap>.45,(i,frame,fixed_gap)
+        gap_faces.append(fixed_gap)
         xyz=w[w[:,1]<4.0129];assert len(xyz)>0 and min(xyz[:,2])>lip
         cargo=np.array([[x,y,2.406+z] for x in [-.51,.51]for y in [2.58,3.08]for z in [-.325,.325]])@rot.T
         cargo_min=cargo[:,2].min();reserve=cargo_min-lip
@@ -66,7 +78,7 @@ for i,suffix in enumerate(['','_LOD1','_LOD2']):
         E.append([reserve,head_sep,box_sep,w[:,1].min()-.7,w[:,2].min(),w[:,2].max(),cargo[:,0].max()])
         barrel.append([w.min(0),w.max(0)])
     limits=np.asarray(E)
-    outcome=dict(frames=len(trajectory),support=bottoms,head_bounds=[m(np.min(np.asarray(barrel)[:,0],axis=0)),m(np.max(np.asarray(barrel)[:,1],axis=0))],
+    outcome=dict(bearing_faces=bearing_count,low_hanging_faces=len(distal),min_low_faces_to_frame_z=round(min(gap_faces),6),frames=len(trajectory),support=bottoms,head_bounds=[m(np.min(np.asarray(barrel)[:,0],axis=0)),m(np.max(np.asarray(barrel)[:,1],axis=0))],
                  moving_min_above_deck=round(limits[:,3].min(),6),cargo_edge_reserve=round(limits[:,0].min(),6),
                  head_to_post_x_min=round(limits[:,1].min(),6),cargo_to_post_x_min=round(limits[:,2].min(),6))
     if not i:

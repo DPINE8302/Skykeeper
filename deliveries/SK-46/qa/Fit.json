@@ -35,6 +35,9 @@
   },
   "levels": {
     "LOD0": {
+      "bearing_faces": 70,
+      "low_hanging_faces": 80,
+      "min_low_faces_to_frame_z": 0.649349,
       "frames": 193,
       "support": [
         {
@@ -64,6 +67,9 @@
       "cargo_to_post_x_min": 1.944423
     },
     "LOD1": {
+      "bearing_faces": 34,
+      "low_hanging_faces": 48,
+      "min_low_faces_to_frame_z": 0.649349,
       "frames": 193,
       "support": [
         {
@@ -93,6 +99,9 @@
       "cargo_to_post_x_min": 1.944423
     },
     "LOD2": {
+      "bearing_faces": 22,
+      "low_hanging_faces": 48,
+      "min_low_faces_to_frame_z": 0.649349,
       "frames": 193,
       "support": [
         {

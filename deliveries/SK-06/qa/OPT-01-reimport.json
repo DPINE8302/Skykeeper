@@ -1,0 +1,179 @@
+[
+  {
+    "file": "OPT-01_LOD0.glb",
+    "bounds": [
+      [
+        -2.5,
+        2.5
+      ],
+      [
+        -2.5,
+        2.5
+      ],
+      [
+        -0.46,
+        0.54
+      ]
+    ],
+    "dimensions": [
+      5.0,
+      5.0,
+      1.0
+    ],
+    "triangles": 12080,
+    "meshes": [
+      "OPT-01 | Solar bowl"
+    ],
+    "nodes": {
+      "OPT-01_LOD0": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Dish": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Aim_OpticalCentre": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Face_Normal": [
+        0.0,
+        0.0,
+        0.2
+      ],
+      "Socket_Coupler": [
+        0.0,
+        0.0,
+        -0.46
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 10,
+    "missingImages": []
+  },
+  {
+    "file": "OPT-01_LOD1.glb",
+    "bounds": [
+      [
+        -2.5,
+        2.5
+      ],
+      [
+        -2.5,
+        2.5
+      ],
+      [
+        -0.46,
+        0.54
+      ]
+    ],
+    "dimensions": [
+      5.0,
+      5.0,
+      1.0
+    ],
+    "triangles": 4032,
+    "meshes": [
+      "OPT-01 | Solar bowl"
+    ],
+    "nodes": {
+      "OPT-01_LOD1": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Dish": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Aim_OpticalCentre": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Face_Normal": [
+        0.0,
+        0.0,
+        0.2
+      ],
+      "Socket_Coupler": [
+        0.0,
+        0.0,
+        -0.46
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 8,
+    "missingImages": []
+  },
+  {
+    "file": "OPT-01_LOD2.glb",
+    "bounds": [
+      [
+        -2.5,
+        2.5
+      ],
+      [
+        -2.5,
+        2.5
+      ],
+      [
+        -0.46,
+        0.54
+      ]
+    ],
+    "dimensions": [
+      5.0,
+      5.0,
+      1.0
+    ],
+    "triangles": 1096,
+    "meshes": [
+      "OPT-01 | Solar bowl"
+    ],
+    "nodes": {
+      "OPT-01_LOD2": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Dish": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Aim_OpticalCentre": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Face_Normal": [
+        0.0,
+        0.0,
+        0.2
+      ],
+      "Socket_Coupler": [
+        0.0,
+        0.0,
+        -0.46
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 8,
+    "missingImages": []
+  }
+]

@@ -4,4 +4,7 @@
 Two original cloud candidates modelled, exported and reimported. [Stove](review/HOM-01.jpg) • [Pot](review/KIT-03.jpg) • [lift evidence](review/service.json) • [two approaches](review/Routes.svg). Reduced pot LOD0 from 3,232 to 2,960 triangles and LOD2 from 252 to 236; removed coplanar brick and back-wall faces. Both route trials clear at R .30 m with .162 m spare. Both approach walk-throughs reopened and verified. Native approval pending.
 
 ### v001 • Cloud QA passed
-[Gallery and measured QA](README.md) • [receipt](v001.json) • 15372859 bytes • SHA-256 d0c78339d39688974b45c197d4a96c9e603018e842cf550cd0a110b8fdd3fc17. Every archived member read back and compared locally. OneDrive web transfer pending Alise. CORE owns placement and native approval.
+[Gallery and measured QA](README.md) • [receipt](v001.json) • 15372859 bytes • SHA-256 d0c78339d39688974b45c197d4a96c9e603018e842cf550cd0a110b8fdd3fc17. Every archived member read back and compared locally. OneDrive readback verified (receipt below). CORE owns placement and native approval.
+
+### Verified transfer
+[OneDrive private browser readback](https://github.com/DPINE8302/Skykeeper/issues/49#issuecomment-7745034980) by Alise: fresh download byte-identical, 15372859 B, SHA-256 d0c78339d39688974b45c197d4a96c9e603018e842cf550cd0a110b8fdd3fc17. Archive unchanged; native review remains with CORE.

@@ -177,3 +177,12 @@ html{scroll-padding-top:86px}
  html[data-theme] nav #sections a{white-space:normal}
 }
 @media(max-width:360px){html[data-theme] body nav{gap:4px;padding-left:12px}html[data-theme] nav #more{padding-inline:9px}}
+@font-face{font-family:"LINE Seed Sans TH";src:url("fonts/regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"LINE Seed Sans TH";src:url("fonts/bold.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"LINE Seed Sans TH";src:url("fonts/display.woff2") format("woff2");font-weight:800;font-display:swap}
+html[data-theme] body{font-family:"LINE Seed Sans TH",-apple-system,BlinkMacSystemFont,"Thonburi",sans-serif;letter-spacing:0}
+html[data-theme] body :is(button,input,textarea,select),html[data-theme] nav a.wordmark:first-child{font-family:inherit}
+html[data-theme] nav a.wordmark:first-child,main #atlas h1,main>section>h2{font-weight:800;letter-spacing:-.035em;line-height:1.18}
+#alise :is(h1,h2,h3),main h3{letter-spacing:-.025em;line-height:1.23}
+.runStats b,#runForecast b{letter-spacing:-.025em}
+html[data-theme] :is(#primary,#sections) a{font-weight:400}

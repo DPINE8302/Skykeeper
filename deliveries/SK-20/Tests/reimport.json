@@ -1,0 +1,306 @@
+{
+  "app": "4.3.2",
+  "axis_witness_xyz": [
+    0.271,
+    1.129,
+    0.653
+  ],
+  "axis_witness_roundtrip": true,
+  "models": {
+    "TRM-01_LOD0.glb": {
+      "sha256": "8c12da4218cfff4522d8126be525032875c1eca34272f65406542216e12ac536",
+      "bytes": 2892884,
+      "xyz": [
+        [
+          0.0,
+          3.0
+        ],
+        [
+          -0.3,
+          0.0
+        ],
+        [
+          -0.225,
+          0.225
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 2680,
+      "budget": 12000,
+      "renderMeshes": 6,
+      "materials": [
+        "MAT-02 Gold limestone",
+        "MAT-03 Lapis tile",
+        "MAT-04 Brushed brass",
+        "MAT-08 Bronze"
+      ],
+      "embedded_images": [
+        "MAT-02_BaseColor",
+        "MAT-02_Normal",
+        "MAT-03_BaseColor",
+        "MAT-03_Normal",
+        "MAT-04_BaseColor",
+        "MAT-04_Normal",
+        "MAT-08_BaseColor",
+        "MAT-08_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Crown",
+        "COL_Footing"
+      ]
+    },
+    "TRM-01_LOD1.glb": {
+      "sha256": "86fdc985b743a4042c61d67aafea0436a649725d1b7417aaf0e1843dc77d3c04",
+      "bytes": 2674120,
+      "xyz": [
+        [
+          0.0,
+          3.0
+        ],
+        [
+          -0.3,
+          0.0
+        ],
+        [
+          -0.225,
+          0.225
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 1072,
+      "budget": 5000,
+      "renderMeshes": 6,
+      "materials": [
+        "MAT-02 Gold limestone",
+        "MAT-03 Lapis tile",
+        "MAT-04 Brushed brass",
+        "MAT-08 Bronze"
+      ],
+      "embedded_images": [
+        "MAT-02_BaseColor",
+        "MAT-02_Normal",
+        "MAT-03_BaseColor",
+        "MAT-03_Normal",
+        "MAT-04_BaseColor",
+        "MAT-04_Normal",
+        "MAT-08_BaseColor",
+        "MAT-08_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Crown",
+        "COL_Footing"
+      ]
+    },
+    "TRM-01_LOD2.glb": {
+      "sha256": "133a5073278b9c33eeaf1b3d5c26fea2fb446c859d5e6755c30849c7ad9cad66",
+      "bytes": 2524528,
+      "xyz": [
+        [
+          0.0,
+          3.0
+        ],
+        [
+          -0.3,
+          0.0
+        ],
+        [
+          -0.225,
+          0.225
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 412,
+      "budget": 1000,
+      "renderMeshes": 5,
+      "materials": [
+        "MAT-02 Gold limestone",
+        "MAT-03 Lapis tile",
+        "MAT-04 Brushed brass"
+      ],
+      "embedded_images": [
+        "MAT-02_BaseColor",
+        "MAT-02_Normal",
+        "MAT-03_BaseColor",
+        "MAT-03_Normal",
+        "MAT-04_BaseColor",
+        "MAT-04_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Crown",
+        "COL_Footing"
+      ]
+    },
+    "TRS-01_LOD0.glb": {
+      "sha256": "7b0cfa42b5c9591bfec9a8c03810ccb02d0106edb85fb206c6c5f2b9272f0fab",
+      "bytes": 1969056,
+      "xyz": [
+        [
+          0.0,
+          6.0
+        ],
+        [
+          -0.65,
+          1.35
+        ],
+        [
+          -0.15,
+          0.15
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 6020,
+      "budget": 12000,
+      "renderMeshes": 12,
+      "materials": [
+        "MAT-03 Lapis tile",
+        "MAT-04 Brushed brass",
+        "MAT-05 Oak",
+        "MAT-05_End Oak end cut",
+        "MAT-08 Bronze"
+      ],
+      "embedded_images": [
+        "MAT-03_BaseColor",
+        "MAT-03_Normal",
+        "MAT-04_BaseColor",
+        "MAT-04_Normal",
+        "MAT-05_BaseColor",
+        "MAT-05_End_BaseColor",
+        "MAT-05_End_Normal",
+        "MAT-05_Normal",
+        "MAT-08_BaseColor",
+        "MAT-08_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Brace_L",
+        "COL_Brace_R",
+        "COL_Post",
+        "COL_Rafter_L",
+        "COL_Rafter_R",
+        "COL_Tie"
+      ]
+    },
+    "TRS-01_LOD1.glb": {
+      "sha256": "fba025156fbb9c74ae23692328cba72f6d782abdf8e21534199c2fb3c67e833f",
+      "bytes": 1329596,
+      "xyz": [
+        [
+          0.0,
+          6.0
+        ],
+        [
+          -0.65,
+          1.35
+        ],
+        [
+          -0.15,
+          0.15
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 1324,
+      "budget": 5000,
+      "renderMeshes": 12,
+      "materials": [
+        "MAT-03 Lapis tile",
+        "MAT-04 Brushed brass",
+        "MAT-05 Oak",
+        "MAT-05_End Oak end cut",
+        "MAT-08 Bronze"
+      ],
+      "embedded_images": [
+        "MAT-03_BaseColor",
+        "MAT-03_Normal",
+        "MAT-04_BaseColor",
+        "MAT-04_Normal",
+        "MAT-05_BaseColor",
+        "MAT-05_End_BaseColor",
+        "MAT-05_End_Normal",
+        "MAT-05_Normal",
+        "MAT-08_BaseColor",
+        "MAT-08_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Brace_L",
+        "COL_Brace_R",
+        "COL_Post",
+        "COL_Rafter_L",
+        "COL_Rafter_R",
+        "COL_Tie"
+      ]
+    },
+    "TRS-01_LOD2.glb": {
+      "sha256": "e32999941aeabc6e8c75a59c25a43caa16b666c0dcd7319e98fb4949b66e60ee",
+      "bytes": 1249344,
+      "xyz": [
+        [
+          0.0,
+          6.0
+        ],
+        [
+          -0.65,
+          1.35
+        ],
+        [
+          -0.15,
+          0.15
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 568,
+      "budget": 1000,
+      "renderMeshes": 11,
+      "materials": [
+        "MAT-03 Lapis tile",
+        "MAT-04 Brushed brass",
+        "MAT-05 Oak",
+        "MAT-05_End Oak end cut",
+        "MAT-08 Bronze"
+      ],
+      "embedded_images": [
+        "MAT-03_BaseColor",
+        "MAT-03_Normal",
+        "MAT-04_BaseColor",
+        "MAT-04_Normal",
+        "MAT-05_BaseColor",
+        "MAT-05_End_BaseColor",
+        "MAT-05_End_Normal",
+        "MAT-05_Normal",
+        "MAT-08_BaseColor",
+        "MAT-08_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Brace_L",
+        "COL_Brace_R",
+        "COL_Post",
+        "COL_Rafter_L",
+        "COL_Rafter_R",
+        "COL_Tie"
+      ]
+    }
+  },
+  "editable_blends_reopened": 2
+}

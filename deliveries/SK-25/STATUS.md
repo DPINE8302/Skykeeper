@@ -22,4 +22,4 @@ The first close-up caught coplanar pad faces behind the pack. Offset their edges
 
 [SK-25-v001 receipt](v001.json) • 10066636 B, ZIP CRC and all internal SHA-256 checks verified.
 
-Private OneDrive website transfer and fresh readback pending; the staged version is reserved for Alise.
+[Alise website verification](https://github.com/DPINE8302/Skykeeper/issues/48#issuecomment-7745032056): private OneDrive fresh download compared byte-for-byte. 10,066,636 bytes, SHA-256 9ac1474abd0975a029c44b3ecf5d0950affb97a98e74b80c45bc3effe81f52de. Archive unchanged; CORE review remains open.

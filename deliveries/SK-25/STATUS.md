@@ -1,10 +1,17 @@
-# SK-25 • Finn • Batch 05 • RF-02 / portable S5 trial
+# SK-25 • Two independent hinges • Finn / Batch 05
+#48 • RF-02 and standalone S5 / S-11 • /root/finn • main e7e2098b4c35fec88a01bbbb3818b49659bfbf70 • claim 298d80ea6be3c7d5b9240ff576a60ef533e76220
 
-#48 • /root/finn • work/SK-25 • building. Source e7e2098b4c35fec88a01bbbb3818b49659bfbf70. Prerequisite: #54 private rig candidates sent to Alise with immutable v001 and QA; website transfer separate.
+**Review candidates, not approval.** Existing boat, lamp and waterline root stay unchanged. The portable sample has its own harness; it is not another piece of boat geometry.
 
-- SHP-08 oak rudder, .20 × 2 × 1 m. Keep SKT_Rudder and Cutter_WL (+Z bow), test stern clearances and contact against the actual hull and stern lamp.
-- GLD-10 glider pack, .40 × .85 × .30 m. Standalone S5 / S-11 folded study with paired hinges, harness origin and 1.8 m scale. No gameplay or deployment code.
+| ID | Design size (m) | LOD0 / 1 / 2 | Evidence |
+|---|---|---|---|
+| SHP-08 oak rudder | .20 × 2 × 1 | 8,976 / 4,276 / 1,052 | [Study](previews/RudderPerspective.webp) / [Front](previews/RudderFront.webp) / [Side](previews/RudderSide.webp) / [Rear](previews/RudderRear.webp) / [Wire](previews/RudderWire.webp) / [Materials](previews/RudderMaterials.webp) / [Strakes](previews/RudderDetail.webp) |
+| GLD-10 folded glider pack | .40 × .85 × .30 | 10,032 / 6,208 / 1,432 | [Study](previews/PackPerspective.webp) / [Front](previews/PackFront.webp) / [Side](previews/PackSide.webp) / [Materials](previews/PackMaterials.webp) |
 
-Family-13, Sheet-09 and current Atlas checked. OneDrive receipt and Unity acceptance not yet claimed.
+[Actual stern](previews/Stern1.webp) • [Harness / 1.80 m](previews/Harness1.webp) • [Swept outlines](previews/Sweep.webp) • [Contact tests](qa/fit.json)
 
-First real imports. The rudder swings clear of the cutter and lamp, but initial sweeps flag contact between spinning collars and the carrier. Investigating before review. Pack hinge and wearer fit tested separately. [Kit study](previews/Sets.webp) · [Pack closed](previews/Harness1.webp) · [Service pose](previews/Harness31.webp). No completion claim.
+- The first brace clipped rotating hardware. Recessed and thinned it, then replayed 61 poses per visible tier. No moving contacts against hull, lamp or fixed support. Twelve paired upper-shoe rays meet the original transom at each visual tier. The rudder sweeps ±37°, with an aft limit near −6.503 m. CORE to reserve room behind the original stern.
+- Portable pack: 61 poses per visible tier, independent 1.80 m reference. Two 24° service hinges. No sampled wearer, left/right or backing contacts. Center gap 5 mm minimum. A 1.019 m sweep is wider than the folded travel guard; do not use it as a deployed collider.
+- [Clean import](qa/reimport.json) · [Editable reopening](qa/editable.json) · [UV checks](qa/uv.json) · [Binary & key audit](qa/audit.json) · [Generator](source/build.py)
+
+Final proofs and archive in preparation. Website readback pending.

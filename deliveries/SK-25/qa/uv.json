@@ -1,0 +1,131 @@
+{
+  "GLD-10_Port_L0": {
+    "triangles": 3940,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.5,
+      "leather": 512.0,
+      "canvas": 512.0,
+      "oak": 512.0
+    }
+  },
+  "GLD-10_Starboard_L0": {
+    "triangles": 3940,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.5,
+      "leather": 512.0,
+      "canvas": 512.0,
+      "oak": 512.0
+    }
+  },
+  "GLD-10_Saddle_L0": {
+    "triangles": 2152,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.5,
+      "leather": 512.0
+    }
+  },
+  "GLD-10_Port_L1": {
+    "triangles": 2260,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.5,
+      "leather": 512.0,
+      "canvas": 512.0,
+      "oak": 512.0
+    }
+  },
+  "GLD-10_Starboard_L1": {
+    "triangles": 2260,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.5,
+      "leather": 512.0,
+      "canvas": 512.0,
+      "oak": 512.0
+    }
+  },
+  "GLD-10_Saddle_L1": {
+    "triangles": 1688,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.5,
+      "leather": 512.0
+    }
+  },
+  "GLD-10_Port_L2": {
+    "triangles": 628,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.5,
+      "leather": 512.0,
+      "canvas": 512.0,
+      "oak": 512.0
+    }
+  },
+  "GLD-10_Starboard_L2": {
+    "triangles": 628,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.5,
+      "leather": 512.0,
+      "canvas": 512.0,
+      "oak": 512.0
+    }
+  },
+  "GLD-10_Saddle_L2": {
+    "triangles": 176,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.5,
+      "leather": 512.0
+    }
+  },
+  "SHP-08_Skeg_L0": {
+    "triangles": 7484,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.5,
+      "oak": 512.0
+    }
+  },
+  "SHP-08_Carrier_L0": {
+    "triangles": 1492,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.5
+    }
+  },
+  "SHP-08_Skeg_L1": {
+    "triangles": 3584,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.5,
+      "oak": 512.0
+    }
+  },
+  "SHP-08_Carrier_L1": {
+    "triangles": 692,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.5
+    }
+  },
+  "SHP-08_Skeg_L2": {
+    "triangles": 768,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.5,
+      "oak": 512.0
+    }
+  },
+  "SHP-08_Carrier_L2": {
+    "triangles": 284,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.5
+    }
+  }
+}

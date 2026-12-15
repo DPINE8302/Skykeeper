@@ -1,0 +1,88 @@
+{
+  "GLD-10_Collision.glb": {
+    "triangles": 28,
+    "primitives": 1,
+    "material_count": 1,
+    "embedded_images": 0
+  },
+  "GLD-10_LOD0.glb": {
+    "triangles": 10032,
+    "primitives": 18,
+    "material_count": 7,
+    "embedded_images": 4
+  },
+  "GLD-10_LOD1.glb": {
+    "triangles": 6208,
+    "primitives": 18,
+    "material_count": 7,
+    "embedded_images": 4
+  },
+  "GLD-10_LOD2.glb": {
+    "triangles": 1432,
+    "primitives": 17,
+    "material_count": 7,
+    "embedded_images": 4
+  },
+  "GLD-10_Motion.glb": {
+    "triangles": 10032,
+    "primitives": 18,
+    "material_count": 7,
+    "embedded_images": 4,
+    "clip": {
+      "name": "Scene",
+      "start_s": 0.03333333507180214,
+      "end_s": 2.0333333015441895,
+      "tracks": {
+        "Fan_L": {
+          "keys": 61,
+          "max_angle_error_deg": 8.531243582772559e-06
+        },
+        "Fan_R": {
+          "keys": 61,
+          "max_angle_error_deg": 8.531243582772559e-06
+        }
+      }
+    }
+  },
+  "SHP-08_Collision.glb": {
+    "triangles": 56,
+    "primitives": 2,
+    "material_count": 1,
+    "embedded_images": 0
+  },
+  "SHP-08_LOD0.glb": {
+    "triangles": 8976,
+    "primitives": 7,
+    "material_count": 5,
+    "embedded_images": 2
+  },
+  "SHP-08_LOD1.glb": {
+    "triangles": 4276,
+    "primitives": 7,
+    "material_count": 5,
+    "embedded_images": 2
+  },
+  "SHP-08_LOD2.glb": {
+    "triangles": 1052,
+    "primitives": 7,
+    "material_count": 5,
+    "embedded_images": 2
+  },
+  "SHP-08_Motion.glb": {
+    "triangles": 8976,
+    "primitives": 7,
+    "material_count": 5,
+    "embedded_images": 2,
+    "clip": {
+      "name": "Scene",
+      "start_s": 0.03333333507180214,
+      "end_s": 2.0333333015441895,
+      "tracks": {
+        "Rudder_Bearing": {
+          "keys": 61,
+          "max_angle_error_deg": 7.552127075412608e-06
+        }
+      }
+    }
+  }
+}

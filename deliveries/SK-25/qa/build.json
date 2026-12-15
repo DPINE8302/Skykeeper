@@ -1,0 +1,164 @@
+{
+  "SHP-08_Carrier_L0": {
+    "triangles": 1492,
+    "sizeXYZ": [
+      0.2,
+      0.775,
+      0.274
+    ],
+    "uv1_metres_per_tile": 1.4139
+  },
+  "SHP-08_Skeg_L0": {
+    "triangles": 7484,
+    "sizeXYZ": [
+      0.152,
+      2.0,
+      0.88
+    ],
+    "uv1_metres_per_tile": 3.6687
+  },
+  "GLD-10_Saddle_L0": {
+    "triangles": 2152,
+    "sizeXYZ": [
+      0.348,
+      0.826,
+      0.1
+    ],
+    "uv1_metres_per_tile": 1.6708
+  },
+  "GLD-10_Port_L0": {
+    "triangles": 3940,
+    "sizeXYZ": [
+      0.1975,
+      0.85,
+      0.223
+    ],
+    "uv1_metres_per_tile": 2.0952
+  },
+  "GLD-10_Starboard_L0": {
+    "triangles": 3940,
+    "sizeXYZ": [
+      0.1975,
+      0.85,
+      0.223
+    ],
+    "uv1_metres_per_tile": 2.0916
+  },
+  "SHP-08_Carrier_L1": {
+    "triangles": 692,
+    "sizeXYZ": [
+      0.2,
+      0.775,
+      0.271
+    ],
+    "uv1_metres_per_tile": 1.3399
+  },
+  "SHP-08_Skeg_L1": {
+    "triangles": 3584,
+    "sizeXYZ": [
+      0.152,
+      2.0,
+      0.879
+    ],
+    "uv1_metres_per_tile": 3.5114
+  },
+  "GLD-10_Saddle_L1": {
+    "triangles": 1688,
+    "sizeXYZ": [
+      0.348,
+      0.826,
+      0.1
+    ],
+    "uv1_metres_per_tile": 1.631
+  },
+  "GLD-10_Port_L1": {
+    "triangles": 2260,
+    "sizeXYZ": [
+      0.1975,
+      0.85,
+      0.22054
+    ],
+    "uv1_metres_per_tile": 1.9503
+  },
+  "GLD-10_Starboard_L1": {
+    "triangles": 2260,
+    "sizeXYZ": [
+      0.1975,
+      0.85,
+      0.22054
+    ],
+    "uv1_metres_per_tile": 1.9377
+  },
+  "SHP-08_Carrier_L2": {
+    "triangles": 284,
+    "sizeXYZ": [
+      0.2,
+      0.772,
+      0.27
+    ],
+    "uv1_metres_per_tile": 1.2085
+  },
+  "SHP-08_Skeg_L2": {
+    "triangles": 768,
+    "sizeXYZ": [
+      0.132,
+      2.0,
+      0.876
+    ],
+    "uv1_metres_per_tile": 3.367
+  },
+  "GLD-10_Saddle_L2": {
+    "triangles": 176,
+    "sizeXYZ": [
+      0.348,
+      0.774,
+      0.1
+    ],
+    "uv1_metres_per_tile": 1.4705
+  },
+  "GLD-10_Port_L2": {
+    "triangles": 628,
+    "sizeXYZ": [
+      0.1975,
+      0.85,
+      0.222
+    ],
+    "uv1_metres_per_tile": 1.5528
+  },
+  "GLD-10_Starboard_L2": {
+    "triangles": 628,
+    "sizeXYZ": [
+      0.1975,
+      0.85,
+      0.222
+    ],
+    "uv1_metres_per_tile": 1.5504
+  },
+  "UCX_SHP-08_Post": {
+    "triangles": 36,
+    "sizeXYZ": [
+      0.12642,
+      1.878,
+      0.12642
+    ],
+    "uv1_metres_per_tile": 1.89
+  },
+  "UCX_SHP-08_Blade": {
+    "triangles": 20,
+    "sizeXYZ": [
+      0.148,
+      1.052,
+      0.806
+    ],
+    "uv1_metres_per_tile": 2.112
+  },
+  "UCX_GLD-10_TravelGuard": {
+    "triangles": 28,
+    "sizeXYZ": [
+      0.4,
+      0.85,
+      0.3
+    ],
+    "uv1_metres_per_tile": 1.9193
+  }
+}

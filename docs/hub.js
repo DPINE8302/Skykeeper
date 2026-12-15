@@ -239,7 +239,12 @@
      <div class=runPair><section class=runPanel><div class=hubLine><h3>GitHub activity</h3><small id=barLabel>${signals.length} signals</small></div>
      <div class=runBars>${bins.map((n,i)=>`<button style="--height:${100*n/Math.max(...bins,1)}%" aria-label="${starts.length?clock(start+i*span*3600/bins.length)+'–'+clock(start+(i+1)*span*3600/bins.length):'—'} · ${n} signals"><i></i></button>`).join('')}</div>
      <div class=hubLine><small>${starts.length?clock(start):'—'}</small><small>${starts.length?clock(end):'—'}</small></div></section>
-     <section class=runPanel><h3>Cost breakdown</h3><div class=runSplit><div class=runRing style="--share:${share}%;${cost?'':'background:var(--edge)'}"><span>${cost?Math.round(share)+'%':'—'}<small>Input</small></span></div>
+     <section class=runPanel><h3>Cost breakdown</h3><div class=runSplit><svg class="runRing" width="100" height="100" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Input cost share ${cost?Math.round(share)+'%':'unavailable'}">
+       <circle cx="50" cy="50" r="44.5" fill="none" stroke="${cost?'var(--mint)':'var(--edge)'}" stroke-width="11"/>
+       <circle cx="50" cy="50" r="44.5" fill="none" stroke="var(--blue)" stroke-width="11" stroke-dasharray="${Math.PI*89*share/100} ${Math.PI*89}" transform="rotate(-90 50 50)"/>
+       <text x="50" y="49" text-anchor="middle" fill="currentColor" font-size="17" font-weight="700">${cost?Math.round(share)+'%':'—'}</text>
+       <text x="50" y="66" text-anchor="middle" fill="var(--dim)" font-size="13">Input</text>
+     </svg>
      <div>${split('Input',input,val('read'))}${split('Output',output,val('write'))}</div></div></section></div>`
      box.querySelectorAll('.runBars button').forEach(el=>{
        el.onfocus=el.onmouseenter=el.onclick=()=>$('barLabel').textContent=el.getAttribute('aria-label')

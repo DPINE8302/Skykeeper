@@ -116,8 +116,8 @@
       ]
     },
     "ROF-02_LOD0.glb": {
-      "sha256": "8e4e33c1f696e2fc942abe1160c52029bd35e3bb03875a5118f5ce03fef06ff5",
-      "bytes": 1764112,
+      "sha256": "d6b0fae27d6f0484be14e31b27070dd1cc77d895f99fb393a2286d425b2dac19",
+      "bytes": 1743356,
       "xyz": [
         [
           0.0,
@@ -137,7 +137,7 @@
         0.0,
         -0.0
       ],
-      "triangles": 7068,
+      "triangles": 6856,
       "budget": 12000,
       "renderMeshes": 5,
       "materials": [
@@ -158,8 +158,8 @@
       ]
     },
     "ROF-02_LOD1.glb": {
-      "sha256": "306666edfcb2bc8a129ba92c470bf695f72cc7eb8f148d4abeae1237f76e6a3e",
-      "bytes": 1125068,
+      "sha256": "ade7f68031a9c9ef4f0b4c9b707fe918e021a1ad63026bdb5c00f6865481cbb1",
+      "bytes": 1104308,
       "xyz": [
         [
           0.0,
@@ -179,7 +179,7 @@
         0.0,
         -0.0
       ],
-      "triangles": 2140,
+      "triangles": 1928,
       "budget": 5000,
       "renderMeshes": 5,
       "materials": [
@@ -236,8 +236,8 @@
       ]
     },
     "ROF-06_LOD0.glb": {
-      "sha256": "799a6d16a3e2c8e6cbfc8a2d3418ec8efe091c7f7e1273837b67a5f2c7df1b28",
-      "bytes": 3895240,
+      "sha256": "0e4f887c8f426116b5cb3c23c1a20adfa8266135e61329ed86a3d5e1a65226c8",
+      "bytes": 4603928,
       "xyz": [
         [
           0.0,
@@ -257,13 +257,14 @@
         0.0,
         -0.0
       ],
-      "triangles": 2500,
+      "triangles": 2580,
       "budget": 12000,
-      "renderMeshes": 8,
+      "renderMeshes": 9,
       "materials": [
         "MAT-01 Ivory ashlar",
         "MAT-03 Lapis tile",
         "MAT-04 Brushed brass",
+        "MAT-06 Terracotta",
         "MAT-32 Plaster"
       ],
       "embedded_images": [
@@ -273,6 +274,8 @@
         "MAT-03_Normal",
         "MAT-04_BaseColor",
         "MAT-04_Normal",
+        "MAT-06_BaseColor",
+        "MAT-06_Normal",
         "MAT-32_BaseColor",
         "MAT-32_Normal"
       ],
@@ -281,8 +284,8 @@
       ]
     },
     "ROF-06_LOD1.glb": {
-      "sha256": "2c2b096e6cacf51b62ab8661501d296084dc0fd7134d74c1ea9892c19f20b25d",
-      "bytes": 3717328,
+      "sha256": "86c2863033f7f01b4cd64a6cb61ae7323a2b1542a8dd37cd5aa2278a63eae79f",
+      "bytes": 4426016,
       "xyz": [
         [
           0.0,
@@ -302,13 +305,14 @@
         0.0,
         -0.0
       ],
-      "triangles": 964,
+      "triangles": 1044,
       "budget": 5000,
-      "renderMeshes": 8,
+      "renderMeshes": 9,
       "materials": [
         "MAT-01 Ivory ashlar",
         "MAT-03 Lapis tile",
         "MAT-04 Brushed brass",
+        "MAT-06 Terracotta",
         "MAT-32 Plaster"
       ],
       "embedded_images": [
@@ -318,6 +322,8 @@
         "MAT-03_Normal",
         "MAT-04_BaseColor",
         "MAT-04_Normal",
+        "MAT-06_BaseColor",
+        "MAT-06_Normal",
         "MAT-32_BaseColor",
         "MAT-32_Normal"
       ],
@@ -326,8 +332,8 @@
       ]
     },
     "ROF-06_LOD2.glb": {
-      "sha256": "80b1d2add81c370e0946b9a586a0d30f56e2cdc60a6c76efad45bcde6f35e3cd",
-      "bytes": 3646128,
+      "sha256": "60ed5128a67516003e84cd84ed1996980c13ff30987fb8ea036a389e2be61907",
+      "bytes": 4344704,
       "xyz": [
         [
           0.0,
@@ -349,11 +355,12 @@
       ],
       "triangles": 348,
       "budget": 1000,
-      "renderMeshes": 6,
+      "renderMeshes": 7,
       "materials": [
         "MAT-01 Ivory ashlar",
         "MAT-03 Lapis tile",
         "MAT-04 Brushed brass",
+        "MAT-06 Terracotta",
         "MAT-32 Plaster"
       ],
       "embedded_images": [
@@ -363,6 +370,8 @@
         "MAT-03_Normal",
         "MAT-04_BaseColor",
         "MAT-04_Normal",
+        "MAT-06_BaseColor",
+        "MAT-06_Normal",
         "MAT-32_BaseColor",
         "MAT-32_Normal"
       ],
@@ -371,8 +380,8 @@
       ]
     },
     "ROF-07_LOD0.glb": {
-      "sha256": "34eacacc9092435aec5e126b9d08bc2eb8ba604f24c2bd7f3d0e39240e9dac12",
-      "bytes": 1749580,
+      "sha256": "ec61a89eb0214a425d3f22e61fa9fa15d73ff66c79918117fa5f7e1c49d5be34",
+      "bytes": 1733024,
       "xyz": [
         [
           0.0,
@@ -392,7 +401,7 @@
         0.0,
         -0.0
       ],
-      "triangles": 6824,
+      "triangles": 6668,
       "budget": 12000,
       "renderMeshes": 4,
       "materials": [
@@ -413,8 +422,8 @@
       ]
     },
     "ROF-07_LOD1.glb": {
-      "sha256": "1c336093d862f10c2a2ddc11943d926b662cd46adf4b955bfb7cb708ed6424b9",
-      "bytes": 1139072,
+      "sha256": "6260f88ae7be683a5520c73c65e22c653ccd23c3f28e81b1c72bd55f3c9a3443",
+      "bytes": 1122516,
       "xyz": [
         [
           0.0,
@@ -434,7 +443,7 @@
         0.0,
         -0.0
       ],
-      "triangles": 2200,
+      "triangles": 2044,
       "budget": 5000,
       "renderMeshes": 4,
       "materials": [

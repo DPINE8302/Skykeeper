@@ -1,0 +1,17 @@
+[
+  {
+    "name": "COL_Verge",
+    "parent": "ROF-07",
+    "centre": [
+      1.5,
+      0.125,
+      0
+    ],
+    "size": [
+      3,
+      0.25,
+      0.25
+    ],
+    "role": "static"
+  }
+]

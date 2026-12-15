@@ -209,7 +209,7 @@ def ridge(k):
     for side in [0,1]:
         def span(a,b):return (3-b,3-a) if side else (a,b)
         pr(arc(.185,.179)+[(.02,-.18),(.02,.18)],*span(.006,.020),0,6,.87,0)
-        if M:
+        if M and side==1:
             k.disk(.123,0,.074,*span(.003,.010),18,0,4,axis=0)
             k.disk(.123,0,.058,*span(.001,.005),16,0,3,axis=0)
             pr([(.079,0),(.123,.026),(.167,0),(.123,-.026)],*span(0,.003),0,4,1,0)
@@ -228,7 +228,7 @@ def gable(k):
     empty('SOCKET_Apex',(3,1.50,0),k.root)
     k.group='Coping'
     for u,v in [(0,.126),(2.86175,3)]:
-        pr([(u,.016+u*S),(v,.016+v*S),(v,.149+v*S),(u,.149+u*S)],-.126,.126,0,1,.91)
+        pr([(u,.016+u*S),(v,.016+v*S),(v,.149+v*S),(u,.149+u*S)],-.126,.126,0,6 if u>1 else 1,.91)
     # Faces are stepped back from y = .15 + .45x. Seat the ornamental skin within the total depth.
     k.group='Dress'
     for s in [-1,1]:
@@ -264,6 +264,12 @@ def gable(k):
                 for j in range(8):
                     a=pi*j/4;k.disk(x+.288*cos(a),y+.288*sin(a),.011,*span(.134,.146),8,0,4)
         else:pr([(x-.16,y),(x,y-.184),(x+.16,y),(x,y+.184)],*span(.142,.150),0,4)
+        if M:
+            # Twin end faces meet along X=3. Their halves create one set-in plumb key.
+            pr([(2.834,1.042),(2.998,.911),(2.998,1.302),(2.834,1.180)],*span(.123,.139),0,1)
+            pr([(2.862,1.084),(2.999,.963),(2.999,1.254),(2.862,1.142)],*span(.137,.144),0,4)
+            pr([(2.886,1.112),(2.998,.994),(2.998,1.222)],*span(.143,.149),0,3)
+            pr([(2.949,1.112),(2.999,1.043),(2.999,1.168)],*span(.147,.15),0,4)
         k.group='Dress'
 def verge(k):
     l=k.l;F=l==0;M=l<2;pr=k.prism
@@ -274,8 +280,8 @@ def verge(k):
         return [(.084+h*sin(pi*i/n),w*cos(pi*i/n)) for i in range(n+1)]
     n=12 if F else 8 if M else 4
     # Plain continuous bed under the scalloped verge. Local X points upslope.
-    pr([(.0,-.121),(.0,.121),(.083,.121),(.124,.085),(.155,0),(.124,-.085),(.083,-.121)],.009 if M else 0,2.991 if M else 3,0,6,.74,0)
-    pr(curve(.112,.124,n)+[(.035,-.112),(.035,.112)],.009 if M else 0,2.991 if M else 3,0,6,.83,0)
+    pr([(.0,-.121),(.0,.121),(.083,.121),(.124,.085),(.155,0),(.124,-.085),(.083,-.121)],.009 if M else 0,3,0,6,.74,0)
+    pr(curve(.112,.124,n)+[(.035,-.112),(.035,.112)],.009 if M else 0,3,0,6,.83,0)
     k.group='Vitrified'
     for j in range(8):
         a=j*.375
@@ -288,7 +294,7 @@ def verge(k):
                 pr([(.045,u),(.045,v),(.085,v),(.085,u)],a+.001,a+.370,.003 if F else 0,6,.89,0)
     if M:
         k.group='Finial'
-        for a,b in [(.005,.010),(2.990,2.995)]:
+        for a,b in [(.005,.010)]:
             d=-1 if a<1 else 1
             k.disk(.099,0.,.079,a,b,20,0,4,axis=0)
             k.disk(.099,0.,.061,a+d*.003,b+d*.003,18,0,3,axis=0)

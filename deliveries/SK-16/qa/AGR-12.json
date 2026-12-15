@@ -1,0 +1,723 @@
+{
+  "id": "AGR-12",
+  "editor": "4.3.2",
+  "units": "right handed glTF +Y up, +Z outflow, metres, settings at 24 fps",
+  "purpose": "Original game prop only. Geometry and pose checks, not a fluid simulation or native integration.",
+  "LOD0": {
+    "file": "AGR-12.glb",
+    "sha256": "bab2e576cfedf0add5f42cf20e740411e485e11251e20cfa7c850617c72753ad",
+    "XYZ": [
+      2.0,
+      1.6,
+      0.45
+    ],
+    "limits": [
+      [
+        -1.0,
+        0.0,
+        -0.225
+      ],
+      [
+        1.0,
+        1.6,
+        0.225
+      ]
+    ],
+    "triangles": 2632,
+    "images": 3,
+    "materials": 1,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "uv0_texels_per_m_mean": 256.079,
+    "zero_area_faces": 0,
+    "zero_area_uv": 0,
+    "external_files": 0,
+    "sockets": {
+      "SOCKET_INLET": [
+        0.0,
+        0.112,
+        -0.225
+      ],
+      "SOCKET_LOW_MARK": [
+        -0.779,
+        0.316,
+        0.185
+      ],
+      "SOCKET_OUTLET": [
+        0.0,
+        0.112,
+        0.225
+      ],
+      "SOCKET_SEAT": [
+        0.0,
+        0.112,
+        -0.055
+      ],
+      "SOCKET_USE": [
+        -0.7,
+        0.492,
+        0.6
+      ]
+    },
+    "frames": 241,
+    "wheel_lift_max_error_rad_m": [
+      4.046097160426143e-06,
+      3.131230669195517e-08
+    ],
+    "interference_excluding_seat": 0,
+    "flow_rays": 15960,
+    "wrong_flow_rays": 0,
+    "samples": [
+      {
+        "frame": 1,
+        "time_s": 0.0,
+        "rise_m": 0.0,
+        "wheel_turns": 0.0,
+        "pass_rays": 0,
+        "total_rays": 840,
+        "aperture_m2": 0.0
+      },
+      {
+        "frame": 25,
+        "time_s": 1.0,
+        "rise_m": 0.0,
+        "wheel_turns": 0.0,
+        "pass_rays": 0,
+        "total_rays": 840,
+        "aperture_m2": 0.0
+      },
+      {
+        "frame": 37,
+        "time_s": 1.5,
+        "rise_m": 0.0625,
+        "wheel_turns": -1.25,
+        "pass_rays": 105,
+        "total_rays": 840,
+        "aperture_m2": 0.0625
+      },
+      {
+        "frame": 49,
+        "time_s": 2.0,
+        "rise_m": 0.125,
+        "wheel_turns": -2.5,
+        "pass_rays": 210,
+        "total_rays": 840,
+        "aperture_m2": 0.125
+      },
+      {
+        "frame": 61,
+        "time_s": 2.5,
+        "rise_m": 0.1875,
+        "wheel_turns": -3.75,
+        "pass_rays": 315,
+        "total_rays": 840,
+        "aperture_m2": 0.1875
+      },
+      {
+        "frame": 73,
+        "time_s": 3.0,
+        "rise_m": 0.25,
+        "wheel_turns": -5.0,
+        "pass_rays": 420,
+        "total_rays": 840,
+        "aperture_m2": 0.25
+      },
+      {
+        "frame": 85,
+        "time_s": 3.5,
+        "rise_m": 0.3125,
+        "wheel_turns": -6.25,
+        "pass_rays": 525,
+        "total_rays": 840,
+        "aperture_m2": 0.3125
+      },
+      {
+        "frame": 97,
+        "time_s": 4.0,
+        "rise_m": 0.375,
+        "wheel_turns": -7.5,
+        "pass_rays": 630,
+        "total_rays": 840,
+        "aperture_m2": 0.375
+      },
+      {
+        "frame": 109,
+        "time_s": 4.5,
+        "rise_m": 0.4375,
+        "wheel_turns": -8.75,
+        "pass_rays": 735,
+        "total_rays": 840,
+        "aperture_m2": 0.4375
+      },
+      {
+        "frame": 121,
+        "time_s": 5.0,
+        "rise_m": 0.5,
+        "wheel_turns": -10.0,
+        "pass_rays": 840,
+        "total_rays": 840,
+        "aperture_m2": 0.5
+      },
+      {
+        "frame": 145,
+        "time_s": 6.0,
+        "rise_m": 0.5,
+        "wheel_turns": -10.0,
+        "pass_rays": 840,
+        "total_rays": 840,
+        "aperture_m2": 0.5
+      },
+      {
+        "frame": 157,
+        "time_s": 6.5,
+        "rise_m": 0.4375,
+        "wheel_turns": -8.75,
+        "pass_rays": 735,
+        "total_rays": 840,
+        "aperture_m2": 0.4375
+      },
+      {
+        "frame": 169,
+        "time_s": 7.0,
+        "rise_m": 0.375,
+        "wheel_turns": -7.5,
+        "pass_rays": 630,
+        "total_rays": 840,
+        "aperture_m2": 0.375
+      },
+      {
+        "frame": 181,
+        "time_s": 7.5,
+        "rise_m": 0.3125,
+        "wheel_turns": -6.249999,
+        "pass_rays": 525,
+        "total_rays": 840,
+        "aperture_m2": 0.3125
+      },
+      {
+        "frame": 193,
+        "time_s": 8.0,
+        "rise_m": 0.25,
+        "wheel_turns": -5.0,
+        "pass_rays": 420,
+        "total_rays": 840,
+        "aperture_m2": 0.25
+      },
+      {
+        "frame": 205,
+        "time_s": 8.5,
+        "rise_m": 0.1875,
+        "wheel_turns": -3.75,
+        "pass_rays": 315,
+        "total_rays": 840,
+        "aperture_m2": 0.1875
+      },
+      {
+        "frame": 217,
+        "time_s": 9.0,
+        "rise_m": 0.125,
+        "wheel_turns": -2.5,
+        "pass_rays": 210,
+        "total_rays": 840,
+        "aperture_m2": 0.125
+      },
+      {
+        "frame": 229,
+        "time_s": 9.5,
+        "rise_m": 0.0625,
+        "wheel_turns": -1.25,
+        "pass_rays": 105,
+        "total_rays": 840,
+        "aperture_m2": 0.0625
+      },
+      {
+        "frame": 241,
+        "time_s": 10.0,
+        "rise_m": 0.0,
+        "wheel_turns": -0.0,
+        "pass_rays": 0,
+        "total_rays": 840,
+        "aperture_m2": 0.0
+      }
+    ]
+  },
+  "LOD1": {
+    "file": "AGR-12_LOD1.glb",
+    "sha256": "c7dd734a5695470c2dea85b7a895d81bb3f339998bfc2f322f65edf46915784b",
+    "XYZ": [
+      2.0,
+      1.6,
+      0.45
+    ],
+    "limits": [
+      [
+        -1.0,
+        0.0,
+        -0.225
+      ],
+      [
+        1.0,
+        1.6,
+        0.225
+      ]
+    ],
+    "triangles": 748,
+    "images": 3,
+    "materials": 1,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "uv0_texels_per_m_mean": 256.057,
+    "zero_area_faces": 0,
+    "zero_area_uv": 0,
+    "external_files": 0,
+    "frames": 241,
+    "wheel_lift_max_error_rad_m": [
+      4.046097160426143e-06,
+      3.131230669195517e-08
+    ],
+    "interference_excluding_seat": 0,
+    "flow_rays": 15960,
+    "wrong_flow_rays": 0,
+    "samples": [
+      {
+        "frame": 1,
+        "time_s": 0.0,
+        "rise_m": 0.0,
+        "wheel_turns": 0.0,
+        "pass_rays": 0,
+        "total_rays": 840,
+        "aperture_m2": 0.0
+      },
+      {
+        "frame": 25,
+        "time_s": 1.0,
+        "rise_m": 0.0,
+        "wheel_turns": 0.0,
+        "pass_rays": 0,
+        "total_rays": 840,
+        "aperture_m2": 0.0
+      },
+      {
+        "frame": 37,
+        "time_s": 1.5,
+        "rise_m": 0.0625,
+        "wheel_turns": -1.25,
+        "pass_rays": 105,
+        "total_rays": 840,
+        "aperture_m2": 0.0625
+      },
+      {
+        "frame": 49,
+        "time_s": 2.0,
+        "rise_m": 0.125,
+        "wheel_turns": -2.5,
+        "pass_rays": 210,
+        "total_rays": 840,
+        "aperture_m2": 0.125
+      },
+      {
+        "frame": 61,
+        "time_s": 2.5,
+        "rise_m": 0.1875,
+        "wheel_turns": -3.75,
+        "pass_rays": 315,
+        "total_rays": 840,
+        "aperture_m2": 0.1875
+      },
+      {
+        "frame": 73,
+        "time_s": 3.0,
+        "rise_m": 0.25,
+        "wheel_turns": -5.0,
+        "pass_rays": 420,
+        "total_rays": 840,
+        "aperture_m2": 0.25
+      },
+      {
+        "frame": 85,
+        "time_s": 3.5,
+        "rise_m": 0.3125,
+        "wheel_turns": -6.25,
+        "pass_rays": 525,
+        "total_rays": 840,
+        "aperture_m2": 0.3125
+      },
+      {
+        "frame": 97,
+        "time_s": 4.0,
+        "rise_m": 0.375,
+        "wheel_turns": -7.5,
+        "pass_rays": 630,
+        "total_rays": 840,
+        "aperture_m2": 0.375
+      },
+      {
+        "frame": 109,
+        "time_s": 4.5,
+        "rise_m": 0.4375,
+        "wheel_turns": -8.75,
+        "pass_rays": 735,
+        "total_rays": 840,
+        "aperture_m2": 0.4375
+      },
+      {
+        "frame": 121,
+        "time_s": 5.0,
+        "rise_m": 0.5,
+        "wheel_turns": -10.0,
+        "pass_rays": 840,
+        "total_rays": 840,
+        "aperture_m2": 0.5
+      },
+      {
+        "frame": 145,
+        "time_s": 6.0,
+        "rise_m": 0.5,
+        "wheel_turns": -10.0,
+        "pass_rays": 840,
+        "total_rays": 840,
+        "aperture_m2": 0.5
+      },
+      {
+        "frame": 157,
+        "time_s": 6.5,
+        "rise_m": 0.4375,
+        "wheel_turns": -8.75,
+        "pass_rays": 735,
+        "total_rays": 840,
+        "aperture_m2": 0.4375
+      },
+      {
+        "frame": 169,
+        "time_s": 7.0,
+        "rise_m": 0.375,
+        "wheel_turns": -7.5,
+        "pass_rays": 630,
+        "total_rays": 840,
+        "aperture_m2": 0.375
+      },
+      {
+        "frame": 181,
+        "time_s": 7.5,
+        "rise_m": 0.3125,
+        "wheel_turns": -6.249999,
+        "pass_rays": 525,
+        "total_rays": 840,
+        "aperture_m2": 0.3125
+      },
+      {
+        "frame": 193,
+        "time_s": 8.0,
+        "rise_m": 0.25,
+        "wheel_turns": -5.0,
+        "pass_rays": 420,
+        "total_rays": 840,
+        "aperture_m2": 0.25
+      },
+      {
+        "frame": 205,
+        "time_s": 8.5,
+        "rise_m": 0.1875,
+        "wheel_turns": -3.75,
+        "pass_rays": 315,
+        "total_rays": 840,
+        "aperture_m2": 0.1875
+      },
+      {
+        "frame": 217,
+        "time_s": 9.0,
+        "rise_m": 0.125,
+        "wheel_turns": -2.5,
+        "pass_rays": 210,
+        "total_rays": 840,
+        "aperture_m2": 0.125
+      },
+      {
+        "frame": 229,
+        "time_s": 9.5,
+        "rise_m": 0.0625,
+        "wheel_turns": -1.25,
+        "pass_rays": 105,
+        "total_rays": 840,
+        "aperture_m2": 0.0625
+      },
+      {
+        "frame": 241,
+        "time_s": 10.0,
+        "rise_m": 0.0,
+        "wheel_turns": -0.0,
+        "pass_rays": 0,
+        "total_rays": 840,
+        "aperture_m2": 0.0
+      }
+    ]
+  },
+  "LOD2": {
+    "file": "AGR-12_LOD2.glb",
+    "sha256": "c168b5a84b6fa4b74610e971fcfb71b31eb90f4464ce9af92d59afafdd04cc4f",
+    "XYZ": [
+      2.0,
+      1.6,
+      0.45
+    ],
+    "limits": [
+      [
+        -1.0,
+        0.0,
+        -0.225
+      ],
+      [
+        1.0,
+        1.6,
+        0.225
+      ]
+    ],
+    "triangles": 248,
+    "images": 3,
+    "materials": 1,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "uv0_texels_per_m_mean": 256.089,
+    "zero_area_faces": 0,
+    "zero_area_uv": 0,
+    "external_files": 0,
+    "frames": 241,
+    "wheel_lift_max_error_rad_m": [
+      4.046097160426143e-06,
+      3.131230669195517e-08
+    ],
+    "interference_excluding_seat": 0,
+    "flow_rays": 15960,
+    "wrong_flow_rays": 0,
+    "samples": [
+      {
+        "frame": 1,
+        "time_s": 0.0,
+        "rise_m": 0.0,
+        "wheel_turns": 0.0,
+        "pass_rays": 0,
+        "total_rays": 840,
+        "aperture_m2": 0.0
+      },
+      {
+        "frame": 25,
+        "time_s": 1.0,
+        "rise_m": 0.0,
+        "wheel_turns": 0.0,
+        "pass_rays": 0,
+        "total_rays": 840,
+        "aperture_m2": 0.0
+      },
+      {
+        "frame": 37,
+        "time_s": 1.5,
+        "rise_m": 0.0625,
+        "wheel_turns": -1.25,
+        "pass_rays": 105,
+        "total_rays": 840,
+        "aperture_m2": 0.0625
+      },
+      {
+        "frame": 49,
+        "time_s": 2.0,
+        "rise_m": 0.125,
+        "wheel_turns": -2.5,
+        "pass_rays": 210,
+        "total_rays": 840,
+        "aperture_m2": 0.125
+      },
+      {
+        "frame": 61,
+        "time_s": 2.5,
+        "rise_m": 0.1875,
+        "wheel_turns": -3.75,
+        "pass_rays": 315,
+        "total_rays": 840,
+        "aperture_m2": 0.1875
+      },
+      {
+        "frame": 73,
+        "time_s": 3.0,
+        "rise_m": 0.25,
+        "wheel_turns": -5.0,
+        "pass_rays": 420,
+        "total_rays": 840,
+        "aperture_m2": 0.25
+      },
+      {
+        "frame": 85,
+        "time_s": 3.5,
+        "rise_m": 0.3125,
+        "wheel_turns": -6.25,
+        "pass_rays": 525,
+        "total_rays": 840,
+        "aperture_m2": 0.3125
+      },
+      {
+        "frame": 97,
+        "time_s": 4.0,
+        "rise_m": 0.375,
+        "wheel_turns": -7.5,
+        "pass_rays": 630,
+        "total_rays": 840,
+        "aperture_m2": 0.375
+      },
+      {
+        "frame": 109,
+        "time_s": 4.5,
+        "rise_m": 0.4375,
+        "wheel_turns": -8.75,
+        "pass_rays": 735,
+        "total_rays": 840,
+        "aperture_m2": 0.4375
+      },
+      {
+        "frame": 121,
+        "time_s": 5.0,
+        "rise_m": 0.5,
+        "wheel_turns": -10.0,
+        "pass_rays": 840,
+        "total_rays": 840,
+        "aperture_m2": 0.5
+      },
+      {
+        "frame": 145,
+        "time_s": 6.0,
+        "rise_m": 0.5,
+        "wheel_turns": -10.0,
+        "pass_rays": 840,
+        "total_rays": 840,
+        "aperture_m2": 0.5
+      },
+      {
+        "frame": 157,
+        "time_s": 6.5,
+        "rise_m": 0.4375,
+        "wheel_turns": -8.75,
+        "pass_rays": 735,
+        "total_rays": 840,
+        "aperture_m2": 0.4375
+      },
+      {
+        "frame": 169,
+        "time_s": 7.0,
+        "rise_m": 0.375,
+        "wheel_turns": -7.5,
+        "pass_rays": 630,
+        "total_rays": 840,
+        "aperture_m2": 0.375
+      },
+      {
+        "frame": 181,
+        "time_s": 7.5,
+        "rise_m": 0.3125,
+        "wheel_turns": -6.249999,
+        "pass_rays": 525,
+        "total_rays": 840,
+        "aperture_m2": 0.3125
+      },
+      {
+        "frame": 193,
+        "time_s": 8.0,
+        "rise_m": 0.25,
+        "wheel_turns": -5.0,
+        "pass_rays": 420,
+        "total_rays": 840,
+        "aperture_m2": 0.25
+      },
+      {
+        "frame": 205,
+        "time_s": 8.5,
+        "rise_m": 0.1875,
+        "wheel_turns": -3.75,
+        "pass_rays": 315,
+        "total_rays": 840,
+        "aperture_m2": 0.1875
+      },
+      {
+        "frame": 217,
+        "time_s": 9.0,
+        "rise_m": 0.125,
+        "wheel_turns": -2.5,
+        "pass_rays": 210,
+        "total_rays": 840,
+        "aperture_m2": 0.125
+      },
+      {
+        "frame": 229,
+        "time_s": 9.5,
+        "rise_m": 0.0625,
+        "wheel_turns": -1.25,
+        "pass_rays": 105,
+        "total_rays": 840,
+        "aperture_m2": 0.0625
+      },
+      {
+        "frame": 241,
+        "time_s": 10.0,
+        "rise_m": 0.0,
+        "wheel_turns": -0.0,
+        "pass_rays": 0,
+        "total_rays": 840,
+        "aperture_m2": 0.0
+      }
+    ]
+  },
+  "collision": {
+    "file": "AGR-12_Collision.glb",
+    "sha256": "a46f5f249148bb1d6543b4b2d7f6314a7313cf2d0bf6ada0c704a7e42cac04d8",
+    "XYZ": [
+      2.0,
+      1.6,
+      0.45
+    ],
+    "limits": [
+      [
+        -1.0,
+        0.0,
+        -0.225
+      ],
+      [
+        1.0,
+        1.6,
+        0.225
+      ]
+    ],
+    "triangles": 12
+  },
+  "player": {
+    "nominal_height": 1.8,
+    "radius": 0.3,
+    "use_socket": [
+      -0.7,
+      0.492,
+      0.6
+    ],
+    "operator_to_blocker_m": 0.075,
+    "route_Z": [
+      -2,
+      2
+    ],
+    "route_X": -1.72,
+    "samples": 401,
+    "walker_to_blocker_m": 0.42,
+    "walker_to_operator_m": 0.42,
+    "plan_distance_to_wheel_rim_m": 0.7243,
+    "note": "Dry bank and approach envelope in isolated local coordinates only. No Atlas path, actual reach, water or controller test."
+  }
+}

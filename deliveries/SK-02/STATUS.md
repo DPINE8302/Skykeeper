@@ -29,3 +29,6 @@ Next: remaining presentation renders, archive SHA, PR and OneDrive website readb
 - WAL-02, DOR-01 and WAL-01: source, model, export, fresh Blender reimport and cloud tests recorded. No Unity approval; 0 buildings and 0 rooms claimed.
 - 52,840,457-byte ZIP, 70 interior file hashes rechecked + inventory. Receipt in [v001.json](v001.json). The production archive was handed to Alise in private cloud staging. OneDrive first-party browser transfer and fresh-download result are PENDING independently. No browser receipt claimed.
 - Four editable packed .blend sources including a fitted 144-frame latch/open/return bench, nine GLBs, maps and QA. [Technical handoff](README.md), [review dependencies only](L-02-fit.md). Next owner: CORE, isolated Unity material, orientation, LOD, collider, interaction and traversal tests. No source approval or shared scene changes.
+
+## 2026-12-15 17:10 UTC · delivery verified
+Supersedes pending upload flags in all earlier checkpoints and in the archive’s as-packed state. Alise verified the private OneDrive browser download byte-for-byte against the immutable local ZIP: 52,840,457 bytes, SHA-256 6d8d2b6d59ce8000b1b07b47ee2154a22456e84dc751b4be8e1d020be4b29d31. [Transfer evidence](https://github.com/DPINE8302/Skykeeper/issues/2#issuecomment-7743214816). WAL-02, DOR-01 and WAL-01 awaiting CORE. No edits to the archived files or world.

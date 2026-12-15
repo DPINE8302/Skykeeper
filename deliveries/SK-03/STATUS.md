@@ -15,3 +15,6 @@ AGR-01 at 2 × 2.4 × 2 m. 2954, 818, 248 triangles; 289 positions, four turns, 
 
 ## Cross-kit tests · 16:59 UTC
 AGR-02 [readback](review/AGR-02-readback.json) [door](review/Door.jpg) [apple transfer](review/Transfer.jpg): real WAL-02 and DOR-01, 201 poses, 100° open; 111 keyed poses with fold-away bail and lead apple, no intersections against AGR-01; procedural demonstration not physics. AGR-03 [readback](review/AGR-03-readback.json) [orchard check](review/orchard-proof.json): 0.6 × 2.5 × 0.7 m all LODs. 0.30 m rung intervals, four shoes at ground, no tree contact at TRE-02 offset. No gameplay, unreviewed. Gallery rendering. Upload pending.
+
+### Texture consolidation • 17:04 UTC
+[Workshop](review/Workshop.jpg) · [Perspective](review/Perspective.jpg) · [1.75 m reference](review/Scale.jpg) · [Tree fit](review/Harvest.jpg) · [PBR map pair](review/Materials.jpg). Optimized import alternative: 60 → 17 near glTF primitives total; all nine optional atlas GLBs clean-imported with matching vertex positions. Local staged source and receipts only. [Next-order notes](Lantern-backlog.md).

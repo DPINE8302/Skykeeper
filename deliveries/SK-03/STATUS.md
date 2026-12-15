@@ -1,0 +1,10 @@
+# SK-03 · Workshop / Pippa
+Batch 01 · Pippa (session /root/pippa) · 2026-12-15 16:42 UTC
+Base: f7062820bedb3c67f37333b9d51c5dc89fa27748 · work/SK-03 · Blender 4.3.2 / Python / GitHub repo operations. Cloud-only; local gh unconfirmed; OneDrive web verification pending, no plugin. Durable private fallback if needed.
+
+Building AGR-01 screw press → AGR-02 loaded harvest basket → AGR-03 pruning ladder. Consumer: L-03 Press bed in L3; preserve L1 catalogue code; Theo checks 1.5 × 2.4 m passage; Fern receives ladder footprint and reach. CORE reviews. 
+- Lantern overview: bright russet orchard against pale sunlit stone; cool lapis is a small focal accent.
+- Sheet-01 and Family-08: rake the press cheeks into four feet; band pronounced vertical staves. Rounded brass handgrips and woven basket, blue binding and short ladder feet recur.
+- Risk: a 2 m-wide press cannot come through a 1.5 m doorway assembled. Assemble at L-03 inside, preserve work aisle. Verify handle sweep and model a feasible loading path rather than tipping through the platen.
+
+Hold for independent review after issue evidence, ZIP verification and PR. No Unity acceptance implied.

@@ -1,0 +1,398 @@
+[
+  {
+    "sha256": "11f8f74a80de60b85f8221c66d405e1270963d70aa71c6c6528ad81451e9f358",
+    "bytes": 861988,
+    "mapCount": 8,
+    "materialIDs": [
+      "MAT-05_EndGrain",
+      "MAT-05_HandWornOak",
+      "MAT-05_Oak",
+      "MAT-08_Bronze",
+      "MAT-04_Brass",
+      "MAT-10_ScionStitch",
+      "MAT-10_GoldThread",
+      "MAT-03_Lapis"
+    ],
+    "primitives": 18,
+    "nodes": {
+      "BreadboardTop": [
+        0,
+        0,
+        0
+      ],
+      "COL_Box": [
+        0,
+        0.4000000059604645,
+        0
+      ],
+      "HarvestRunner": [
+        0,
+        0,
+        0
+      ],
+      "KeyedRail": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Bowl": [
+        -0.1080000028014183,
+        0.7940000295639038,
+        0.1720000058412552
+      ],
+      "SOCKET_Seat": [
+        -0.1080000028014183,
+        0.45500001311302185,
+        0.44999998807907104
+      ],
+      "SplayedTrestles": [
+        0,
+        0,
+        0
+      ],
+      "FUR-01_LOD0": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "BreadboardTop": {
+        "triangles": 620,
+        "boundsMin": [
+          -0.9,
+          -0.45,
+          0.702
+        ],
+        "boundsMax": [
+          0.9,
+          0.45,
+          0.794
+        ]
+      },
+      "HarvestRunner": {
+        "triangles": 312,
+        "boundsMin": [
+          0.4245,
+          -0.447,
+          0.524154
+        ],
+        "boundsMax": [
+          0.746,
+          0.444,
+          0.8
+        ]
+      },
+      "KeyedRail": {
+        "triangles": 380,
+        "boundsMin": [
+          -0.775,
+          -0.081,
+          0.1885
+        ],
+        "boundsMax": [
+          0.775,
+          0.066,
+          0.3935
+        ]
+      },
+      "SplayedTrestles": {
+        "triangles": 1248,
+        "boundsMin": [
+          -0.694,
+          -0.401,
+          0.0
+        ],
+        "boundsMax": [
+          0.694,
+          0.387,
+          0.7095
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 2560,
+    "minimumXYZ": [
+      -0.9,
+      -0.45,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.9,
+      0.45,
+      0.8
+    ],
+    "boundsXYZ_glTF": [
+      1.8,
+      0.8,
+      0.9
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "8c9937c4f4720f2d4f409fcba3487058ea41a28ca1d3e29488b89238afb404aa",
+    "bytes": 657300,
+    "mapCount": 6,
+    "materialIDs": [
+      "MAT-05_EndGrain",
+      "MAT-05_HandWornOak",
+      "MAT-05_Oak",
+      "MAT-10_ScionStitch",
+      "MAT-08_Bronze",
+      "MAT-04_Brass"
+    ],
+    "primitives": 12,
+    "nodes": {
+      "BreadboardTop": [
+        0,
+        0,
+        0
+      ],
+      "COL_Box": [
+        0,
+        0.4000000059604645,
+        0
+      ],
+      "HarvestRunner": [
+        0,
+        0,
+        0
+      ],
+      "KeyedRail": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Bowl": [
+        -0.1080000028014183,
+        0.7940000295639038,
+        0.1720000058412552
+      ],
+      "SOCKET_Seat": [
+        -0.1080000028014183,
+        0.45500001311302185,
+        0.44999998807907104
+      ],
+      "SplayedTrestles": [
+        0,
+        0,
+        0
+      ],
+      "FUR-01_LOD1": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "BreadboardTop": {
+        "triangles": 164,
+        "boundsMin": [
+          -0.9,
+          -0.45,
+          0.702
+        ],
+        "boundsMax": [
+          0.9,
+          0.45,
+          0.794
+        ]
+      },
+      "HarvestRunner": {
+        "triangles": 20,
+        "boundsMin": [
+          0.425,
+          -0.447,
+          0.553854
+        ],
+        "boundsMax": [
+          0.746,
+          0.444,
+          0.8
+        ]
+      },
+      "KeyedRail": {
+        "triangles": 48,
+        "boundsMin": [
+          -0.7685,
+          -0.066,
+          0.1885
+        ],
+        "boundsMax": [
+          0.7685,
+          0.0595,
+          0.3935
+        ]
+      },
+      "SplayedTrestles": {
+        "triangles": 360,
+        "boundsMin": [
+          -0.694,
+          -0.387,
+          0.0
+        ],
+        "boundsMax": [
+          0.694,
+          0.387,
+          0.7095
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 592,
+    "minimumXYZ": [
+      -0.9,
+      -0.45,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.9,
+      0.45,
+      0.8
+    ],
+    "boundsXYZ_glTF": [
+      1.8,
+      0.8,
+      0.9
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "0a8a675f647bc520fb3577f4d2e54649047773258646bc2c9ae1397e84acecda",
+    "bytes": 536444,
+    "mapCount": 4,
+    "materialIDs": [
+      "MAT-05_HandWornOak",
+      "MAT-10_Indigo",
+      "MAT-05_EndGrain",
+      "MAT-05_Oak"
+    ],
+    "primitives": 7,
+    "nodes": {
+      "BreadboardTop": [
+        0,
+        0,
+        0
+      ],
+      "COL_Box": [
+        0,
+        0.4000000059604645,
+        0
+      ],
+      "HarvestRunner": [
+        0,
+        0,
+        0
+      ],
+      "KeyedRail": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Bowl": [
+        -0.1080000028014183,
+        0.7940000295639038,
+        0.1720000058412552
+      ],
+      "SOCKET_Seat": [
+        -0.1080000028014183,
+        0.45500001311302185,
+        0.44999998807907104
+      ],
+      "SplayedTrestles": [
+        0,
+        0,
+        0
+      ],
+      "FUR-01_LOD2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "BreadboardTop": {
+        "triangles": 12,
+        "boundsMin": [
+          -0.9,
+          -0.45,
+          0.702
+        ],
+        "boundsMax": [
+          0.9,
+          0.45,
+          0.794
+        ]
+      },
+      "HarvestRunner": {
+        "triangles": 12,
+        "boundsMin": [
+          0.4255,
+          -0.4485,
+          0.793
+        ],
+        "boundsMax": [
+          0.7445,
+          0.4485,
+          0.8
+        ]
+      },
+      "KeyedRail": {
+        "triangles": 12,
+        "boundsMin": [
+          -0.7685,
+          -0.0595,
+          0.2155
+        ],
+        "boundsMax": [
+          0.7685,
+          0.0595,
+          0.3445
+        ]
+      },
+      "SplayedTrestles": {
+        "triangles": 168,
+        "boundsMin": [
+          -0.6825,
+          -0.387,
+          0.0
+        ],
+        "boundsMax": [
+          0.6825,
+          0.387,
+          0.7085
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 204,
+    "minimumXYZ": [
+      -0.9,
+      -0.45,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.9,
+      0.45,
+      0.8
+    ],
+    "boundsXYZ_glTF": [
+      1.8,
+      0.8,
+      0.9
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  }
+]

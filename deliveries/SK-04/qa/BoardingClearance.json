@@ -1,0 +1,54 @@
+{
+  "route_X": [
+    1.7,
+    3.2
+  ],
+  "height_m": 1.8,
+  "radius_m": 0.3,
+  "feet_y": 0.7,
+  "Z": 0.9,
+  "tested_box_XYZ": [
+    [
+      1.4,
+      0.702,
+      0.6
+    ],
+    [
+      3.5,
+      2.5,
+      1.2
+    ]
+  ],
+  "foot_tolerance_m": 0.002,
+  "method": "Triangle vs expanded swept axis-aligned prism, central straight boarding lane, no moving vessel/controller. Cabin, hull, deck and fender considered; supports below deck. Nominal capsule size not a published player spec.",
+  "render": {
+    "cutter": {
+      "triangles": 64632,
+      "clearance_overlaps": 0
+    },
+    "QUA-01": {
+      "triangles": 7608,
+      "clearance_overlaps": 0
+    },
+    "QUA-03": {
+      "triangles": 2224,
+      "clearance_overlaps": 0
+    }
+  },
+  "render_sha256": "482975515f6587c4ae4993c8646e15514a6eab62f6c558333fb1e3c70a5db629",
+  "collision": {
+    "cutter": {
+      "triangles": 596,
+      "clearance_overlaps": 0
+    },
+    "QUA-01": {
+      "triangles": 132,
+      "clearance_overlaps": 0
+    },
+    "QUA-03": {
+      "triangles": 12,
+      "clearance_overlaps": 0
+    }
+  },
+  "collision_sha256": "898e10556a35d020622a45c04f95517ca696690169d4fd2a99b890ea1c70adc1"
+}

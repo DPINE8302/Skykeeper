@@ -1,0 +1,290 @@
+{
+  "id": "QUA-01",
+  "Blender": "4.3.2",
+  "units": "metre, Y up",
+  "environment": "Cloud / clean Blender import (not Unity)",
+  "LOD0": {
+    "triangles": 7608,
+    "bounds": [
+      [
+        -1.5,
+        0.4,
+        -1.5
+      ],
+      [
+        1.5,
+        0.7,
+        1.5
+      ]
+    ],
+    "XYZ": [
+      3.0,
+      0.3,
+      3.0
+    ],
+    "texels_per_m_area_mean": 511.81,
+    "degenerate_faces": 0,
+    "degenerate_uv_triangles": 0,
+    "images": 4,
+    "external_files": 0,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "sockets": {
+      "SOCKET_BEARING_-1": [
+        0.0,
+        0.4,
+        0.75
+      ],
+      "SOCKET_BEARING_1": [
+        0.0,
+        0.4,
+        -0.75
+      ],
+      "SOCKET_JOIN_L": [
+        -1.5,
+        0.7,
+        -0.0
+      ],
+      "SOCKET_JOIN_R": [
+        1.5,
+        0.7,
+        -0.0
+      ],
+      "SOCKET_RUB": [
+        0.0,
+        0.53,
+        1.5
+      ],
+      "SOCKET_WALK": [
+        0.0,
+        0.7,
+        -0.0
+      ]
+    }
+  },
+  "LOD1": {
+    "triangles": 728,
+    "bounds": [
+      [
+        -1.5,
+        0.4,
+        -1.5
+      ],
+      [
+        1.5,
+        0.7,
+        1.5
+      ]
+    ],
+    "XYZ": [
+      3.0,
+      0.3,
+      3.0
+    ],
+    "texels_per_m_area_mean": 512.0,
+    "degenerate_faces": 0,
+    "degenerate_uv_triangles": 0,
+    "images": 4,
+    "external_files": 0,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ]
+  },
+  "LOD2": {
+    "triangles": 264,
+    "bounds": [
+      [
+        -1.5,
+        0.4,
+        -1.5
+      ],
+      [
+        1.5,
+        0.7,
+        1.5
+      ]
+    ],
+    "XYZ": [
+      3.0,
+      0.3,
+      3.0
+    ],
+    "texels_per_m_area_mean": 512.0,
+    "degenerate_faces": 0,
+    "degenerate_uv_triangles": 0,
+    "images": 4,
+    "external_files": 0,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ]
+  },
+  "boxes": {
+    "UCX_QUA-01_Beam00": [
+      [
+        -1.5,
+        0.4,
+        1.27
+      ],
+      [
+        1.5,
+        0.62,
+        1.5
+      ]
+    ],
+    "UCX_QUA-01_Beam01": [
+      [
+        -1.5,
+        0.4,
+        0.413
+      ],
+      [
+        1.5,
+        0.62,
+        0.587
+      ]
+    ],
+    "UCX_QUA-01_Beam02": [
+      [
+        -1.5,
+        0.4,
+        -0.587
+      ],
+      [
+        1.5,
+        0.62,
+        -0.413
+      ]
+    ],
+    "UCX_QUA-01_Beam03": [
+      [
+        -1.5,
+        0.4,
+        -1.5
+      ],
+      [
+        1.5,
+        0.62,
+        -1.27
+      ]
+    ],
+    "UCX_QUA-01_Noggin-1.0": [
+      [
+        -1.4855,
+        0.4,
+        0.587
+      ],
+      [
+        -1.3085,
+        0.62,
+        1.27
+      ]
+    ],
+    "UCX_QUA-01_Noggin-1.1": [
+      [
+        -1.4855,
+        0.4,
+        -0.413
+      ],
+      [
+        -1.3085,
+        0.62,
+        0.413
+      ]
+    ],
+    "UCX_QUA-01_Noggin-1.2": [
+      [
+        -1.4855,
+        0.4,
+        -1.27
+      ],
+      [
+        -1.3085,
+        0.62,
+        -0.587
+      ]
+    ],
+    "UCX_QUA-01_Noggin1.0": [
+      [
+        1.3085,
+        0.4,
+        0.587
+      ],
+      [
+        1.4855,
+        0.62,
+        1.27
+      ]
+    ],
+    "UCX_QUA-01_Noggin1.1": [
+      [
+        1.3085,
+        0.4,
+        -0.413
+      ],
+      [
+        1.4855,
+        0.62,
+        0.413
+      ]
+    ],
+    "UCX_QUA-01_Noggin1.2": [
+      [
+        1.3085,
+        0.4,
+        -1.27
+      ],
+      [
+        1.4855,
+        0.62,
+        -0.587
+      ]
+    ],
+    "UCX_QUA-01_Tread": [
+      [
+        -1.5,
+        0.62,
+        -1.5
+      ],
+      [
+        1.5,
+        0.7,
+        1.5
+      ]
+    ]
+  },
+  "snap": {
+    "coverage_tests": 6307,
+    "walk_spans": [
+      [
+        -4.5,
+        -1.5
+      ],
+      [
+        -1.5,
+        1.5
+      ],
+      [
+        1.5,
+        4.5
+      ]
+    ],
+    "collider_top": 0.7,
+    "step": 0,
+    "gap": 0,
+    "lake": 364.0,
+    "walk_world": 364.7
+  }
+}

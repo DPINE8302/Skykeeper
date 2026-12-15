@@ -1,0 +1,215 @@
+{
+  "stationX": [
+    -3.75,
+    -1.5,
+    1.5,
+    3.75
+  ],
+  "clusterZ": [
+    -0.75,
+    0.75
+  ],
+  "decks": 3,
+  "clusters": 8,
+  "cap_stringer_contacts": 32,
+  "post_heads": 32,
+  "foot_world_m": 360.4,
+  "sample_bed_world_m": 355.3,
+  "open_bed_gap_m": 5.1,
+  "shore_rise_m": 1.3,
+  "contact_points": [
+    {
+      "deck_centre": -3,
+      "contactX": -4.215,
+      "contactZ": -0.5,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": -3,
+      "contactX": -4.215,
+      "contactZ": -1.385,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": -3,
+      "contactX": -3.285,
+      "contactZ": -0.5,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": -3,
+      "contactX": -3.285,
+      "contactZ": -1.385,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": -3,
+      "contactX": -4.215,
+      "contactZ": 0.5,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": -3,
+      "contactX": -4.215,
+      "contactZ": 1.385,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": -3,
+      "contactX": -3.285,
+      "contactZ": 0.5,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": -3,
+      "contactX": -3.285,
+      "contactZ": 1.385,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": -3,
+      "contactX": -1.965,
+      "contactZ": -0.5,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": -3,
+      "contactX": -1.965,
+      "contactZ": -1.385,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": 0,
+      "contactX": -1.035,
+      "contactZ": -0.5,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": 0,
+      "contactX": -1.035,
+      "contactZ": -1.385,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": -3,
+      "contactX": -1.965,
+      "contactZ": 0.5,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": -3,
+      "contactX": -1.965,
+      "contactZ": 1.385,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": 0,
+      "contactX": -1.035,
+      "contactZ": 0.5,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": 0,
+      "contactX": -1.035,
+      "contactZ": 1.385,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": 0,
+      "contactX": 1.035,
+      "contactZ": -0.5,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": 0,
+      "contactX": 1.035,
+      "contactZ": -1.385,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": 3,
+      "contactX": 1.965,
+      "contactZ": -0.5,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": 3,
+      "contactX": 1.965,
+      "contactZ": -1.385,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": 0,
+      "contactX": 1.035,
+      "contactZ": 0.5,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": 0,
+      "contactX": 1.035,
+      "contactZ": 1.385,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": 3,
+      "contactX": 1.965,
+      "contactZ": 0.5,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": 3,
+      "contactX": 1.965,
+      "contactZ": 1.385,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": 3,
+      "contactX": 3.285,
+      "contactZ": -0.5,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": 3,
+      "contactX": 3.285,
+      "contactZ": -1.385,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": 3,
+      "contactX": 4.215,
+      "contactZ": -0.5,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": 3,
+      "contactX": 4.215,
+      "contactZ": -1.385,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": 3,
+      "contactX": 3.285,
+      "contactZ": 0.5,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": 3,
+      "contactX": 3.285,
+      "contactZ": 1.385,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": 3,
+      "contactX": 4.215,
+      "contactZ": 0.5,
+      "jointY": 0.4
+    },
+    {
+      "deck_centre": 3,
+      "contactX": 4.215,
+      "contactZ": 1.385,
+      "jointY": 0.4
+    }
+  ],
+  "limit": "Contact geometry, not ground, capacity or player validation."
+}

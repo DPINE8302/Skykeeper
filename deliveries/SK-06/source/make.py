@@ -26,11 +26,9 @@ for k,(id,c,m,s,w) in json.loads((D/'maps'/'recipes.json').read_text()).items():
  sep=nt.nodes.new('ShaderNodeSeparateColor');sep.location=(-160,20)
  nt.links.new(col.outputs['Color'],p.inputs['Base Color']);nt.links.new(orm.outputs['Color'],sep.inputs[0])
  nt.links.new(sep.outputs[1],p.inputs['Roughness']);nt.links.new(sep.outputs[2],p.inputs['Metallic'])
-for i,c in enumerate(('b6eaf6','4e9ad2','a3b5f6','fedcab','71cbd7','e5faff')):
- nt,p=principled('C'+str(i),'MAT-27 | Prism '+str(i),c,.10,.07)
- p.inputs['Emission Color'].default_value=p.inputs['Base Color'].default_value
- p.inputs['Emission Strength'].default_value=.20
- scales['C'+str(i)]=1
+nt,p=principled('Glass','MAT-27 | Star cut','b6eaf6',0,.07)
+img=texture(nt,'Prism_BaseColor.png','sRGB');img.location=(-330,120)
+nt.links.new(img.outputs['Color'],p.inputs['Base Color']);scales['Glass']=1.
 for k,c in [('Fixed','5585b4'),('Motion','df9e39'),('Trigger','25a875')]:
  principled(k,'Proxy | '+k,c,0,.6);scales[k]=1
 def b(p):return (p[0],-p[2],p[1])
@@ -103,6 +101,7 @@ class Build:
    self.face([rr[0][i],rr[0][j],rr[1][j],rr[1][i]],[(0,0),(dist,0),(dist,th),(0,th)],k)
  def box(self,origin,size,k,axis='z',e=0):
   x,y,z=[r/2 for r in size]
+  e=min(e,.75*min(x,y))
   pts=[(-x,-y),(x,-y),(x,y),(-x,y)] if not e else [(-x+e,-y),(x-e,-y),(x,-y+e),(x,y-e),(x-e,y),(-x+e,y),(-x,y-e),(-x,-y+e)]
   self.panel(origin,axis,pts,z*2,k)
  def rail(self,path,wide,th,k):
@@ -163,4 +162,6 @@ def mirror(parent):
   if zz>.495:zz=.495+(zz-.495)*.045/(max_depth-.495)
   m.v[h]=(x,-zz,z)
  return m.solid('OPT-01 | Solar bowl',parent)
+exec((D/'source'/'fork.py').read_text())
+exec((D/'source'/'prism.py').read_text())
 exec((D/'source'/'export.py').read_text())

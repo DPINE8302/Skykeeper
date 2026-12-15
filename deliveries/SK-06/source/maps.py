@@ -36,3 +36,13 @@ for k,(id,h,m,s,tile) in spec.items():
  for suf,a in (('BaseColor',col),('ORM',orm*255)):
   Image.fromarray(np.clip(a,0,255).astype('uint8')).save(base/(k+'_'+suf+'.png'))
 (base/'recipes.json').write_text(json.dumps(spec,indent=1))
+# Cut-glass colour study. The painterly reflected bands are an albedo treatment, not simulated ray tracing.
+u,v=np.meshgrid(np.arange(512)/512,np.arange(512)/512)
+def wave(a,b,q):return np.sin((a*u+b*v+q)*2*np.pi)
+spectrum=np.array([[31,61,145],[82,117,210],[165,146,240],[128,206,248],[182,234,246],[241,249,248],[254,187,148],[129,150,235],[14,110,183]])
+p=.45+.21*wave(1,-1,.13)+.16*wave(2,1,.1)+.064*wave(-2,3,.37)
+stripe=np.abs(wave(2,-1,.09))<.15
+p+=stripe*.08
+a=np.stack([np.interp(p,np.linspace(.07,.88,len(spectrum)),spectrum[:,i]) for i in range(3)],2)
+a+=22*(np.abs(wave(2,3,.11))<.07)[:,:,None]
+Image.fromarray(np.clip(a,0,255).astype('uint8')).save(base/'Prism_BaseColor.png')

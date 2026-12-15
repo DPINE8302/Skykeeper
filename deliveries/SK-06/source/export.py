@@ -19,6 +19,13 @@ def run(part,lod):
  if L==0:
   bpy.ops.file.pack_all()
   bpy.ops.wm.save_as_mainfile(filepath=str(D/'source'/(name+'.blend')),compress=True)
+ # Keep editable quads in the .blend; triangulate only ngons in the GLB export copy.
+ import bmesh
+ for o in root.children_recursive:
+  if o.type=='MESH':
+   bm=bmesh.new();bm.from_mesh(o.data)
+   bmesh.ops.triangulate(bm,faces=[f for f in bm.faces if len(f.verts)>4])
+   bm.to_mesh(o.data);bm.free();o.data.update()
  export_file(D/'glb'/(name+'_LOD'+str(L)+'.glb'),root)
  for o in root.children_recursive:
   if o.type=='MESH':print(o.name,'tri',sum(len(f.vertices)-2 for f in o.data.polygons))

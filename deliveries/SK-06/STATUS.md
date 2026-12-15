@@ -15,3 +15,9 @@ OPT-01 is a real authored model, tested in Blender 4.3.2, not in Unity. Fresh GL
 ![Mirror WIP](preview/01-pair.jpg)
 
 [LOD0 triangle wire](preview/01-wire.jpg) · [Readback](qa/OPT-01-reimport.json)
+
+## 16:53 UTC · mechanical fit
+
+OPT-02 fresh import: 3 × 4 × 1.5 m; 12,684 / 4,828 / 1,536 triangles. The first sweep exposed a narrow overlap of the tuning wheel against its bracket at LOD1. Cleared the bearing housing and verified the revised part across the proposed +5° to +42° elevation range. All 38 samples per LOD show no triangle overlap between the imported mirror and frame, deck or tuning wheel; neither the spindle nor the tuning wheel overlaps the fixed arch. Lowest clearance over the test floor: 1.050 m. This is a discrete offline fit test, not Unity continuous collision. Rear coupler at +0.53 m from the trunnion mates with −0.46 m at the mirror for 0.99 m total. The installed unit exceeds 3.6 m eaves; keep S-05 as an independent fork/service fit and leave the installed unit outside the workshop. Next: verify the receiver's clear line of sight separately, package collision proxies and route CORE evidence. Upload and Unity checks remain pending.
+
+![Trunnion study](preview/02-beauty.jpg)

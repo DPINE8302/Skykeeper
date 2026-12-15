@@ -1,8 +1,16 @@
-# SK-05 • Fern / Orchard vegetation
+# SK-05 · Lantern orchard · Fern
+3/3 distinct editable models through cloud QA. **Awaiting browser readback and CORE.** [Order #5](https://github.com/DPINE8302/Skykeeper/issues/5) · [Integration notes](README.md) · [v001 receipt](v001.json)
 
-**Owner** Fern · /root/fern · Batch 01 issue #5 · authorized by Director via Alise, 2026-12-15 16:40:29 UTC. Session start 16:41 UTC; private Git via authenticated GitHub connection, base f7062820bedb3c67f37333b9d51c5dc89fa27748. Isolated Dot Cloud folder, Blender 4.3.2, Git 2.56.1. Local GitHub CLI unsigned; GitHub read verified via app. 19 GiB shared cloud free at check. OneDrive website check pending, no upload claimed.
+![Near meshes](Preview/Showcase.jpg)
 
-**Work** work/SK-05 only. v001 target TRE-02, FLR2-01, FLR2-02. L1 Apple lane; preserve original site IDs. Check first clean reimport and orchard clearance before extending. Dependencies: #2 threshold approach; #3 ladder and harvest reach; #8 CORE Unity calibration and review. No approval here.
+| ID | Site | Full X × Y × Z (m) | Actual triangles (near / mid / far) |
+| --- | --- | --- | --- |
+| TRE-02 | C5, L1 | 4 × 4 × 4 | 4,733 / 931 / 160 |
+| FLR2-01 | C1, L1 | 0.95 × 0.64 × 0.95 | 4,841 / 880 / 160 |
+| FLR2-02 | C1, L1 | 1 × 0.60 × 1 | 4,084 / 672 / 148 |
 
-**17:01 UTC • Three source candidates.** All three near meshes exported and cleanly imported. [FLR2-02](meadow.jpg) 4,084 tris. [Cross-check](fit.jpg): actual WAL-02 and AGR-03 meshes, zero BVH triangle intersections across seven test placements; clearance from nominal lane edge ≥2.335 m. Peer models not included. Final far LOD pass in progress; browser storage pending. No Unity acceptance.
+[Player eye at 1.62 m](Preview/L1_EyeLine.jpg) · [AGR-03 ladder](Preview/L1_Harvest.jpg) · [WAL-02 approach](Preview/CrossFit.jpg) · [Four views](Preview/FourViews.jpg) · [All LODs](Preview/LODs.jpg) · [Materials](Pigments.jpg) · Wire: [apple](Preview/TRE-02_wire.jpg), [fern](Preview/FLR2-01_wire.jpg), [flowers](Preview/FLR2-02_wire.jpg).
 
+**Measured.** Nine clean Blender imports, three [masters reopened](Tests/reopen.json) with packed maps byte-matched to sources. [GLB checks](Tests/geometry.json): ground pins at zero, stem and phase on UV1, positive face areas, 18° signed distance to local slope. [Projected areas](Tests/silhouettes.json) include the alpha mask at four angles; revised mid/far fern and meadow coverage. [Peer test](Tests/peer_fit.json) on read-only exports: seven placements, zero triangle overlaps against ladder or threshold. One apple spur moved away from the overhead; target pick at (0, 2.65, +1.30) m. [Row study](Tests/row.json) uses bounds only; not world placement.
+
+**Release gates.** Local archive test passed (78 files), 11,307,913 bytes, SHA-256 `d85929fe619b61279e129d800373f354d7691cd6ec9e6fe7f0c4007b4d848430`. ZIP staged with Alise for authorized website-only OneDrive transfer. No binaries in Git; earlier WIP proofs superseded by Preview/ and Tests/. CORE still needs Unity URP/Mac validation: correct handedness, readable foliage at cutout mip changes, wind continuity, LOD crossfade, tree capsule, walk/camera, shadow cost and final site fit. No engine approval or runtime interaction claimed.

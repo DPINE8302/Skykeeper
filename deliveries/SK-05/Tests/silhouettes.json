@@ -1,0 +1,212 @@
+{
+  "TRE-02": {
+    "0": {
+      "LOD0": {
+        "pixels": 35863,
+        "IoUvsNear": 1.0,
+        "areaRatioVsNear": 1.0
+      },
+      "LOD1": {
+        "pixels": 33867,
+        "IoUvsNear": 0.9013,
+        "areaRatioVsNear": 0.9443
+      },
+      "LOD2": {
+        "pixels": 33745,
+        "IoUvsNear": 0.8134,
+        "areaRatioVsNear": 0.9409
+      }
+    },
+    "45": {
+      "LOD0": {
+        "pixels": 36899,
+        "IoUvsNear": 1.0,
+        "areaRatioVsNear": 1.0
+      },
+      "LOD1": {
+        "pixels": 34533,
+        "IoUvsNear": 0.9022,
+        "areaRatioVsNear": 0.9359
+      },
+      "LOD2": {
+        "pixels": 34262,
+        "IoUvsNear": 0.8228,
+        "areaRatioVsNear": 0.9285
+      }
+    },
+    "90": {
+      "LOD0": {
+        "pixels": 35387,
+        "IoUvsNear": 1.0,
+        "areaRatioVsNear": 1.0
+      },
+      "LOD1": {
+        "pixels": 32861,
+        "IoUvsNear": 0.9098,
+        "areaRatioVsNear": 0.9286
+      },
+      "LOD2": {
+        "pixels": 33290,
+        "IoUvsNear": 0.8638,
+        "areaRatioVsNear": 0.9407
+      }
+    },
+    "145": {
+      "LOD0": {
+        "pixels": 35740,
+        "IoUvsNear": 1.0,
+        "areaRatioVsNear": 1.0
+      },
+      "LOD1": {
+        "pixels": 33065,
+        "IoUvsNear": 0.8995,
+        "areaRatioVsNear": 0.9252
+      },
+      "LOD2": {
+        "pixels": 34466,
+        "IoUvsNear": 0.8313,
+        "areaRatioVsNear": 0.9644
+      }
+    }
+  },
+  "FLR2-01": {
+    "0": {
+      "LOD0": {
+        "pixels": 19828,
+        "IoUvsNear": 1.0,
+        "areaRatioVsNear": 1.0
+      },
+      "LOD1": {
+        "pixels": 18341,
+        "IoUvsNear": 0.6459,
+        "areaRatioVsNear": 0.925
+      },
+      "LOD2": {
+        "pixels": 17691,
+        "IoUvsNear": 0.6836,
+        "areaRatioVsNear": 0.8922
+      }
+    },
+    "45": {
+      "LOD0": {
+        "pixels": 19633,
+        "IoUvsNear": 1.0,
+        "areaRatioVsNear": 1.0
+      },
+      "LOD1": {
+        "pixels": 18290,
+        "IoUvsNear": 0.6245,
+        "areaRatioVsNear": 0.9316
+      },
+      "LOD2": {
+        "pixels": 17595,
+        "IoUvsNear": 0.6711,
+        "areaRatioVsNear": 0.8962
+      }
+    },
+    "90": {
+      "LOD0": {
+        "pixels": 18920,
+        "IoUvsNear": 1.0,
+        "areaRatioVsNear": 1.0
+      },
+      "LOD1": {
+        "pixels": 16866,
+        "IoUvsNear": 0.6053,
+        "areaRatioVsNear": 0.8914
+      },
+      "LOD2": {
+        "pixels": 16024,
+        "IoUvsNear": 0.6323,
+        "areaRatioVsNear": 0.8469
+      }
+    },
+    "145": {
+      "LOD0": {
+        "pixels": 19211,
+        "IoUvsNear": 1.0,
+        "areaRatioVsNear": 1.0
+      },
+      "LOD1": {
+        "pixels": 17502,
+        "IoUvsNear": 0.5687,
+        "areaRatioVsNear": 0.911
+      },
+      "LOD2": {
+        "pixels": 15952,
+        "IoUvsNear": 0.6122,
+        "areaRatioVsNear": 0.8304
+      }
+    }
+  },
+  "FLR2-02": {
+    "0": {
+      "LOD0": {
+        "pixels": 34568,
+        "IoUvsNear": 1.0,
+        "areaRatioVsNear": 1.0
+      },
+      "LOD1": {
+        "pixels": 30410,
+        "IoUvsNear": 0.7759,
+        "areaRatioVsNear": 0.8797
+      },
+      "LOD2": {
+        "pixels": 30012,
+        "IoUvsNear": 0.7128,
+        "areaRatioVsNear": 0.8682
+      }
+    },
+    "45": {
+      "LOD0": {
+        "pixels": 34630,
+        "IoUvsNear": 1.0,
+        "areaRatioVsNear": 1.0
+      },
+      "LOD1": {
+        "pixels": 30088,
+        "IoUvsNear": 0.7702,
+        "areaRatioVsNear": 0.8688
+      },
+      "LOD2": {
+        "pixels": 29535,
+        "IoUvsNear": 0.711,
+        "areaRatioVsNear": 0.8529
+      }
+    },
+    "90": {
+      "LOD0": {
+        "pixels": 34756,
+        "IoUvsNear": 1.0,
+        "areaRatioVsNear": 1.0
+      },
+      "LOD1": {
+        "pixels": 30353,
+        "IoUvsNear": 0.7629,
+        "areaRatioVsNear": 0.8733
+      },
+      "LOD2": {
+        "pixels": 27445,
+        "IoUvsNear": 0.6858,
+        "areaRatioVsNear": 0.7896
+      }
+    },
+    "145": {
+      "LOD0": {
+        "pixels": 36207,
+        "IoUvsNear": 1.0,
+        "areaRatioVsNear": 1.0
+      },
+      "LOD1": {
+        "pixels": 32070,
+        "IoUvsNear": 0.7851,
+        "areaRatioVsNear": 0.8857
+      },
+      "LOD2": {
+        "pixels": 31383,
+        "IoUvsNear": 0.7449,
+        "areaRatioVsNear": 0.8668
+      }
+    }
+  }
+}

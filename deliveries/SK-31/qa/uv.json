@@ -1,0 +1,152 @@
+{
+  "GLD-01_FootBody_L0": {
+    "triangles": 5216,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.5,
+      "leather": 512.31,
+      "pine": 512.08
+    }
+  },
+  "GLD-01_ReachBody_L0": {
+    "triangles": 3120,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.51,
+      "pine": 512.08
+    }
+  },
+  "GLD-01_TongueBody_L0": {
+    "triangles": 1904,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.51,
+      "pine": 512.0
+    }
+  },
+  "GLD-01_FootBody_L1": {
+    "triangles": 1896,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.51,
+      "leather": 512.03,
+      "pine": 512.13
+    }
+  },
+  "GLD-01_ReachBody_L1": {
+    "triangles": 832,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.52,
+      "pine": 512.13
+    }
+  },
+  "GLD-01_TongueBody_L1": {
+    "triangles": 696,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.53,
+      "pine": 512.0
+    }
+  },
+  "GLD-01_FootBody_L2": {
+    "triangles": 504,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 521.04,
+      "leather": 516.26,
+      "pine": 512.0
+    }
+  },
+  "GLD-01_ReachBody_L2": {
+    "triangles": 144,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 521.04,
+      "pine": 512.0
+    }
+  },
+  "GLD-01_TongueBody_L2": {
+    "triangles": 152,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 518.66,
+      "pine": 512.03
+    }
+  },
+  "GLD-02_FootBody_L0": {
+    "triangles": 6576,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.5,
+      "canvas": 512.45,
+      "pine": 512.11
+    }
+  },
+  "GLD-02_ReachBody_L0": {
+    "triangles": 3120,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.51,
+      "canvas": 512.27,
+      "pine": 512.1
+    }
+  },
+  "GLD-02_TongueBody_L0": {
+    "triangles": 1904,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.51,
+      "pine": 512.0
+    }
+  },
+  "GLD-02_FootBody_L1": {
+    "triangles": 2488,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 513.22,
+      "canvas": 512.24,
+      "pine": 512.43
+    }
+  },
+  "GLD-02_ReachBody_L1": {
+    "triangles": 832,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.5,
+      "pine": 512.42
+    }
+  },
+  "GLD-02_TongueBody_L1": {
+    "triangles": 696,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.97,
+      "pine": 512.01
+    }
+  },
+  "GLD-02_FootBody_L2": {
+    "triangles": 448,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 521.02,
+      "pine": 512.0
+    }
+  },
+  "GLD-02_ReachBody_L2": {
+    "triangles": 144,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 523.55,
+      "pine": 512.0
+    }
+  },
+  "GLD-02_TongueBody_L2": {
+    "triangles": 152,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 517.28,
+      "pine": 512.03
+    }
+  }
+}

@@ -23,6 +23,12 @@ def tracker(d):
         ids={k:v for r in rows for k,v in zip(r['ids'],r['parts'])}
         links=' '.join('#'+str(r['issue']) for r in rows)
         output.append(f"{batch:02} | {links} | {ratio(sum(ids.values()),len(ids))} | {ratio(sum(r['checks'] for r in rows),sum(r['tasks'] for r in rows))} | {sum(sum(r['reports'].values()) for r in rows)} | {sum(r['state'] in ('Blocked','On hold') for r in rows)}")
+    queue=d['plan']
+    output+=['','### Next work · proposed only','[Live queue](https://dpine8302.github.io/Skykeeper/#alise-next) · [Download briefs](https://dpine8302.github.io/Skykeeper/next-work.zip)','','Lead | Next unassigned study | IDs','---|---|---']
+    for lane in d['lanes']:
+        x=next((x for x in queue if x['owner']==lane['agent'] and x['stage']=='Parts'),None)
+        if not x:x=next(x for x in queue if x['key']=='QA-'+lane['agent'].upper())
+        output.append(f"{x['owner']} | {x['title']} | {', '.join(x['ids']) or x['key']}")
     output+=['','Checked ID rows count as reported builds. Only independent ledger records count as approved. The newest batch and then highest issue number wins for a repeated ID. Each batch keeps its own history. Agent focus shows the most recent open order.','',
              'This issue body is regenerated automatically. Put updates on the work threads. Use #9 for direction and #8 for review.']
     return '\n'.join(output)

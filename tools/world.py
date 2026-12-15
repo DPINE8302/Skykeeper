@@ -53,7 +53,9 @@ for k in 'LBCSMRK':
 add('RF-04','Storm through Lantern and onward crossing',['ZONE-L','RF-02','L6-B5'])
 add('WORLD','Continuous campaign',['RF-04',*['ZONE-'+k for k in regions],
     *[r['start']+'-'+r['end'] for r in roads]])
-add('RELEASE','Clean build, regression and player review',['WORLD'])
+finish=read('coordination/world/finish.json')
+for key,label,requires,owner,proof in finish:
+    add(key,label,requires.split())
 if set(extra)-set(p['sites'])-{b['id'] for b in p['buildings']}:
     raise ValueError('Unknown extra scope')
 if set(ledger)-set(nodes):
@@ -63,6 +65,7 @@ materials={m['id']:m for m in p['materials']}
 source={k:[a,materials[a['material']]] for k,a in source.items()}
 for b in p['buildings']:
     source[b['id']]=source['FIT-'+b['id']]=b
+source.update({k:proof for k,_,_,_,proof in finish})
 source.update(p['sites'])
 source.update({e['start']+'-'+e['end']:e for e in roads})
 valid={}

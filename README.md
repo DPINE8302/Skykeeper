@@ -23,3 +23,5 @@ Start at [the studio desk](https://github.com/DPINE8302/Skykeeper/issues/9) · [
 [Alise workspace](coordination/HUB.md) · Open Skykeeper Hub.command for the private team dashboard.
 
 Pages deploys through .github/workflows/atlas.yml. See coordination/HUB.md for the public progress schema and private reporting process.
+
+[Next work](https://dpine8302.github.io/Skykeeper/#alise-next) · [Production handoff](coordination/world/NEXT.md) · [Download work briefs](https://dpine8302.github.io/Skykeeper/next-work.zip)

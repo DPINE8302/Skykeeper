@@ -2,7 +2,7 @@
  const $=id=>document.getElementById(id), local=location.origin==='http://127.0.0.1:8769'
  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';')
  const repo='https://github.com/DPINE8302/Skykeeper'
- const names={0:'Overview',[-1]:'Inventory',[-2]:'Batches',9:'Director’s desk',7:'Discussion',8:'CORE review'}
+ const names={[-3]:'Next work',0:'Overview',[-1]:'Inventory',[-2]:'Batches',9:'Director’s desk',7:'Discussion',8:'CORE review'}
  const hints={ORDER:'Priority, deliverable, constraints, completion test and replaced order',ACK:'Call sign, session ID, branch, first proof and access gaps',UPDATE:'Part ID, measured result, evidence and next step',BLOCKED:'Impact, attempted fix and decision needed',HOLD:'Affected scope and conditions for resuming',HANDOFF:'Revision, PR, manifest, upload verification and defects',REVIEW:'Revision, independent test, decision and next owner'}
  const fmt=s=>new Date(s).toLocaleString([], {month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'})
  let jobs=[],data=null,selected=0,busy=false,stale=false,writing=false,tab='Tasks',pending=null
@@ -59,6 +59,47 @@
      return `<button data-kind="${k}"><small>${k}s</small><strong>${built} / ${all.length}</strong>${bar(built,all.length)}<span>${pct(built,all.length)} built · ${ok} approved</span></button>`
     }).join('')}</div>`
  }
+ const queueFilter={stage:'Pilot',owner:'',search:'',key:'SCALE'}
+ function nextWork(){
+   if(!progress?.plan)return '<p>Loading the work plan…</p>'
+   const choose=(field,title,values)=>`<select data-queue="${field}" aria-label="${title}"><option value="">${title}</option>${[...new Set(values)].map(v=>`<option ${v===queueFilter[field]?'selected':''}>${esc(v)}</option>`).join('')}</select>`
+   return `<div class=hubLine><h2>Next work</h2><a href="https://dpine8302.github.io/Skykeeper/next-work.zip">Download all briefs ↓</a></div>
+    <p>Proposals only. Finish the current handoff and recheck claims with Alise before assigning a new order. CORE reviews shared interfaces before rollout.</p>
+    <div class=hubFilters>${choose('stage','All stages',progress.plan.map(x=>x.stage))}${choose('owner','All leads',progress.plan.map(x=>x.owner))}
+    <input id=queueQuery type=search placeholder="Find L-02, a site or a test" aria-label="Search work plan" value="${esc(queueFilter.search)}"><button id=clearQueue>Reset</button></div>
+    <div id=nextChoices></div><div id=nextBrief></div>`
+ }
+ function bindQueue(){
+   if(!$('nextChoices'))return
+   function render(){
+     const matches=progress.plan.filter(x=>(!queueFilter.stage||x.stage===queueFilter.stage)&&(!queueFilter.owner||x.owner===queueFilter.owner)&&
+       [x.key,x.title,x.site,x.test,x.notes,...x.ids].join(' ').toLowerCase().includes(queueFilter.search.toLowerCase().trim()))
+     const current=matches.find(x=>x.key===queueFilter.key)||matches[0]
+     $('nextChoices').innerHTML=matches.length?`<label>${matches.length} briefs<select id=nextPick>${matches.map(x=>`<option value="${esc(x.key)}" ${current===x?'selected':''}>${esc(x.key+' · '+x.title+' · '+x.owner)}</option>`).join('')}</select></label>`:'<p>No matching proposals. Reset filters or check existing batches.</p>'
+     const box=$('nextBrief')
+     if(!current){box.innerHTML='';return}
+     $('nextPick').onchange=e=>{queueFilter.key=e.target.value;render()}
+     const x=current
+     const pending=x.passed?'Reviewed':x.needs.length?'Outstanding reviews · '+x.needs.join(', '):'No listed prerequisites. Check authorization and ownership.'
+     const scope=x.ids.map(id=>id+' · '+progress.items.find(it=>it.id===id).name)
+     const text=[x.stage+' · '+x.key+' · '+x.owner+' · '+x.title,'Proposed work only. Check #9 and existing claims before dispatch.',pending,x.notes,x.test,...scope.map(s=>'- [ ] '+s),'Record revision, measurements, renders or test recording, blockers and the next owner. CORE reviews in #8.'].join('\n')
+     box.innerHTML=`<small>${esc(x.stage)} · ${esc(x.owner)} · ${esc(x.key)}</small><h3>${esc(x.title)}</h3>
+       ${x.site?`<a href="#site-${x.site}"><img src="preview/sites/Site-${x.site}.webp" alt="Open site ${x.site}">View ${x.site} in the atlas →</a>`:''}
+       <p>${esc(x.notes)}</p><p><b>Proof to collect</b><br>${esc(x.test)}</p>
+       ${scope.map((s,i)=>`<div>${itemLink(x.ids[i])} · ${esc(s.split(' · ').slice(1).join(' · '))}</div>`).join('')}
+       <p class=hubFine>${esc(pending)}</p><button class=hubPrimary id=copyProposal>Copy proposal</button> <a href="#pipeline">Production guide →</a><pre hidden></pre>`
+     $('copyProposal').onclick=async e=>{
+       const b=e.currentTarget
+       try{await navigator.clipboard.writeText(text);b.textContent='Copied'}
+       catch{const pre=box.querySelector('pre');pre.hidden=false;pre.textContent=text;getSelection().selectAllChildren(pre)}
+     }
+   }
+   $('queueQuery').oninput=e=>{queueFilter.search=e.target.value;render()}
+   for(const el of document.querySelectorAll('[data-queue]'))el.onchange=()=>{queueFilter[el.dataset.queue]=el.value;queueFilter.key='';render()}
+   $('clearQueue').onclick=()=>{Object.assign(queueFilter,{search:'',owner:'',stage:'',key:''});paint()}
+   render()
+ }
+
  function register(n){
    if(!progress?.items)return '<p>Waiting for production records…</p>'
    const options=(field,label,choices)=>`<select aria-label="${label}" data-filter="${field}"><option value="">${label}</option>${choices.map(x=>`<option value="${x}" ${String(x)===filters[field]?'selected':''}>${field==='batch'?'Batch ':''}${x}</option>`).join('')}</select>`
@@ -108,7 +149,8 @@
 
  const drafts={}
  function route(){
-   const active=location.hash==='#alise'
+   const active=['#alise','#alise-next'].includes(location.hash)
+   if(location.hash==='#alise-next')selected=-3
    $('alise').hidden=!active
    document.querySelector('main').hidden=active
    if(active){window.scrollTo(0,0);if(jobs.length)sync()}
@@ -169,6 +211,7 @@
     <div class=hubLinks><a href="#pipeline">World plan</a><a href="#handoff">Downloads</a><a href="${repo}/blob/main/coordination/TEAM.md">Team guide ↗</a></div>`
  }
  function detail(n){
+   if(n===-3)return nextWork()
    if(n<0)return register(n)
    const j=jobs[n-1],r=row(n),o=order(n)
    const buttons=['Tasks','Thread','Brief']
@@ -188,10 +231,10 @@
  }
  function paint(){
    $('hubCounts').innerHTML=summary()
-   $('hubChannels').innerHTML=[0,-1,-2,9,7,8].map(n=>go(n,who(n))).join('')
+   $('hubChannels').innerHTML=[0,-3,-1,-2,9,7,8].map(n=>go(n,who(n))).join('')
    $('hubCrew').innerHTML=jobs.map((j,i)=>go(issue(i),`<span class=hubInitial>${j.agent[0]}</span><span><strong>${j.agent}</strong><span>${status(issue(i))}</span></span>`)).join('')
    $('hubDetail').innerHTML=selected?detail(selected):overview()
-   if(selected<0)bindRegister()
+   if(selected===-3)bindQueue();else if(selected<0)bindRegister()
    const pre=$('hubPrompt')
    if(pre){
      const copy=$('copyHubPrompt')
@@ -261,7 +304,7 @@
    const {channel,tab:t,check,art}=b.dataset
    if(channel==='-2'||channel==='-1'){filters.search='';filters.agent=filters.batch=filters.state=filters.kind='';filters.page=0}
    if(b.dataset.kind){filters.kind=b.dataset.kind;filters.page=0;filters.search='';filters.agent=filters.state=filters.batch='';select(-1);return}
-   if(channel!==undefined)select(+channel)
+   if(channel!==undefined){history.replaceState(null,'',+channel===-3?'#alise-next':'#alise');select(+channel)}
    if(t){tab=t;paint()}
    if(art&&typeof enlarge==='function')enlarge(art)
    if(check!==undefined&&!stale){
@@ -290,5 +333,5 @@
  }
  try{jobs=await (await fetch('briefs/index.json')).json();paint();route()}
  catch{$('hubNote').textContent='Unable to load work orders. Reload the page.'}
- setInterval(()=>{if(!$('alise').hidden&&!document.hidden&&!$('hubText').matches(':focus')&&!$('registerSearch')?.matches(':focus')&&!$('hubDetail').querySelector('details[open]'))sync()},60000)
+ setInterval(()=>{if(!$('alise').hidden&&!document.hidden&&!$('hubText').matches(':focus')&&!$('registerSearch')?.matches(':focus')&&!$('queueQuery')?.matches(':focus')&&!$('hubDetail').querySelector('details[open]'))sync()},60000)
 })()

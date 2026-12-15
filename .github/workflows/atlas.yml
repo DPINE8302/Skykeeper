@@ -34,6 +34,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 tools/progress.py > docs/progress.json
+      - run: python3 tools/queue_plan.py docs/progress.json docs/next-work.zip
       - run: python3 tools/progress_card.py docs/progress.json > docs/progress.svg
       - run: python3 tools/tracker.py docs/progress.json docs/progress.csv > "$RUNNER_TEMP/board.md"
       - name: Update the private GitHub tracker

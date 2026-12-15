@@ -106,3 +106,9 @@
 #regResults table{margin-top:12px}
 #regResults button:disabled{opacity:.45}
 @media(max-width:620px){.worldTotals{gap:7px}#alise .worldTotals button{padding:9px}.worldTotals strong{font-size:16px}.worldTotals span{font-size:11px}}
+#nextPick{display:block;width:100%;margin:6px 0 18px;text-overflow:ellipsis}
+#nextBrief:not(:empty){background:var(--tile);border-radius:18px;padding:clamp(16px,3vw,32px);overflow-wrap:anywhere}
+#alise #nextBrief h3{font-size:clamp(23px,3vw,34px);margin:10px 0 18px}
+#nextBrief img{max-height:280px;object-fit:cover;margin:0 0 9px}
+#nextBrief p{margin:16px 0}
+#copyProposal{margin-right:14px}

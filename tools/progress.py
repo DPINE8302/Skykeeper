@@ -2,6 +2,7 @@
 from datetime import datetime
 import json, re
 import world
+from queue_plan import generate
 from pathlib import Path
 
 JOBS=json.loads((Path(__file__).resolve().parents[1]/'docs/briefs/index.json').read_text())
@@ -112,7 +113,7 @@ def summarize(rows,reviews,time):
                           reports={k:sum(o['reports'][k] for o in group) for k in focus['reports']},
                           last=max(o['last'] for o in group),
                           **{k:sum(o[k] for o in group) for k in ('checks','tasks')}))
-    return dict(asOf=minute(time),lanes=lanes,orders=orders,items=items,assets=len(reviews['assets']),
+    return dict(plan=generate(items,approved|set(reviews.get("gates",[]))),asOf=minute(time),lanes=lanes,orders=orders,items=items,assets=len(reviews['assets']),
                 buildings=len(reviews['houses']),rooms=len(reviews.get('rooms',[])))
 
 if __name__=='__main__':

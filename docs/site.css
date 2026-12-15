@@ -3,3 +3,19 @@
 @media(max-width:960px){.hero,.three{grid-template-columns:1fr}.pin span{display:none}.pin{font-size:12px;padding:4px 7px}nav{gap:15px}.hero aside{padding:14px}.hero aside h3{margin:6px 0}}@media(max-width:700px){.grid{grid-template-columns:1fr}nav a:first-child{font-size:14px}.tag{margin-left:0}section{padding:25px 0}td,th{padding:7px}.row{gap:5px}button,select{padding:6px 8px}}@media print{nav,button,select,dialog{display:none}article,section{break-before:page}#atlas{break-before:auto}body{print-color-adjust:exact;-webkit-print-color-adjust:exact}figure,table{break-inside:avoid}}
 
 #orders td:first-child{white-space:nowrap;color:var(--g)}
+.site-image {
+ display:block;
+ width:100%;
+ padding:0;
+ border:0;
+ background:transparent;
+}
+.site-image img {
+ display:block;
+ width:100%;
+ height:auto;
+}
+.site-image:focus-visible {
+ outline:2px solid var(--g);
+ outline-offset:3px;
+}

@@ -6,8 +6,31 @@ function save(k,content){
  if(content==null&&F[k]){a.href=F[k];a.click();return}
  let link=URL.createObjectURL(new Blob([content??bytes(k)]));a.href=link;a.click();setTimeout(()=>URL.revokeObjectURL(link),30000)
 }
-function enlarge(k){el('large').src=F[k];el('imgtitle').textContent=k;el('savepic').onclick=()=>save(k);el('viewer').showModal()}
+function enlarge(k, title=k, alt=title){
+ el('large').src=F[k];el('large').alt=alt;el('imgtitle').textContent=title;el('savepic').onclick=()=>save(k);el('viewer').showModal()
+}
 function pic(k){return `<img loading="lazy" src="${url(k)}" alt="${k}" tabindex="0" onclick="enlarge('${k}')" onkeydown="if(event.key==='Enter')this.click()">`}
+function siteFigure(id, name, description){
+ const file='Site-'+id+'.webp'
+ F[file]='art/sites/'+file
+ const figure=document.createElement('figure')
+ const button=document.createElement('button')
+ button.className='site-image'
+ button.type='button'
+ button.setAttribute('aria-haspopup','dialog')
+ button.setAttribute('aria-label','Enlarge concept art for '+name)
+ button.onclick=()=>enlarge(file,id+' · '+name,description)
+ const image=document.createElement('img')
+ image.src='preview/sites/'+file
+ image.alt=description
+ image.width=720
+ image.height=405
+ button.append(image)
+ const caption=document.createElement('figcaption')
+ caption.textContent='Site concept art'
+ figure.append(button,caption)
+ return figure
+}
 const story=[
 ['Turn the lighthouse lens until the split sun falls across the channel. Its sweep reveals the western berth.','A pruning ledger ends mid-season. The irrigation gate still opens at dawn.','Solo woodwind over water and orchard insects.','Beacon aligned · ship released'],
 ['Align the bell gear with the slipway marks. Sound the departure sequence to raise the cradle.','An unfinished hull sits beneath the last departure manifest. The same seal appears at the forest intake.','A single bell, timber strain and answering echoes.','Bell indexed · forest bearing'],
@@ -68,7 +91,11 @@ function draw(){
 }
 function choose(id,reset=false){
  chosen=id;if(reset)el('all').checked=false;el('hide').checked=false;el('pick').value=id;let i=R.findIndex(r=>r.ids.includes(id)),r=R[i],p=P[id],c=D.cameras[2*i+(i===6&&id!=='R5'?0:1)]
- el('detail').innerHTML=`<small>${id} &nbsp; / &nbsp; ${r.name}</small><h3>${p.name}</h3>${pic(c.source)}<figcaption>Regional view · ${c.id} at ${c.anchor}</figcaption><b class=key>X ${p.x} &nbsp; Y ${p.y} &nbsp; Z ${p.z}</b><p class=thin>${p.layer} · surface ${p.surface} m</p><p>${story[i][0]}</p><a href="#${r.key}">Compare views →</a><a href="#district-${r.key}-${id}">Site plan →</a>`;draw()
+ const description=window.siteArtwork[id]
+ const detail=el('detail')
+ detail.innerHTML=`<small>${id} &nbsp; / &nbsp; ${r.name}</small><h3>${p.name}</h3>${description?'':`<figure>${pic(c.source)}<figcaption>Regional view · ${c.id} at ${c.anchor}</figcaption></figure>`}<b class=key>X ${p.x} &nbsp; Y ${p.y} &nbsp; Z ${p.z}</b><p class=thin>${p.layer} · surface ${p.surface} m</p><p>${story[i][0]}</p><a href="#${r.key}">Compare views →</a><a href="#district-${r.key}-${id}">Site plan →</a>`
+ if(description)detail.querySelector('h3').after(siteFigure(id,p.name,description))
+ draw()
 }
 for(let id of ['route','all','hide'])el(id).onchange=draw
 paper.onpointermove=e=>{let b=paper.getBoundingClientRect(),u=(e.clientX-b.left)/b.width*1000,v=(e.clientY-b.top)/b.height*hh,q=idx(u,v);el('read').textContent='X '+Math.round(u*8-4096)+'   Z '+Math.round(2304-v*8)+(land[q]?'   ·   terrain '+(H[q]*unit).toFixed(1)+' m'+(W[q]?'   ·   water '+(W[q]*unit).toFixed(1)+' m':''):'   ·   outside proposed land')}

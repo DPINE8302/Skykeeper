@@ -1,0 +1,23 @@
+{
+  "samples": [
+    {
+      "lod": 0,
+      "angles": 144,
+      "minimumSampledSupportM": 0.009916,
+      "maximumSampledSupportM": 0.012
+    },
+    {
+      "lod": 1,
+      "angles": 144,
+      "minimumSampledSupportM": 0.011636,
+      "maximumSampledSupportM": 0.016
+    },
+    {
+      "lod": 2,
+      "angles": 144,
+      "minimumSampledSupportM": 0.0012,
+      "maximumSampledSupportM": 0.020635
+    }
+  ],
+  "scope": "Actual two-sided rim and underside elevation agreement at 0.742 m. 144 angle samples at each LOD, 0.2 mm radial interval along ellipse parameter. Sampled widths, not exact continuous minima."
+}

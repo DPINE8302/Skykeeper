@@ -1,0 +1,378 @@
+{
+  "L-03": {
+    "origin": [
+      18.0,
+      17.88
+    ],
+    "wallWidth": 0.2,
+    "openLeaves": [
+      [
+        12.65,
+        -0.1,
+        12.85,
+        1.6
+      ],
+      [
+        12.65,
+        5.9,
+        12.85,
+        7.6
+      ],
+      [
+        5.9,
+        0.65,
+        7.6,
+        0.85
+      ]
+    ],
+    "swingReserve": [
+      [
+        12.65,
+        -0.1,
+        14.35,
+        1.6
+      ],
+      [
+        12.65,
+        5.9,
+        14.35,
+        7.6
+      ],
+      [
+        5.9,
+        0.65,
+        7.6,
+        2.35
+      ]
+    ],
+    "otherReserve": [
+      [
+        9,
+        9,
+        13,
+        13
+      ],
+      [
+        17.1,
+        10.375,
+        18.9,
+        12.45
+      ]
+    ],
+    "route": [
+      [
+        13.5,
+        -1
+      ],
+      [
+        13.5,
+        14.44
+      ],
+      [
+        18.0,
+        14.44
+      ],
+      [
+        18.0,
+        16.618
+      ],
+      [
+        18.0,
+        16.078
+      ],
+      [
+        18.0,
+        16.618
+      ],
+      [
+        18.0,
+        14.44
+      ],
+      [
+        13.5,
+        14.44
+      ],
+      [
+        13.5,
+        -1
+      ]
+    ],
+    "stats": [
+      {
+        "lod": 0,
+        "stove": [
+          17.3,
+          17.08,
+          18.7,
+          17.88
+        ],
+        "sweptPot": [
+          17.8,
+          16.666,
+          18.2,
+          17.566
+        ],
+        "doorSwingMin": 9.70025,
+        "wallGap": 0.02,
+        "pathSamples": 2274,
+        "radius": 0.3,
+        "pathMargin": 0.162,
+        "lidOnlyRays": 109,
+        "maxLidOnlyReach": 0.577865,
+        "handRays": 218,
+        "stoveIntersections": 0,
+        "maxHandReach": 0.60224,
+        "withdrawalSamples": 109,
+        "minTrunkToPot": 0.288,
+        "knobSamples": 85,
+        "maxKnobReach": 0.592253
+      },
+      {
+        "lod": 1,
+        "stove": [
+          17.3,
+          17.08,
+          18.7,
+          17.88
+        ],
+        "sweptPot": [
+          17.8,
+          16.666,
+          18.2,
+          17.566
+        ],
+        "doorSwingMin": 9.70025,
+        "wallGap": 0.02,
+        "pathSamples": 2274,
+        "radius": 0.3,
+        "pathMargin": 0.162,
+        "lidOnlyRays": 109,
+        "maxLidOnlyReach": 0.577865,
+        "handRays": 218,
+        "stoveIntersections": 0,
+        "maxHandReach": 0.60224,
+        "withdrawalSamples": 109,
+        "minTrunkToPot": 0.288,
+        "knobSamples": 85,
+        "maxKnobReach": 0.592253
+      },
+      {
+        "lod": 2,
+        "stove": [
+          17.3,
+          17.08,
+          18.7,
+          17.88
+        ],
+        "sweptPot": [
+          17.8,
+          16.666,
+          18.2,
+          17.566
+        ],
+        "doorSwingMin": 9.70025,
+        "wallGap": 0.02,
+        "pathSamples": 2274,
+        "radius": 0.3,
+        "pathMargin": 0.162,
+        "lidOnlyRays": 109,
+        "maxLidOnlyReach": 0.577865,
+        "handRays": 218,
+        "stoveIntersections": 0,
+        "maxHandReach": 0.60224,
+        "withdrawalSamples": 109,
+        "minTrunkToPot": 0.288,
+        "knobSamples": 85,
+        "maxKnobReach": 0.592253
+      }
+    ]
+  },
+  "L-04": {
+    "origin": [
+      10.5,
+      17.88
+    ],
+    "wallWidth": 0.2,
+    "openLeaves": [
+      [
+        12.65,
+        -0.1,
+        12.85,
+        1.6
+      ],
+      [
+        8.9,
+        3.65,
+        10.6,
+        3.85
+      ],
+      [
+        3.65,
+        11.9,
+        3.85,
+        13.6
+      ],
+      [
+        12.65,
+        11.9,
+        12.85,
+        13.6
+      ]
+    ],
+    "swingReserve": [
+      [
+        12.65,
+        -0.1,
+        14.35,
+        1.6
+      ],
+      [
+        8.9,
+        3.65,
+        10.6,
+        5.35
+      ],
+      [
+        3.65,
+        11.9,
+        5.35,
+        13.6
+      ],
+      [
+        12.65,
+        11.9,
+        14.35,
+        13.6
+      ]
+    ],
+    "otherReserve": [],
+    "route": [
+      [
+        13.5,
+        -1
+      ],
+      [
+        13.5,
+        14.44
+      ],
+      [
+        10.5,
+        14.44
+      ],
+      [
+        10.5,
+        16.618
+      ],
+      [
+        10.5,
+        16.078
+      ],
+      [
+        10.5,
+        16.618
+      ],
+      [
+        10.5,
+        14.44
+      ],
+      [
+        13.5,
+        14.44
+      ],
+      [
+        13.5,
+        -1
+      ]
+    ],
+    "stats": [
+      {
+        "lod": 0,
+        "stove": [
+          9.8,
+          17.08,
+          11.2,
+          17.88
+        ],
+        "sweptPot": [
+          10.3,
+          16.666,
+          10.7,
+          17.566
+        ],
+        "doorSwingMin": 3.63357,
+        "wallGap": 0.02,
+        "pathSamples": 2124,
+        "radius": 0.3,
+        "pathMargin": 0.162,
+        "lidOnlyRays": 109,
+        "maxLidOnlyReach": 0.577865,
+        "handRays": 218,
+        "stoveIntersections": 0,
+        "maxHandReach": 0.60224,
+        "withdrawalSamples": 109,
+        "minTrunkToPot": 0.288,
+        "knobSamples": 85,
+        "maxKnobReach": 0.592253
+      },
+      {
+        "lod": 1,
+        "stove": [
+          9.8,
+          17.08,
+          11.2,
+          17.88
+        ],
+        "sweptPot": [
+          10.3,
+          16.666,
+          10.7,
+          17.566
+        ],
+        "doorSwingMin": 3.63357,
+        "wallGap": 0.02,
+        "pathSamples": 2124,
+        "radius": 0.3,
+        "pathMargin": 0.162,
+        "lidOnlyRays": 109,
+        "maxLidOnlyReach": 0.577865,
+        "handRays": 218,
+        "stoveIntersections": 0,
+        "maxHandReach": 0.60224,
+        "withdrawalSamples": 109,
+        "minTrunkToPot": 0.288,
+        "knobSamples": 85,
+        "maxKnobReach": 0.592253
+      },
+      {
+        "lod": 2,
+        "stove": [
+          9.8,
+          17.08,
+          11.2,
+          17.88
+        ],
+        "sweptPot": [
+          10.3,
+          16.666,
+          10.7,
+          17.566
+        ],
+        "doorSwingMin": 3.63357,
+        "wallGap": 0.02,
+        "pathSamples": 2124,
+        "radius": 0.3,
+        "pathMargin": 0.162,
+        "lidOnlyRays": 109,
+        "maxLidOnlyReach": 0.577865,
+        "handRays": 218,
+        "stoveIntersections": 0,
+        "maxHandReach": 0.60224,
+        "withdrawalSamples": 109,
+        "minTrunkToPot": 0.288,
+        "knobSamples": 85,
+        "maxKnobReach": 0.592253
+      }
+    ]
+  },
+  "basis": "Local plan X=baseX minus Blender X; depth=baseD plus Blender Y. Solid walls and leaves are proxies. Full swing tested against stove and swept pot; dynamic carry assumes simultaneous backstep. Radius .30, crouched shoulders \u00b1.15 m and 0.21 m forward. No IK, steam, bodily dynamics, or Unity approval."
+}

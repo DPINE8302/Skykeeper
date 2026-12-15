@@ -9,7 +9,7 @@
  let progress=null
  const lane=n=>progress?.lanes[n-1]
  const order=n=>progress?.orders?.find(o=>o.issue===n)
- const agent=n=>names[n]||order(n)?.agent||jobs[n-1]?.agent
+ const agent=n=>names[n]||order(n)?.agent||jobs[n-1]?.agent||'Order #'+n
  const issue=i=>lane(i+1)?.issue||i+1
  const pct=(a,b)=>b?Math.round(1000*a/b)/10+'%':'—'
  const count=a=>a.filter(Boolean).length
@@ -105,7 +105,7 @@
    const options=(field,label,choices)=>`<select aria-label="${label}" data-filter="${field}"><option value="">${label}</option>${choices.map(x=>`<option value="${x}" ${String(x)===filters[field]?'selected':''}>${field==='batch'?'Batch ':''}${x}</option>`).join('')}</select>`
    const batches=[...new Set(progress.orders.map(o=>o.batch))].reverse()
    return `<div class=hubLine><h2>${n===-1?'Production inventory':'Batch history'}</h2><a href="https://dpine8302.github.io/Skykeeper/progress.csv" download>Published CSV ↓</a></div>
-     <p>${n===-1?'One row per ID. The latest assignment sets its current build state. Select an ID for its original plan.':'Each batch keeps its own checklist history. Choose an order for its report and signoffs.'}</p>
+     <p>${n===-1?'Select an ID to open its blueprint.':'Each batch keeps its own checklist history. Choose an order for its report and signoffs.'}</p>
      <div class=hubFilters>${n===-1?options('kind','All types',kinds)+options('state','All states',['Unassigned','Assigned','Built','Not built','Approved','Pending approval','Blocked']):''}
        ${options('agent','All agents',jobs.map(j=>j.agent))}${options('batch','All batches',batches)}
        <input id=registerSearch type=search aria-label="Search records" placeholder="Search ID, name or site" value="${esc(filters.search)}"><button id=resetRegister>Reset</button></div>
@@ -124,7 +124,7 @@
          const ids=new Map(group.flatMap(o=>o.ids.map((id,i)=>[id,o.parts[i]])))
          const done=count([...ids.values()])
          return `<h3>Batch ${b}</h3><p>${done}/${ids.size} IDs built · ${pct(done,ids.size)} · ${group.reduce((a,o)=>a+reports(o),0)} reports</p>
-           <div class=scroll><table><thead><tr><th>Order</th><th>Agent</th><th>State</th><th>Built</th><th>Tasks</th><th>Reports</th></tr></thead><tbody>${group.map(o=>`<tr><td>${go(o.issue,o.key)}</td><td>${o.agent}</td><td>${o.state}${o.unknown?' · Check IDs':''}</td><td>${count(o.parts)}/${o.ids.length}</td><td>${o.checks}/${o.tasks}</td><td>${reports(o)}</td></tr>`).join('')}</tbody></table></div>`
+           <div class=scroll><table><thead><tr><th>Order</th><th>Agent</th><th>State</th><th>Built</th><th>Tasks</th><th>Reports</th></tr></thead><tbody>${group.map(o=>`<tr class=batchRow><td>${go(o.issue,o.key)}</td><td>${o.agent}</td><td>${o.state}${o.unknown?' · Check IDs':''}</td><td>${count(o.parts)}/${o.ids.length}</td><td>${o.checks}/${o.tasks}</td><td>${reports(o)}</td></tr>`).join('')}</tbody></table></div>`
        }).join(''):'<p>No matching orders.</p>'
        return
      }
@@ -137,7 +137,7 @@
      $('regResults').innerHTML=`<p>${list.length} records · ${list.filter(it=>it.built).length} built · ${list.filter(it=>it.approved).length} approved</p>
        <div class=hubLine><button id=prevReg ${page?'':'disabled'}>Previous</button>Page ${page+1} / ${pages}<button id=nextReg ${page+1<pages?'':'disabled'}>Next</button></div>
        <div class=scroll><table><thead><tr><th>ID</th><th>Name</th><th>Site</th><th>Agent / Batch</th><th>Production</th><th>Review</th></tr></thead><tbody>
-       ${list.slice(page*20,page*20+20).map(it=>`<tr><td>${itemLink(it.id)}</td><td>${esc(it.name)}</td><td>${esc(it.site)}</td><td>${it.issue?go(it.issue,it.agent+' / '+it.batch):'—'}</td><td>${it.state}</td><td>${it.approved?'Approved':'—'}</td></tr>`).join('')}</tbody></table></div>`
+       ${list.slice(page*20,page*20+20).map(it=>`<tr class=inventoryRow><td>${itemLink(it.id)}</td><td>${esc(it.name)}</td><td>${esc(it.site)}</td><td>${it.issue?go(it.issue,it.agent+' / '+it.batch):'—'}</td><td>${it.state}</td><td>${it.approved?'Approved':'Pending'}</td></tr>`).join('')}</tbody></table></div>`
      $('prevReg').onclick=()=>{filters.page--;refresh()}
      $('nextReg').onclick=()=>{filters.page++;refresh()}
    }
@@ -255,15 +255,20 @@
    $('runReset').onclick=()=>{scenario={};simulate();$('pricing').open=true}
    draw()
  }
+ const destinations={alise:0,usage:-5,renders:-4,'alise-next':-3,inventory:-1,batches:-2}
+ function channelHash(n){
+   return '#'+(Object.keys(destinations).find(k=>destinations[k]===n)||'thread-'+n)
+ }
  function route(){
-   const active=['#alise','#alise-next','#renders','#usage'].includes(location.hash)
-   if(location.hash==='#usage')selected=-5
-   else if(location.hash==='#renders')selected=-4
-   else if(location.hash==='#alise-next')selected=-3
-   else if(location.hash==='#alise'&&selected===-5)selected=0
-   $('alise').hidden=!active
-   document.querySelector('main').hidden=active
-   if(active){window.scrollTo(0,0);if(jobs.length)sync()}
+   const hash=location.hash.slice(1)
+   const n=/^thread-[1-9][0-9]{0,7}$/.test(hash)?Number(hash.slice(7)):Object.hasOwn(destinations,hash)?destinations[hash]:null
+   $('alise').hidden=n===null
+   document.querySelector('main').hidden=n!==null
+   if(n===null)return
+   if(!jobs.length){selected=n;return}
+   if(selected!==n)select(n)
+   window.scrollTo(0,0)
+   if(!progress||!progress.asOf||Date.now()-progress.asOf*1000>60000)sync()
  }
  window.addEventListener('hashchange',route)
  route()
@@ -343,7 +348,13 @@
  }
  function paint(){
    $('alise').classList.toggle('usageMode',selected===-5)
-   $('hubCounts').innerHTML=summary()
+   $('hubCounts').innerHTML=selected===0?summary():''
+   $('hubNote').hidden=selected!==0
+   const opts=(n,name)=>`<option value="${n}" ${selected===n?'selected':''}>${esc(name)}</option>`
+   $('workspacePick').innerHTML='<optgroup label="Workspace">'+[0,-4,-5,-3,-1,-2,9,7,8].map(n=>opts(n,who(n))).join('')+'</optgroup><optgroup label="Agents">'+jobs.map((j,i)=>opts(issue(i),j.agent+' · '+status(issue(i)))).join('')+'<option value="-4">Mira · QA</option>'+'</optgroup>'
+   if(!$('workspacePick').querySelector('[selected]'))$('workspacePick').add(new Option('Order #'+selected,selected,true,true))
+   $('workspacePick').onchange=e=>{if(!writing)location.hash=channelHash(+e.target.value)}
+
    $('hubChannels').innerHTML=[0,-4,-5,-3,-1,-2,9,7,8].map(n=>go(n,who(n))).join('')
    $('hubCrew').innerHTML=jobs.map((j,i)=>go(issue(i),`<span class=hubInitial>${j.agent[0]}</span><span><strong>${j.agent}</strong><span>${status(issue(i))}</span></span>`)).join('')
    $('hubCrew').innerHTML+=go(-4,`<span class=hubInitial>M</span><span><strong>Mira · QA</strong><span>${progress?.miraAck?'Checked in':local?'Review desk':'Awaiting ACK'}</span></span>`)
@@ -373,10 +384,10 @@
    $('hubKind').onchange()
    $('hubFeedback').textContent=''
    paint()
-   document.querySelector('.hubWork').scrollIntoView({block:'nearest'})
+   window.scrollTo(0,0)
  }
  async function sync(){
-   if($('usageDesk')?.querySelector('input:focus')||$('renderZoom')?.open||$('renderSearch')?.matches(':focus')||busy||writing||$('hubConfirm').open)return
+   if($('hubDetail').querySelector('select:focus,input:focus')||$('renderZoom')?.open||$('renderSearch')?.matches(':focus')||busy||writing||$('hubConfirm').open)return
    busy=true;$('syncTeam').disabled=true
    $('syncInfo').textContent='Reading GitHub…'
    try{
@@ -393,7 +404,7 @@
      if(!response.ok)throw Error()
      data=await response.json();progress=data.progress;stale=false
      $('syncInfo').textContent='GitHub · '+fmt(data.time)
-     $('hubNote').textContent='Public GitHub posts · Updates every 60 seconds while open. ACK means a worker reported reading the order. Confirm launch permission at the director’s desk.'
+     $('hubNote').textContent='Updates every minute · Posts are public on GitHub.'
    }catch{
      if(!local){$('syncInfo').textContent=progress?'Refresh failed · '+fmt(progress.asOf*1000):'Progress unavailable';return}
      stale=true;$('syncInfo').textContent='Offline'
@@ -417,8 +428,8 @@
    if(!b||writing)return
    const {channel,tab:t,check,art}=b.dataset
    if(channel==='-2'||channel==='-1'){filters.search='';filters.agent=filters.batch=filters.state=filters.kind='';filters.page=0}
-   if(b.dataset.kind){filters.kind=b.dataset.kind;filters.page=0;filters.search='';filters.agent=filters.state=filters.batch='';select(-1);return}
-   if(channel!==undefined){history.replaceState(null,'',+channel===-5?'#usage':+channel===-4?'#renders':+channel===-3?'#alise-next':'#alise');select(+channel)}
+   if(b.dataset.kind){filters.kind=b.dataset.kind;filters.page=0;filters.search='';filters.agent=filters.state=filters.batch='';location.hash='inventory';return}
+   if(channel!==undefined){if(selected===+channel)select(+channel);else location.hash=channelHash(+channel)}
    if(t){tab=t;paint()}
    if(art&&typeof enlarge==='function')enlarge(art)
    if(check!==undefined&&!stale){
@@ -443,7 +454,7 @@
  $('syncTeam').onclick=sync
  if(!local){
    $('syncInfo').textContent='Public briefs'
-   $('hubNote').innerHTML='Built = asset boxes checked by the team. Unity approval is separate. Updates appear after GitHub publishes them. <a href="http://127.0.0.1:8769/#alise">Open local hub ↗</a> · <a href="'+repo+'/blob/main/coordination/HUB.md">Setup</a>'
+   $('hubNote').innerHTML='Build counts come from team reports. CORE verifies Unity separately. <a href="http://127.0.0.1:8769/#alise">Open local hub ↗</a> · <a href="'+repo+'/blob/main/coordination/HUB.md">Setup</a>'
  }
  try{jobs=await (await fetch('briefs/index.json')).json();paint();route()}
  catch{$('hubNote').textContent='Unable to load work orders. Reload the page.'}

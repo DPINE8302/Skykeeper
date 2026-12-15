@@ -264,7 +264,7 @@ function building(b){
  el('hubname').textContent=b.site+' · '+P[b.site].name+' / '+group.length+' parcels'
  el('rooms').textContent='Gold marks the main room. Cyan dots mark 1.5 m openings. Entry faces the street. The plan rotates with the building.'
  el('buildingdetails').innerHTML=`<div class=three><div class=box><small>Street door · XYZ</small><h3>${b.doorXZ[0]}, ${b.y}, ${b.doorXZ[1]}</h3><p>Inward yaw ${b.yawIn}° · ${b.foundation}. Terrain Y ${b.terrain} m · ${b.gradeReview}. ${b.maxRelief===null?'Model a dedicated underground or cliff floor.':'Maximum sampled grade difference '+b.maxRelief+' m.'}</p></div><div class=box><small>Silhouette</small><h3>${b.roof}</h3><p>${b.layout} · ${b.front} · ${b.height} m target height. ${b.exteriorBays} exterior bays. ${b.width*b.depth} m² gross ground floor.</p></div><div class=box><small>Story feature · ${b.feature}</small><h3>${get(b.feature).name}</h3><p>${b.status}. Test prop placement, step height, moving parts and line of sight in Unity.</p></div></div><details><summary>Shell takeoff and feature allowance</summary>${table(['Part','Module','Quantity'],Object.entries(b.kit).map(([k,n])=>[k,get(k).name,n]).concat(b.dressing.map(k=>[k,get(k).name,'Optional dressing'])))}</details>`
- el('buildingdetails').insertAdjacentHTML('beforeend','<div class=crumbs>'+[...Object.keys(b.kit),...b.dressing].map(k=>'<a href="#item-'+k+'">'+k+' · '+get(k).name+'</a>').join('')+'</div>');btn('oneobj',()=>save(b.id+'.obj',shell(b,false)));btn('recipe',()=>download(b.id+'.json',b));btn('planSVG',()=>svgOut('floor',b.id));btn('plotSVG',()=>svgOut('lotmap',b.site));btn('focuspart',()=>{filterBy('',b.feature);location.hash='catalog'});el('mapback').onclick=()=>choose(b.site,true)
+ el('buildingdetails').insertAdjacentHTML('beforeend','<div class=crumbs>'+[...Object.keys(b.kit),...b.dressing].map(k=>'<a href="#item-'+k+'">'+k+' · '+get(k).name+'</a>').join('')+'</div>');btn('oneobj',()=>save(b.id+'.obj',shell(b,false)));btn('recipe',()=>download(b.id+'.json',b));btn('planSVG',()=>svgOut('floor',b.id));btn('plotSVG',()=>svgOut('lotmap',b.site));btn('focuspart',()=>{filterBy('',b.feature);location.hash='catalog'});el('mapback').href='#site-'+b.site
 }
 el('townnav').innerHTML=R.map(r=>'<button>'+r.name+'</button>').join('')
 Array.from(el('townnav').children).forEach((o,i)=>o.onclick=()=>town(i));town(0)
@@ -297,7 +297,7 @@ function drawing(a,mini=false){
 let results=A,pageNo=0
 function part(a){
  el('partDetail').innerHTML=`<div class=studio><div><div id=diagramPart>${drawing(a)}</div><div class=row><button id=saveDraw>↓ Sizing SVG</button><button id=showKit>Style sheet</button><button id=showFamily>Family study</button><button id=showMat>Material</button></div></div><div class=artbox><small>${a.id} · ${a.owner}</small><h3>${a.name}</h3><p>${a.group} · ${a.site==='A'?'Shared':a.site+' / '+P[a.site].name}</p><b>${a.dims.join(' × ')} m · W × H × D</b><p>${a.pivot}. ${a.collision}</p><div class=ax>LOD 0 / 1 / 2 · ${a.triangles}<br>${a.texture}</div><p class=thin>${mat(a).recipe}. ${a.uses.length?('Scheduled in '+a.uses.length+' shell recipes. '+a.uses.slice(0,6).join(', ')+(a.uses.length>6?' …':'')):'Place during the dedicated system or dressing pass.'}</p></div></div>`
- btn('showFamily',()=>{familyArt(T.familyPlates.find(p=>p.file===a.familyPlate));location.hash='families'});el('partDetail').insertAdjacentHTML('beforeend','<div class=crumbs>'+[...new Set([...a.uses,...a.dressingIn])].slice(0,10).map(k=>'<a href="#house-'+k+'">'+k+'</a>').join('')+'</div>');btn('saveDraw',()=>svgOut('diagramPart',a.id));btn('showKit',()=>{board(a.sheet);location.hash='production'});btn('showMat',()=>{el('mat'+a.material).scrollIntoView({block:'center'});el('mat'+a.material).focus()})
+ btn('showFamily',()=>{familyArt(T.familyPlates.find(p=>p.file===a.familyPlate));location.hash='families'});el('partDetail').insertAdjacentHTML('beforeend','<div class=crumbs>'+[...new Set([...a.uses,...a.dressingIn])].slice(0,10).map(k=>'<a href="#house-'+k+'">'+k+'</a>').join('')+'</div>');btn('saveDraw',()=>svgOut('diagramPart',a.id));btn('showKit',()=>{board(a.sheet);location.hash='production'});btn('showMat',()=>{location.hash='mat'+a.material})
 }
 function cards(){
  let batch=results.slice(pageNo*12,pageNo*12+12)
@@ -332,6 +332,10 @@ el('districtIndex').innerHTML=table(['Region','Sites','Buildings','Rooms','Refer
  return [r.name,r.ids.map(k=>`<a href="#site-${k}">${k}</a>`).join(' · '),g.length,g.reduce((s,b)=>s+b.rooms.length,0),`<a href="#${r.key}">Shots</a> · <a href="#plate-${i}">Art</a>`,`<a href="#district-${r.key}">Town plan →</a>`]
 }))
 function addRecord(k,t,s,link){masterIndex.push({k,t,s,link,text:(k+' '+t+' '+s).toLowerCase()})}
+for(const link of document.querySelectorAll('#sections a')){
+ const key=link.hash.slice(1)
+ if(!['atlas','desk','play','tech','handoff','assembly','roles'].includes(key))addRecord('§',link.textContent,link.parentNode.querySelector('strong').textContent,key)
+}
 for(let [id,title] of Object.entries({atlas:'World map',desk:'Team guide and work areas',play:'Story, music and gameplay',tech:'Unity terrain import',handoff:'Developer downloads',assembly:'Procedural assembly',roles:'Studio review'}))addRecord('§',title,'Guide',id)
 R.forEach((r,i)=>{addRecord(r.key,r.name,'District','district-'+r.key);for(const k of r.ids)addRecord(k,P[k].name,r.name+' · Site','site-'+k)})
 D.cameras.forEach(c=>addRecord(c.id,c.source.split('.')[0],'Camera · '+c.anchor,c.anchor[0]))

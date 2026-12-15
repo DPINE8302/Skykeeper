@@ -1,0 +1,162 @@
+/* Shared layout, type and surfaces */
+body{--canvas:#fff;--surface:#f5f6f8;--fg:#191b20;--sub:#565e6a;--line:#dfe3ea;--accent:#065fc1;--tint:#eaf3ff;--max:min(92%,1344px)}
+html[data-theme=dark] body{--canvas:#101114;--surface:#1b1d22;--fg:#f3f5f8;--sub:#b7bfcc;--line:#333840;--accent:#83bdff;--tint:#183252}
+html body,html[data-theme] body{background:var(--canvas);color:var(--fg);--ink:var(--fg);--g:var(--accent);--p:var(--sub);--l:var(--line);--panel:var(--surface);font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;line-height:1.5}
+html{scroll-padding-top:78px}
+html body #alise{--tile:var(--surface);--soft:var(--tint);--text:var(--fg);--dim:var(--sub);--surf:var(--canvas);--edge:var(--line)}
+body main,body #alise{width:var(--max);margin:0 auto}
+body #alise{padding:28px 0 80px}
+body [hidden]{display:none!important}
+html[data-theme] body nav{display:flex;align-items:center;overflow:visible;gap:10px;height:64px;z-index:50;padding:0 max(4%,(100vw - 1344px)/2);border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--canvas) 92%,transparent);backdrop-filter:blur(22px)}
+body nav a.wordmark:first-child{margin:0 28px 0 0;font:680 21px system-ui;letter-spacing:-.055em}
+#primary{display:flex;align-items:center;gap:26px;margin-right:auto}
+html[data-theme] #primary a,html[data-theme] #sections a{line-height:1.4;font-family:inherit;font-size:14px;font-weight:500;letter-spacing:0;color:var(--sub);margin:0;display:block}
+html[data-theme] nav :is(#primary,#sections) a:is(:hover,[aria-current]){color:var(--accent)}
+#primary a{position:relative;padding-block:21px}
+#primary a[aria-current]:after{content:"";position:absolute;inset:auto 0 0;height:2px;background:var(--accent)}
+#more,nav #openFind,nav #theme{display:grid;place-items:center;position:static;border:0;background:var(--surface);color:var(--fg);border-radius:12px;font-size:14px;min-height:38px;padding:0 13px}
+nav #theme{padding:0}
+nav #openFind:after{content:none}
+nav #sections{display:none}
+html[data-theme] nav #more[aria-expanded=true]+#sections{display:grid;position:absolute;top:100%;left:0;right:0;grid-template-columns:repeat(4,1fr);background:var(--canvas);border-block:1px solid var(--line);padding:24px max(4%,(100vw - 1344px)/2);box-shadow:0 18px 30px #0001;max-height:calc(100dvh - 64px);overflow:auto;gap:20px}
+#sections strong{display:block;margin-bottom:6px}
+#sections a{padding:9px 0}
+#localLinks{display:flex;gap:8px;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid var(--line)}
+#localLinks a,.crumbs a{font-size:14px;text-decoration:none;font-weight:500}
+#localLinks a{padding:8px 16px;border-radius:100px;color:var(--sub)}
+#localLinks a:hover{background:var(--surface)}
+#localLinks a[aria-current]{background:var(--tint);color:var(--accent);font-weight:600}
+main>section{padding:clamp(28px,3.4vw,52px) 0 48px;border:0}
+main>section>small:first-child,#atlas>small,#studio>small{font-size:14px;color:var(--sub);font-weight:500;letter-spacing:0}
+main>section>h2,main #atlas h1{font-size:clamp(32px,4vw,54px);font-weight:650;letter-spacing:-.05em;line-height:1.08;margin:9px 0 16px;text-wrap:balance}
+main h3{font-size:clamp(21px,2vw,28px);letter-spacing:-.035em}
+main>section>p{max-width:78ch;margin:12px 0 24px;text-wrap:pretty}
+html[data-theme] body :is(p,.thin,figcaption,.ax,#read){color:var(--sub)}
+main :is(.grid,.three,.studio,.row)>*{min-width:0}
+main :is(.scroll,pre){max-width:100%;overflow:auto}
+main .scroll,.hubWork .scroll{border:1px solid var(--line);border-radius:15px;margin-block:16px}
+body table :is(td,th){padding:13px 15px;vertical-align:top}
+body table th{background:var(--surface);color:var(--sub);font-weight:600}
+body table tr:last-child td{border-bottom:none}
+html[data-theme] main :is(.box,.artbox,#assemblyView,#handoff,#jobs article,.hero aside){border:none;border-radius:20px;background:var(--surface);color:var(--fg)}
+main .box{padding:20px}
+main .row,main #studio .row{gap:10px;margin:20px 0}
+html[data-theme] main :is(button:not(.pin),select,input[type=search]),#alise :is(input,select){max-width:100%;min-height:42px;border-radius:12px;font-size:15px}
+html[data-theme] main :is(button.on,#handoff button.primary,#jobs button,.action){background:#0865cc;color:#fff}
+html[data-theme] main button:not(.pin):hover{background:var(--tint);color:var(--accent)}
+html[data-theme] main button:not(.pin):hover :is(strong,b,small){color:inherit}
+#atlas .hero{gap:18px;align-items:start}
+#atlas>.row{margin:22px 0 16px}
+#atlas>.row label{white-space:nowrap;margin:0 4px;display:flex;align-items:center;gap:5px}
+#atlas>.row input{width:16px;height:16px;margin:0;accent-color:#076bd9}
+#pick{margin-left:auto;max-width:100%}
+#detail a{display:inline-block;margin:6px 15px 0 0;text-decoration:none}
+#atlas .jump{border-block:1px solid var(--line);padding:16px 0;margin:24px 0 8px}
+#atlas .jump a{font-size:14px}
+#atlas .jump b{font-size:16px}
+#alise .hubhead{padding-bottom:18px;border-bottom:1px solid var(--line);margin-bottom:22px}
+#alise .hubhead h1{font-size:32px;letter-spacing:-.05em;margin:0}
+#alise #hubNote{margin:0 0 16px;color:var(--sub)}
+#hubCounts{margin:0 0 24px;border-top:0;padding-top:0}
+#workspacePick{display:none}
+#alise .hubGrid{gap:clamp(20px,3vw,42px)}
+#alise .hubGrid aside{align-self:start}
+#alise .hubGrid aside button{border-radius:11px}
+#alise .hubGrid aside button[aria-pressed=true]{background:var(--tint);color:var(--accent)}
+#alise #hubDetail h2{letter-spacing:-.04em}
+#alise :is(.hubWork,#hubDetail,.hubGrid aside){min-width:0}
+#alise .hubWork{overflow-wrap:anywhere}
+#alise :is(.hubFilters,.renderTools) :is(select,input){width:100%;max-width:100%;min-width:0}
+#alise #renderGrid article{border:none}
+#alise #renderGrid img{border-radius:0}
+#alise .hubLine{row-gap:10px}
+#alise #hubCrew button:hover :is(strong,span:not(.hubInitial)){color:var(--fg)}
+#alise .hubCards button:hover :is(strong,b,small){color:var(--fg)}
+#findBox{width:min(94%,720px);max-height:85dvh}
+#findBox #matches button{padding:14px;border-radius:12px}
+footer{border-top:1px solid var(--line);padding:24px 0 36px;font-size:14px}
+@media(max-width:960px){
+ #primary{display:none}
+ body nav a.wordmark:first-child{margin-right:auto}
+ #atlas .hero{grid-template-columns:1fr}
+ #detail figure{max-width:580px}
+}
+@media(max-width:800px){
+ #alise .hubGrid aside{display:none}
+ #alise #workspacePick{display:block;width:100%;font-size:16px;margin:0 0 22px;padding:10px 14px;background:var(--surface);color:var(--fg);border:1px solid var(--line)}
+ #alise .hubhead{margin-bottom:14px;padding-bottom:12px}
+ #alise .hubhead h1{font-size:25px}
+ #alise .hubhead>div:last-child{display:flex;align-items:center;gap:8px}
+ #syncInfo{font-size:12px;max-width:160px}
+ #syncTeam{margin:0;font-size:13px}
+ #alise #hubCounts{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+ #hubCounts>div:first-child{grid-column:1/-1}
+ #alise #hubCounts>div:first-child b{font-size:31px}
+ body #alise{padding-top:18px}
+ html[data-theme] nav #more[aria-expanded=true]+#sections{grid-template-columns:repeat(2,minmax(0,1fr));padding:18px 5% 28px}
+ #sections a{padding:11px 0}
+ #localLinks{gap:4px;padding:10px 0}
+ #localLinks a{font-size:13px;padding:8px 10px}
+ #atlas>.row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+ html[data-theme] main #atlas>.row button{font-size:13px;padding:6px 2px}
+ #atlas>.row label{font-size:13px;margin:6px 0;grid-column:span 1}
+ #atlas>.row label:last-of-type{grid-column:span 2}
+ #pick{width:100%;grid-column:1/-1}
+ .studio,.three,.grid{grid-template-columns:minmax(0,1fr)}
+ #catalog>.row>*{flex:1 1 145px}
+ html[data-theme] main input[type=search],html[data-theme] main select,#alise :is(select,input){font-size:16px}
+ main>section{padding:24px 0 32px}
+ main>section>p{font-size:15px}
+ .rack{grid-template-columns:repeat(auto-fill,minmax(min(146px,100%),1fr))}
+ .rack button{overflow-wrap:anywhere}
+ .jump a:last-child{margin-left:0}
+ .hubWork .scroll table,main .scroll table{min-width:560px}
+}
+@media(max-width:480px){
+ html[data-theme] body nav{gap:7px;height:58px}
+ nav #openFind{font-size:0;padding:0 10px}
+ nav #openFind:after{content:'Find';font-size:14px}
+ body nav a.wordmark:first-child{font-size:18px}
+ #alise #hubNote{font-size:13px}
+ #alise .hubhead>div:last-child{flex:1;justify-content:end}
+ #syncInfo{max-width:114px}
+ #alise .hubFilters{display:grid;grid-template-columns:1fr 1fr}
+ #alise .hubFilters input{grid-column:1/-1}
+}
+@media print{body main>section[hidden],body #regions[hidden]{display:block!important}#localLinks,nav{display:none!important}}
+html[data-theme] body :is(#needle,input[type=search],.hubFilters input,.renderTools input,.studio select){color:var(--fg);background:var(--canvas);border:1px solid var(--line);padding:10px 13px}
+html[data-theme] body input::placeholder{color:var(--sub);opacity:1}
+#alise .hubFilters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(144px,100%),1fr))}
+#alise .hubFilters input{grid-column:span 2}
+#alise .hubFilters>*{min-height:42px}
+main :is(#swatches,#cards) button:target{outline:3px solid var(--accent);outline-offset:1px}
+#localLinks{scroll-margin-top:0}
+#alise .hubGrid aside{position:sticky;top:78px;max-height:calc(100dvh - 88px);overflow:auto;scrollbar-width:thin}
+@media(max-width:800px){
+ #alise .hubFilters{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #alise #regResults .scroll{border:none;overflow:visible}
+ #alise #regResults :is(table,tbody){display:block;min-width:0}
+ #regResults thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ #regResults :is(.inventoryRow,.batchRow){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 10px;background:var(--surface);border-radius:16px;margin-bottom:10px;padding:14px;align-items:center}
+ #regResults :is(.inventoryRow,.batchRow) td{border:none;white-space:normal;padding:0;font-size:14px}
+ #regResults tr td:nth-child(even){text-align:right}
+ #regResults tr td:nth-child(2){font-weight:600}
+ #regResults tr td:nth-child(n+3){font-size:13px;color:var(--sub)}
+ #regResults .inventoryRow td:nth-child(3):before{content:"Site · "}
+ #regResults .inventoryRow td:nth-child(6):before{content:"Unity · "}
+ #regResults .batchRow td:nth-child(4):before{content:"Built · "}
+ #regResults .batchRow td:nth-child(5):before{content:"Tasks · "}
+ #regResults .batchRow td:nth-child(6):before{content:"Reports · "}
+ #localLinks{flex-wrap:nowrap;overflow:auto;scrollbar-width:none}
+ #localLinks a{flex:none}
+}
+#localLinks{scroll-padding-inline:10px}
+#localLinks a:focus-visible{outline-offset:-3px}
+html[data-theme] #alise .hubFilters #resetRegister{justify-self:start;padding-inline:18px;width:auto}
+html[data-theme] #findBox #matches button:hover :is(b,span){color:inherit}
+#alise :is(#hubChannels,#hubCrew) button:focus-visible{outline-offset:-3px}
+@media(max-width:800px){
+ #alise #regResults tr td button{min-height:40px}
+ #alise .hubFilters #resetRegister{grid-column:1/-1}
+ #hubDetail .hubLine a{padding-block:5px}
+}

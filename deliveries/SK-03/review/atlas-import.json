@@ -1,0 +1,83 @@
+[
+  {
+    "file": "AGR-01_LOD0.glb",
+    "triangles": 2954,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK03_Orchard_PBR"
+    ],
+    "sha256": "298ed2a1cc3c1e1c659a215b3906fee955307ec6b7221fb30d33c979e7489dc6"
+  },
+  {
+    "file": "AGR-01_LOD1.glb",
+    "triangles": 818,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK03_Orchard_PBR"
+    ],
+    "sha256": "e907ccd19d3bfc68aa0596c9ed9f2d6b5b249c806b09d5e5196b190319151ce0"
+  },
+  {
+    "file": "AGR-01_LOD2.glb",
+    "triangles": 248,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK03_Orchard_PBR"
+    ],
+    "sha256": "7a2b1a5843e62bb3012e807f1305647ada24912d7b7f2b3d49ab46b92167d6ee"
+  },
+  {
+    "file": "AGR-02_LOD0.glb",
+    "triangles": 2988,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK03_Orchard_PBR"
+    ],
+    "sha256": "45a640a29bdb806783dc35a94d89073cb5888c616cbc99b35cb5f02813e12cc1"
+  },
+  {
+    "file": "AGR-02_LOD1.glb",
+    "triangles": 768,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK03_Orchard_PBR"
+    ],
+    "sha256": "718f9a4d0b96ce823acb7334c3e5799dd8f0830eed2e461780964d9d40a42e39"
+  },
+  {
+    "file": "AGR-02_LOD2.glb",
+    "triangles": 236,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK03_Orchard_PBR"
+    ],
+    "sha256": "368c4b4c622fa0bc6a1a096ce6312edbda5e6737515efb9cd5200a0b0dea4093"
+  },
+  {
+    "file": "AGR-03_LOD0.glb",
+    "triangles": 2792,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK03_Orchard_PBR"
+    ],
+    "sha256": "ddbfbe0859d1b37b58f0e0ceb093395bbb86da43e1fa9fad81a788ade612b642"
+  },
+  {
+    "file": "AGR-03_LOD1.glb",
+    "triangles": 668,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK03_Orchard_PBR"
+    ],
+    "sha256": "bd6f75a6f0dcc402c75412d9b4c6990490d45610091a5cf6703c6c8636fef5e1"
+  },
+  {
+    "file": "AGR-03_LOD2.glb",
+    "triangles": 192,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK03_Orchard_PBR"
+    ],
+    "sha256": "eda0a56a2b59c59803a84f69112ccbff8145ccf4b3a451811ee6550f0b21ea3d"
+  }
+]

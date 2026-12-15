@@ -1,0 +1,56 @@
+{
+  "sha256": {
+    "WAL-02": "32b8d5927910adbbbac78c0b0823cfd6f02c61db984c742a4a06f093e8517649",
+    "DOR-01": "764c9b442103fc8395064c0ca2eda1c981c76f396ea0ed93b56521e9efdc7ebd",
+    "AGR-02": "32f48679ba59b74f611ed9fba5a3cd6bd78158196dd4f9ac58e2ad775a5f64f6"
+  },
+  "opening_m": [
+    1.5,
+    2.4
+  ],
+  "load_extent_m": [
+    0.5,
+    0.4,
+    0.4
+  ],
+  "x_m": 1.5,
+  "centre_height_m": 1.1,
+  "nominal_side_clearance_m": 0.5,
+  "travel_m": 4,
+  "poses": 201,
+  "hits": [],
+  "objects_checked": [
+    "Bedding_01",
+    "Cap_01",
+    "Lunette_01",
+    "Lunette_03",
+    "Lunette_04",
+    "Piers_01",
+    "RunningBond_01",
+    "Escutcheon_04",
+    "Escutcheon_08",
+    "Guides_04",
+    "Guides_08",
+    "KickPlates_04",
+    "KickPlates_08",
+    "SlidingBolt_04",
+    "SlidingBolt_08",
+    "Ledgers_04",
+    "Ledgers_05",
+    "Pintles_08.001",
+    "Pull_04",
+    "Scion_03",
+    "Scion_04",
+    "Scion_08",
+    "Staves_05",
+    "Straps_04",
+    "Straps_05",
+    "Straps_08",
+    "Keep_04",
+    "Keep_08",
+    "Pintles_04",
+    "Pintles_08",
+    "Stops_05"
+  ],
+  "limits": "Full imported visuals vs. full loaded basket after door opens to 100 degrees. No body, roll, swing or Unity physics."
+}

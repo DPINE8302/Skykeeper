@@ -25,7 +25,7 @@ From the verified Atlas blueprint and Family-05 single span plus Sheet-07 Rift m
 - BRG-06 and assembled footage being reviewed. The opening collision is a static concave mesh; converting to a convex hull would seal the passage. No moving or dynamic-body use proposed.
 
 ## 18:07 UTC • restorable handoff
-BRG-02 and BRG-06 original candidates → clean import → source reopened → fitted and measured → [private gallery](README.md) → sealed restorable archive. **STAGED; OneDrive upload and fresh downloaded SHA verification pending with Alise**.
+BRG-02 and BRG-06 original candidates → clean import → source reopened → fitted and measured → [private gallery](README.md) → sealed restorable archive. [Alise’s fresh browser download](https://github.com/DPINE8302/Skykeeper/issues/51#issuecomment-7745032656) of the private parent folder contained the byte-identical archive at `01 - Incoming/Batch-05/SK-28/SK-28-v001.zip`. **Verified**: 67643111 bytes, SHA-256 `94248871a9bb6e4a0c29279766c78d5b4c3104d4071f3d431f3eb5a2e159d764`.
 
 ```json
 {

@@ -3,6 +3,7 @@ import base64, concurrent.futures, datetime, json, re, subprocess, sys, threadin
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 import world
+from progress import summarize
 
 ROOT=Path(__file__).resolve().parents[1]
 HOST='127.0.0.1:8769'
@@ -48,9 +49,10 @@ def snapshot():
             if n in rows:
                 rows[n]['events'].append(dict(author=c['user']['login'],time=c['created_at'],
                                          text=c['body'] or '',id=c['id']))
-        return dict(rows=rows,reviews=metrics.result(),
+        stamp=datetime.datetime.now(datetime.timezone.utc).isoformat()
+        return dict(rows=rows,reviews=metrics.result(),progress=summarize(rows,metrics.result(),stamp),
                     branches={b['name']:b['commit']['sha'][:8] for b in branches.result() if b['name'].startswith('work/SK-')},
-                    time=datetime.datetime.now(datetime.timezone.utc).isoformat())
+                    time=stamp)
 def write(data):
     n=data.get('number')
     if type(n)!=int or not 1<=n<=9: raise ValueError('Unknown issue')

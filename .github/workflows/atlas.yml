@@ -1,0 +1,40 @@
+name: Atlas and Alise progress
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  issues:
+    types: [edited, labeled, unlabeled, closed, reopened]
+  issue_comment:
+    types: [created, edited, deleted]
+permissions:
+  contents: read
+  issues: read
+  pages: write
+  id-token: write
+concurrency:
+  group: skykeeper-pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && (!github.event.issue || (github.event.issue.number <= 6 && !github.event.issue.pull_request))
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+          persist-credentials: false
+      - run: python3 tools/test_progress.py
+      - name: Export only aggregate counters and fixed status values
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/progress.py > docs/progress.json
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9
+        with:
+          path: docs
+      - id: deploy
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346

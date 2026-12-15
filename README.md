@@ -13,3 +13,5 @@ Use `python3 -m http.server 8080 --directory docs` locally and open http://local
 Start at [the studio desk](https://github.com/DPINE8302/Skykeeper/issues/9) · [Team and orders](coordination/TEAM.md) · [Alise’s lead prompt](coordination/cloud-lead.md)
 
 [Alise workspace](coordination/HUB.md) · Open Skykeeper Hub.command for the private team dashboard.
+
+Pages deploys through .github/workflows/atlas.yml. See coordination/HUB.md for the public progress schema and private reporting process.

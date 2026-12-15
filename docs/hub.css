@@ -79,3 +79,18 @@
 #alise #hubCrew button{min-width:0;padding:8px;white-space:normal;overflow-wrap:anywhere}
 #hubCrew .hubInitial{display:none}
 }
+#hubCounts:empty{display:none}
+#hubCounts>div{min-width:0}
+#hubCounts>div>b{margin:4px 0}
+#hubCounts>div>.hubMeter{width:85%}
+#hubCounts>div:first-child b,#alise .hubBreakdown strong{color:var(--g)}
+#alise .hubBreakdown strong{font-size:17px;margin:0}
+.hubBreakdown{margin:12px 0 0}
+.hubBreakdown .hubMeter,.hubReview .hubMeter{margin:6px 0 10px}
+.hubBreakdown span,.hubBreakdown .hubLine{font-size:13px;color:var(--dim)}
+.hubBreakdown .hubWhen{display:block;margin-top:6px;font-size:12px}
+.hubReview{margin:30px 0}
+.hubReview .hubMeter{margin-bottom:18px}
+.hubReview td{white-space:nowrap}
+.hubPart{white-space:nowrap;font-size:14px}
+@media(max-width:800px){.hubBreakdown .hubLine{gap:4px}.hubBreakdown span{font-size:12px}}

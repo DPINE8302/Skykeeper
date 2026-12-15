@@ -1,7 +1,7 @@
 [
   {
-    "sha256": "b2c6ff26fe8308735aa2baf786bf8c11ab1f4dc29eb30e77be3ff54869599cd2",
-    "bytes": 892468,
+    "sha256": "a6435db2d7d68a558d21d97d03805f5e7f13c47fabccec45f04bf941566990d9",
+    "bytes": 892476,
     "mapCount": 11,
     "materialIDs": [
       "MAT-10_Indigo",
@@ -173,7 +173,7 @@
     "meetsEnvelope": true
   },
   {
-    "sha256": "476f63f26b380bb714a51a7c0abcb7711f1c6ca20de1e9a064b8108b4af5dd7c",
+    "sha256": "5078a1b71e3ccc00e72f1ec03664527483877b8e0ea1990ead70e091bc2c8367",
     "bytes": 638664,
     "mapCount": 7,
     "materialIDs": [
@@ -342,7 +342,7 @@
     "meetsEnvelope": true
   },
   {
-    "sha256": "36730c1f229a1e5b65187401d2866bb0b87076a515284edac8253251d0172955",
+    "sha256": "57398c08cf1b6c86f4c5e410960f4d1660efdf8f1508cdcdda1aba5ea8af7939",
     "bytes": 572896,
     "mapCount": 6,
     "materialIDs": [

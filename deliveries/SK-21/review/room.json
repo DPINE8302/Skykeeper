@@ -1,0 +1,274 @@
+{
+  "plan": "L-03 isolated proxy; plan X=18-local Blender X, depth=12+local Blender Y. In glTF rotate whole fixture 180 degrees about Y and place at X=18, Z=12. Not approved for installation.",
+  "doorOpen": [
+    [
+      12.65,
+      -0.1,
+      12.85,
+      1.6
+    ],
+    [
+      12.65,
+      5.9,
+      12.85,
+      7.6
+    ],
+    [
+      5.9,
+      0.65,
+      7.6,
+      0.85
+    ]
+  ],
+  "doorSweeps": [
+    [
+      12.65,
+      -0.1,
+      14.35,
+      1.6
+    ],
+    [
+      12.65,
+      5.9,
+      14.35,
+      7.6
+    ],
+    [
+      5.9,
+      0.65,
+      7.6,
+      2.35
+    ]
+  ],
+  "route": [
+    [
+      13.5,
+      -1
+    ],
+    [
+      13.5,
+      8.25
+    ],
+    [
+      16.4,
+      8.25
+    ],
+    [
+      16.4,
+      9.57
+    ],
+    [
+      18.108,
+      9.57
+    ],
+    [
+      18.108,
+      9.85
+    ],
+    [
+      18.108,
+      9.57
+    ],
+    [
+      19.6,
+      9.57
+    ],
+    [
+      19.6,
+      12
+    ],
+    [
+      19.6,
+      13.32
+    ],
+    [
+      18,
+      13.32
+    ],
+    [
+      16.4,
+      13.32
+    ],
+    [
+      16.4,
+      9.57
+    ],
+    [
+      16.4,
+      8.25
+    ],
+    [
+      13.5,
+      8.25
+    ],
+    [
+      13.5,
+      -1
+    ]
+  ],
+  "pressReserve": [
+    9,
+    9,
+    13,
+    13
+  ],
+  "stats": [
+    {
+      "lod": 0,
+      "footprintsFullSweep": {
+        "FUR-01": [
+          17.1,
+          11.55,
+          18.9,
+          12.45
+        ],
+        "FUR-02": [
+          17.833,
+          10.375,
+          18.383,
+          11.525
+        ],
+        "KIT-04": [
+          17.958,
+          11.678,
+          18.258,
+          11.978
+        ]
+      },
+      "verticalExtents": {
+        "FUR-01": [
+          0.0,
+          0.8
+        ],
+        "FUR-02": [
+          0.0,
+          0.9
+        ],
+        "KIT-04": [
+          0.794,
+          0.934
+        ]
+      },
+      "wallMin": 4.275,
+      "swingSquareMin": 4.4533,
+      "pressMin": 4.1,
+      "samples": 2093,
+      "radius": 0.3,
+      "minExtraMargin": 0.225,
+      "nearest": [
+        18.108,
+        9.85
+      ],
+      "pullReachM": 0.62699,
+      "seatedReachM": [
+        0.536926,
+        0.536926
+      ]
+    },
+    {
+      "lod": 1,
+      "footprintsFullSweep": {
+        "FUR-01": [
+          17.1,
+          11.55,
+          18.9,
+          12.45
+        ],
+        "FUR-02": [
+          17.833,
+          10.375,
+          18.383,
+          11.525
+        ],
+        "KIT-04": [
+          17.958,
+          11.678,
+          18.258,
+          11.978
+        ]
+      },
+      "verticalExtents": {
+        "FUR-01": [
+          0.0,
+          0.8
+        ],
+        "FUR-02": [
+          0.0,
+          0.9
+        ],
+        "KIT-04": [
+          0.794,
+          0.934
+        ]
+      },
+      "wallMin": 4.275,
+      "swingSquareMin": 4.4533,
+      "pressMin": 4.1,
+      "samples": 2093,
+      "radius": 0.3,
+      "minExtraMargin": 0.225,
+      "nearest": [
+        18.108,
+        9.85
+      ],
+      "pullReachM": 0.62699,
+      "seatedReachM": [
+        0.536926,
+        0.536926
+      ]
+    },
+    {
+      "lod": 2,
+      "footprintsFullSweep": {
+        "FUR-01": [
+          17.1,
+          11.55,
+          18.9,
+          12.45
+        ],
+        "FUR-02": [
+          17.833,
+          10.375,
+          18.383,
+          11.525
+        ],
+        "KIT-04": [
+          17.958,
+          11.678,
+          18.258,
+          11.978
+        ]
+      },
+      "verticalExtents": {
+        "FUR-01": [
+          0.0,
+          0.8
+        ],
+        "FUR-02": [
+          0.0,
+          0.9
+        ],
+        "KIT-04": [
+          0.794,
+          0.934
+        ]
+      },
+      "wallMin": 4.275,
+      "swingSquareMin": 4.4533,
+      "pressMin": 4.1,
+      "samples": 2093,
+      "radius": 0.3,
+      "minExtraMargin": 0.225,
+      "nearest": [
+        18.108,
+        9.85
+      ],
+      "pullReachM": 0.62699,
+      "seatedReachM": [
+        0.536926,
+        0.536926
+      ]
+    }
+  ],
+  "limits": "Measured AABBs, whole chair travel and 4x4 press reserve. Wall and open leaves are proxies; swing squares for static fit only. Reach is a straight-line estimate, not IK. No claim about placement, Unity or live doors."
+}

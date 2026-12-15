@@ -31,12 +31,12 @@ def chair(L):
    x=side*.24;y=sign*.24
    h=.844 if sign==1 else .465
    if lo and sign==1:h=.90
-   a.box((x,y,h*.5),(.07,.07,h),'honey',.008 if hi else 0,cap='cut')
+   a.box((x,y,h*.5),(.068 if hi else .07,.068 if hi else .07,h),'honey',.008 if hi else 0,cap='cut')
    if not lo:
     if hi:
      a.box((x,y,.049),(.07,.07,.054),'bronze',.004)
      a.cyl((x,y-.03,.410),(x,y-.035,.410),.015,'gold',6)
-     if sign==1:a.box((x,y,.792),(.067,.07,.035),'oak',.004)
+     if sign==1:a.box((x,y,.792),(.070,.07,.035),'oak',.004)
     if sign==1:suncap(a,x,y,.844,.027,L)
     else:a.cyl((x,y,.459),(x,y,.471),.021,'gold',8 if hi else 5)
   a.box((0,.234*sign,.430),(.468,.065,.068),'oak',.008 if hi else 0,long=0)
@@ -50,7 +50,7 @@ def chair(L):
      # Separate wraps around the rail turn the flat strips back underneath.
      x=-.165+.055*i
      a.tube([(x,sign*.193,.451),(x,sign*.23,.465),(x,sign*.268,.454),(x,sign*.27,.423),(x,sign*.249,.393)],.005,'braid',4,X)
- a.box((0,.231,.538),(.469,.052,.057),'oak',.007 if hi else 0,long=0)
+ a.box((0,.232,.538),(.469,.048,.057),'oak',.007 if hi else 0,long=0)
  a.box((0,.236,.819),(.472,.067,.054),'oak',.006 if hi else 0,long=0)
  if not lo:
   a.box((0,.014,.17),(.484,.042,.038),'honey',.005 if hi else 0,long=0)
@@ -73,3 +73,4 @@ def chair(L):
  finish(r,'FUR-02',L)
 if __name__=='__main__':
  for l in range(3):chair(l)
+

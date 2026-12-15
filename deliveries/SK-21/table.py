@@ -4,8 +4,8 @@ import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from objects import *
 def cloth(q,L):
- profile=[(-.447,.555),(-.445,.644),(-.443,.734),(-.438,.771),(-.425,.792),(-.409,.800),(-.258,.8),(.034,.8),(.28,.80),(.407,.80),(.426,.793),(.438,.773),(.441,.73),(.444,.639)]
- if L:profile=[profile[i] for i in (0,3,5,9,11,13)]
+ profile=[(-.447,.555),(-.445,.644),(-.443,.767),(-.438,.786),(-.432,.7995),(-.419,.800),(-.258,.8),(.034,.8),(.28,.80),(.419,.80),(.432,.7995),(.438,.786),(.441,.73),(.444,.639)]
+ if L:profile=[profile[i] for i in (0,3,4,5,9,10,11,13)]
  m=6 if not L else 2
  q.start();length=0.
  for i,(y,z) in enumerate(profile):
@@ -21,25 +21,25 @@ def cloth(q,L):
  if not L:
   for i in range(13):
    x=.43+.0256*i;h=.528+.004*sin(i*1.7)
-   q.box((x,-.443,(h+.558)/2),(.011,.008,.558-h),'thread')
+   q.box((x,-.446,(h+.558)/2),(.011,.008,.558-h),'thread')
 def table(L):
  r=stage('FUR-01',L);hi=L==0;lo=L==2
  t=Part('BreadboardTop');stand=Part('SplayedTrestles');key=Part('KeyedRail');runner=Part('HarvestRunner')
  z=.794
  if lo:
   t.box((0,0,.748),(1.8,.90,.092),'honey',long=0)
-  runner.box((.585,0,.7965),(.319,.897,.007),'denim')
+  runner.box((.585,0,.7975),(.319,.897,.005),'denim')
  else:
   for i in range(5):
-   t.box((0,.172*(i-2),.748),(1.656,.17,.092),'honey' if i in [0,2,4] else 'oak',.009 if hi else .004,long=0,cap='cut')
+   t.box((0,.172*(i-2),.748),(1.628,.17,.092),'honey' if i in [0,2,4] else 'oak',.009 if hi else .004,long=0,cap='cut')
   for side in (-1,1):
-   t.box((side*.857,0,.748),(.086,.90,.092),'oak',.008 if hi else 0,long=1,cap='cut')
+   t.box((side*(.856 if hi else .857),0,.748),(.084 if hi else .086,.89 if hi else .90,.092),'oak',.008 if hi else 0,long=1,cap='cut')
    if hi:
     for j in [-1,0,1]:
-     t.cyl((side*.851,j*.292,.789),(side*.851,j*.292,.794),.013,'cut',10)
+     t.cyl((side*.851,j*.292,.789),(side*.851,j*.292,.7955),.013,'cut',10)
     for k in [-1,1]:
-     t.box((side*.856,k*.404,.731),(.087,.066,.054),'bronze',.003)
-     t.cyl((side*.856,k*.431,.731),(side*.856,k*.444,.731),.013,'gold',7)
+     t.box((side*.856,k*.417,.731),(.088,.062,.054),'bronze',.003)
+     t.cyl((side*.856,k*.431,.731),(side*.856,k*.45,.731),.013,'gold',7)
   cloth(runner,L)
  for side in [-1,1]:
   x=.607*side
@@ -63,7 +63,7 @@ def table(L):
     key.box((side*.707,0,.372),(.048,.098,.023),'gold')
     key.cyl((side*.727,0,.285),(side*.775,0,.285),.028,'cut',10)
     for j in [-1,1]:
-     key.box((side*.741,j*.063,.282),(.048,.006,.127),'bronze')
+     key.box((side*.741,j*.063,.282),(.048,.009,.127),'bronze')
     # Low seat-facing tenon and a pegged top rail.
     stand.box((x,-.375,.646),(.115,.027,.081),'honey',.004)
     stand.cyl((x,-.383,.646),(x,-.399,.646),.029,'bronze',10)
@@ -83,3 +83,4 @@ def table(L):
  finish(r,'FUR-01',L)
 if __name__=='__main__':
  for l in range(3):table(l)
+

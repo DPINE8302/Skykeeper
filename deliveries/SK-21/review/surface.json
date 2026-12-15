@@ -1,0 +1,29 @@
+[
+  {
+    "lod": 0,
+    "coincident": {
+      "FUR-01_LOD0": 0,
+      "FUR-02_LOD0": 0,
+      "KIT-04_LOD0": 0
+    },
+    "clothAgainstTop": 0
+  },
+  {
+    "lod": 1,
+    "coincident": {
+      "FUR-01_LOD1": 0,
+      "FUR-02_LOD1": 0,
+      "KIT-04_LOD1": 0
+    },
+    "clothAgainstTop": 0
+  },
+  {
+    "lod": 2,
+    "coincident": {
+      "FUR-01_LOD2": 0,
+      "FUR-02_LOD2": 0,
+      "KIT-04_LOD2": 0
+    },
+    "clothAgainstTop": 0
+  }
+]

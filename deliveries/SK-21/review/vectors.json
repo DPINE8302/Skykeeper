@@ -2,16 +2,16 @@
   {
     "file": "out/FUR-01_LOD0.glb",
     "sampledVertices": 3918,
-    "maxUnitOrOrthogonalityError": 9.513134136795998e-05,
+    "maxUnitOrOrthogonalityError": 9.701726958155632e-05,
     "collapsedTexcoordTriangles": 0,
     "negativeUVDeterminants": 2554
   },
   {
     "file": "out/FUR-01_LOD1.glb",
-    "sampledVertices": 1098,
-    "maxUnitOrOrthogonalityError": 8.461868856102228e-05,
+    "sampledVertices": 1104,
+    "maxUnitOrOrthogonalityError": 8.279175381176174e-05,
     "collapsedTexcoordTriangles": 0,
-    "negativeUVDeterminants": 592
+    "negativeUVDeterminants": 600
   },
   {
     "file": "out/FUR-01_LOD2.glb",
@@ -64,17 +64,17 @@
   },
   {
     "file": "out/atlas/FUR-01_LOD0.glb",
-    "sampledVertices": 3968,
-    "maxUnitOrOrthogonalityError": 9.513134136795998e-05,
+    "sampledVertices": 3975,
+    "maxUnitOrOrthogonalityError": 9.701726958155632e-05,
     "collapsedTexcoordTriangles": 0,
     "negativeUVDeterminants": 2554
   },
   {
     "file": "out/atlas/FUR-01_LOD1.glb",
-    "sampledVertices": 1111,
-    "maxUnitOrOrthogonalityError": 8.461868856102228e-05,
+    "sampledVertices": 1117,
+    "maxUnitOrOrthogonalityError": 8.279175381176174e-05,
     "collapsedTexcoordTriangles": 0,
-    "negativeUVDeterminants": 592
+    "negativeUVDeterminants": 600
   },
   {
     "file": "out/atlas/FUR-01_LOD2.glb",
@@ -85,7 +85,7 @@
   },
   {
     "file": "out/atlas/FUR-02_LOD0.glb",
-    "sampledVertices": 3999,
+    "sampledVertices": 4001,
     "maxUnitOrOrthogonalityError": 0.00011736154556274414,
     "collapsedTexcoordTriangles": 0,
     "negativeUVDeterminants": 2610

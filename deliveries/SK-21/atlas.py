@@ -25,7 +25,7 @@ def footprints():
     local=uv[faces]-np.floor(uv[faces].min(1))[:,None,:]
     need[k]=np.maximum(need.get(k,[0,0]),np.ceil(local.max((0,1))*r).astype(int))
  return need
-W,H=2048,2048;pad=10
+W,H=2048,1024;pad=10
 def pack():
  regions={};floor=np.zeros(W,dtype=int)
  for k,(w,h) in sorted(footprints().items(),key=lambda v: -v[1][1]):
@@ -106,6 +106,7 @@ def dump(fn):
 rows=[dump(f) for f in sorted((ROOT/'out').glob('*-*_LOD*.glb'))]
 print(rows)
 (ROOT/'review/atlas.json').write_text(json.dumps(dict(size=[W,H],pad=pad,region_xywh=regions,results=rows),indent=2))
+
 
 
 

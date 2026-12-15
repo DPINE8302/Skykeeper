@@ -1,0 +1,333 @@
+{
+  "reopened": [
+    {
+      "file": "FUR-01_LOD0.blend",
+      "imagesPacked": 8,
+      "meshes": 4
+    },
+    {
+      "file": "FUR-01_LOD1.blend",
+      "imagesPacked": 6,
+      "meshes": 4
+    },
+    {
+      "file": "FUR-01_LOD2.blend",
+      "imagesPacked": 4,
+      "meshes": 4
+    },
+    {
+      "file": "FUR-02_LOD0.blend",
+      "imagesPacked": 11,
+      "meshes": 6
+    },
+    {
+      "file": "FUR-02_LOD1.blend",
+      "imagesPacked": 7,
+      "meshes": 6
+    },
+    {
+      "file": "FUR-02_LOD2.blend",
+      "imagesPacked": 6,
+      "meshes": 4
+    },
+    {
+      "file": "KIT-04_LOD0.blend",
+      "imagesPacked": 5,
+      "meshes": 1
+    },
+    {
+      "file": "KIT-04_LOD1.blend",
+      "imagesPacked": 5,
+      "meshes": 1
+    },
+    {
+      "file": "KIT-04_LOD2.blend",
+      "imagesPacked": 5,
+      "meshes": 1
+    },
+    {
+      "file": "Proof-Service.blend",
+      "imagesPacked": 24,
+      "meshes": 25
+    }
+  ],
+  "frames": 757,
+  "walkFrames": 613,
+  "timing": [
+    {
+      "frame": 1,
+      "pull": 0.0,
+      "lift": 0.0,
+      "camera": "Service",
+      "position": [
+        2.44,
+        -4.02,
+        2.53
+      ]
+    },
+    {
+      "frame": 41,
+      "pull": 0.6,
+      "lift": 0.0,
+      "camera": "Service",
+      "position": [
+        2.44,
+        -4.02,
+        2.53
+      ]
+    },
+    {
+      "frame": 52,
+      "pull": 0.6,
+      "lift": 0.0,
+      "camera": "Slip",
+      "position": [
+        -0.66,
+        -0.715,
+        1.449
+      ]
+    },
+    {
+      "frame": 74,
+      "pull": 0.6,
+      "lift": 0.24,
+      "camera": "Slip",
+      "position": [
+        -0.66,
+        -0.715,
+        1.449
+      ]
+    },
+    {
+      "frame": 88,
+      "pull": 0.6,
+      "lift": 0.24,
+      "camera": "Slip",
+      "position": [
+        -0.66,
+        -0.715,
+        1.449
+      ]
+    },
+    {
+      "frame": 107,
+      "pull": 0.4421,
+      "lift": 0.0,
+      "camera": "Slip",
+      "position": [
+        -0.66,
+        -0.715,
+        1.449
+      ]
+    },
+    {
+      "frame": 121,
+      "pull": 0.0,
+      "lift": 0.0,
+      "camera": "Reed",
+      "position": [
+        2.44,
+        -4.02,
+        2.53
+      ]
+    },
+    {
+      "frame": 141,
+      "pull": 0.6,
+      "lift": 0.0,
+      "camera": "Reed",
+      "position": [
+        2.44,
+        -4.02,
+        2.53
+      ]
+    },
+    {
+      "frame": 144,
+      "pull": 0.6,
+      "lift": 0.0,
+      "camera": "Reed",
+      "position": [
+        2.44,
+        -4.02,
+        2.53
+      ]
+    },
+    {
+      "frame": 145,
+      "pull": 0.6,
+      "lift": 0.0,
+      "camera": "Proxy walk",
+      "position": [
+        4.5,
+        -13.0,
+        1.6
+      ]
+    },
+    {
+      "frame": 280,
+      "pull": 0.6,
+      "lift": 0.0,
+      "camera": "Proxy walk",
+      "position": [
+        4.5,
+        -3.75,
+        1.6
+      ]
+    },
+    {
+      "frame": 323,
+      "pull": 0.6,
+      "lift": 0.0,
+      "camera": "Proxy walk",
+      "position": [
+        1.6,
+        -3.75,
+        1.6
+      ]
+    },
+    {
+      "frame": 343,
+      "pull": 0.6,
+      "lift": 0.0,
+      "camera": "Proxy walk",
+      "position": [
+        1.6,
+        -2.43,
+        1.6
+      ]
+    },
+    {
+      "frame": 368,
+      "pull": 0.6,
+      "lift": 0.0,
+      "camera": "Proxy walk",
+      "position": [
+        -0.108,
+        -2.43,
+        1.6
+      ]
+    },
+    {
+      "frame": 373,
+      "pull": 0.6,
+      "lift": 0.0,
+      "camera": "Proxy walk",
+      "position": [
+        -0.108,
+        -2.15,
+        1.6
+      ]
+    },
+    {
+      "frame": 378,
+      "pull": 0.6,
+      "lift": 0.0,
+      "camera": "Proxy walk",
+      "position": [
+        -0.108,
+        -2.43,
+        1.6
+      ]
+    },
+    {
+      "frame": 400,
+      "pull": 0.6,
+      "lift": 0.0,
+      "camera": "Proxy walk",
+      "position": [
+        -1.6,
+        -2.43,
+        1.6
+      ]
+    },
+    {
+      "frame": 436,
+      "pull": 0.6,
+      "lift": 0.0,
+      "camera": "Proxy walk",
+      "position": [
+        -1.6,
+        0.0,
+        1.6
+      ]
+    },
+    {
+      "frame": 456,
+      "pull": 0.6,
+      "lift": 0.0,
+      "camera": "Proxy walk",
+      "position": [
+        -1.6,
+        1.32,
+        1.6
+      ]
+    },
+    {
+      "frame": 480,
+      "pull": 0.6,
+      "lift": 0.0,
+      "camera": "Proxy walk",
+      "position": [
+        0.0,
+        1.32,
+        1.6
+      ]
+    },
+    {
+      "frame": 504,
+      "pull": 0.6,
+      "lift": 0.0,
+      "camera": "Proxy walk",
+      "position": [
+        1.6,
+        1.32,
+        1.6
+      ]
+    },
+    {
+      "frame": 559,
+      "pull": 0.6,
+      "lift": 0.0,
+      "camera": "Proxy walk",
+      "position": [
+        1.6,
+        -2.43,
+        1.6
+      ]
+    },
+    {
+      "frame": 579,
+      "pull": 0.6,
+      "lift": 0.0,
+      "camera": "Proxy walk",
+      "position": [
+        1.6,
+        -3.75,
+        1.6
+      ]
+    },
+    {
+      "frame": 622,
+      "pull": 0.6,
+      "lift": 0.0,
+      "camera": "Proxy walk",
+      "position": [
+        4.5,
+        -3.75,
+        1.6
+      ]
+    },
+    {
+      "frame": 757,
+      "pull": 0.6,
+      "lift": 0.0,
+      "camera": "Proxy walk",
+      "position": [
+        4.5,
+        -13.0,
+        1.6
+      ]
+    }
+  ]
+}

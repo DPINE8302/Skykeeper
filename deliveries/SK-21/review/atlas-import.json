@@ -6,16 +6,16 @@
     "materials": [
       "SK21_Service_PBR"
     ],
-    "sha256": "946b50b8fc00050b8320c1cf93222e4f0feff724d82509c53f88a6e513b7df0d"
+    "sha256": "2ee49b170326453a3cc1476d860fa1b4d96362b1e96b12167e508ec985fa24e0"
   },
   {
     "file": "FUR-01_LOD1.glb",
-    "triangles": 592,
+    "triangles": 600,
     "maxVertexError": 0.0,
     "materials": [
       "SK21_Service_PBR"
     ],
-    "sha256": "c726c53ce9c328a2ebbb6e90b47e773e4e58cfb4f453be34d4c2907bd772b5c3"
+    "sha256": "2258adb5007f53d80b0e3d0feef31384a1567e9580597c0e3475a79ee535d318"
   },
   {
     "file": "FUR-01_LOD2.glb",
@@ -24,7 +24,7 @@
     "materials": [
       "SK21_Service_PBR"
     ],
-    "sha256": "36dbf511ebc873fcbdecb1cd183a574a5a0ffcedb3de6d05d42c9fa0e5184a76"
+    "sha256": "a997cbb039f9b2320c5ef05b88a757f91ed9af71b5f28e076cf081fd89e8fe01"
   },
   {
     "file": "FUR-02_LOD0.glb",
@@ -33,7 +33,7 @@
     "materials": [
       "SK21_Service_PBR"
     ],
-    "sha256": "cc5e11e1f2c96032eea7a420af7821988cac3c81496e460180ca8adab99c1863"
+    "sha256": "b8dc5c8afeea47ab436e1919ebe2ba68280415ec28291c82722754fa3f82093c"
   },
   {
     "file": "FUR-02_LOD1.glb",
@@ -42,7 +42,7 @@
     "materials": [
       "SK21_Service_PBR"
     ],
-    "sha256": "ef1d38cff131037c5ab9821dcfdad00e8716b996f9da80e9c1e47806c2bbfeda"
+    "sha256": "1208b8244690800b3a2a40ff18f3db43b7951daf6482f03682c87ea314d20c88"
   },
   {
     "file": "FUR-02_LOD2.glb",
@@ -51,7 +51,7 @@
     "materials": [
       "SK21_Service_PBR"
     ],
-    "sha256": "31b28536d93961850efb563ea45ad977ca351d71965e597a2e32195fa68be6c5"
+    "sha256": "12f20da8df81d03f2a186da3bc7d832c40cd18e336b8fd7de647e729ff4ffef5"
   },
   {
     "file": "KIT-04_LOD0.glb",
@@ -60,7 +60,7 @@
     "materials": [
       "SK21_Service_PBR"
     ],
-    "sha256": "fa43cfd1633a82d6030d79d27e454fd506c26054c1ee829122b0c260cb2609f7"
+    "sha256": "5fef299d7b249c8b9140f1d09f3fe9f5f7557df8d02d48642b054a0ffb8bdc60"
   },
   {
     "file": "KIT-04_LOD1.glb",
@@ -69,7 +69,7 @@
     "materials": [
       "SK21_Service_PBR"
     ],
-    "sha256": "7c5172cc3ff5a8fbbce2a73b231111a8e3b507e706c297e188289ff176dfcdc8"
+    "sha256": "53e7c2a97d155a723c92ae7c7368fd76995fd0cd87ad8a29e754373c4cef889e"
   },
   {
     "file": "KIT-04_LOD2.glb",
@@ -78,6 +78,6 @@
     "materials": [
       "SK21_Service_PBR"
     ],
-    "sha256": "2eaef6091ebf0987ca15d61dca2e69d88358faaf7468aeab2d5e88bf17baa798"
+    "sha256": "c35a1d11c103d6dce96f7211d4b7878dca665f2cac6fdd611d122dff80e88283"
   }
 ]

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="930" viewBox="0 0 1060 930">
+<rect width="1060" height="930" fill="#142e37"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#ffe3af"><text x="46" y="48" font-size="24">L-03   /   Serving study • pulled chair</text></g>
+<rect x="50" y="590" width="240" height="240" fill="#e7dec6"/>
+<text x="71" y="628" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#354442">Supply</text>
+<rect x="290" y="590" width="720" height="240" fill="#e7dec6"/>
+<text x="311" y="628" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#354442">Receiving</text>
+<rect x="50" y="110" width="960" height="480" fill="#e7dec6"/>
+<text x="71" y="148" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#354442">Press bed</text>
+<polyline points="50,830 560.0,830" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<polyline points="620.0,830 1010,830" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<polyline points="50,110 1010,110" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<polyline points="50,830 50,110" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<polyline points="1010,830 1010,110" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<polyline points="50,590 170,590" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<polyline points="170,590 290,590" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<polyline points="290,590 410,590" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<polyline points="410,590 530,590" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<polyline points="530,590 560.0,590" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<polyline points="620.0,590 650,590" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<polyline points="650,590 770,590" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<polyline points="770,590 890,590" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<polyline points="890,590 1010,590" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<polyline points="290,830 290,800.0" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<polyline points="290,740.0 290,710" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<polyline points="290,710 290,590" fill="none" stroke-linecap="square" stroke="#496168" stroke-width="8.0"/>
+<rect x="556.0" y="766.0" width="67.99999999999997" height="68.0" fill="#e4be93"/>
+<rect x="556.0" y="526.0" width="67.99999999999997" height="67.99999999999997" fill="#e4be93"/>
+<rect x="286.0" y="736.0" width="67.99999999999997" height="68.0" fill="#e4be93"/>
+<rect x="556.0" y="766.0" width="7.999999999999972" height="68.0" fill="#614d41"/>
+<rect x="556.0" y="526.0" width="7.999999999999972" height="67.99999999999997" fill="#614d41"/>
+<rect x="286.0" y="796.0" width="67.99999999999997" height="7.999999999999998" fill="#614d41"/>
+<rect x="410" y="310" width="160" height="160" fill="#b0a48b"/>
+<text font-family="DejaVu Sans,sans-serif" x="444" y="399" font-size="15" fill="#4c534f">Press reserve</text>
+<rect x="734.0" y="332.0" width="71.99999999999989" height="35.99999999999994" fill="#8a4f3b"/>
+<rect x="763.3199999999999" y="369.0" width="22.00000000000003" height="46.000000000000014" fill="#31457e"/>
+<rect x="768.3199999999999" y="350.88" width="12.000000000000028" height="11.999999999999957" fill="#ebdeb9"/>
+<polyline points="590.0,870 590.0,500.0 706.0,500.0 706.0,447.2 774.32,447.2 774.32,436.0 774.32,447.2 834.0,447.2 834.0,350 834.0,297.20000000000005 770,297.20000000000005 706.0,297.20000000000005 706.0,447.2 706.0,500.0 590.0,500.0 590.0,870" stroke="#8bb9b0" stroke-width="24.0" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<polyline points="590.0,870 590.0,500.0 706.0,500.0 706.0,447.2 774.32,447.2 774.32,436.0 774.32,447.2 834.0,447.2 834.0,350 834.0,297.20000000000005 770,297.20000000000005 706.0,297.20000000000005 706.0,447.2 706.0,500.0 590.0,500.0 590.0,870" stroke="#225865" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="590.0" cy="870" r="4" fill="#225865"/>
+<circle cx="590.0" cy="500.0" r="4" fill="#225865"/>
+<circle cx="706.0" cy="500.0" r="4" fill="#225865"/>
+<circle cx="706.0" cy="447.2" r="4" fill="#225865"/>
+<circle cx="774.32" cy="447.2" r="4" fill="#225865"/>
+<circle cx="774.32" cy="436.0" r="4" fill="#225865"/>
+<circle cx="774.32" cy="447.2" r="4" fill="#225865"/>
+<circle cx="834.0" cy="447.2" r="4" fill="#225865"/>
+<circle cx="834.0" cy="350" r="4" fill="#225865"/>
+<circle cx="834.0" cy="297.20000000000005" r="4" fill="#225865"/>
+<circle cx="770" cy="297.20000000000005" r="4" fill="#225865"/>
+<circle cx="706.0" cy="297.20000000000005" r="4" fill="#225865"/>
+<circle cx="706.0" cy="447.2" r="4" fill="#225865"/>
+<circle cx="706.0" cy="500.0" r="4" fill="#225865"/>
+<circle cx="590.0" cy="500.0" r="4" fill="#225865"/>
+<circle cx="590.0" cy="870" r="4" fill="#225865"/>
+<text font-family="DejaVu Sans,sans-serif" x="46" y="900" font-size="17" fill="#ffe3af">Proxy only   /   2093 samples / LOD   /   R 0.30 m   /   0.225 m extra clearance   /   chair travel reserved</text></svg>

@@ -1,7 +1,7 @@
 [
   {
-    "sha256": "11f8f74a80de60b85f8221c66d405e1270963d70aa71c6c6528ad81451e9f358",
-    "bytes": 861988,
+    "sha256": "838047ca8eeb8aa6dce2b51c2f7e255f87e6a782c5e84a2ec9fcc167d021da49",
+    "bytes": 861984,
     "mapCount": 8,
     "materialIDs": [
       "MAT-05_EndGrain",
@@ -67,14 +67,14 @@
         "boundsMax": [
           0.9,
           0.45,
-          0.794
+          0.7955
         ]
       },
       "HarvestRunner": {
         "triangles": 312,
         "boundsMin": [
           0.4245,
-          -0.447,
+          -0.45,
           0.524154
         ],
         "boundsMax": [
@@ -92,7 +92,7 @@
         ],
         "boundsMax": [
           0.775,
-          0.066,
+          0.0675,
           0.3935
         ]
       },
@@ -134,8 +134,8 @@
     "meetsEnvelope": true
   },
   {
-    "sha256": "8c9937c4f4720f2d4f409fcba3487058ea41a28ca1d3e29488b89238afb404aa",
-    "bytes": 657300,
+    "sha256": "804b8b1bbf223868ee942b8aa8915a15f8a38e6595cc4f6ac28e1c47bc3eb3cc",
+    "bytes": 657640,
     "mapCount": 6,
     "materialIDs": [
       "MAT-05_EndGrain",
@@ -203,7 +203,7 @@
         ]
       },
       "HarvestRunner": {
-        "triangles": 20,
+        "triangles": 28,
         "boundsMin": [
           0.425,
           -0.447,
@@ -243,7 +243,7 @@
       }
     },
     "readback": "Blender 4.3.2 fresh glTF import",
-    "triangles": 592,
+    "triangles": 600,
     "minimumXYZ": [
       -0.9,
       -0.45,
@@ -266,7 +266,7 @@
     "meetsEnvelope": true
   },
   {
-    "sha256": "0a8a675f647bc520fb3577f4d2e54649047773258646bc2c9ae1397e84acecda",
+    "sha256": "6a06533457a4cc9f42cee9ff71b8f81acd46bb8de3aa76509a7671becca705f6",
     "bytes": 536444,
     "mapCount": 4,
     "materialIDs": [
@@ -337,7 +337,7 @@
         "boundsMin": [
           0.4255,
           -0.4485,
-          0.793
+          0.795
         ],
         "boundsMax": [
           0.7445,

@@ -64,7 +64,7 @@ class Build:
             img=id+'_'+key+'.png'; tex=Path('Maps',img).read_bytes()
             gl['images'].append(dict(name=img[:-4],bufferView=view(tex),mimeType='image/png'))
             gl['textures'].append(dict(source=i,sampler=0))
-            mat=dict(name=id+'_'+key,pbrMetallicRoughness=dict(baseColorTexture={'index':i},metallicFactor=0,roughnessFactor=rough),doubleSided=bool(alpha or (key=="cane" and self.lod==2)))
+            mat=dict(name=id+'_'+key,pbrMetallicRoughness=dict(baseColorTexture={'index':i},metallicFactor=0,roughnessFactor=rough),doubleSided=bool(alpha or (key in ("cane","seta") and self.lod==2)))
             if alpha:mat.update(alphaMode='MASK',alphaCutoff=.43)
             gl['materials'].append(mat)
             sums=np.cumsum([0]+[len(p[0]) for p in pieces])
@@ -263,3 +263,77 @@ def bramble(lod):
     g.export(dict(site='C1',assetId=g.asset,source='SK-11',collision='none',ground='align local +Y to surface normal; rest root plane 0 m',wind='UV1.x response / UV1.y phase',material='MAT-17'))
 if __name__=='__main__' and 'FLR2-03' in sys.argv:
     for i in range(3):bramble(i)
+# Pincushion • a continuous colony over damp, deeply creased hummocks.
+# The downhill side is −Y in authoring space (+Z in the delivery).
+def bed(t,a):
+    b=1+.092*cos(4*a-.51)+.045*cos(9*a+.9)+.048*sin(7*a+3.7)+.013*sin(17*a)
+    x=t*cos(a)*b;y=t*sin(a)*b
+    def lobe(u,v,r):
+        return exp(-((x-u)**2+(y-v)**2)/(r*r))
+    mound=.061*lobe(-.32,.17,.36)+.048*lobe(.28,.42,.28)+.062*lobe(.49,-.13,.26)+.033*lobe(-.15,-.44,.34)+.026*lobe(-.74,-.22,.22)+.026*lobe(.16,-.55,.19)
+    z=.044*max(0,1-t*t)**.48+mound*min(1,4*(1-t))
+    z+=.0035*(sin(9*x+8*y)+.75*sin(-10*x+16*y)+sin(19*x-3*y))*min(1,6*(1-t))
+    return V(x*.274,y*.23,z)
+def colour(v):
+    x,y,z=v
+    warmth=.5+sin(x*43+y*11+cos(42*y))*.32+.14*sin(y*23)
+    k=min(1,max(.13,.20+8.7*z))
+    return k*mix(V(.43,.71,.71),V(.98,.91,.58),warmth)
+def moss(lod):
+    g=Build('FLR2-04',lod)
+    rng=random.Random(1542)
+    m=(40,19,14)[lod];r=(13,7,4)[lod]
+    pts=[bed(0,0)]
+    fs=[]
+    for i in range(r):
+        for j in range(m):
+            a=tau*j/m
+            pts.append(bed((i+1)/r,a))
+            a=1+i*m+j;b=1+i*m+(j+1)%m
+            if i==0:fs.append((0,a,b))
+            else:fs.extend([(a-m,a,b),(b,b-m,a-m)])
+    def flat(v):return tuple(v[:2]*V(2.95,2.95)+.5)
+    g.block('mat',pts,[flat(v) for v in pts],fs,[colour(v) for v in pts],0,.6)
+    # Close the underside at ground level as a second hard UV island.
+    base=[O]+pts[-m:]
+    g.block('mat',base,[flat(v) for v in base],[(0,1+(j+1)%m,1+j) for j in range(m)],(.24,.37,.25),0,.6)
+    # Feather shoots spread in little fans, with the larger ones trailing downslope.
+    for i in range((493,182,16)[lod]):
+        a=i*2.3999632
+        t=sqrt(rng.uniform(.001,.99))
+        p=bed(t,a)
+        slope=UP(a)*t*.49-Y*(.23+.26*t)
+        h=rng.uniform(.018,.032)*(1.0 if lod==0 else 1.12 if lod==1 else 1.49)
+        org=p-Z*min(.009,p[2]*.68)
+        f=unit(slope+Z+UP(rng.uniform(0,tau))*.35)
+        tip=(.19 if lod==0 else .13 if lod==1 else .08)
+        phase=.5+.45*sin(p[0]*25+p[1]*17)
+        shade=colour(p)*1.24+V(.18,.13,.029)
+        shade*=rng.uniform(.72,1.04)
+        for k in range(2 if lod==0 else 1):
+            span=UP(a+.79+k*pi*.5)*h*(1.64 if lod==0 else 2.01 if lod==1 else 2.12)
+            plate(g,'tuft',org,f*h,span,shade,0,tip,phase,fold=h*.15 if lod==0 and i<100 else 0)
+    # Fertile amber sporophytes in two irregular colonies.
+    for i in range((18,8,4)[lod]):
+        j=i%3
+        t=[.39,.6,.33][j]+rng.uniform(-.092,.092)
+        a=[2.59,-.32,-1.72][j]+rng.uniform(-.49,.49)
+        p=bed(t,a);d=UP(a+.25+rng.uniform(-.51,.73))
+        b=p-Z*min(.011,.5*p[2]);phase=.5+.45*sin(p[0]*25+p[1]*17)
+        h=rng.uniform(.036,.067)
+        q=p+Z*h+d*.016
+        tip=q+Z*.003+d*.010
+        count=4 if lod==0 else 3
+        if lod==0:
+            tube(g,'seta',[b,mix(b,q,.52)-d*.007,q],[.0015,.00113,.001],count,(.84,.57,.42),wr=.19,phase=phase)
+            tube(g,'seta',[q-Z*.001,q+Z*.003+d*.0028,tip,tip-Z*.002+d*.005],[.0015,.004,.0032,.00086],count,(1,.98,.87),wr=.215,phase=phase,start_weight=.19)
+        elif lod==2:
+            w=UP(a+pi*.5)
+            plate(g,'seta',b,q-b,w*.0025,(.8,.7,.5),0,.19,phase)
+            plate(g,'seta',q,tip-q+d*.004,w*.007,(1,.98,.78),.19,.215,phase)
+        else:
+            tube(g,'seta',[b,q,tip+d*.004],[.0013,.0029,.002],count,(.99,.77,.66),wr=.215,phase=phase)
+    g.fit(.60,.50,.15)
+    g.export(dict(site='C1',assetId=g.asset,source='SK-11',collision='none',ground='align local +Y to slope normal, +Z downhill',wind='UV1.x response / UV1.y phase; bed does not bend',material='MAT-19'))
+if __name__=='__main__' and 'FLR2-04' in sys.argv:
+    for i in range(3):moss(i)

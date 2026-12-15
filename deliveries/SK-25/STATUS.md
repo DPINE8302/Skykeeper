@@ -6,3 +6,5 @@
 - GLD-10 glider pack, .40 × .85 × .30 m. Standalone S5 / S-11 folded study with paired hinges, harness origin and 1.8 m scale. No gameplay or deployment code.
 
 Family-13, Sheet-09 and current Atlas checked. OneDrive receipt and Unity acceptance not yet claimed.
+
+First real imports. The rudder swings clear of the cutter and lamp, but initial sweeps flag contact between spinning collars and the carrier. Investigating before review. Pack hinge and wearer fit tested separately. [Kit study](previews/Sets.webp) · [Pack closed](previews/Harness1.webp) · [Service pose](previews/Harness31.webp). No completion claim.

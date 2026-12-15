@@ -1,0 +1,104 @@
+[
+  {
+    "file": "AST-03_LOD0.glb",
+    "pages": [
+      {
+        "page": "LOD0_Ember_Y.png",
+        "pixels": 1024,
+        "triangles": 1708,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.0745
+      },
+      {
+        "page": "LOD0_Index_Y.png",
+        "pixels": 512,
+        "triangles": 324,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.1421
+      },
+      {
+        "page": "LOD0_Ivory_Y.png",
+        "pixels": 1024,
+        "triangles": 2108,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.1338
+      },
+      {
+        "page": "LOD0_Tide_Y.png",
+        "pixels": 1024,
+        "triangles": 2444,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.1101
+      }
+    ],
+    "expanded_geometry_normal_uv0_sha": "60da0c77e9509e9c9fbeea1de9cb4a4d6eb0f9477e57da9c28793f41005ebfc0"
+  },
+  {
+    "file": "AST-03_LOD1.glb",
+    "pages": [
+      {
+        "page": "LOD1_Ember_Y.png",
+        "pixels": 512,
+        "triangles": 888,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.272
+      },
+      {
+        "page": "LOD1_Index_Y.png",
+        "pixels": 512,
+        "triangles": 160,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.1222
+      },
+      {
+        "page": "LOD1_Ivory_Y.png",
+        "pixels": 1024,
+        "triangles": 1088,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.126
+      },
+      {
+        "page": "LOD1_Tide_Y.png",
+        "pixels": 1024,
+        "triangles": 944,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.0968
+      }
+    ],
+    "expanded_geometry_normal_uv0_sha": "8913fb94e0501e20a509b5039fb7cc1c34b1b8ba6cdc8bbb248ddf0fa27ca351"
+  },
+  {
+    "file": "AST-03_LOD2.glb",
+    "pages": [
+      {
+        "page": "LOD2_Ember_Y.png",
+        "pixels": 512,
+        "triangles": 188,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.1361
+      },
+      {
+        "page": "LOD2_Index_Y.png",
+        "pixels": 512,
+        "triangles": 96,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.1194
+      },
+      {
+        "page": "LOD2_Ivory_Y.png",
+        "pixels": 512,
+        "triangles": 206,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.24
+      },
+      {
+        "page": "LOD2_Tide_Y.png",
+        "pixels": 512,
+        "triangles": 206,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.2022
+      }
+    ],
+    "expanded_geometry_normal_uv0_sha": "31ab4f74865daecdfaf95168225379e5c175e042894a999fcbdaba73c3902205"
+  }
+]

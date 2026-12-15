@@ -1,0 +1,23 @@
+{
+  "eye": [
+    0.0,
+    1.612,
+    1.115
+  ],
+  "target": [
+    0.0,
+    0.852,
+    0.529
+  ],
+  "body_radius": 0.32,
+  "station_clearance": 0.095,
+  "reach_xz": 0.416,
+  "vertical_fov": 52,
+  "zero_screen_height_1080p": 35.38876974120342,
+  "pointer_px_906": [
+    453.0,
+    516.1766480952728,
+    1.109062817927765
+  ],
+  "physical_scale_m": 1.8
+}

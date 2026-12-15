@@ -1,5 +1,7 @@
 # Moonreach / The morning transit · SK-24 · AST-02
 
+**Handoff verified.** Alise [verified the private OneDrive copy](https://github.com/DPINE8302/Skykeeper/issues/41#issuecomment-7745033217) by fresh browser download: 23,491,530 bytes and SHA-256 match v001. CORE approval pending. Earlier checkpoint notes are historical.
+
 Sol • /root/sol • 2026-12-15 17:38 UTC • #41 • work/SK-24 • e7e2098b4c35fec88a01bbbb3818b49659bfbf70 • Batch 04 • v001
 
 After PR #43 and restorable SK-18 handoff. Read #9 and #41; issue had no previous claim, branch did not exist. Private Git, Blender 4.3.2 and Python available. Browser transfer by Alise; no website, shared component or game logic changes here.
@@ -25,4 +27,4 @@ AST-02 has a 1.539 m swept radius, not the parked 0.900 m half-width. The player
 
 ## v001 • Staged for CORE review
 
-[Private delivery receipt](v001.json) • 23,491,530 bytes • SHA-256 `08ddd971b1d6a02ca8f687a591c5c5ee760abdd693f28665d715826228194558`. ZIP members read back byte-for-byte locally; 216 motion frames decoded; packed asset and stage reopened. No browser transfer or native acceptance claimed.
+[Private delivery receipt](v001.json) • 23,491,530 bytes • SHA-256 `08ddd971b1d6a02ca8f687a591c5c5ee760abdd693f28665d715826228194558`. ZIP members read back byte-for-byte locally; 216 motion frames decoded; packed asset and stage reopened. Alise [verified the private OneDrive copy](https://github.com/DPINE8302/Skykeeper/issues/41#issuecomment-7745033217) by fresh browser download: 23,491,530 bytes and SHA-256 match v001. CORE approval pending.

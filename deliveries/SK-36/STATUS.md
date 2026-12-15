@@ -15,3 +15,14 @@ Test all independent motion, readout and user height before packaging. No API st
 * [AST-06](preview/06-views.jpg) • 12,748 / 3,344 / 1,020 tris • 0.600 × 0.300 × 0.600 m, all three fresh imports. Separated scale and bridge. [Parked](preview/06beauty.jpg) · [Wire](preview/06wire.jpg).
 
 No contacts in [8,640 group-pair checks](qa/travel.json). Both observation windows share the centre marker, with 12,960 open chords tested across elevations of the test circle, motion angles and imports, not an optical simulation. The first coarse alidade and alternate hull left no positive analytical margin even though sampled poses were clear. Revised rim and proxy; [continuous all-angle margins](qa/envelope.json) now exceed 5.7 mm in all eight reimports. Next: keeper station and circulation, stage, package and CORE.
+
+
+## Keeper test • 18:18 UTC
+
+[Workshop study](preview/meridian.jpg) • [Movement](preview/motion.jpg) • [Paired elevations](preview/keeper-station.jpg) • [M-09 circulation](preview/plan.jpg) • [Eight marks](preview/register.jpg).
+
+* AST-04 • No assigned room. Proposed wall centre at 1.606 m; low touch 0.912 m. At 2.100 m from the centre plane all 62 numeral-stroke centres clear with the cursor on the respective mark.
+* AST-06 • M-09 only. Floor plan walk with stored stool, standby body Ø0.640 m: 29.995 m with 0.330 m net wall and 0.065 m net furniture margins. Table alone gives 1.057 m. Standing proposal: add 0.555 m above 0.800 m table, root 1.355 m, axis 1.612 m. For a 0.460 m stool + 0.760 m eye assumption, remove the upper 0.392 m of lift: leave 0.163 m, root 0.963 m, axis 1.220 m. No seated route or knee clearance claim.
+* Scale numbers clear on the central rays but foreshorten badly at eye level. Give a close-up for inspection, separate from aiming the fictional sky viewer. No interaction or room integration. Studio stage is display only.
+
+[Measured positions](qa/station.json) • [Drawing checks](qa/M-09.json) • [Source reopen](qa/source-check.json). CORE owns posture, mounting, collision, controls and native approval.

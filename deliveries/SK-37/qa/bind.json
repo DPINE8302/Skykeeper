@@ -1,0 +1,161 @@
+{
+  "assembled": "482975515f6587c4ae4993c8646e15514a6eab62f6c558333fb1e3c70a5db629",
+  "standalone": "661c61e501ca5c258b5f5863b63df1f49030b78c92fc8db829bdbe5131319e20",
+  "sockets": {
+    "SKT_Board_STBD": [
+      2,
+      0.699999988079071,
+      0.8999999761581421
+    ],
+    "SKT_Bow": [
+      0,
+      1.7200000286102295,
+      5.385000228881836
+    ],
+    "SKT_Fin_Hinge_L": [
+      -1.9299999475479126,
+      0.7450000047683716,
+      2.380000114440918
+    ],
+    "SKT_Fin_Hinge_R": [
+      1.9299999475479126,
+      0.7450000047683716,
+      2.380000114440918
+    ],
+    "SKT_Helm": [
+      0.4099999964237213,
+      0.699999988079071,
+      1.6100000143051147
+    ],
+    "SKT_MastFoot": [
+      0,
+      0.699999988079071,
+      2.609999895095825
+    ],
+    "SKT_Rudder": [
+      0,
+      0.4399999976158142,
+      -5.449999809265137
+    ]
+  },
+  "identical_streams": {
+    "MAT-08 \u2022 Bronze": {
+      "NORMAL": "038cfea0f3e68944ed6a6c0a18e9c44ab8658b9365443b905ea65a17832f5c69",
+      "POSITION": "2dd56d6725fa510e24c3fd0711681a2e573acab3d5ebcbc73e6dfb9130397d35",
+      "TANGENT": "1fd9db94a994f82354eb39d9e7712ff312021f61820228a3789a97f75b1e5102",
+      "TEXCOORD_0": "5572d9b98d419b419f698a7dbc05546e35066879005cc5ccd68569cb684633e1",
+      "TEXCOORD_1": "8d4de803fc83b9e4f82b9267b621f613129d100b0afeda9324c455fe4b187693",
+      "index": "bf3883983a15e5fe7107a869d04adc6feef122bf24b2380aa87637e37b7f01d8"
+    },
+    "MAT-05 \u2022 Keel tar": {
+      "NORMAL": "c1926782d991ce2ee154bb8a6a975125fa38be39e34264fdb118db24ec3d21e9",
+      "POSITION": "f0b27f803636c098877ca26c6719cdac62436766f3d281c72f4e3a7da729817a",
+      "TANGENT": "353884056a9a25d62e09b35b8e9b34e5a3347c56e5e503237710cfe68e060626",
+      "TEXCOORD_0": "06c9a8c3bba18ae7416e0b67b26bfefd0649e61cdf05980cf7224f2af5803fcb",
+      "TEXCOORD_1": "ea1b8fb279c65546ba910975b19fc852cf4d69ffa51734b93234535c40c494da",
+      "index": "1066db5c9fdfb5f72db1159774fb33dcb09530a9d1e0b172e863bcd9fd2230ef"
+    },
+    "MAT-04 \u2022 Brushed brass": {
+      "NORMAL": "0852b05dd9361f24fbc201da9e2f8afb2f993888b5a603186039bf95bca60280",
+      "POSITION": "ca225227d9a99c5f74660bff7af2d5ca5f404c863d778f121d97d6aed0454bc0",
+      "TANGENT": "fc964be469a04e61d33969cc44159089b1efcc72dab53e21c7bc980c882aa254",
+      "TEXCOORD_0": "b49e4ade8092cfd52ade9fd691277e6e170535bcd51bf775230d53e3d91f342a",
+      "TEXCOORD_1": "1430a861b33ba9eb586d66a7db4cfd437ba021748f3da95bea7f7140e96a5c78",
+      "index": "19fa0d2472259d90943231d0523f700b994f3c961098813431903605fd8dfa11"
+    },
+    "MAT-03 \u2022 Lapis enamel": {
+      "NORMAL": "171ff3fa14b80b8f122220d23bacc5a351cc905bbef102c9457d98d11003c1bc",
+      "POSITION": "8fcfd4aa154293c13a3cbf15fc928552ac196eb669a51c5cbbf82ef2218d0a97",
+      "TANGENT": "e4eee297060e72e4c7a1b0808dff1b20b495fedffc78ed7aae247f9e400ce0ea",
+      "TEXCOORD_0": "592503a532b76dd5d237fd4c175e30de220c88774ff05b5790fe8505cc62e770",
+      "TEXCOORD_1": "7bf64188cfc31fe059917d27d3a451566d2cbf945ab9d31b4f8958d2c8fcfd96",
+      "index": "3992c356a73fc62e868c9e49591df14b56e91edd167f77a639a20c37b0a7f0e0"
+    },
+    "MAT-05 \u2022 Oak": {
+      "NORMAL": "c5aba990e2fe4e4d1353518e7e0b5c6efc04370419816822ab2cbd415aefc394",
+      "POSITION": "8db3b60f8bef1dc99beaaa27a92f557d5dbfbd6cb6837c7a698f78a1a7453fac",
+      "TANGENT": "430ce4eb69540dbf0077d046a01271a82296ecc95de27ebab32a3b908fdaac87",
+      "TEXCOORD_0": "6157340e52a04fdc511bddb03ff52401ac4026032bb24db70be061d6d9cd7b5b",
+      "TEXCOORD_1": "89e4b72a8eb63a5f64b5ee94c54a6f66eee850f03264bd9e20c69a7348985f8b",
+      "index": "52142437c92fd6d1e41fbeba5124402113bc12481e8f6baabe1709d6b20a8d66"
+    },
+    "MAT-05 \u2022 Burnished rim": {
+      "NORMAL": "09952ea08e7f78b9232c5084f5be09836d08590a04ebfb0f7385c9aeef7db355",
+      "POSITION": "7855afb297ac61b9cb17c8fa908e814f5aa2c86e2a219754cfbde4890db36000",
+      "TANGENT": "6704db7d3a1a7414c24614fe14b5abee0a914ae993a01b2e340d5d68fd518219",
+      "TEXCOORD_0": "17c5879c691056c5fe516be1d82b16e4bc1eb8b9fe88a782c8a6b8da2ab57f21",
+      "TEXCOORD_1": "8bf3bf330ae0dce386a84bdc068d8e98d1d6eb9adc15d0efabac046420dc3fc2",
+      "index": "82cc06c1a248a96df3133e25ba18c35bdb42743a63cdb2358b76a169fc877c1e"
+    },
+    "MAT-11 \u2022 Marine teal": {
+      "NORMAL": "b3b6663eb37189d757b7aabee19ef314615f8ede1d345bb89862a4d5220e8f00",
+      "POSITION": "aa8f43876f7fc57a5551746c42ecf7590c5dbcd89ddef5f5a95439b610646c8a",
+      "TANGENT": "e3a431a339e2735ad1ef68b2a16be20b751fcd7ffe187522dad41134696154b1",
+      "TEXCOORD_0": "816e60c7891cda0ff9f0490a961bfb94a573e695e16555667bf722c3a8319632",
+      "TEXCOORD_1": "4207fd1fe4e621f986a25c1c249d31c06fd314105bb132f6ba4567e223d22e42",
+      "index": "16a8016274b41568c5b307c0f6b0f2ab0d6cae40e0b8b178655a94efb4c6049d"
+    },
+    "MAT-09 \u2022 Lit amber glass": {
+      "NORMAL": "29298f9141f230502826deb997dd9690b5125008004fd973ef6d3f0b9b0d3ade",
+      "POSITION": "16b53980ad7e4bb7fae76868963b984f53d320295f886ad28a2f86c851e3ec0f",
+      "TANGENT": "cd5d2ce4ef736b893b8f2e365e7f29c8161d2acdfdd447f71d897bfee9ec8544",
+      "TEXCOORD_0": "e5d628f459b1a509d48a40891e98c3720b7843f382378469b218269cd992e5e2",
+      "TEXCOORD_1": "5ad693db74112b8997299a71379f73eab203a7b6d216f08694f9f8075e762406",
+      "index": "cd302b142222728d289b611bae35bfdcf1fe04840a876f747a81644552f04660"
+    }
+  },
+  "centroid_sample_only_not_face_selection": {
+    "MAT-08 \u2022 Bronze": {
+      "triangles": 3540,
+      "centroids_inside_gate": 2104,
+      "triangles_strictly_below_gate": 1068,
+      "centroid_Y_range": [
+        2.7644259929656982,
+        3.0491626262664795
+      ]
+    },
+    "MAT-05 \u2022 Keel tar": {
+      "triangles": 92,
+      "centroids_inside_gate": 0,
+      "triangles_strictly_below_gate": 0
+    },
+    "MAT-04 \u2022 Brushed brass": {
+      "triangles": 7488,
+      "centroids_inside_gate": 702,
+      "triangles_strictly_below_gate": 5481,
+      "centroid_Y_range": [
+        2.7634999752044678,
+        3.0616111755371094
+      ]
+    },
+    "MAT-03 \u2022 Lapis enamel": {
+      "triangles": 724,
+      "centroids_inside_gate": 480,
+      "triangles_strictly_below_gate": 104,
+      "centroid_Y_range": [
+        2.79703688621521,
+        3.029773473739624
+      ]
+    },
+    "MAT-05 \u2022 Oak": {
+      "triangles": 4776,
+      "centroids_inside_gate": 0,
+      "triangles_strictly_below_gate": 3637
+    },
+    "MAT-05 \u2022 Burnished rim": {
+      "triangles": 2844,
+      "centroids_inside_gate": 0,
+      "triangles_strictly_below_gate": 2812
+    },
+    "MAT-11 \u2022 Marine teal": {
+      "triangles": 1988,
+      "centroids_inside_gate": 0,
+      "triangles_strictly_below_gate": 1902
+    },
+    "MAT-09 \u2022 Lit amber glass": {
+      "triangles": 672,
+      "centroids_inside_gate": 0,
+      "triangles_strictly_below_gate": 672
+    }
+  }
+}

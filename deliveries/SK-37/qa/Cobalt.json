@@ -1,0 +1,85 @@
+{
+  "variant": "Cobalt",
+  "verified_sources": {
+    "SK-01_LOD0.glb": "482975515f6587c4ae4993c8646e15514a6eab62f6c558333fb1e3c70a5db629",
+    "SHP-09_LOD0.glb": "2d6aef959d867b8e89d21f0c614bf51bc72787b2f38d4426a2b92ff36272ab62",
+    "SHP-04_Motion.glb": "579228a6a19bd921b8a36569c70624cf9300841721230f7e35eba3934931018f",
+    "SHP-05_Motion.glb": "1cafd4ef4e74cff82e99755a554c66553a069822ca7a5724053c01b4f9504e6a",
+    "SHP-02_LOD0.glb": "661c61e501ca5c258b5f5863b63df1f49030b78c92fc8db829bdbe5131319e20"
+  },
+  "recipe": {},
+  "object_slot_changes": [],
+  "mesh_and_socket_hash_before": "65e40177ec7a5e2ac5b79b31a23d0064985c62539a19f6c888e21ffde29ae3fc",
+  "mesh_and_socket_hash_during": "65e40177ec7a5e2ac5b79b31a23d0064985c62539a19f6c888e21ffde29ae3fc",
+  "count_meshes": 10,
+  "objects_and_empties": 26,
+  "camera": {
+    "Whole": {
+      "camera": [
+        17.55,
+        8.03,
+        9.6
+      ],
+      "target": [
+        0,
+        4.88,
+        0.07
+      ],
+      "lens": 48,
+      "scale": 13.41,
+      "canvas": [
+        1311,
+        1152
+      ],
+      "pct": 96,
+      "exposure": -0.9300000071525574,
+      "samples": 18,
+      "seed": 0
+    },
+    "Crown": {
+      "camera": [
+        4.584,
+        6.612,
+        -3.784
+      ],
+      "target": [
+        0,
+        2.754,
+        -0.77
+      ],
+      "lens": 42,
+      "scale": 1,
+      "canvas": [
+        1456,
+        1024
+      ],
+      "pct": 96,
+      "exposure": -0.9300000071525574,
+      "samples": 18,
+      "seed": 0
+    },
+    "Deck": {
+      "camera": [
+        1.462,
+        2.34,
+        1.386
+      ],
+      "target": [
+        0.914,
+        1.922,
+        -1.08
+      ],
+      "lens": 22,
+      "scale": 1,
+      "canvas": [
+        1264,
+        761
+      ],
+      "pct": 96,
+      "exposure": -0.9300000071525574,
+      "samples": 18,
+      "seed": 0
+    }
+  },
+  "restored": true
+}

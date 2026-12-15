@@ -26,3 +26,9 @@ No contacts in [8,640 group-pair checks](qa/travel.json). Both observation windo
 * Scale numbers clear on the central rays but foreshorten badly at eye level. Give a close-up for inspection, separate from aiming the fictional sky viewer. No interaction or room integration. Studio stage is display only.
 
 [Measured positions](qa/station.json) • [Drawing checks](qa/M-09.json) • [Source reopen](qa/source-check.json). CORE owns posture, mounting, collision, controls and native approval.
+
+## v001 • Staged for CORE review
+
+![Meridian House](preview/meridian.jpg)
+
+[Private delivery receipt](v001.json) • 39,555,634 bytes • SHA-256 `ca92b9c9e84913bf744d59c8e562e3697824a66b768e220d3b504193e3fbebcf`. 83 ZIP members; local CRC, byte and manifest checks passed. Reopened packed masters and stage, decoded 216 motion frames. No browser transfer or native acceptance claimed.

@@ -1,0 +1,1311 @@
+{
+  "GLD-10_Collision.glb": {
+    "root": [
+      [
+        "UCX_GLD-10_Harness",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "embedded_images": 0,
+    "external_uris": [],
+    "sockets": {},
+    "primitives": 1,
+    "tangents": true,
+    "parts": {
+      "UCX_GLD-10_TravelGuard": {
+        "min": [
+          -0.2,
+          -0.425,
+          -0.3
+        ],
+        "max": [
+          0.2,
+          0.425,
+          -0.0
+        ],
+        "size": [
+          0.4,
+          0.85,
+          0.3
+        ],
+        "tri": 28,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -0.2999999523162842,
+              1.5145353078842163
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.002084076404571533,
+              0.9979159235954285
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "Collision only"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      }
+    }
+  },
+  "GLD-10_LOD0.glb": {
+    "root": [
+      [
+        "GLD-10_Harness",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "embedded_images": 4,
+    "external_uris": [],
+    "sockets": {
+      "Fan_L": [
+        -0.098,
+        -0.366,
+        -0.175
+      ],
+      "Fan_R": [
+        0.098,
+        -0.366,
+        -0.175
+      ]
+    },
+    "primitives": 18,
+    "tangents": true,
+    "parts": {
+      "GLD-10_Port_L0": {
+        "min": [
+          -0.2,
+          -0.425,
+          -0.3
+        ],
+        "max": [
+          -0.0025,
+          0.425,
+          -0.077
+        ],
+        "size": [
+          0.1975,
+          0.85,
+          0.223
+        ],
+        "tri": 3940,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -0.9450893402099609,
+              1.7274503707885742
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.0019091700669378042,
+              0.9980908036231995
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-23 \u2022 Saddle",
+          "MAT-26 \u2022 Cotton",
+          "MAT-03 \u2022 Lapis enamel",
+          "MAT-05 \u2022 Oak",
+          "MAT-23 \u2022 Burnish"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "GLD-10_Starboard_L0": {
+        "min": [
+          0.0025,
+          -0.425,
+          -0.3
+        ],
+        "max": [
+          0.2,
+          0.425,
+          -0.077
+        ],
+        "size": [
+          0.1975,
+          0.85,
+          0.223
+        ],
+        "tri": 3940,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -0.9450893402099609,
+              1.7274503707885742
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.0019124036189168692,
+              0.9980875849723816
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-23 \u2022 Saddle",
+          "MAT-26 \u2022 Cotton",
+          "MAT-03 \u2022 Lapis enamel",
+          "MAT-05 \u2022 Oak",
+          "MAT-23 \u2022 Burnish"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "GLD-10_Saddle_L0": {
+        "min": [
+          -0.174,
+          -0.416,
+          -0.1
+        ],
+        "max": [
+          0.174,
+          0.41,
+          -0.0
+        ],
+        "size": [
+          0.348,
+          0.826,
+          0.1
+        ],
+        "tri": 2888,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -0.5559999942779541,
+              2.1260690689086914
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.0023656487464904785,
+              0.9976343512535095
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-23 \u2022 Saddle",
+          "MAT-23 \u2022 Burnish"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      }
+    }
+  },
+  "GLD-10_LOD1.glb": {
+    "root": [
+      [
+        "GLD-10_Harness",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "embedded_images": 4,
+    "external_uris": [],
+    "sockets": {
+      "Fan_L": [
+        -0.098,
+        -0.366,
+        -0.175
+      ],
+      "Fan_R": [
+        0.098,
+        -0.366,
+        -0.175
+      ]
+    },
+    "primitives": 18,
+    "tangents": true,
+    "parts": {
+      "GLD-10_Port_L1": {
+        "min": [
+          -0.2,
+          -0.425,
+          -0.3
+        ],
+        "max": [
+          -0.0025,
+          0.425,
+          -0.07946
+        ],
+        "size": [
+          0.1975,
+          0.85,
+          0.22054
+        ],
+        "tri": 2260,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -0.7112500667572021,
+              1.702278971672058
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.002050936222076416,
+              0.9979490637779236
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-23 \u2022 Saddle",
+          "MAT-26 \u2022 Cotton",
+          "MAT-03 \u2022 Lapis enamel",
+          "MAT-05 \u2022 Oak",
+          "MAT-23 \u2022 Burnish"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "GLD-10_Starboard_L1": {
+        "min": [
+          0.0025,
+          -0.425,
+          -0.3
+        ],
+        "max": [
+          0.2,
+          0.425,
+          -0.07946
+        ],
+        "size": [
+          0.1975,
+          0.85,
+          0.22054
+        ],
+        "tri": 2260,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -0.7112500667572021,
+              1.702278971672058
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.0020643265452235937,
+              0.9979356527328491
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-23 \u2022 Saddle",
+          "MAT-26 \u2022 Cotton",
+          "MAT-03 \u2022 Lapis enamel",
+          "MAT-05 \u2022 Oak",
+          "MAT-23 \u2022 Burnish"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "GLD-10_Saddle_L1": {
+        "min": [
+          -0.174,
+          -0.416,
+          -0.1
+        ],
+        "max": [
+          0.174,
+          0.41,
+          -0.0
+        ],
+        "size": [
+          0.348,
+          0.826,
+          0.1
+        ],
+        "tri": 1688,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -0.5559999942779541,
+              2.1260690689086914
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.00245039165019989,
+              0.9975495934486389
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-23 \u2022 Saddle",
+          "MAT-23 \u2022 Burnish"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      }
+    }
+  },
+  "GLD-10_LOD2.glb": {
+    "root": [
+      [
+        "GLD-10_Harness",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "embedded_images": 4,
+    "external_uris": [],
+    "sockets": {
+      "Fan_L": [
+        -0.098,
+        -0.366,
+        -0.175
+      ],
+      "Fan_R": [
+        0.098,
+        -0.366,
+        -0.175
+      ]
+    },
+    "primitives": 17,
+    "tangents": true,
+    "parts": {
+      "GLD-10_Port_L2": {
+        "min": [
+          -0.2,
+          -0.425,
+          -0.3
+        ],
+        "max": [
+          -0.0025,
+          0.425,
+          -0.078
+        ],
+        "size": [
+          0.1975,
+          0.85,
+          0.222
+        ],
+        "tri": 628,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -0.6582009792327881,
+              1.735732078552246
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.0025760531425476074,
+              0.9974239468574524
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-23 \u2022 Saddle",
+          "MAT-26 \u2022 Cotton",
+          "MAT-03 \u2022 Lapis enamel",
+          "MAT-05 \u2022 Oak",
+          "MAT-23 \u2022 Burnish"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "GLD-10_Starboard_L2": {
+        "min": [
+          0.0025,
+          -0.425,
+          -0.3
+        ],
+        "max": [
+          0.2,
+          0.425,
+          -0.078
+        ],
+        "size": [
+          0.1975,
+          0.85,
+          0.222
+        ],
+        "tri": 628,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -0.6582009792327881,
+              1.735732078552246
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.002579987049102783,
+              0.9974200129508972
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-23 \u2022 Saddle",
+          "MAT-26 \u2022 Cotton",
+          "MAT-03 \u2022 Lapis enamel",
+          "MAT-05 \u2022 Oak",
+          "MAT-23 \u2022 Burnish"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "GLD-10_Saddle_L2": {
+        "min": [
+          -0.174,
+          -0.416,
+          -0.1
+        ],
+        "max": [
+          0.174,
+          0.358,
+          -0.0
+        ],
+        "size": [
+          0.348,
+          0.774,
+          0.1
+        ],
+        "tri": 176,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -0.8743705749511719,
+              2.0940098762512207
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.002720057964324951,
+              0.997279942035675
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-23 \u2022 Saddle"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      }
+    }
+  },
+  "GLD-10_Motion.glb": {
+    "root": [
+      [
+        "GLD-10_Harness",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "embedded_images": 4,
+    "external_uris": [],
+    "sockets": {
+      "Fan_L": [
+        -0.098,
+        -0.366,
+        -0.175
+      ],
+      "Fan_R": [
+        0.098,
+        -0.366,
+        -0.175
+      ]
+    },
+    "primitives": 18,
+    "tangents": true,
+    "parts": {
+      "GLD-10_Port_L0": {
+        "min": [
+          -0.20022,
+          -0.42501,
+          -0.3
+        ],
+        "max": [
+          -0.00257,
+          0.42498,
+          -0.077
+        ],
+        "size": [
+          0.19765,
+          0.84999,
+          0.223
+        ],
+        "tri": 3940,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -0.9450893402099609,
+              1.7274503707885742
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.0019091700669378042,
+              0.9980908036231995
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-23 \u2022 Saddle",
+          "MAT-26 \u2022 Cotton",
+          "MAT-03 \u2022 Lapis enamel",
+          "MAT-05 \u2022 Oak",
+          "MAT-23 \u2022 Burnish"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "GLD-10_Starboard_L0": {
+        "min": [
+          0.00257,
+          -0.42501,
+          -0.3
+        ],
+        "max": [
+          0.20022,
+          0.42498,
+          -0.077
+        ],
+        "size": [
+          0.19765,
+          0.84999,
+          0.223
+        ],
+        "tri": 3940,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -0.9450893402099609,
+              1.7274503707885742
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.0019124036189168692,
+              0.9980875849723816
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-23 \u2022 Saddle",
+          "MAT-26 \u2022 Cotton",
+          "MAT-03 \u2022 Lapis enamel",
+          "MAT-05 \u2022 Oak",
+          "MAT-23 \u2022 Burnish"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "GLD-10_Saddle_L0": {
+        "min": [
+          -0.174,
+          -0.416,
+          -0.1
+        ],
+        "max": [
+          0.174,
+          0.41,
+          -0.0
+        ],
+        "size": [
+          0.348,
+          0.826,
+          0.1
+        ],
+        "tri": 2888,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -0.5559999942779541,
+              2.1260690689086914
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.0023656487464904785,
+              0.9976343512535095
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-23 \u2022 Saddle",
+          "MAT-23 \u2022 Burnish"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      }
+    }
+  },
+  "SHP-08_Collision.glb": {
+    "root": [
+      [
+        "UCX_SHP-08_Heel",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "embedded_images": 0,
+    "external_uris": [],
+    "sockets": {
+      "Rudder_Bearing": [
+        0.0,
+        0.0,
+        -0.232
+      ]
+    },
+    "primitives": 2,
+    "tangents": true,
+    "parts": {
+      "UCX_SHP-08_Blade": {
+        "min": [
+          -0.074,
+          -0.992,
+          -1.05
+        ],
+        "max": [
+          0.074,
+          0.06,
+          -0.244
+        ],
+        "size": [
+          0.148,
+          1.052,
+          0.806
+        ],
+        "tri": 20,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -0.07400000095367432,
+              2.185999870300293
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.0018939375877380371,
+              0.998106062412262
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "Collision only"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "UCX_SHP-08_Post": {
+        "min": [
+          -0.06321,
+          -0.88,
+          -0.29521
+        ],
+        "max": [
+          0.06321,
+          0.998,
+          -0.16879
+        ],
+        "size": [
+          0.12642,
+          1.878,
+          0.12642
+        ],
+        "tri": 36,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -0.22804880142211914,
+              2.065605401992798
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.002116382122039795,
+              0.9957671761512756
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "Collision only"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      }
+    }
+  },
+  "SHP-08_LOD0.glb": {
+    "root": [
+      [
+        "SHP-08_Heel",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "embedded_images": 2,
+    "external_uris": [],
+    "sockets": {
+      "Rudder_Bearing": [
+        0.0,
+        0.0,
+        -0.232
+      ]
+    },
+    "primitives": 7,
+    "tangents": true,
+    "parts": {
+      "SHP-08_Skeg_L0": {
+        "min": [
+          -0.076,
+          -1.0,
+          -1.05
+        ],
+        "max": [
+          0.076,
+          1.0,
+          -0.17
+        ],
+        "size": [
+          0.152,
+          2.0,
+          0.88
+        ],
+        "tri": 7484,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -1.9674999713897705,
+              2.878690481185913
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.0010902881622314453,
+              0.9989097118377686
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-05 \u2022 End grain",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-03 \u2022 Lapis enamel",
+          "MAT-05 \u2022 Oak"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "SHP-08_Carrier_L0": {
+        "min": [
+          -0.1,
+          0.16,
+          -0.324
+        ],
+        "max": [
+          0.1,
+          0.935,
+          -0.05
+        ],
+        "size": [
+          0.2,
+          0.775,
+          0.274
+        ],
+        "tri": 1492,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -2.2290842533111572,
+              2.2290842533111572
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.00282895565032959,
+              0.9971710443496704
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-04 \u2022 Brushed brass"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      }
+    }
+  },
+  "SHP-08_LOD1.glb": {
+    "root": [
+      [
+        "SHP-08_Heel",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "embedded_images": 2,
+    "external_uris": [],
+    "sockets": {
+      "Rudder_Bearing": [
+        0.0,
+        0.0,
+        -0.232
+      ]
+    },
+    "primitives": 7,
+    "tangents": true,
+    "parts": {
+      "SHP-08_Skeg_L1": {
+        "min": [
+          -0.076,
+          -1.0,
+          -1.05
+        ],
+        "max": [
+          0.076,
+          1.0,
+          -0.171
+        ],
+        "size": [
+          0.152,
+          2.0,
+          0.879
+        ],
+        "tri": 3584,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -1.9614827632904053,
+              2.878690481185913
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.001139144180342555,
+              0.9988608360290527
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-05 \u2022 End grain",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-03 \u2022 Lapis enamel",
+          "MAT-05 \u2022 Oak"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "SHP-08_Carrier_L1": {
+        "min": [
+          -0.1,
+          0.16,
+          -0.321
+        ],
+        "max": [
+          0.1,
+          0.935,
+          -0.05
+        ],
+        "size": [
+          0.2,
+          0.775,
+          0.271
+        ],
+        "tri": 692,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -2.2290842533111572,
+              2.2290842533111572
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.0029852211009711027,
+              0.9970147609710693
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-04 \u2022 Brushed brass"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      }
+    }
+  },
+  "SHP-08_LOD2.glb": {
+    "root": [
+      [
+        "SHP-08_Heel",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "embedded_images": 2,
+    "external_uris": [],
+    "sockets": {
+      "Rudder_Bearing": [
+        0.0,
+        0.0,
+        -0.232
+      ]
+    },
+    "primitives": 7,
+    "tangents": true,
+    "parts": {
+      "SHP-08_Skeg_L2": {
+        "min": [
+          -0.066,
+          -1.0,
+          -1.05
+        ],
+        "max": [
+          0.066,
+          1.0,
+          -0.174
+        ],
+        "size": [
+          0.132,
+          2.0,
+          0.876
+        ],
+        "tri": 768,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -1.948799967765808,
+              2.0139999389648438
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.0011879801750183105,
+              0.9988120198249817
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-05 \u2022 End grain",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-03 \u2022 Lapis enamel",
+          "MAT-05 \u2022 Oak"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "SHP-08_Carrier_L2": {
+        "min": [
+          -0.1,
+          0.163,
+          -0.32
+        ],
+        "max": [
+          0.1,
+          0.935,
+          -0.05
+        ],
+        "size": [
+          0.2,
+          0.772,
+          0.27
+        ],
+        "tri": 284,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -1.7920985221862793,
+              2.236013174057007
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.003309965133666992,
+              0.996690034866333
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-04 \u2022 Brushed brass"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      }
+    }
+  },
+  "SHP-08_Motion.glb": {
+    "root": [
+      [
+        "SHP-08_Heel",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "embedded_images": 2,
+    "external_uris": [],
+    "sockets": {
+      "Rudder_Bearing": [
+        0.0,
+        0.0,
+        -0.232
+      ]
+    },
+    "primitives": 7,
+    "tangents": true,
+    "parts": {
+      "SHP-08_Skeg_L0": {
+        "min": [
+          -0.08642,
+          -1.0,
+          -1.051
+        ],
+        "max": [
+          0.07433,
+          1.0,
+          -0.17001
+        ],
+        "size": [
+          0.16075,
+          2.0,
+          0.88099
+        ],
+        "tri": 7484,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -1.9674999713897705,
+              2.878690481185913
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.0010902881622314453,
+              0.9989097118377686
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-05 \u2022 End grain",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-03 \u2022 Lapis enamel",
+          "MAT-05 \u2022 Oak"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "SHP-08_Carrier_L0": {
+        "min": [
+          -0.1,
+          0.16,
+          -0.324
+        ],
+        "max": [
+          0.1,
+          0.935,
+          -0.05
+        ],
+        "size": [
+          0.2,
+          0.775,
+          0.274
+        ],
+        "tri": 1492,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -2.2290842533111572,
+              2.2290842533111572
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.00282895565032959,
+              0.9971710443496704
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-04 \u2022 Brushed brass"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      }
+    }
+  }
+}

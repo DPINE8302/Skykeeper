@@ -23,3 +23,18 @@ From the verified Atlas blueprint and Family-05 single span plus Sheet-07 Rift m
 [Section and scale](proof/Span-load.jpg) · [Plan and route](proof/Span-walk.jpg) · [Multi-LOD contacts](qa/Tiers.json). Per tier: 301 intrados height comparisons against the rounded collider data, 1,449 contacts, 53 sampled seam pairs. Maximum sampled underside discrepancy <0.005 mm; maximum sampled seam mismatch <0.001 mm. These tolerances describe an isolated, origin-centred dry model only, not world positioning.
 - BRG-02 [front](proof/BRG-02-front.jpg) · [rear](proof/BRG-02-rear.jpg) · [side](proof/BRG-02-side.jpg) · [soffit](proof/BRG-02-soffit.jpg) · [wire](proof/BRG-02-wire.jpg) · [return](proof/BRG-02-detail.jpg).
 - BRG-06 and assembled footage being reviewed. The opening collision is a static concave mesh; converting to a convex hull would seal the passage. No moving or dynamic-body use proposed.
+
+## 18:07 UTC • restorable handoff
+BRG-02 and BRG-06 original candidates → clean import → source reopened → fitted and measured → [private gallery](README.md) → sealed restorable archive. **STAGED; OneDrive upload and fresh downloaded SHA verification pending with Alise**.
+
+```json
+{
+  "order": "SK-28",
+  "revision": "001",
+  "bytes": 67643111,
+  "sha256": "94248871a9bb6e4a0c29279766c78d5b4c3104d4071f3d431f3eb5a2e159d764",
+  "relativePath": "01 - Incoming/Batch-05/SK-28/SK-28-v001.zip"
+}
+```
+
+[Underside](proof/Span-invert.jpg) · [Visitor](proof/Span-visitor.jpg) · [Diagnostic route](proof/Span-route.gif). Corrected clipping on the landing faces in the offline camera before sealing the 224-frame MP4. No technical endorsement or Unity test; see [receiver caveats](ASSEMBLY.md). No guardrail, foundation, surveyed clearance or real river supplied. The 3.6 m/s reference comes from the R1 → R2 walk, not a commitment to this player's location.

@@ -3,3 +3,6 @@
 
 ### 17:27 UTC • First proof
 [FUR-04](review/FUR-04.jpg) 2,928 / 720 / 204 triangles. [FUR-06](review/FUR-06.jpg) 2,972 / 796 / 168 triangles. All LODs reimported at designated dimensions, short fringe and hinge break fixed. [Hinge sweep](review/sweep.json) 627 placements, zero collisions with body, ring or linen. Rack and milk pitcher next. No placement, web upload, or Unity approval yet.
+
+### 17:32 UTC • Pantry and bedroom joinery
+[HOM-03](review/HOM-03.jpg) 2,772 / 880 / 228 triangles. [KIT-05](review/KIT-05.jpg) 2,236 / 864 / 218. Preserved 1.004 m reachable landing. [Open lip and separate stopper](review/Mouth.jpg). [Motion QA](review/pantry.json) cleared a previous LOD2 shelf intersection. [Chest detail](review/Open.jpg) now uses 2,984 / 796 / 168 triangles after fixing the linen tie. [Room evidence](review/room.json) reroutes around open pantry leaf, 0.14 m clearance beyond the 0.30 m radius. Final proof underway.

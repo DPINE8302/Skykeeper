@@ -1,7 +1,7 @@
 [
   {
-    "sha256": "b9b2176dbf4165e96c03affeae674ea42eae9c92a9c81372bb4ba6a6539daa71",
-    "bytes": 974992,
+    "sha256": "ceb2579927195b1ad6b49eff8d16636e45d16dd1396011e0a3f3a386d9cc57b9",
+    "bytes": 976216,
     "mapCount": 9,
     "materialIDs": [
       "MAT-05_Oak",
@@ -98,21 +98,21 @@
         ]
       },
       "ReserveLinens": {
-        "triangles": 468,
+        "triangles": 480,
         "boundsMin": [
           -0.383256,
-          -0.148,
+          -0.158,
           0.089002
         ],
         "boundsMax": [
           0.361825,
           0.154538,
-          0.356053
+          0.3575
         ]
       }
     },
     "readback": "Blender 4.3.2 fresh glTF import",
-    "triangles": 2972,
+    "triangles": 2984,
     "minimumXYZ": [
       -0.5,
       -0.25,
@@ -135,7 +135,7 @@
     "meetsEnvelope": true
   },
   {
-    "sha256": "a262717dc819a880f32e330eae1f5da364bd333a61046eab98fc61e659b69691",
+    "sha256": "eb7d57ac3be56afa3c4bc54199b8bea8f6005d2c8350fe903712bf3f1f6f7128",
     "bytes": 794576,
     "mapCount": 9,
     "materialIDs": [
@@ -236,13 +236,13 @@
         "triangles": 200,
         "boundsMin": [
           -0.385086,
-          -0.148,
+          -0.158,
           0.087271
         ],
         "boundsMax": [
           0.362507,
           0.155279,
-          0.355933
+          0.3575
         ]
       }
     },

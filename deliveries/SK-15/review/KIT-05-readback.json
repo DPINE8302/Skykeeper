@@ -1,0 +1,327 @@
+[
+  {
+    "sha256": "0a91b7b8acdcc24ad2038a9a946844be39d5cb544b2bf8ef67cc5bd0aadd1460",
+    "bytes": 329408,
+    "mapCount": 6,
+    "materialIDs": [
+      "MAT-04_Brass",
+      "MAT-08_Bronze",
+      "MAT-06_FiredFoot",
+      "MAT-31_Slip",
+      "MAT-31_LeafGlaze",
+      "MAT-31_Cobalt"
+    ],
+    "primitives": 8,
+    "nodes": {
+      "LoopHandle": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Grip": [
+        0.10499999672174454,
+        0.22499999403953552,
+        0
+      ],
+      "SOCKET_Pour": [
+        -0.11999999731779099,
+        0.2939999997615814,
+        0
+      ],
+      "Stopper": [
+        -0.012000000104308128,
+        0.27900001406669617,
+        0
+      ],
+      "WheelThrown": [
+        0,
+        0,
+        0
+      ],
+      "KIT-05_LOD0": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "LoopHandle": {
+        "triangles": 308,
+        "boundsMin": [
+          0.01653,
+          -0.020923,
+          0.133
+        ],
+        "boundsMax": [
+          0.12,
+          0.020923,
+          0.284005
+        ]
+      },
+      "Stopper": {
+        "triangles": 348,
+        "boundsMin": [
+          -0.058,
+          -0.046,
+          0.273
+        ],
+        "boundsMax": [
+          0.034,
+          0.046,
+          0.32
+        ]
+      },
+      "WheelThrown": {
+        "triangles": 1580,
+        "boundsMin": [
+          -0.12,
+          -0.095,
+          0.0
+        ],
+        "boundsMax": [
+          0.083,
+          0.095,
+          0.294
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 2236,
+    "minimumXYZ": [
+      -0.12,
+      -0.095,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.12,
+      0.095,
+      0.32
+    ],
+    "boundsXYZ_glTF": [
+      0.24,
+      0.32,
+      0.19
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "89a3fb82cbddbeec81e5e05abbd608dafa88eee826e6afe6f0eb1eb804de9a5f",
+    "bytes": 221816,
+    "mapCount": 6,
+    "materialIDs": [
+      "MAT-04_Brass",
+      "MAT-08_Bronze",
+      "MAT-06_FiredFoot",
+      "MAT-31_Slip",
+      "MAT-31_LeafGlaze",
+      "MAT-31_Cobalt"
+    ],
+    "primitives": 8,
+    "nodes": {
+      "LoopHandle": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Grip": [
+        0.10499999672174454,
+        0.22499999403953552,
+        0
+      ],
+      "SOCKET_Pour": [
+        -0.11999999731779099,
+        0.2939999997615814,
+        0
+      ],
+      "Stopper": [
+        -0.012000000104308128,
+        0.27900001406669617,
+        0
+      ],
+      "WheelThrown": [
+        0,
+        0,
+        0
+      ],
+      "KIT-05_LOD1": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "LoopHandle": {
+        "triangles": 144,
+        "boundsMin": [
+          0.014446,
+          -0.019053,
+          0.133
+        ],
+        "boundsMax": [
+          0.12,
+          0.019053,
+          0.28127
+        ]
+      },
+      "Stopper": {
+        "triangles": 116,
+        "boundsMin": [
+          -0.056,
+          -0.041846,
+          0.277
+        ],
+        "boundsMax": [
+          0.032,
+          0.041846,
+          0.32
+        ]
+      },
+      "WheelThrown": {
+        "triangles": 604,
+        "boundsMin": [
+          -0.12,
+          -0.095,
+          0.0
+        ],
+        "boundsMax": [
+          0.083,
+          0.095,
+          0.294
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 864,
+    "minimumXYZ": [
+      -0.12,
+      -0.095,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.12,
+      0.095,
+      0.32
+    ],
+    "boundsXYZ_glTF": [
+      0.24,
+      0.32,
+      0.19
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "b9a07bad51dae68f1c1e2c91532cd09abde7e43e958b8147efa5c3d4ccaf0a6d",
+    "bytes": 126616,
+    "mapCount": 4,
+    "materialIDs": [
+      "MAT-04_Brass",
+      "MAT-06_FiredFoot",
+      "MAT-31_Slip",
+      "MAT-31_LeafGlaze"
+    ],
+    "primitives": 6,
+    "nodes": {
+      "LoopHandle": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Grip": [
+        0.10499999672174454,
+        0.22499999403953552,
+        0
+      ],
+      "SOCKET_Pour": [
+        -0.11999999731779099,
+        0.2939999997615814,
+        0
+      ],
+      "Stopper": [
+        -0.012000000104308128,
+        0.27900001406669617,
+        0
+      ],
+      "WheelThrown": [
+        0,
+        0,
+        0
+      ],
+      "KIT-05_LOD2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "LoopHandle": {
+        "triangles": 36,
+        "boundsMin": [
+          0.01469,
+          -0.016,
+          0.137005
+        ],
+        "boundsMax": [
+          0.12,
+          0.016,
+          0.286868
+        ]
+      },
+      "Stopper": {
+        "triangles": 26,
+        "boundsMin": [
+          -0.046788,
+          -0.040895,
+          0.288
+        ],
+        "boundsMax": [
+          0.031,
+          0.040895,
+          0.32
+        ]
+      },
+      "WheelThrown": {
+        "triangles": 156,
+        "boundsMin": [
+          -0.12,
+          -0.095,
+          0.0
+        ],
+        "boundsMax": [
+          0.083,
+          0.095,
+          0.294
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 218,
+    "minimumXYZ": [
+      -0.12,
+      -0.095,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.12,
+      0.095,
+      0.32
+    ],
+    "boundsXYZ_glTF": [
+      0.24,
+      0.32,
+      0.19
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  }
+]

@@ -64,8 +64,9 @@ def chest(L):
    textile(linen,(-.188,.009,.136+i*.088),(.388,.278,.083),'cloth',12 if hi else 8,4 if hi else 3,0,i*1.1)
    if hi:linen.box((-.191,-.128,.137+i*.088),(.285,.006,.012),'thread',long=0)
   textile(linen,(.20,.005,.22),(.319,.294,.247),'denim',12 if hi else 8,5 if hi else 3,0,2)
-  linen.box((.205,0,.34),(.088,.27,.017),'thread',.005 if hi else 0,long=1)
-  linen.box((.205,-.141,.231),(.088,.014,.213),'thread')
+  linen.box((.205,0,.349),(.088,.272,.017),'thread',.005 if hi else 0,long=1)
+  linen.box((.205,-.151,.235),(.088,.014,.234),'thread')
+  if hi:linen.beam((.205,-.129,.35),(.205,-.149,.341),.088,.014,'thread',0)
  else:
   linen.box((0,0,.218),(.74,.283,.221),'cloth')
   case.box((0,.235,.395),(.514,.03,.032),'iron')

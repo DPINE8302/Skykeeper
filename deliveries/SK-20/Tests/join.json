@@ -1,0 +1,62 @@
+{
+  "method": "Static overlapping triangles in 4 perimeter corner pairs and 2 layout T-junction pairs only. Keep the canonical placement file unchanged. Trial: move side runs and windows outward 150.5 mm each, notch 100.5 x 301 mm in QA partition around the T bay. No resize, no negative scale. This option needs separate perimeter edge fill, joint closure, sill finish and CORE approval; it is not the authored 18 m envelope.",
+  "tests": [
+    {
+      "lod": 0,
+      "nominal_pairs": {
+        "edge.0.0 : edge.3.4": 3305,
+        "edge.0.5 : edge.1.0": 3304,
+        "edge.1.4 : edge.2.0": 3332,
+        "edge.2.5 : edge.3.0": 3093,
+        "sleep : QA.partition.06": 550,
+        "sleep : QA.partition.07": 558
+      },
+      "proposal_pairs": {
+        "edge.0.0 : edge.3.4": 0,
+        "edge.0.5 : edge.1.0": 0,
+        "edge.1.4 : edge.2.0": 0,
+        "edge.2.5 : edge.3.0": 0,
+        "sleep : QA.partition.06": 0,
+        "sleep : QA.partition.07": 0
+      }
+    },
+    {
+      "lod": 1,
+      "nominal_pairs": {
+        "edge.0.0 : edge.3.4": 1688,
+        "edge.0.5 : edge.1.0": 1688,
+        "edge.1.4 : edge.2.0": 1727,
+        "edge.2.5 : edge.3.0": 1566,
+        "sleep : QA.partition.06": 324,
+        "sleep : QA.partition.07": 333
+      },
+      "proposal_pairs": {
+        "edge.0.0 : edge.3.4": 0,
+        "edge.0.5 : edge.1.0": 0,
+        "edge.1.4 : edge.2.0": 0,
+        "edge.2.5 : edge.3.0": 0,
+        "sleep : QA.partition.06": 0,
+        "sleep : QA.partition.07": 0
+      }
+    },
+    {
+      "lod": 2,
+      "nominal_pairs": {
+        "edge.0.0 : edge.3.4": 580,
+        "edge.0.5 : edge.1.0": 580,
+        "edge.1.4 : edge.2.0": 602,
+        "edge.2.5 : edge.3.0": 512,
+        "sleep : QA.partition.06": 115,
+        "sleep : QA.partition.07": 132
+      },
+      "proposal_pairs": {
+        "edge.0.0 : edge.3.4": 0,
+        "edge.0.5 : edge.1.0": 0,
+        "edge.1.4 : edge.2.0": 0,
+        "edge.2.5 : edge.3.0": 0,
+        "sleep : QA.partition.06": 0,
+        "sleep : QA.partition.07": 0
+      }
+    }
+  ]
+}

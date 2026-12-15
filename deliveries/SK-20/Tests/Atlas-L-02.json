@@ -1,0 +1,227 @@
+{
+  "layout": "hearth passage",
+  "id": "L-02",
+  "site": "L1",
+  "name": "Orchard cottage",
+  "main": "Grafting bench",
+  "story": "A surviving scion matches the Heart Tree nursery tags",
+  "role": "home",
+  "roof": "Terracotta gable",
+  "hero": false,
+  "centre": [
+    -2674.74,
+    -676.5
+  ],
+  "radius": 11.715,
+  "doorXZ": [
+    -2680.82,
+    -670.21
+  ],
+  "y": 321,
+  "terrain": 321,
+  "yawIn": 105,
+  "width": 18,
+  "depth": 15,
+  "entry": 0,
+  "doorX": 4.5,
+  "rooms": [
+    {
+      "label": "Grafting bench",
+      "rect": [
+        0,
+        0,
+        12,
+        15
+      ]
+    },
+    {
+      "label": "Pantry",
+      "rect": [
+        12,
+        0,
+        6,
+        9
+      ]
+    },
+    {
+      "label": "Sleeping",
+      "rect": [
+        12,
+        9,
+        6,
+        6
+      ]
+    }
+  ],
+  "openings": [
+    [
+      1,
+      0,
+      12,
+      4.5
+    ],
+    [
+      2,
+      1,
+      13.5,
+      9
+    ]
+  ],
+  "foundation": "Stone plinth",
+  "maxRelief": 0.9,
+  "feature": "AGR-04",
+  "height": 5.4,
+  "kit": {
+    "WAL-02": 1,
+    "DOR-01": 1,
+    "WAL-03": 8,
+    "WIN-01": 8,
+    "WAL-01": 13,
+    "FLR-01": 30,
+    "LMP-01": 1,
+    "AGR-04": 1
+  },
+  "front": "offset canopy",
+  "wallHeight": 3.6,
+  "exteriorBays": 22,
+  "mainRoom": [
+    0,
+    0,
+    12,
+    15
+  ],
+  "frontBays": [
+    "WAL-03",
+    "WAL-02",
+    "WAL-03",
+    "WAL-01",
+    "WAL-03",
+    "WAL-01"
+  ],
+  "walls": [
+    [
+      "WAL-03",
+      "WAL-02",
+      "WAL-03",
+      "WAL-01",
+      "WAL-03",
+      "WAL-01"
+    ],
+    [
+      "WAL-03",
+      "WAL-03",
+      "WAL-03",
+      "WAL-03",
+      "WAL-03"
+    ],
+    [
+      "WAL-01",
+      "WAL-01",
+      "WAL-01",
+      "WAL-01",
+      "WAL-01",
+      "WAL-01"
+    ],
+    [
+      "WAL-01",
+      "WAL-01",
+      "WAL-01",
+      "WAL-01",
+      "WAL-01"
+    ]
+  ],
+  "segments": [
+    [
+      0,
+      0,
+      3.75,
+      0
+    ],
+    [
+      5.25,
+      0,
+      18,
+      0
+    ],
+    [
+      0,
+      15,
+      18,
+      15
+    ],
+    [
+      0,
+      0,
+      0,
+      15
+    ],
+    [
+      18,
+      0,
+      18,
+      15
+    ],
+    [
+      12,
+      9,
+      12.75,
+      9
+    ],
+    [
+      14.25,
+      9,
+      15,
+      9
+    ],
+    [
+      15,
+      9,
+      18,
+      9
+    ],
+    [
+      12,
+      0,
+      12,
+      3
+    ],
+    [
+      12,
+      3,
+      12,
+      3.75
+    ],
+    [
+      12,
+      5.25,
+      12,
+      6
+    ],
+    [
+      12,
+      6,
+      12,
+      9
+    ],
+    [
+      12,
+      9,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      15
+    ]
+  ],
+  "status": "Plan clearance checked • unfurnished",
+  "gradeReview": "Blockout",
+  "dressing": [
+    "FUR-04",
+    "FUR-06",
+    "HOM-03",
+    "KIT-05"
+  ]
+}

@@ -1,0 +1,106 @@
+[
+ {
+  "file": "AST-04_LOD0.glb",
+  "pair_tests": 1080,
+  "contact_poses": 0,
+  "first_hits": [],
+  "axis_tolerance": 1e-06,
+  "window_chords": 0,
+  "blocked_chords": 0,
+  "first_blocks": [],
+  "max_sight_midpoint_error": null,
+  "roles": {}
+ },
+ {
+  "file": "AST-04_LOD1.glb",
+  "pair_tests": 1080,
+  "contact_poses": 0,
+  "first_hits": [],
+  "axis_tolerance": 1e-06,
+  "window_chords": 0,
+  "blocked_chords": 0,
+  "first_blocks": [],
+  "max_sight_midpoint_error": null,
+  "roles": {}
+ },
+ {
+  "file": "AST-04_LOD2.glb",
+  "pair_tests": 1080,
+  "contact_poses": 0,
+  "first_hits": [],
+  "axis_tolerance": 1e-06,
+  "window_chords": 0,
+  "blocked_chords": 0,
+  "first_blocks": [],
+  "max_sight_midpoint_error": null,
+  "roles": {}
+ },
+ {
+  "file": "AST-06_LOD0.glb",
+  "pair_tests": 1080,
+  "contact_poses": 0,
+  "first_hits": [],
+  "axis_tolerance": 1e-06,
+  "window_chords": 3240,
+  "blocked_chords": 0,
+  "first_blocks": [],
+  "max_sight_midpoint_error": 0,
+  "roles": {}
+ },
+ {
+  "file": "AST-06_LOD1.glb",
+  "pair_tests": 1080,
+  "contact_poses": 0,
+  "first_hits": [],
+  "axis_tolerance": 1e-06,
+  "window_chords": 3240,
+  "blocked_chords": 0,
+  "first_blocks": [],
+  "max_sight_midpoint_error": 0,
+  "roles": {}
+ },
+ {
+  "file": "AST-06_LOD2.glb",
+  "pair_tests": 1080,
+  "contact_poses": 0,
+  "first_hits": [],
+  "axis_tolerance": 1e-06,
+  "window_chords": 3240,
+  "blocked_chords": 0,
+  "first_blocks": [],
+  "max_sight_midpoint_error": 0,
+  "roles": {}
+ },
+ {
+  "file": "AST-04_COL.glb",
+  "pair_tests": 1080,
+  "contact_poses": 0,
+  "first_hits": [],
+  "axis_tolerance": 1e-06,
+  "window_chords": 0,
+  "blocked_chords": 0,
+  "first_blocks": [],
+  "max_sight_midpoint_error": null,
+  "roles": {
+   "Fixed": 17,
+   "Motion": 3,
+   "Trigger": 1
+  }
+ },
+ {
+  "file": "AST-06_COL.glb",
+  "pair_tests": 1080,
+  "contact_poses": 0,
+  "first_hits": [],
+  "axis_tolerance": 1e-06,
+  "window_chords": 3240,
+  "blocked_chords": 0,
+  "first_blocks": [],
+  "max_sight_midpoint_error": null,
+  "roles": {
+   "Motion": 21,
+   "Fixed": 13,
+   "Trigger": 1
+  }
+ }
+]

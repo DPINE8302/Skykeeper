@@ -8,3 +8,10 @@ After SK-30 restorable handoff, PR #67. Atlas v1.2 • Moonreach M4 • Family-0
 * AST-06 sighting alidade • 0.600 × 0.300 × 0.600 m • brushed brass • M-09 Instrument case shop. Felt table room is 6 × 6 m via Receiving and Repair; physical table and actual location are unverified. Isolate rotating readout and paired sight axis. No room or placement is included.
 
 Test all independent motion, readout and user height before packaging. No API storage, shared controls or native scene edits. CORE owns final siting and approval.
+
+## Geometry and motion pass • 18:12 UTC
+
+* [AST-04](preview/04-views.jpg) • 13,952 / 4,636 / 1,088 tris • 1.500 × 1.500 × 0.200 m, all three fresh imports. Six miniature constellations, raised numbers now upright and sky and open cursor separated. [Parked](preview/04beauty.jpg) · [Wire](preview/04wire.jpg).
+* [AST-06](preview/06-views.jpg) • 12,748 / 3,344 / 1,020 tris • 0.600 × 0.300 × 0.600 m, all three fresh imports. Separated scale and bridge. [Parked](preview/06beauty.jpg) · [Wire](preview/06wire.jpg).
+
+No contacts in [8,640 group-pair checks](qa/travel.json). Both observation windows share the centre marker, with 12,960 open chords tested across elevations of the test circle, motion angles and imports, not an optical simulation. The first coarse alidade and alternate hull left no positive analytical margin even though sampled poses were clear. Revised rim and proxy; [continuous all-angle margins](qa/envelope.json) now exceed 5.7 mm in all eight reimports. Next: keeper station and circulation, stage, package and CORE.

@@ -1,0 +1,488 @@
+[
+  {
+    "file": "AST-04_LOD0.glb",
+    "bounds": [
+      [
+        -0.75,
+        0.75
+      ],
+      [
+        -0.75,
+        0.75
+      ],
+      [
+        -0.1,
+        0.1
+      ]
+    ],
+    "dimensions": [
+      1.5,
+      1.5,
+      0.2
+    ],
+    "triangles": 13952,
+    "meshes": [
+      "Turn | Cursor_Z",
+      "Fixed | Crown register",
+      "Turn | Sky_Z"
+    ],
+    "nodes": {
+      "AST-04_LOD0": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Cursor_Z": [
+        0.0,
+        0.0,
+        0.079
+      ],
+      "Reader_Tip": [
+        0.0,
+        0.627,
+        0.079
+      ],
+      "Sight_Centre": [
+        0.0,
+        0.0,
+        0.017
+      ],
+      "Sky_Z": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Skiff": [
+        -0.063,
+        0.415,
+        0.0263
+      ],
+      "Socket_Use": [
+        0.0,
+        -0.694,
+        0.047
+      ],
+      "Socket_Wall": [
+        0.0,
+        0.0,
+        -0.1
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 12,
+    "missingImages": []
+  },
+  {
+    "file": "AST-04_LOD1.glb",
+    "bounds": [
+      [
+        -0.75,
+        0.75
+      ],
+      [
+        -0.75,
+        0.75
+      ],
+      [
+        -0.1,
+        0.1
+      ]
+    ],
+    "dimensions": [
+      1.5,
+      1.5,
+      0.2
+    ],
+    "triangles": 4636,
+    "meshes": [
+      "Turn | Cursor_Z",
+      "Fixed | Crown register",
+      "Turn | Sky_Z"
+    ],
+    "nodes": {
+      "AST-04_LOD1": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Cursor_Z": [
+        0.0,
+        0.0,
+        0.079
+      ],
+      "Reader_Tip": [
+        0.0,
+        0.627,
+        0.079
+      ],
+      "Sight_Centre": [
+        0.0,
+        0.0,
+        0.017
+      ],
+      "Sky_Z": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Skiff": [
+        -0.063,
+        0.415,
+        0.0263
+      ],
+      "Socket_Use": [
+        0.0,
+        -0.694,
+        0.047
+      ],
+      "Socket_Wall": [
+        0.0,
+        0.0,
+        -0.1
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 12,
+    "missingImages": []
+  },
+  {
+    "file": "AST-04_LOD2.glb",
+    "bounds": [
+      [
+        -0.75,
+        0.75
+      ],
+      [
+        -0.75,
+        0.75
+      ],
+      [
+        -0.1,
+        0.1
+      ]
+    ],
+    "dimensions": [
+      1.5,
+      1.5,
+      0.2
+    ],
+    "triangles": 1088,
+    "meshes": [
+      "Turn | Cursor_Z",
+      "Fixed | Crown register",
+      "Turn | Sky_Z"
+    ],
+    "nodes": {
+      "AST-04_LOD2": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Cursor_Z": [
+        0.0,
+        0.0,
+        0.079
+      ],
+      "Reader_Tip": [
+        0.0,
+        0.627,
+        0.079
+      ],
+      "Sight_Centre": [
+        0.0,
+        0.0,
+        0.017
+      ],
+      "Sky_Z": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Skiff": [
+        -0.063,
+        0.415,
+        0.0263
+      ],
+      "Socket_Use": [
+        0.0,
+        -0.694,
+        0.047
+      ],
+      "Socket_Wall": [
+        0.0,
+        0.0,
+        -0.1
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 10,
+    "missingImages": []
+  },
+  {
+    "file": "AST-06_LOD0.glb",
+    "bounds": [
+      [
+        -0.3,
+        0.3
+      ],
+      [
+        0.0,
+        0.3
+      ],
+      [
+        -0.3,
+        0.3
+      ]
+    ],
+    "dimensions": [
+      0.6,
+      0.3,
+      0.6
+    ],
+    "triangles": 12748,
+    "meshes": [
+      "Turn | Bridge_Y",
+      "Fixed | Felt foot",
+      "Turn | Scale_Y"
+    ],
+    "nodes": {
+      "AST-06_LOD0": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Bridge_Y": [
+        0.0,
+        0.146,
+        -0.0
+      ],
+      "Index_Tip": [
+        0.0,
+        0.146,
+        0.268
+      ],
+      "Sight_Far": [
+        0.0,
+        0.257,
+        -0.164
+      ],
+      "Sight_Near": [
+        0.0,
+        0.257,
+        0.164
+      ],
+      "Scale_Y": [
+        0.0,
+        0.103,
+        -0.0
+      ],
+      "Register_24": [
+        0.0,
+        0.1156,
+        0.203
+      ],
+      "Sight_Centre": [
+        0.0,
+        0.257,
+        -0.0
+      ],
+      "Socket_Table": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Socket_Use": [
+        0.0,
+        0.087,
+        0.3
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 10,
+    "missingImages": []
+  },
+  {
+    "file": "AST-06_LOD1.glb",
+    "bounds": [
+      [
+        -0.3,
+        0.3
+      ],
+      [
+        0.0,
+        0.3
+      ],
+      [
+        -0.3,
+        0.3
+      ]
+    ],
+    "dimensions": [
+      0.6,
+      0.3,
+      0.6
+    ],
+    "triangles": 3344,
+    "meshes": [
+      "Turn | Bridge_Y",
+      "Fixed | Felt foot",
+      "Turn | Scale_Y"
+    ],
+    "nodes": {
+      "AST-06_LOD1": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Bridge_Y": [
+        0.0,
+        0.146,
+        -0.0
+      ],
+      "Index_Tip": [
+        0.0,
+        0.146,
+        0.268
+      ],
+      "Sight_Far": [
+        0.0,
+        0.257,
+        -0.164
+      ],
+      "Sight_Near": [
+        0.0,
+        0.257,
+        0.164
+      ],
+      "Scale_Y": [
+        0.0,
+        0.103,
+        -0.0
+      ],
+      "Register_24": [
+        0.0,
+        0.1156,
+        0.203
+      ],
+      "Sight_Centre": [
+        0.0,
+        0.257,
+        -0.0
+      ],
+      "Socket_Table": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Socket_Use": [
+        0.0,
+        0.087,
+        0.3
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 10,
+    "missingImages": []
+  },
+  {
+    "file": "AST-06_LOD2.glb",
+    "bounds": [
+      [
+        -0.3,
+        0.3
+      ],
+      [
+        0.0,
+        0.3
+      ],
+      [
+        -0.3,
+        0.3
+      ]
+    ],
+    "dimensions": [
+      0.6,
+      0.3,
+      0.6
+    ],
+    "triangles": 1020,
+    "meshes": [
+      "Turn | Bridge_Y",
+      "Fixed | Felt foot",
+      "Turn | Scale_Y"
+    ],
+    "nodes": {
+      "AST-06_LOD2": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Bridge_Y": [
+        0.0,
+        0.146,
+        -0.0
+      ],
+      "Index_Tip": [
+        0.0,
+        0.146,
+        0.268
+      ],
+      "Sight_Far": [
+        0.0,
+        0.257,
+        -0.164
+      ],
+      "Sight_Near": [
+        0.0,
+        0.257,
+        0.164
+      ],
+      "Scale_Y": [
+        0.0,
+        0.103,
+        -0.0
+      ],
+      "Register_24": [
+        0.0,
+        0.1156,
+        0.203
+      ],
+      "Sight_Centre": [
+        0.0,
+        0.257,
+        -0.0
+      ],
+      "Socket_Table": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Socket_Use": [
+        0.0,
+        0.087,
+        0.3
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 10,
+    "missingImages": []
+  }
+]

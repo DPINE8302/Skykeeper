@@ -1,0 +1,122 @@
+[
+  {
+    "file": "AST-04_LOD0.glb",
+    "pages": [
+      {
+        "page": "AST-04_LOD0_Cursor_Z.png",
+        "pixels": 512,
+        "triangles": 820,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.2396
+      },
+      {
+        "page": "AST-04_LOD0_Sky_Z.png",
+        "pixels": 2048,
+        "triangles": 7144,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.1651
+      }
+    ],
+    "expanded_geometry_normal_uv0_sha": "654fb2fee69134a123c2f83b8162b722b896377be50afdf168d641d38d2869a5"
+  },
+  {
+    "file": "AST-04_LOD1.glb",
+    "pages": [
+      {
+        "page": "AST-04_LOD1_Cursor_Z.png",
+        "pixels": 512,
+        "triangles": 436,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.2429
+      },
+      {
+        "page": "AST-04_LOD1_Sky_Z.png",
+        "pixels": 2048,
+        "triangles": 2808,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.1597
+      }
+    ],
+    "expanded_geometry_normal_uv0_sha": "630fabf6922324598654d65a6a6046eb97b2b29b2ad3cf046076640a5ed02136"
+  },
+  {
+    "file": "AST-04_LOD2.glb",
+    "pages": [
+      {
+        "page": "AST-04_LOD2_Cursor_Z.png",
+        "pixels": 512,
+        "triangles": 176,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.214
+      },
+      {
+        "page": "AST-04_LOD2_Sky_Z.png",
+        "pixels": 2048,
+        "triangles": 624,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.148
+      }
+    ],
+    "expanded_geometry_normal_uv0_sha": "b9d11c93a395d8664667cbed452c39717d4caf584499636e9d55d7d01f1d3abb"
+  },
+  {
+    "file": "AST-06_LOD0.glb",
+    "pages": [
+      {
+        "page": "AST-06_LOD0_Bridge_Y.png",
+        "pixels": 1024,
+        "triangles": 4864,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.0778
+      },
+      {
+        "page": "AST-06_LOD0_Scale_Y.png",
+        "pixels": 1024,
+        "triangles": 3840,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.1083
+      }
+    ],
+    "expanded_geometry_normal_uv0_sha": "ccc727c8185913fe01f9a4d102f770b58890b50b626925e9a2bec0ce3086ec35"
+  },
+  {
+    "file": "AST-06_LOD1.glb",
+    "pages": [
+      {
+        "page": "AST-06_LOD1_Bridge_Y.png",
+        "pixels": 1024,
+        "triangles": 1648,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.0714
+      },
+      {
+        "page": "AST-06_LOD1_Scale_Y.png",
+        "pixels": 1024,
+        "triangles": 640,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.1034
+      }
+    ],
+    "expanded_geometry_normal_uv0_sha": "6abd3d29c826a1a40757e02d29252e6cd6ca6cd17d28f847fbc991aadc0866a2"
+  },
+  {
+    "file": "AST-06_LOD2.glb",
+    "pages": [
+      {
+        "page": "AST-06_LOD2_Bridge_Y.png",
+        "pixels": 512,
+        "triangles": 444,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.233
+      },
+      {
+        "page": "AST-06_LOD2_Scale_Y.png",
+        "pixels": 1024,
+        "triangles": 288,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.1012
+      }
+    ],
+    "expanded_geometry_normal_uv0_sha": "809acb3a6e8c89d0f624e5e5e44e2f15ae652572b73ef88fa64b4694e5d75978"
+  }
+]

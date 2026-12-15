@@ -1,0 +1,1780 @@
+{
+  "GLD-01_Collision.glb": {
+    "root": [
+      [
+        "UCX_GLD-01_Roll",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "embedded_images": 0,
+    "external_uris": [],
+    "sockets": {
+      "GLD-01_Reach": [
+        0.0,
+        0.0,
+        0.626
+      ],
+      "GLD-01_Tongue": [
+        0.0,
+        0.0,
+        1.258
+      ]
+    },
+    "primitives": 3,
+    "tangents": true,
+    "parts": {
+      "UCX_GLD-01_1": {
+        "min": [
+          -0.029,
+          -0.029,
+          0.626
+        ],
+        "max": [
+          0.029,
+          0.029,
+          1.309
+        ],
+        "size": [
+          0.058,
+          0.058,
+          0.683
+        ],
+        "tri": 28,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -0.029000043869018555,
+              0.7933832406997681
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.005755396094173193,
+              0.9884892106056213
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "Collision only"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "UCX_GLD-01_2": {
+        "min": [
+          -0.02,
+          -0.02,
+          1.258
+        ],
+        "max": [
+          0.02,
+          0.02,
+          2.0
+        ],
+        "size": [
+          0.04,
+          0.04,
+          0.742
+        ],
+        "tri": 28,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -0.019999997690320015,
+              0.8144392371177673
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.005305039696395397,
+              0.9893898963928223
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "Collision only"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "UCX_GLD-01_0": {
+        "min": [
+          -0.04,
+          -0.04,
+          -0.0
+        ],
+        "max": [
+          0.04,
+          0.04,
+          0.676
+        ],
+        "size": [
+          0.08,
+          0.08,
+          0.676
+        ],
+        "tri": 28,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -0.03999999910593033,
+              0.8327592015266418
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.005813953932374716,
+              0.9883720874786377
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "Collision only"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      }
+    }
+  },
+  "GLD-01_LOD0.glb": {
+    "root": [
+      [
+        "GLD-01_Origin",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "embedded_images": 3,
+    "external_uris": [],
+    "sockets": {
+      "GLD-01_Reach": [
+        0.0,
+        0.0,
+        0.626
+      ],
+      "SKT_GLD-01_Mid": [
+        0.0,
+        0.0,
+        0.663
+      ],
+      "GLD-01_Tongue": [
+        0.0,
+        0.0,
+        1.258
+      ],
+      "SKT_GLD-01_Tip": [
+        0.0,
+        0.0,
+        0.742
+      ],
+      "SKT_GLD-01_Heel": [
+        0.0,
+        0.0,
+        0.03
+      ]
+    },
+    "primitives": 15,
+    "tangents": true,
+    "parts": {
+      "GLD-01_FootBody_L0": {
+        "min": [
+          -0.04,
+          -0.04,
+          -0.0
+        ],
+        "max": [
+          0.04,
+          0.04,
+          0.676
+        ],
+        "size": [
+          0.08,
+          0.08,
+          0.676
+        ],
+        "tri": 5216,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -1.6117669343948364,
+              1.9437451362609863
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.002789318561553955,
+              0.997210681438446
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-07 \u2022 End grain",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-23 \u2022 Saddle",
+          "MAT-03 \u2022 Lapis enamel",
+          "MAT-07 \u2022 Pine"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "GLD-01_ReachBody_L0": {
+        "min": [
+          -0.0285,
+          -0.02863,
+          0.628
+        ],
+        "max": [
+          0.0285,
+          0.02863,
+          1.309
+        ],
+        "size": [
+          0.057,
+          0.05726,
+          0.681
+        ],
+        "tri": 3120,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -1.628930687904358,
+              1.87028968334198
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.004085123538970947,
+              0.995914876461029
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-07 \u2022 End grain",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-07 \u2022 Pine"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "GLD-01_TongueBody_L0": {
+        "min": [
+          -0.019,
+          -0.019,
+          1.258
+        ],
+        "max": [
+          0.019,
+          0.019,
+          2.0
+        ],
+        "size": [
+          0.038,
+          0.038,
+          0.742
+        ],
+        "tri": 1904,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -1.5200790166854858,
+              1.5200790166854858
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.005747126415371895,
+              0.9929136633872986
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-07 \u2022 End grain",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-03 \u2022 Lapis enamel",
+          "MAT-07 \u2022 Pine"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      }
+    }
+  },
+  "GLD-01_LOD1.glb": {
+    "root": [
+      [
+        "GLD-01_Origin",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "embedded_images": 3,
+    "external_uris": [],
+    "sockets": {
+      "GLD-01_Reach": [
+        0.0,
+        0.0,
+        0.626
+      ],
+      "SKT_GLD-01_Mid": [
+        0.0,
+        0.0,
+        0.663
+      ],
+      "GLD-01_Tongue": [
+        0.0,
+        0.0,
+        1.258
+      ],
+      "SKT_GLD-01_Tip": [
+        0.0,
+        0.0,
+        0.742
+      ],
+      "SKT_GLD-01_Heel": [
+        0.0,
+        0.0,
+        0.03
+      ]
+    },
+    "primitives": 15,
+    "tangents": true,
+    "parts": {
+      "GLD-01_FootBody_L1": {
+        "min": [
+          -0.04,
+          -0.04,
+          -0.0
+        ],
+        "max": [
+          0.04,
+          0.04,
+          0.676
+        ],
+        "size": [
+          0.08,
+          0.08,
+          0.676
+        ],
+        "tri": 1896,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -1.4247498512268066,
+              1.9385359287261963
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.0034250617027282715,
+              0.9965749382972717
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-07 \u2022 End grain",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-23 \u2022 Saddle",
+          "MAT-03 \u2022 Lapis enamel",
+          "MAT-07 \u2022 Pine"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "GLD-01_ReachBody_L1": {
+        "min": [
+          -0.0285,
+          -0.0285,
+          0.628
+        ],
+        "max": [
+          0.0285,
+          0.0285,
+          1.309
+        ],
+        "size": [
+          0.057,
+          0.057,
+          0.681
+        ],
+        "tri": 832,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              0.0,
+              1.8670190572738647
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.005788683891296387,
+              0.9937241673469543
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-07 \u2022 End grain",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-07 \u2022 Pine"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "GLD-01_TongueBody_L1": {
+        "min": [
+          -0.019,
+          -0.019,
+          1.258
+        ],
+        "max": [
+          0.019,
+          0.019,
+          2.0
+        ],
+        "size": [
+          0.038,
+          0.038,
+          0.742
+        ],
+        "tri": 696,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -1.6875147819519043,
+              1.6875147819519043
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.005747126415371895,
+              0.9918147325515747
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-07 \u2022 End grain",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-03 \u2022 Lapis enamel",
+          "MAT-07 \u2022 Pine"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      }
+    }
+  },
+  "GLD-01_LOD2.glb": {
+    "root": [
+      [
+        "GLD-01_Origin",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "embedded_images": 3,
+    "external_uris": [],
+    "sockets": {
+      "GLD-01_Reach": [
+        0.0,
+        0.0,
+        0.626
+      ],
+      "SKT_GLD-01_Mid": [
+        0.0,
+        0.0,
+        0.663
+      ],
+      "GLD-01_Tongue": [
+        0.0,
+        0.0,
+        1.258
+      ],
+      "SKT_GLD-01_Tip": [
+        0.0,
+        0.0,
+        0.742
+      ],
+      "SKT_GLD-01_Heel": [
+        0.0,
+        0.0,
+        0.03
+      ]
+    },
+    "primitives": 14,
+    "tangents": true,
+    "parts": {
+      "GLD-01_FootBody_L2": {
+        "min": [
+          -0.04,
+          -0.04,
+          -0.0
+        ],
+        "max": [
+          0.04,
+          0.04,
+          0.676
+        ],
+        "size": [
+          0.08,
+          0.08,
+          0.676
+        ],
+        "tri": 504,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -0.03421320021152496,
+              1.9312325716018677
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.004688680171966553,
+              0.9953113198280334
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-07 \u2022 End grain",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-23 \u2022 Saddle",
+          "MAT-03 \u2022 Lapis enamel",
+          "MAT-07 \u2022 Pine"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "GLD-01_ReachBody_L2": {
+        "min": [
+          -0.0285,
+          -0.0285,
+          0.628
+        ],
+        "max": [
+          0.0285,
+          0.0285,
+          1.309
+        ],
+        "size": [
+          0.057,
+          0.057,
+          0.681
+        ],
+        "tri": 144,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              0.0,
+              1.865599274635315
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.005788683891296387,
+              0.9901283383369446
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-07 \u2022 End grain",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-07 \u2022 Pine"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "GLD-01_TongueBody_L2": {
+        "min": [
+          -0.019,
+          -0.019,
+          1.258
+        ],
+        "max": [
+          0.019,
+          0.019,
+          2.0
+        ],
+        "size": [
+          0.038,
+          0.038,
+          0.742
+        ],
+        "tri": 152,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -0.011609965935349464,
+              0.48723307251930237
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.005747126415371895,
+              0.9885057210922241
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-07 \u2022 End grain",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-03 \u2022 Lapis enamel",
+          "MAT-07 \u2022 Pine"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      }
+    }
+  },
+  "GLD-01_Motion.glb": {
+    "root": [
+      [
+        "GLD-01_Origin",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "embedded_images": 3,
+    "external_uris": [],
+    "sockets": {
+      "GLD-01_Reach": [
+        0.0,
+        0.0,
+        0.6259
+      ],
+      "SKT_GLD-01_Mid": [
+        0.0,
+        0.0,
+        0.663
+      ],
+      "GLD-01_Tongue": [
+        0.0,
+        0.0,
+        1.2578
+      ],
+      "SKT_GLD-01_Tip": [
+        0.0,
+        0.0,
+        0.742
+      ],
+      "SKT_GLD-01_Heel": [
+        0.0,
+        0.0,
+        0.03
+      ]
+    },
+    "primitives": 15,
+    "tangents": true,
+    "parts": {
+      "GLD-01_FootBody_L0": {
+        "min": [
+          -0.04,
+          -0.04,
+          -0.0
+        ],
+        "max": [
+          0.04,
+          0.04,
+          0.676
+        ],
+        "size": [
+          0.08,
+          0.08,
+          0.676
+        ],
+        "tri": 5216,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -1.6117669343948364,
+              1.9437451362609863
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.002789318561553955,
+              0.997210681438446
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-07 \u2022 End grain",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-23 \u2022 Saddle",
+          "MAT-03 \u2022 Lapis enamel",
+          "MAT-07 \u2022 Pine"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "GLD-01_ReachBody_L0": {
+        "min": [
+          -0.0285,
+          -0.02863,
+          0.62788
+        ],
+        "max": [
+          0.0285,
+          0.02863,
+          1.30888
+        ],
+        "size": [
+          0.057,
+          0.05726,
+          0.681
+        ],
+        "tri": 3120,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -1.628930687904358,
+              1.87028968334198
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.004085123538970947,
+              0.995914876461029
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-07 \u2022 End grain",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-07 \u2022 Pine"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "GLD-01_TongueBody_L0": {
+        "min": [
+          -0.019,
+          -0.019,
+          1.25775
+        ],
+        "max": [
+          0.019,
+          0.019,
+          1.99975
+        ],
+        "size": [
+          0.038,
+          0.038,
+          0.742
+        ],
+        "tri": 1904,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -1.5200790166854858,
+              1.5200790166854858
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.005747126415371895,
+              0.9929136633872986
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-07 \u2022 End grain",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-03 \u2022 Lapis enamel",
+          "MAT-07 \u2022 Pine"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      }
+    }
+  },
+  "GLD-02_Collision.glb": {
+    "root": [
+      [
+        "UCX_GLD-02_Roll",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "embedded_images": 0,
+    "external_uris": [],
+    "sockets": {
+      "GLD-02_Reach": [
+        0.0,
+        0.0,
+        0.469
+      ],
+      "GLD-02_Tongue": [
+        0.0,
+        0.0,
+        0.936
+      ]
+    },
+    "primitives": 3,
+    "tangents": true,
+    "parts": {
+      "UCX_GLD-02_1": {
+        "min": [
+          -0.029,
+          -0.0345,
+          0.469
+        ],
+        "max": [
+          0.029,
+          0.0345,
+          0.987
+        ],
+        "size": [
+          0.058,
+          0.069,
+          0.518
+        ],
+        "tri": 28,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -0.03449999913573265,
+              0.639977216720581
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.007547140121459961,
+              0.9849056601524353
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "Collision only"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "UCX_GLD-02_2": {
+        "min": [
+          -0.02,
+          -0.021,
+          0.936
+        ],
+        "max": [
+          0.02,
+          0.021,
+          1.5
+        ],
+        "size": [
+          0.04,
+          0.042,
+          0.564
+        ],
+        "tri": 28,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -0.020999999716877937,
+              0.6385472416877747
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.006944417953491211,
+              0.9861111044883728
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "Collision only"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "UCX_GLD-02_0": {
+        "min": [
+          -0.04,
+          -0.05,
+          -0.0
+        ],
+        "max": [
+          0.04,
+          0.05,
+          0.517
+        ],
+        "size": [
+          0.08,
+          0.1,
+          0.517
+        ],
+        "tri": 28,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -0.04999999701976776,
+              0.6948392391204834
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.007561436388641596,
+              0.9848771095275879
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "Collision only"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      }
+    }
+  },
+  "GLD-02_LOD0.glb": {
+    "root": [
+      [
+        "GLD-02_Origin",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "embedded_images": 3,
+    "external_uris": [],
+    "sockets": {
+      "GLD-02_Reach": [
+        0.0,
+        0.0,
+        0.469
+      ],
+      "SKT_GLD-02_Mid": [
+        0.0,
+        0.0,
+        0.498
+      ],
+      "GLD-02_Tongue": [
+        0.0,
+        0.0,
+        0.936
+      ],
+      "SKT_GLD-02_Tip": [
+        0.0,
+        0.0,
+        0.564
+      ],
+      "SKT_GLD-02_Heel": [
+        0.0,
+        0.0,
+        0.03
+      ]
+    },
+    "primitives": 17,
+    "tangents": true,
+    "parts": {
+      "GLD-02_FootBody_L0": {
+        "min": [
+          -0.04,
+          -0.05,
+          -0.0
+        ],
+        "max": [
+          0.04,
+          0.05,
+          0.517
+        ],
+        "size": [
+          0.08,
+          0.1,
+          0.517
+        ],
+        "tri": 6576,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -1.0371341705322266,
+              1.5655946731567383
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.0033101995941251516,
+              0.9966897964477539
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-07 \u2022 End grain",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-26 \u2022 Cotton",
+          "MAT-03 \u2022 Lapis enamel",
+          "MAT-07 \u2022 Pine",
+          "MAT-23 \u2022 Burnish"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "GLD-02_ReachBody_L0": {
+        "min": [
+          -0.0285,
+          -0.03413,
+          0.471
+        ],
+        "max": [
+          0.0285,
+          0.03413,
+          0.987
+        ],
+        "size": [
+          0.057,
+          0.06826,
+          0.516
+        ],
+        "tri": 3120,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -1.0392128229141235,
+              1.470780611038208
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.004006624221801758,
+              0.9959933757781982
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-07 \u2022 End grain",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-26 \u2022 Cotton",
+          "MAT-07 \u2022 Pine"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "GLD-02_TongueBody_L0": {
+        "min": [
+          -0.018,
+          -0.02,
+          0.936
+        ],
+        "max": [
+          0.018,
+          0.02,
+          1.5
+        ],
+        "size": [
+          0.036,
+          0.04,
+          0.564
+        ],
+        "tri": 1904,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -1.1500740051269531,
+              1.1500740051269531
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.006667072419077158,
+              0.9933329224586487
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-07 \u2022 End grain",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-03 \u2022 Lapis enamel",
+          "MAT-07 \u2022 Pine"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      }
+    }
+  },
+  "GLD-02_LOD1.glb": {
+    "root": [
+      [
+        "GLD-02_Origin",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "embedded_images": 3,
+    "external_uris": [],
+    "sockets": {
+      "GLD-02_Reach": [
+        0.0,
+        0.0,
+        0.469
+      ],
+      "SKT_GLD-02_Mid": [
+        0.0,
+        0.0,
+        0.498
+      ],
+      "GLD-02_Tongue": [
+        0.0,
+        0.0,
+        0.936
+      ],
+      "SKT_GLD-02_Tip": [
+        0.0,
+        0.0,
+        0.564
+      ],
+      "SKT_GLD-02_Heel": [
+        0.0,
+        0.0,
+        0.03
+      ]
+    },
+    "primitives": 16,
+    "tangents": true,
+    "parts": {
+      "GLD-02_FootBody_L1": {
+        "min": [
+          -0.04,
+          -0.05,
+          -0.0
+        ],
+        "max": [
+          0.04,
+          0.05,
+          0.517
+        ],
+        "size": [
+          0.08,
+          0.1,
+          0.517
+        ],
+        "tri": 2488,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -0.041994333267211914,
+              1.5589103698730469
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.0033977627754211426,
+              0.9966022372245789
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-07 \u2022 End grain",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-26 \u2022 Cotton",
+          "MAT-03 \u2022 Lapis enamel",
+          "MAT-07 \u2022 Pine",
+          "MAT-23 \u2022 Burnish"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "GLD-02_ReachBody_L1": {
+        "min": [
+          -0.0285,
+          -0.034,
+          0.471
+        ],
+        "max": [
+          0.0285,
+          0.034,
+          0.987
+        ],
+        "size": [
+          0.057,
+          0.068,
+          0.516
+        ],
+        "tri": 832,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              0.0,
+              1.4664770364761353
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.005759643390774727,
+              0.9942403435707092
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-07 \u2022 End grain",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-07 \u2022 Pine"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "GLD-02_TongueBody_L1": {
+        "min": [
+          -0.018,
+          -0.02,
+          0.936
+        ],
+        "max": [
+          0.018,
+          0.02,
+          1.5
+        ],
+        "size": [
+          0.036,
+          0.04,
+          0.564
+        ],
+        "tri": 696,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -1.2763882875442505,
+              1.2763882875442505
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.007722008042037487,
+              0.984723687171936
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-07 \u2022 End grain",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-03 \u2022 Lapis enamel",
+          "MAT-07 \u2022 Pine"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      }
+    }
+  },
+  "GLD-02_LOD2.glb": {
+    "root": [
+      [
+        "GLD-02_Origin",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "embedded_images": 2,
+    "external_uris": [],
+    "sockets": {
+      "GLD-02_Reach": [
+        0.0,
+        0.0,
+        0.469
+      ],
+      "SKT_GLD-02_Mid": [
+        0.0,
+        0.0,
+        0.498
+      ],
+      "GLD-02_Tongue": [
+        0.0,
+        0.0,
+        0.936
+      ],
+      "SKT_GLD-02_Tip": [
+        0.0,
+        0.0,
+        0.564
+      ],
+      "SKT_GLD-02_Heel": [
+        0.0,
+        0.0,
+        0.03
+      ]
+    },
+    "primitives": 13,
+    "tangents": true,
+    "parts": {
+      "GLD-02_FootBody_L2": {
+        "min": [
+          -0.04,
+          -0.05,
+          -0.0
+        ],
+        "max": [
+          0.04,
+          0.05,
+          0.517
+        ],
+        "size": [
+          0.08,
+          0.1,
+          0.517
+        ],
+        "tri": 448,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -0.03421320021152496,
+              1.5460647344589233
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.004769894760102034,
+              0.9952300786972046
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-07 \u2022 End grain",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-03 \u2022 Lapis enamel",
+          "MAT-07 \u2022 Pine"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "GLD-02_ReachBody_L2": {
+        "min": [
+          -0.0285,
+          -0.034,
+          0.471
+        ],
+        "max": [
+          0.0285,
+          0.034,
+          0.987
+        ],
+        "size": [
+          0.057,
+          0.068,
+          0.516
+        ],
+        "tri": 144,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              0.0,
+              1.461287021636963
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.007604539394378662,
+              0.9914032816886902
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-07 \u2022 End grain",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-07 \u2022 Pine"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "GLD-02_TongueBody_L2": {
+        "min": [
+          -0.018,
+          -0.02,
+          0.936
+        ],
+        "max": [
+          0.018,
+          0.02,
+          1.5
+        ],
+        "size": [
+          0.036,
+          0.04,
+          0.564
+        ],
+        "tri": 152,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -0.012919685803353786,
+              0.37056607007980347
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.007722008042037487,
+              0.9845559597015381
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-07 \u2022 End grain",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-03 \u2022 Lapis enamel",
+          "MAT-07 \u2022 Pine"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      }
+    }
+  },
+  "GLD-02_Motion.glb": {
+    "root": [
+      [
+        "GLD-02_Origin",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "embedded_images": 3,
+    "external_uris": [],
+    "sockets": {
+      "GLD-02_Reach": [
+        0.0,
+        0.0,
+        0.4689
+      ],
+      "SKT_GLD-02_Mid": [
+        0.0,
+        0.0,
+        0.498
+      ],
+      "GLD-02_Tongue": [
+        0.0,
+        0.0,
+        0.9358
+      ],
+      "SKT_GLD-02_Tip": [
+        0.0,
+        0.0,
+        0.564
+      ],
+      "SKT_GLD-02_Heel": [
+        0.0,
+        0.0,
+        0.03
+      ]
+    },
+    "primitives": 17,
+    "tangents": true,
+    "parts": {
+      "GLD-02_FootBody_L0": {
+        "min": [
+          -0.04,
+          -0.05,
+          -0.0
+        ],
+        "max": [
+          0.04,
+          0.05,
+          0.517
+        ],
+        "size": [
+          0.08,
+          0.1,
+          0.517
+        ],
+        "tri": 6576,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -1.0371341705322266,
+              1.5655946731567383
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.0033101995941251516,
+              0.9966897964477539
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-07 \u2022 End grain",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-26 \u2022 Cotton",
+          "MAT-03 \u2022 Lapis enamel",
+          "MAT-07 \u2022 Pine",
+          "MAT-23 \u2022 Burnish"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "GLD-02_ReachBody_L0": {
+        "min": [
+          -0.0285,
+          -0.03413,
+          0.47091
+        ],
+        "max": [
+          0.0285,
+          0.03413,
+          0.98691
+        ],
+        "size": [
+          0.057,
+          0.06826,
+          0.516
+        ],
+        "tri": 3120,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -1.0392128229141235,
+              1.470780611038208
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.004006624221801758,
+              0.9959933757781982
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-07 \u2022 End grain",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-26 \u2022 Cotton",
+          "MAT-07 \u2022 Pine"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      },
+      "GLD-02_TongueBody_L0": {
+        "min": [
+          -0.018,
+          -0.02,
+          0.93582
+        ],
+        "max": [
+          0.018,
+          0.02,
+          1.49982
+        ],
+        "size": [
+          0.036,
+          0.04,
+          0.564
+        ],
+        "tri": 1904,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -1.1500740051269531,
+              1.1500740051269531
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.006667072419077158,
+              0.9933329224586487
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-07 \u2022 End grain",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-03 \u2022 Lapis enamel",
+          "MAT-07 \u2022 Pine"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      }
+    }
+  }
+}

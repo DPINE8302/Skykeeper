@@ -5,8 +5,8 @@
     "GLD-01_LOD1.glb": "4c42307bb82c3ee515e91011474a455b8d3bc4e2e815af0cc1c1fc3b83b692f9",
     "GLD-01_LOD2.glb": "62d66d2014a5307f1846bc9752cc0f883aa21e303ee4227eabf8907ac475567e",
     "GLD-01_Collision.glb": "63545ea4ad5622c372009614816a538e965f8bca0ee044b10d74b7ec26a80ed3",
-    "GLD-02_Motion.glb": "1696abaf860a9b7ab12bf06751372498ac73e79bb683151aa6b9db12731c87ef",
-    "GLD-02_LOD0.glb": "559e282d4b7c3402d466b826cf00f238aa65a50d57019ba28af550cce1eeeaf6",
+    "GLD-02_Motion.glb": "eb6a21c6169296e854f4764af8e4d9b49a7bf9194a1a41e9964389b08ef67d90",
+    "GLD-02_LOD0.glb": "b99ea8ce9d5c50d735072ee6afdb168a7d780a12e6254f8705fa2708791acc1c",
     "GLD-02_LOD1.glb": "bf5cab0cd4a7e32a03b188eb034fb0a75366f34113bf7f6d989b2cd15014b543",
     "GLD-02_LOD2.glb": "21ca367f44177a346cc382ecbb5d94dc21144121d34b0c6b8b8c2b4dd1166e1f",
     "GLD-02_Collision.glb": "285ca5c69b96b170d6c7818c84c19549ade9432a623ff2bb074948f21f06db6b",
@@ -1242,8 +1242,8 @@
       "direct_pin_depth_m": 0.175,
       "direct_pin_triangle_contacts": [
         4546,
-        4280,
-        4291
+        4420,
+        4431
       ],
       "candidate_external_depth_m": 0.362,
       "extra_axis_offset_m": 0.187,

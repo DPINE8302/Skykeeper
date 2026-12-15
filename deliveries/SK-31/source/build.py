@@ -318,7 +318,7 @@ def glider(k):
                         stripe(D-.084-.044*i,.0035,.0211,.0261 if k else .0211,'b',.0016)
                 if not LOD:
                     for sign in [-1,1]:
-                        F.box((0,(Y+.00035)*sign,.359),(.0043,.0011,.381),'g',.00037)
+                        F.box((0,(Y+.00035)*sign,.288 if k else .359),(.0043,.0011,.367 if k else .381),'g',.00037)
             else:
                 # Brass, lapis and contrasting pine shoulders at the heel.
                 end=.05 if k else .04
@@ -408,4 +408,5 @@ bpy.ops.file.pack_all();bpy.context.preferences.filepaths.save_version=0
 bpy.ops.wm.save_as_mainfile(filepath=str(HERE/'source/SK-31.blend'),compress=True)
 Path('qa/build.json').write_text(json.dumps(stats,indent=2))
 print('TRIANGLES',[(k,v['triangles']) for k,v in stats.items()])
+
 

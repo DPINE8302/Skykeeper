@@ -1,0 +1,268 @@
+{
+  "version": "4.3.2",
+  "packed_textures": {
+    "brass.jpg": {
+      "packed": true,
+      "size": [
+        205,
+        205
+      ],
+      "space": "sRGB"
+    },
+    "canvas.jpg": {
+      "packed": true,
+      "size": [
+        256,
+        256
+      ],
+      "space": "sRGB"
+    },
+    "leather.jpg": {
+      "packed": true,
+      "size": [
+        256,
+        256
+      ],
+      "space": "sRGB"
+    },
+    "pine.jpg": {
+      "packed": true,
+      "size": [
+        768,
+        768
+      ],
+      "space": "sRGB"
+    }
+  },
+  "meshes": {
+    "GLD-01_FootBody_L0": {
+      "triangles": 5216,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 60,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "GLD-01_ReachBody_L0": {
+      "triangles": 3120,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 17,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "GLD-01_TongueBody_L0": {
+      "triangles": 1904,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 12,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "GLD-02_FootBody_L0": {
+      "triangles": 6576,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 38,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "GLD-02_ReachBody_L0": {
+      "triangles": 3120,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 17,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "GLD-02_TongueBody_L0": {
+      "triangles": 1904,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 12,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "GLD-01_FootBody_L1": {
+      "triangles": 1896,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 27,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "GLD-01_ReachBody_L1": {
+      "triangles": 832,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 5,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "GLD-01_TongueBody_L1": {
+      "triangles": 696,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 8,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "GLD-02_FootBody_L1": {
+      "triangles": 2488,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 21,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "GLD-02_ReachBody_L1": {
+      "triangles": 832,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 5,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "GLD-02_TongueBody_L1": {
+      "triangles": 696,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 8,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "GLD-01_FootBody_L2": {
+      "triangles": 504,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 10,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "GLD-01_ReachBody_L2": {
+      "triangles": 144,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 2,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "GLD-01_TongueBody_L2": {
+      "triangles": 152,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 2,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "GLD-02_FootBody_L2": {
+      "triangles": 448,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 8,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "GLD-02_ReachBody_L2": {
+      "triangles": 144,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 2,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "GLD-02_TongueBody_L2": {
+      "triangles": 152,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 2,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_GLD-01_0": {
+      "triangles": 28,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_GLD-01_1": {
+      "triangles": 28,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_GLD-01_2": {
+      "triangles": 28,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_GLD-02_0": {
+      "triangles": 28,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_GLD-02_1": {
+      "triangles": 28,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_GLD-02_2": {
+      "triangles": 28,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    }
+  },
+  "geometry_hashes": {
+    "GLD-01_Collision.glb": "63545ea4ad5622c372009614816a538e965f8bca0ee044b10d74b7ec26a80ed3",
+    "GLD-01_LOD0.glb": "02c03a513cc0bf0c3640c7f9774be026e3a66004637a3c0157fa9192d87072d8",
+    "GLD-01_LOD1.glb": "4c42307bb82c3ee515e91011474a455b8d3bc4e2e815af0cc1c1fc3b83b692f9",
+    "GLD-01_LOD2.glb": "62d66d2014a5307f1846bc9752cc0f883aa21e303ee4227eabf8907ac475567e",
+    "GLD-01_Motion.glb": "72d333fe55c613a1e8ff72bf824e5d0b45e8c542b82b76c8a634d7a4a9fab143",
+    "GLD-02_Collision.glb": "285ca5c69b96b170d6c7818c84c19549ade9432a623ff2bb074948f21f06db6b",
+    "GLD-02_LOD0.glb": "b99ea8ce9d5c50d735072ee6afdb168a7d780a12e6254f8705fa2708791acc1c",
+    "GLD-02_LOD1.glb": "bf5cab0cd4a7e32a03b188eb034fb0a75366f34113bf7f6d989b2cd15014b543",
+    "GLD-02_LOD2.glb": "21ca367f44177a346cc382ecbb5d94dc21144121d34b0c6b8b8c2b4dd1166e1f",
+    "GLD-02_Motion.glb": "eb6a21c6169296e854f4764af8e4d9b49a7bf9194a1a41e9964389b08ef67d90"
+  },
+  "sources": {}
+}

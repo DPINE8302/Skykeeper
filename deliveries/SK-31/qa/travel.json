@@ -1,0 +1,249 @@
+{
+  "method": "Each rendered triangle pair must be separated by at least one axis over the entire relative translation interval. Synchronized axial tracks only. This is not a structural or controller simulation.",
+  "GLD-01_LOD0.glb": {
+    "Foot_Reach": {
+      "z_relative_m": [
+        0.029999999329447746,
+        0.6259999871253967
+      ],
+      "pairs": 16273920,
+      "AABB_culled": 16270392,
+      "axis_culled": {
+        "A-xy": 3528
+      },
+      "unresolved": 0,
+      "tolerance_m": 1e-07,
+      "smallest_used_non_AABB_separation_m": 0.002208759313168919
+    },
+    "Reach_Tongue": {
+      "z_relative_m": [
+        0.027000000700354576,
+        0.6320000290870667
+      ],
+      "pairs": 5940480,
+      "AABB_culled": 5940480,
+      "axis_culled": {},
+      "unresolved": 0,
+      "tolerance_m": 1e-07,
+      "smallest_used_non_AABB_separation_m": null
+    },
+    "Foot_Tongue": {
+      "z_relative_m": [
+        0.05700000002980232,
+        1.2580000162124634
+      ],
+      "pairs": 9931264,
+      "AABB_culled": 9931264,
+      "axis_culled": {},
+      "unresolved": 0,
+      "tolerance_m": 1e-07,
+      "smallest_used_non_AABB_separation_m": null
+    }
+  },
+  "GLD-01_LOD1.glb": {
+    "Foot_Reach": {
+      "z_relative_m": [
+        0.029999999329447746,
+        0.6259999871253967
+      ],
+      "pairs": 1577472,
+      "AABB_culled": 1575856,
+      "axis_culled": {
+        "A-xy": 1616
+      },
+      "unresolved": 0,
+      "tolerance_m": 1e-07,
+      "smallest_used_non_AABB_separation_m": 0.0021678410491195454
+    },
+    "Reach_Tongue": {
+      "z_relative_m": [
+        0.027000000700354576,
+        0.6320000290870667
+      ],
+      "pairs": 579072,
+      "AABB_culled": 579072,
+      "axis_culled": {},
+      "unresolved": 0,
+      "tolerance_m": 1e-07,
+      "smallest_used_non_AABB_separation_m": null
+    },
+    "Foot_Tongue": {
+      "z_relative_m": [
+        0.05700000002980232,
+        1.2580000162124634
+      ],
+      "pairs": 1319616,
+      "AABB_culled": 1319616,
+      "axis_culled": {},
+      "unresolved": 0,
+      "tolerance_m": 1e-07,
+      "smallest_used_non_AABB_separation_m": null
+    }
+  },
+  "GLD-01_LOD2.glb": {
+    "Foot_Reach": {
+      "z_relative_m": [
+        0.029999999329447746,
+        0.6259999871253967
+      ],
+      "pairs": 72576,
+      "AABB_culled": 72320,
+      "axis_culled": {
+        "A-xy": 256
+      },
+      "unresolved": 0,
+      "tolerance_m": 1e-07,
+      "smallest_used_non_AABB_separation_m": 0.0029992401030340364
+    },
+    "Reach_Tongue": {
+      "z_relative_m": [
+        0.027000000700354576,
+        0.6320000290870667
+      ],
+      "pairs": 21888,
+      "AABB_culled": 21888,
+      "axis_culled": {},
+      "unresolved": 0,
+      "tolerance_m": 1e-07,
+      "smallest_used_non_AABB_separation_m": null
+    },
+    "Foot_Tongue": {
+      "z_relative_m": [
+        0.05700000002980232,
+        1.2580000162124634
+      ],
+      "pairs": 76608,
+      "AABB_culled": 76608,
+      "axis_culled": {},
+      "unresolved": 0,
+      "tolerance_m": 1e-07,
+      "smallest_used_non_AABB_separation_m": null
+    }
+  },
+  "GLD-02_LOD0.glb": {
+    "Foot_Reach": {
+      "z_relative_m": [
+        0.029999999329447746,
+        0.4690000116825104
+      ],
+      "pairs": 20517120,
+      "AABB_culled": 20508852,
+      "axis_culled": {
+        "A-xy": 8268
+      },
+      "unresolved": 0,
+      "tolerance_m": 1e-07,
+      "smallest_used_non_AABB_separation_m": 0.001959543169552741
+    },
+    "Reach_Tongue": {
+      "z_relative_m": [
+        0.027000000700354576,
+        0.46699997782707214
+      ],
+      "pairs": 5940480,
+      "AABB_culled": 5939520,
+      "axis_culled": {
+        "A-xy": 960
+      },
+      "unresolved": 0,
+      "tolerance_m": 1e-07,
+      "smallest_used_non_AABB_separation_m": 0.0021681584960870273
+    },
+    "Foot_Tongue": {
+      "z_relative_m": [
+        0.05700000002980232,
+        0.9359999895095825
+      ],
+      "pairs": 12520704,
+      "AABB_culled": 12520704,
+      "axis_culled": {},
+      "unresolved": 0,
+      "tolerance_m": 1e-07,
+      "smallest_used_non_AABB_separation_m": null
+    }
+  },
+  "GLD-02_LOD1.glb": {
+    "Foot_Reach": {
+      "z_relative_m": [
+        0.029999999329447746,
+        0.4690000116825104
+      ],
+      "pairs": 2070016,
+      "AABB_culled": 2067224,
+      "axis_culled": {
+        "A-xy": 2792
+      },
+      "unresolved": 0,
+      "tolerance_m": 1e-07,
+      "smallest_used_non_AABB_separation_m": 0.0019831460506909045
+    },
+    "Reach_Tongue": {
+      "z_relative_m": [
+        0.027000000700354576,
+        0.46699997782707214
+      ],
+      "pairs": 579072,
+      "AABB_culled": 578176,
+      "axis_culled": {
+        "A-xy": 896
+      },
+      "unresolved": 0,
+      "tolerance_m": 1e-07,
+      "smallest_used_non_AABB_separation_m": 0.002118629143732769
+    },
+    "Foot_Tongue": {
+      "z_relative_m": [
+        0.05700000002980232,
+        0.9359999895095825
+      ],
+      "pairs": 1731648,
+      "AABB_culled": 1731648,
+      "axis_culled": {},
+      "unresolved": 0,
+      "tolerance_m": 1e-07,
+      "smallest_used_non_AABB_separation_m": null
+    }
+  },
+  "GLD-02_LOD2.glb": {
+    "Foot_Reach": {
+      "z_relative_m": [
+        0.029999999329447746,
+        0.4690000116825104
+      ],
+      "pairs": 64512,
+      "AABB_culled": 64116,
+      "axis_culled": {
+        "A-xy": 396
+      },
+      "unresolved": 0,
+      "tolerance_m": 1e-07,
+      "smallest_used_non_AABB_separation_m": 0.002857362561318341
+    },
+    "Reach_Tongue": {
+      "z_relative_m": [
+        0.027000000700354576,
+        0.46699997782707214
+      ],
+      "pairs": 21888,
+      "AABB_culled": 21616,
+      "axis_culled": {
+        "A-xy": 272
+      },
+      "unresolved": 0,
+      "tolerance_m": 1e-07,
+      "smallest_used_non_AABB_separation_m": 0.0029214652175399147
+    },
+    "Foot_Tongue": {
+      "z_relative_m": [
+        0.05700000002980232,
+        0.9359999895095825
+      ],
+      "pairs": 68096,
+      "AABB_culled": 68096,
+      "axis_culled": {},
+      "unresolved": 0,
+      "tolerance_m": 1e-07,
+      "smallest_used_non_AABB_separation_m": null
+    }
+  }
+}

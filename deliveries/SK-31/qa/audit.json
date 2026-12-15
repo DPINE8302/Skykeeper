@@ -1,0 +1,92 @@
+{
+  "GLD-01_Collision.glb": {
+    "triangles": 84,
+    "primitives": 3,
+    "material_count": 1,
+    "embedded_images": 0
+  },
+  "GLD-01_LOD0.glb": {
+    "triangles": 10240,
+    "primitives": 15,
+    "material_count": 6,
+    "embedded_images": 3
+  },
+  "GLD-01_LOD1.glb": {
+    "triangles": 3424,
+    "primitives": 15,
+    "material_count": 6,
+    "embedded_images": 3
+  },
+  "GLD-01_LOD2.glb": {
+    "triangles": 800,
+    "primitives": 14,
+    "material_count": 6,
+    "embedded_images": 3
+  },
+  "GLD-01_Motion.glb": {
+    "triangles": 10240,
+    "primitives": 15,
+    "material_count": 6,
+    "embedded_images": 3,
+    "clip": {
+      "name": "Scene",
+      "start_s": 0.03333333507180214,
+      "end_s": 2.0333333015441895,
+      "tracks": {
+        "GLD-01_Reach": {
+          "keys": 61,
+          "max_slide_error_m": 2.9026737902171362e-08
+        },
+        "GLD-01_Tongue": {
+          "keys": 61,
+          "max_slide_error_m": 5.8564645355474454e-08
+        }
+      }
+    }
+  },
+  "GLD-02_Collision.glb": {
+    "triangles": 84,
+    "primitives": 3,
+    "material_count": 1,
+    "embedded_images": 0
+  },
+  "GLD-02_LOD0.glb": {
+    "triangles": 11600,
+    "primitives": 17,
+    "material_count": 7,
+    "embedded_images": 3
+  },
+  "GLD-02_LOD1.glb": {
+    "triangles": 4016,
+    "primitives": 16,
+    "material_count": 7,
+    "embedded_images": 3
+  },
+  "GLD-02_LOD2.glb": {
+    "triangles": 744,
+    "primitives": 13,
+    "material_count": 5,
+    "embedded_images": 2
+  },
+  "GLD-02_Motion.glb": {
+    "triangles": 11600,
+    "primitives": 17,
+    "material_count": 7,
+    "embedded_images": 3,
+    "clip": {
+      "name": "Scene",
+      "start_s": 0.03333333507180214,
+      "end_s": 2.0333333015441895,
+      "tracks": {
+        "GLD-02_Reach": {
+          "keys": 61,
+          "max_slide_error_m": 1.4708907480898148e-08
+        },
+        "GLD-02_Tongue": {
+          "keys": 61,
+          "max_slide_error_m": 2.874713467271306e-08
+        }
+      }
+    }
+  }
+}

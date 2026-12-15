@@ -1,5 +1,11 @@
 # Skykeeper Refresh
 
+[![Alise batch progress, tasks and reports by agent](https://dpine8302.github.io/Skykeeper/progress.svg)](https://dpine8302.github.io/Skykeeper/#alise)
+
+[Latest GitHub work threads](https://github.com/DPINE8302/Skykeeper/issues?q=label%3Abatch-01) · [Alise dashboard](https://dpine8302.github.io/Skykeeper/#alise) · [Deployment history](https://github.com/DPINE8302/Skykeeper/actions/workflows/atlas.yml)
+
+The card shows the last published snapshot. GitHub may cache the image. Open the work threads for immediate updates.
+
 [Open the world and production atlas](https://dpine8302.github.io/Skykeeper/) · [Work orders](coordination/work-orders.md) · [Team handoffs](worklanes)
 
 The public website is served from `docs/` on `main`. Keep private notes outside that directory. Use one branch per work order. Local and cloud agents follow [AGENTS.md](AGENTS.md). A merge into main can publish changes. Check the public diff before merging.

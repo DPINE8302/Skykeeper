@@ -34,3 +34,7 @@ The shaft hierarchy crosses Sight_Centre (0,3.40,0). Each of the three concentri
 [Geometric support bound](qa/support.json) supplements the angle checks. Every tested parent triangle admits a separating plane against the child's complete ideal rigid revolution. The smallest adjacent-layer lower bounds are 8.34 / 6.76 / 2.00 mm by LOD. No world physics claim.
 
 One commissioned candidate. All exported view and material comparisons, player-scale approach, motion proof and terrace study are available; native acceptance remains separate.
+
+## v001 • Local handoff
+
+[ZIP receipt](v001.json) • 23,195,088 bytes • SHA-256 `df49288ad2cfecf342a57f232584095deaf47721f48e1f8c6170a3a057b7bf9a`. All files read back byte-for-byte from the ZIP. [Final wire](preview/final-wire.jpg). Browser transfer and fresh readback pending. No acceptance claimed.

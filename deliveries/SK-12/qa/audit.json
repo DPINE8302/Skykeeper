@@ -1,0 +1,158 @@
+[
+  {
+    "file": "AST-01_LOD0.glb",
+    "sha256": "5bcb02825e2084b91054e3199f0991bdce88f4b2be9f7157d331b995d6d2d349",
+    "triangles": 17764,
+    "surfaces": {
+      "MAT-04 | Brass": 5320,
+      "MAT-04 | Burnish": 5188,
+      "MAT-03 | Lapis": 2728,
+      "MAT-01 | Ashlar": 768,
+      "MAT-08 | Bronze": 2928,
+      "MAT-04 | Bowl": 832
+    },
+    "images": 12,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 512.25,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "Dial | input",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Fixed | mosaic and stand",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Ring 3 | sight and gilt core",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Ring 2 | inclined ecliptic",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Ring 1 | equator",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Fixed | meridian",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  },
+  {
+    "file": "AST-01_LOD1.glb",
+    "sha256": "36586fa6524dfea05664cdbdcc738ed4de3fa59371a83e2b88a2f3172852a41b",
+    "triangles": 6740,
+    "surfaces": {
+      "MAT-04 | Brass": 1712,
+      "MAT-04 | Burnish": 1756,
+      "MAT-03 | Lapis": 1464,
+      "MAT-01 | Ashlar": 460,
+      "MAT-08 | Bronze": 1068,
+      "MAT-04 | Bowl": 280
+    },
+    "images": 12,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 512.35,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "Dial | input.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Fixed | mosaic and stand.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Ring 3 | sight and gilt core.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Ring 2 | inclined ecliptic.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Ring 1 | equator.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Fixed | meridian.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  },
+  {
+    "file": "AST-01_LOD2.glb",
+    "sha256": "c9e1728216001f9176f8fba47bbd217240c6a2bdb825509c0a02b57bbbd43f22",
+    "triangles": 1744,
+    "surfaces": {
+      "MAT-04 | Brass": 776,
+      "MAT-01 | Ashlar": 116,
+      "MAT-08 | Bronze": 268,
+      "MAT-04 | Burnish": 424,
+      "MAT-03 | Lapis": 80,
+      "MAT-04 | Bowl": 80
+    },
+    "images": 12,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 512.77,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "Dial | input.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Fixed | mosaic and stand.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Ring 3 | sight and gilt core.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Ring 2 | inclined ecliptic.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Ring 1 | equator.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Fixed | meridian.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  }
+]

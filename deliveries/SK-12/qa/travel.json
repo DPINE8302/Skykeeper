@@ -1,0 +1,50 @@
+[
+ {
+  "lod": 0,
+  "angular_samples": 73,
+  "axis": [
+   0,
+   3.4,
+   0
+  ],
+  "reach_m": 0.42,
+  "route_samples_per_phase": 344,
+  "route_phases": 7,
+  "min_sampled_margin_m": 0.002,
+  "above_floor_obstacle_margin": 0.043,
+  "pairs_per_pose": 14,
+  "failures": []
+ },
+ {
+  "lod": 1,
+  "angular_samples": 73,
+  "axis": [
+   0,
+   3.4,
+   0
+  ],
+  "reach_m": 0.42,
+  "route_samples_per_phase": 344,
+  "route_phases": 7,
+  "min_sampled_margin_m": 0.003,
+  "above_floor_obstacle_margin": 0.043,
+  "pairs_per_pose": 14,
+  "failures": []
+ },
+ {
+  "lod": 2,
+  "angular_samples": 73,
+  "axis": [
+   0,
+   3.4,
+   0
+  ],
+  "reach_m": 0.42,
+  "route_samples_per_phase": 344,
+  "route_phases": 7,
+  "min_sampled_margin_m": 0.003,
+  "above_floor_obstacle_margin": 0.043,
+  "pairs_per_pose": 14,
+  "failures": []
+ }
+]

@@ -9,3 +9,7 @@ R1 Broken aqueduct is the consumer reference. Family-05 water channel / sluice a
 - BRG-07 • 3 × .4 × .5 m independent sluice sill. Seat flush on the +Z terminal, 3 m across, .5 m along the channel and invert at .4 above the foot. No sluice machinery or closure commissioned.
 
 Dry bench only: no change to actual levels, terrain, flow, foundations or safety systems. Prove mating edges, open channel, separate dry service route and tier transitions. CORE owns all adoption decisions.
+
+## 2026-12-15 18:16 UTC · Geometry checkpoint
+
+Both candidates passed fresh Blender reimport, packed source reopening and isolated mates. Two troughs meet a separately editable sill. 1,975 open lines per LOD/collision, 1.1 mm worst visual step on recessed stone at the terminal. Checked 1,102 dry service positions and a sight ray to the depth scale, no native simulation. Preparing views, handoff and restorable archive. PR and delivery pending.

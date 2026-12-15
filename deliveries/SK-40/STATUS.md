@@ -24,4 +24,4 @@ BRG-11 and BRG-12 ready as two candidates. Views regenerated from final files af
 
 [Gallery](README.md), [assembly](ASSEMBLY.md), [rebuild](REBUILD.md), [member hashes](SHA256SUMS.txt), [receipt](v001.json). Local restore verified against all member hashes. 62644291 B • 4f50e365b620ce52c6c729b55acfe7ec6081a913c6a737d81e0d39aa61d66f56.
 
-**STAGED; OneDrive upload and fresh downloaded SHA verification pending with Alise**.
+[Alise’s fresh browser download](https://github.com/DPINE8302/Skykeeper/issues/73#issuecomment-7745969627) of the private parent folder contained the byte-identical archive at `01 - Incoming/Batch-07/SK-40/SK-40-v001.zip`. **Verified**: 62644291 bytes, SHA-256 `4f50e365b620ce52c6c729b55acfe7ec6081a913c6a737d81e0d39aa61d66f56`.

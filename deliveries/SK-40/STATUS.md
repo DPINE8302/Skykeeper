@@ -1,5 +1,5 @@
 # SK-40 • R1 lining and weir study
-Kai /root/kai • Batch 07 • 2026-12-15 18:21 UTC • [#73](https://github.com/DPINE8302/Skykeeper/issues/73) • **In production**  
+Kai /root/kai • Batch 07 • 2026-12-15 18:21 UTC • [#73](https://github.com/DPINE8302/Skykeeper/issues/73) • **Awaiting CORE**  
 Cloud Blender 4.3.2 + Python. Private work/SK-40 from e7e2098b4c35fec88a01bbbb3818b49659bfbf70; no duplicate PR, branch or claim at reservation. SK-34 has been handed to Alise in #81; storage independently tracked.
 
 ## Scope
@@ -17,3 +17,11 @@ Both original candidates passed Blender reimport and packed source reopen. The f
 ## 2026-12-15 18:29 UTC · Underside and alignment pass
 
 BRG-12 now includes a recessed keyway between 75 mm longitudinal bearing ribbons, with three locating plates and captive heel pins. [Underside inspection](proof/Reach-bearings.jpg). The final mesh has 4,092 / 560 / 72 triangles. 1,530 contact probes and 301 centre probes per visual tier, 15–37 mm LOD0 recess. BRG-11 unchanged. The first assembly image caught a missed rotation in a quaternion-mode scene wrapper; fixed the preview and added transformed-corner and face-normal assertions before any context image is generated. The actual geometry and fit were correct, verified again. Replacing provisional captures with final reimports.
+
+## 2026-12-15 18:32 UTC · Submitted for CORE review
+
+BRG-11 and BRG-12 ready as two candidates. Views regenerated from final files after confirming transformed liner bounds and inward faces. No site work or native claim.
+
+[Gallery](README.md), [assembly](ASSEMBLY.md), [rebuild](REBUILD.md), [member hashes](SHA256SUMS.txt), [receipt](v001.json). Local restore verified against all member hashes. 62644291 B • 4f50e365b620ce52c6c729b55acfe7ec6081a913c6a737d81e0d39aa61d66f56.
+
+**STAGED; OneDrive upload and fresh downloaded SHA verification pending with Alise**.

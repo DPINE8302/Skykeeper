@@ -1,0 +1,297 @@
+{
+  "app": "4.3.2",
+  "axis_witness_xyz": [
+    0.271,
+    1.129,
+    0.653
+  ],
+  "axis_witness_roundtrip": true,
+  "models": {
+    "DOR-02_LOD0.glb": {
+      "sha256": "b1841e0bcca19e911cc87eace7ba62a9825ef05f592d29af91416d95bb538d9f",
+      "bytes": 1836736,
+      "xyz": [
+        [
+          -0.044,
+          1.71
+        ],
+        [
+          0.012,
+          2.388
+        ],
+        [
+          -0.101,
+          0.029
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 12244,
+      "budget": 18000,
+      "renderMeshes": 28,
+      "materials": [
+        "MAT-03 Lapis tile",
+        "MAT-04 Brushed brass",
+        "MAT-08 Bronze"
+      ],
+      "embedded_images": [
+        "MAT-03_BaseColor",
+        "MAT-03_Normal",
+        "MAT-04_BaseColor",
+        "MAT-04_Normal",
+        "MAT-08_BaseColor",
+        "MAT-08_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Pivot_L",
+        "COL_Pivot_R",
+        "COL_Leaf_L",
+        "COL_Bolt",
+        "TRG_Use_L",
+        "COL_Leaf_R",
+        "TRG_Use_R"
+      ]
+    },
+    "DOR-02_LOD1.glb": {
+      "sha256": "e2e4b262a7485f86427be874ecee107fd6ca4088edfd765bf3f1780597eeab42",
+      "bytes": 768040,
+      "xyz": [
+        [
+          -0.044,
+          1.71
+        ],
+        [
+          0.012,
+          2.388
+        ],
+        [
+          -0.101,
+          0.029
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 3956,
+      "budget": 7000,
+      "renderMeshes": 28,
+      "materials": [
+        "MAT-03 Lapis tile",
+        "MAT-04 Brushed brass",
+        "MAT-08 Bronze"
+      ],
+      "embedded_images": [
+        "MAT-03_BaseColor",
+        "MAT-03_Normal",
+        "MAT-04_BaseColor",
+        "MAT-04_Normal",
+        "MAT-08_BaseColor",
+        "MAT-08_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Pivot_L",
+        "COL_Pivot_R",
+        "COL_Leaf_L",
+        "COL_Bolt",
+        "TRG_Use_L",
+        "COL_Leaf_R",
+        "TRG_Use_R"
+      ]
+    },
+    "DOR-02_LOD2.glb": {
+      "sha256": "d746eda5396c0d7155fcb9d5b5b9bbf743d3e546625f2569bc6aedb0fdd53b01",
+      "bytes": 419548,
+      "xyz": [
+        [
+          -0.044,
+          1.71
+        ],
+        [
+          0.012,
+          2.388
+        ],
+        [
+          -0.101,
+          0.028
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 984,
+      "budget": 2000,
+      "renderMeshes": 18,
+      "materials": [
+        "MAT-03 Lapis tile",
+        "MAT-04 Brushed brass",
+        "MAT-08 Bronze"
+      ],
+      "embedded_images": [
+        "MAT-03_BaseColor",
+        "MAT-03_Normal",
+        "MAT-04_BaseColor",
+        "MAT-04_Normal",
+        "MAT-08_BaseColor",
+        "MAT-08_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Pivot_L",
+        "COL_Pivot_R",
+        "COL_Leaf_L",
+        "COL_Bolt",
+        "TRG_Use_L",
+        "COL_Leaf_R",
+        "TRG_Use_R"
+      ]
+    },
+    "DOR-03_LOD0.glb": {
+      "sha256": "30564ec843c776c5bd140976add4408081f9e97f25e59b83267530983c319c67",
+      "bytes": 1803520,
+      "xyz": [
+        [
+          -0.029,
+          3.185
+        ],
+        [
+          0.012,
+          2.611
+        ],
+        [
+          -0.107,
+          0.038
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 7944,
+      "budget": 18000,
+      "renderMeshes": 22,
+      "materials": [
+        "MAT-04 Brushed brass",
+        "MAT-07 Pine",
+        "MAT-08 Bronze"
+      ],
+      "embedded_images": [
+        "MAT-04_BaseColor",
+        "MAT-04_Normal",
+        "MAT-07_BaseColor",
+        "MAT-07_Normal",
+        "MAT-08_BaseColor",
+        "MAT-08_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Stop",
+        "COL_Track",
+        "COL_Hanger",
+        "COL_Leaf",
+        "COL_Bolt",
+        "TRG_Use"
+      ]
+    },
+    "DOR-03_LOD1.glb": {
+      "sha256": "1feb4c8f6c4269fe89d41e0494e1c7cd431bb604944412d22b8b7f0365cf5787",
+      "bytes": 1151940,
+      "xyz": [
+        [
+          -0.029,
+          3.185
+        ],
+        [
+          0.012,
+          2.604
+        ],
+        [
+          -0.107,
+          0.036
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 2916,
+      "budget": 7000,
+      "renderMeshes": 22,
+      "materials": [
+        "MAT-04 Brushed brass",
+        "MAT-07 Pine",
+        "MAT-08 Bronze"
+      ],
+      "embedded_images": [
+        "MAT-04_BaseColor",
+        "MAT-04_Normal",
+        "MAT-07_BaseColor",
+        "MAT-07_Normal",
+        "MAT-08_BaseColor",
+        "MAT-08_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Stop",
+        "COL_Track",
+        "COL_Hanger",
+        "COL_Leaf",
+        "COL_Bolt",
+        "TRG_Use"
+      ]
+    },
+    "DOR-03_LOD2.glb": {
+      "sha256": "1b792064aedfdc8995ca471ebda488e103ec968ed6404fde5de3eaf1e6bcbac2",
+      "bytes": 875220,
+      "xyz": [
+        [
+          -0.029,
+          3.185
+        ],
+        [
+          0.012,
+          2.604
+        ],
+        [
+          -0.107,
+          0.032
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 620,
+      "budget": 2000,
+      "renderMeshes": 18,
+      "materials": [
+        "MAT-04 Brushed brass",
+        "MAT-07 Pine",
+        "MAT-08 Bronze"
+      ],
+      "embedded_images": [
+        "MAT-04_BaseColor",
+        "MAT-04_Normal",
+        "MAT-07_BaseColor",
+        "MAT-07_Normal",
+        "MAT-08_BaseColor",
+        "MAT-08_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Stop",
+        "COL_Track",
+        "COL_Hanger",
+        "COL_Leaf",
+        "COL_Bolt",
+        "TRG_Use"
+      ]
+    }
+  },
+  "editable_blends_reopened": 2
+}

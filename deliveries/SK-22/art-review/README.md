@@ -1,0 +1,6 @@
+# Orchard surface test • reference only
+[A / current sealed v001](A-v001.jpg) · [B / worn hardware](B-aged.jpg) · [Comparison, top A and bottom B](comparison.jpg) · [Geometry hashes](study.json)
+
+For #7, a non-exporting Blender rehearsal. Reimport current LOD0s; use identical mesh instances, lights and camera. The fence's bright plaques become quiet carving, the trough sides lose their long cobalt bands, one darker centre stamp remains on each face of the trough as an identification mark, and the hand rails retain a lighter polished edge over greyer end grain. Recipe stays in memory, UV assignment and vertex colour only. Before and after position and triangle index hashes agree. No change to any v001 file. Not an approved palette or counted model.
+
+To inspect from a duplicate extracted SK-22 package, name the extracted folder package, place finish.py in a sibling study directory and run Blender in that parent directory: blender -b --factory-startup --python-exit-code 1 -P study/finish.py -- AGR-09 surface 1050 7.

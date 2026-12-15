@@ -1,0 +1,21 @@
+{
+  "sha_position_and_index_before": [
+    "6611fdf4632404f1367a3348cc226a3b24a5dbea9d5c7ab36511ffa540df0851",
+    "fb2f79138d8843d548113075c8bbce05042e66cb89e033722e5fea586f0fd825"
+  ],
+  "sha_position_and_index_after": [
+    "6611fdf4632404f1367a3348cc226a3b24a5dbea9d5c7ab36511ffa540df0851",
+    "fb2f79138d8843d548113075c8bbce05042e66cb89e033722e5fea586f0fd825"
+  ],
+  "edits": [
+    {
+      "lapis_faces_before": 184,
+      "lapis_faces_after": 0
+    },
+    {
+      "lapis_faces_before": 280,
+      "lapis_faces_after": 128
+    }
+  ],
+  "kind": "Isolated render proof only. No alternative glTF emitted. No edit to source or ZIP."
+}

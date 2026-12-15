@@ -38,7 +38,8 @@ def grain(name,n,rgb,strength):
     f+=.4*np.sin(2*pi*t*150+np.sin(2*pi*z*16)*1.5)
     if name=='brass':f=1.4*np.sin(2*pi*z*72)+.52*rng.normal(size=x.shape)
     if name=='slate':f=.72*np.sin(x*16*pi)*np.sin(z*16*pi)+.27*rng.normal(size=x.shape)
-    v=np.clip(1.03+f*strength,.65,1.36)
+    f+=.4*np.cos(2*pi*t*7)+.14*np.sin(2*pi*(t*421+x*4))
+    v=np.clip(1.0+f*strength,.58,1.37)
     arr=np.empty((n,n,4),dtype='f')
     arr[:,:,:3]=np.clip(v[:,:,None]*np.array(color(rgb)),0,1);arr[:,:,3]=1
     # Float image, then encode to sRGB PNG once and use the file that travels in GLB.
@@ -61,7 +62,7 @@ def mat(key,name,c,m,s,kind=None,tile=1.0,emiss=None):
     P.inputs['Metallic'].default_value=m;P.inputs['Roughness'].default_value=1-s
     P.inputs['Base Color'].default_value=ma.diffuse_color
     if kind:
-        im=grain(kind,round(tile*512),c,{'oak':.094,'teal':.077,'brass':.056,'slate':.068}[kind])
+        im=grain(kind,round(tile*512),c,{'oak':.142,'teal':.077,'brass':.056,'slate':.068}[kind])
         tex=ma.node_tree.nodes.new('ShaderNodeTexImage');tex.image=im;tex.location=(-340,220)
         ma.node_tree.links.new(tex.outputs[0],P.inputs['Base Color'])
     if emiss:
@@ -75,6 +76,7 @@ mat('d','MAT-05 • Keel tar','2B191D',0,.48)
 mat('l','MAT-03 • Lapis enamel','244788',0,.68,'slate',1.5)
 mat('w','MAT-09 • Lit amber glass','FDB25D',0,.89,emiss='ff9f39')
 mat('i','MAT-10 • Inlay','ead8ae',0,.30)
+mat('r','MAT-05 • Burnished rim','663419',0,.46)
 mat('x','Collision only','B34860',0,.1)
 stats={}
 def packed_charts(mesh):
@@ -183,7 +185,7 @@ def lvl(a,b,c):
     return (a,b,c)[LOD]
 def clamp(x):return max(0,min(1,x))
 def stations(lo,hi,steps):
-    return sorted(set(round(z,5) for z in line(lo,hi,steps)+[-3.0,-1.,0.,.2,1.6,2.0,3.0] if lo<=z<=hi))
+    return sorted(set(round(z,5) for z in [lo,hi]+line(lo,hi,steps)+[-3.0,-1.,0.,.2,1.6,2.0,3.0] if lo-.000001<=z<=hi+.000001))
 def beam(z):
     q=max(0,abs(z)-1.65)/(3.77 if z>=0 else 3.73)
     return 2.-(1.91 if z>=0 else 1.47)*q**(1.95 if z>=0 else 2.45)
@@ -210,8 +212,8 @@ def hull():
     # Full-width hull: raised strakes over the dark seam caulking, with return under the deck.
     count=lvl(6,6,5)
     def hull_section(z):
-        side=[(w,y,z) for w,y in [chine(z,f) for f in line(0,1,count)]]
-        inside=min(side[-1][0]-.025,max(.018,beam(z)-.119))
+        side=[(max(.016,w-.028),y,z) for w,y in [chine(z,f) for f in line(0,1,count)]]
+        inside=max(.010,min(side[-1][0]-.017,max(.018,beam(z)-.125)))
         seat=.435
         return side+[(inside,seat,z),(-inside,seat,z)]+[(-x,y,z) for x,y,z in reversed(side)]
     F.sweep([hull_section(z) for z in zz],lambda k,j: 'd' if LOD==0 else ('t' if j not in [0,2*count+2,2*count+3,count] else 'd'),True)
@@ -220,11 +222,11 @@ def hull():
             for i in range(count):
                 f=i/count;g=(i+1)/count
                 def plank(z):
-                    p=[(f+.006,.004),(f+.012,.022),(g-.008,.037),(g-.004,.001)] if LOD==0 else [(f+.009,.002),(g-.008,.030)]
+                    p=[(f+.006,.004),(f+.012,.022),(g-.008,.037),(g-.004,.001)] if LOD==0 else [(f+.005,.004),(f+.010,.026),(g-.005,.038),(g-.003,.002)]
                     return [(s*w,y,z) for w,y in (chine(z,t,d) for t,d in p)]
-                F.sweep([plank(z) for z in zz],('t' if i>0 else 'd'),LOD==0)
+                F.sweep([plank(z) for z in zz],('t' if i>0 else 'd'),True)
         # continuous sacrificial guard and polished contact lip
-        for m,dy,dep,height,outer in [('o',-.121,.105,.176,0),('g',-.188,.03,.038,.001),('g',-.045,.046,.046,.002)]:
+        for m,dy,dep,height,outer in [('g',-.121,.105,.176,0),('g',-.188,.03,.038,.001),('r',-.045,.046,.046,.002)]:
             if LOD==2 and m=='g' and dy<-.15:continue
             def band(z):
                 bot=sheer(z)+dy
@@ -235,7 +237,7 @@ def hull():
             deck=line(lo,hi,n)
             def rail(z,dy):
                 return (beam(z)-.094,sheer(z)+dy-.315*abs(z/5.42)**3)
-            profiles=[('t',.110,.110,.255),('o',.576,.158,.106),('g',.516,.132,.028)]
+            profiles=[('t',.110,.110,.255),('r',.576,.158,.106),('g',.516,.132,.028)]
             if LOD==0:profiles.extend([('o',.323,.063,.054),('g',.242,.125,.035)])
             for m,dy,w,h in profiles:
                 if LOD==2 and m=='g':continue
@@ -264,7 +266,7 @@ def hull():
     # keel, curved forefoot and rising brass-capped stem
     tail=[(z,keel(z)) for z in zz]
     path=[(-5.445,1.34),(-5.445,.49),(-5.425,.058)]+tail+[(5.447,.51),(5.449,1.372),(5.402,1.605)]
-    for mat,w,off,h in [('o',.205,0,.12),('g',.133,.002,.039)]:
+    for mat,w,off,h in [('r',.205,0,.12),('g',.133,.002,.039)]:
         looprows=[]
         for i,(z,y) in enumerate(path):
             prev=path[max(i-1,0)];nxt=path[min(i+1,len(path)-1)];ny=nxt[0]-prev[0];nz=prev[1]-nxt[1];sc=hypot(ny,nz)
@@ -284,15 +286,19 @@ def hull():
             for z in [5.00,5.19,5.322]:
                 w=beam(z);y=sheer(z)+.092
                 R((side*(w-.068),y,z),(side*w,y,z),.056,'g',lvl(10,7,6),.046)
+    # Sealed inner deadwood: overlap between the rabbet and garboard strake without altering datum.
+    F.sweep([[(x,y,z) for x,y in rect(0,keel(z)+.139,.160,.137)] for z in zz],'d',True)
+    B((0,.503,-5.412),(.135,1.251,.116),'r')
+    B((0,.596,5.397),(.137,1.147,.115),'r')
     # threshold set into +X bulwark. End grain warning on sill, no rail across it.
-    B((1.918,.65,.90),(.164,.10,1.40),'o',.007 if LOD==0 else 0)
-    B((1.977,.6925,.90),(.033,.0151,1.4),'g')
+    B((1.918,.65,.90),(.164,.099,1.40),'o',.007 if LOD==0 else 0)
+    B((1.977,.6925,.90),(.033,.015,1.4),'g')
     # Through bolt at the stem and port/starboard tapered cheek sleeves.
     R((0,1.38,5.385),(0,1.634,5.385),.115,'b',lvl(24,16,8),.096)
     R((0,1.634,5.385),(0,1.695,5.385),.115,'g',lvl(24,16,8),.103)
     R((0,1.695,5.385),(0,1.720,5.385),.092,'g',lvl(24,16,8),.052)
     # aft cross-rail returns and upper transom
-    for mat,y,h,sz in [('o',1.12,.32,.135),('t',1.275,.27,.104),('o',1.393,.08,.141)]:
+    for mat,y,h,sz in [('o',1.12,.32,.135),('t',1.275,.27,.104),('r',1.393,.08,.141)]:
         B((0,y,-5.385),(1.04,h,sz),mat,.015 if LOD==0 else 0)
     B((0,1.296,-5.456),(.181,.234,.088),'g',.014 if LOD==0 else 0)
     if LOD<2:
@@ -303,6 +309,54 @@ def hull():
     # deck fillers beyond the deck cassette, under the raised returns
     for j,section in enumerate([line(-5.34,-4.47,lvl(7,4,2)),line(4.47,5.34,lvl(7,4,2))]):
         F.sweep([[(w,y,z) for w,y in rect(0,sheer(z)+.006,2*max(.07,beam(z)-.099),.036)] for z in section],'o',True)
+        # Return face closing the gap to the short raised fore and aft deck ends.
+        z=4.476 if j else -4.476
+        w=beam(z)-.105
+        hh=sheer(z)-.671
+        B((0,.674+hh/2,z),(2*w,hh,.057),'r',.012 if LOD==0 else 0)
+        if LOD<2:
+            B((0,.677+hh,z),(2*w,.025,.072),'g')
+            for x in [-.62*w,.62*w]:
+                B((x,.675+hh/2,z),(.043,hh,.072),'g')
+    # Brass forefoot and the raised, lapis-set socket strike. An inset split sun marks centreline.
+    if LOD<2:
+        R((0,1.244,5.325),(0,1.244,5.475),.184,'g',lvl(24,12,8),.163)
+        R((0,1.244,5.475),(0,1.244,5.487),.138,'l',lvl(24,12,8))
+        for sign in [-1,1]:
+            cap=[(sign*(.011+.096*cos(t)),1.244+.104*sin(t)) for t in line(-pi/2,pi/2,lvl(12,6,4))]
+            F.sweep([[(x,y,z) for x,y in cap] for z in [5.485,5.497]],'g',True)
+        for s in [-1,1]:
+            # Long bronze cheek plate along the curved stem and exposed stop on the transom.
+            for z in [5.278,-5.277]:
+                x=beam(z)-.093
+                B((s*x,sheer(z)+.17,z),(.097,.399,.089),'b',.012 if LOD==0 else 0)
+            for z in [-4.763,-2.90,-1.12,2.62,4.225]:
+                x=beam(z)-.109
+                y=sheer(z)+.580-.315*abs(z/5.42)**3
+                B((s*x,y,z),(.187,.124,.082),'g',.011 if LOD==0 else 0)
+                if LOD==0:
+                    B((s*x,y+.064,z),(.132,.021,.052),'b',.004)
+    # Transom strakes and curved shoulder framing, mechanically tied into the rudder shoe.
+    if LOD<2:
+        z=-5.38
+        for i in range(5):
+            w=chine(z,(i+1)/6)[0]
+            y0=chine(z,i/6)[1];y1=chine(z,(i+1)/6)[1]
+            if i==0:continue
+            p=chine(z,i/6)[0]
+            F.sweep([[(-p,y0+.006,Z),(p,y0+.006,Z),(w,y1-.006,Z),(-w,y1-.006,Z)] for Z in (-5.374,-5.409)],'t',True)
+        B((0,.982,-5.409),(1.05,.109,.076),'g',.011)
+        for side in (-1,1):
+            B((side*.492,1.244,-5.431),(.068,.383,.094),'r',.011)
+            B((side*.492,1.394,-5.431),(.087,.058,.11),'g',.012)
+            B((side*.492,1.078,-5.431),(.087,.054,.11),'g',.012)
+            for y in [.29,.76,1.222]:
+                B((side*.083,y,-5.441),(.060,.085,.10),'g',.012)
+        # Stem rubbing shoe: brass cap follows keel without expanding the 11 m envelope.
+        B((0,.764,5.456),(.134,.784,.052),'g',.012)
+        B((0,.72,-5.483),(.130,1.099,.027),'b',.008)
+    else:
+        B((0,.652,-5.382),(.76,.517,.041),'t')
     return F.finish(root)
 def make_root():
     rt=node('Cutter_WL');rt['upAxis']='+Y';rt['bowAxis']='+Z';rt['units']='m'; rt['revision']='SK-01 v001'
@@ -366,6 +420,26 @@ def deck():
         # Flush cleat sockets integral to edge trim. Metal fasteners on well-used outer planks.
         for s in [-1,1]:
             for z in line(-4.1,4.1,18):R((s*(dk(z)-.045),.695,z),(s*(dk(z)-.045),.700,z),.018,'g',8)
+    # Two laid-in service hatches at the exposed ends of the deck, inset ring pulls and keyed mitres.
+    if LOD<2:
+        for z0 in [-3.492,3.577]:
+            W=1.211; D=.720
+            for s in [-1,1]:
+                B((s*.5*W,.691,z0),(.042,.018,D+.026),'r')
+                B((0,.691,z0+s*D*.5),(W-.042,.018,.042),'r')
+                B((s*(W*.5-.037),.691,z0),(.014,.018,D-.040),'g')
+                B((0,.691,z0+s*(.5*D-.037)),(W-.086,.018,.014),'g')
+                for k in [-1,1]:
+                    B((s*.517,.692,z0+k*.287),(.085,.016,.048),'b')
+                if LOD==0:
+                    for side in [-1,1]:
+                        R((s*.491,.693,z0+side*.231),(s*.491,.700,z0+side*.231),.023,'b',10)
+            B((0,.694,z0),(.077,.012,.169),'d')
+            R((0,.692,z0),(0,.700,z0),.037,'g',lvl(16,8,6))
+        for z in [-3.050,3.077]:
+            for x in [-.925,.925]:
+                B((x,.690,z),(.036,.020,.565),'r')
+                B((x,.691,z-.321),(.082,.018,.071),'g')
     return F.finish(root)
 
 
@@ -400,7 +474,7 @@ def cabin():
             bay(0,2.668,.041,W+.13,.035,.046,'g',.004)
             pillars=[-1.464,-.49,.49,1.464] if long else ([-.845,-.512,.512,.845] if front else [-.845,0,.845])
             for u in pillars:
-                bay(u,1.701,.036,.117,1.998,.111,'o',.014)
+                bay(u,1.701,.036,.117,1.998,.111,'r',.014)
                 if LOD<2:
                     for y,h,d,m in [(.88,.141,.133,'b'),(1.,.038,.144,'g'),(2.57,.114,.139,'b'),(2.495,.036,.141,'g')]:
                         bay(u,y,.044,d,h,.129,m,.007)
@@ -428,8 +502,8 @@ def cabin():
                 # The smoked amber glazing is thick, with a solid recessed return.
                 fill=[(cx-a,low),(cx+a,low)]+[(cx+a*cos(t),sh+rise*sin(t)) for t in line(0,pi,lvl(12,8,5))]
                 F.sweep([[pt(u,y,d) for u,y in fill] for d in [.013,.033]],'w',True)
-                arch(cx,a+.022,sh,rise+.020,.042,.075,.097,'o')
-                for j in [-1,1]:bay(cx+j*(a+.022),(low+sh)/2,.043,.074,sh-low+.003,.094,'o',.008)
+                arch(cx,a+.022,sh,rise+.020,.042,.075,.097,'r')
+                for j in [-1,1]:bay(cx+j*(a+.022),(low+sh)/2,.043,.074,sh-low+.003,.094,'r',.008)
                 bay(cx,low,.045,a*2+.147,.085,.106,'o',.009)
                 if LOD<2:
                     arch(cx,a-.013,sh,rise-.014,.058,.019,.043,'g')
@@ -471,6 +545,32 @@ def cabin():
         for t in line(0,tau*11/12,11):
             x=.174*cos(t);z=CZ-1.075+.174*sin(t)
             R((x,3.034,z),(x,3.077,z),.010,'g',6)
+    # Secondary decorative brass plate with set lapis glass above the entry, and two knees.
+    if LOD<2:
+        for sign in (-1,1):
+            z=CZ+1.56
+            R((sign*.914,2.61,z),(sign*1.279,2.765,z),.053,'r',8,.064)
+            B((sign*.985,2.63,z),(.062,.126,.145),'g',.012 if LOD==0 else 0)
+            if LOD==0:
+                for z in [CZ+1.88,CZ-1.88]:
+                    R((sign*1.391,crown(1.391,z-CZ)-.021,z),(sign*1.391,crown(1.391,z-CZ)+.018,z),.041,'g',10,.031)
+        R((0,2.849,CZ+1.879),(0,2.849,CZ+1.982),.126,'b',16,.122)
+        R((0,2.849,CZ+1.982),(0,2.849,CZ+1.996),.102,'g',16)
+        R((0,2.849,CZ+1.996),(0,2.849,CZ+2.0),.067,'l',16)
+    # Natural light behind the aft glass, timber rebates on the inside rather than an empty black volume.
+    if LOD<2:
+        for x in [-.418,.418]:
+            B((x,1.880,CZ-1.386),(.537,.952,.039),'w',.018)
+            B((x,1.885,CZ-1.356),(.028,1.0,.036),'r')
+            B((x,1.86,CZ-1.356),(.54,.044,.037),'r')
+            for side in [-1,1]:
+                B((x+.278*side,1.866,CZ-1.369),(.069,1.05,.08),'r')
+                B((x,1.866+side*.496,CZ-1.369),(.573,.055,.08),'r')
+        for s in [-1,1]:
+            for zz in [-.98,0,.98]:
+                B((s*.782,1.854,CZ+zz),(.047,.957,.633),'w',.008)
+                B((s*.741,1.854,CZ+zz),(.037,.991,.023),'r')
+                B((s*.741,1.854,CZ+zz),(.037,.031,.673),'r')
     return F.finish(root)
 
 

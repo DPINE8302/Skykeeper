@@ -1,0 +1,469 @@
+{
+  "version": "4.3.2",
+  "packed_textures": {
+    "brass.jpg": {
+      "packed": true,
+      "size": [
+        205,
+        205
+      ],
+      "space": "sRGB"
+    },
+    "oak.jpg": {
+      "packed": true,
+      "size": [
+        1024,
+        1024
+      ],
+      "space": "sRGB"
+    },
+    "slate.jpg": {
+      "packed": true,
+      "size": [
+        768,
+        768
+      ],
+      "space": "sRGB"
+    },
+    "teal.jpg": {
+      "packed": true,
+      "size": [
+        512,
+        512
+      ],
+      "space": "sRGB"
+    }
+  },
+  "meshes": {
+    "SHP-01_LOD0": {
+      "triangles": 20960,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 268,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "SHP-03_LOD0": {
+      "triangles": 21548,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 267,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "SHP-02_LOD0": {
+      "triangles": 22124,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 498,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "SHP-01_LOD1": {
+      "triangles": 8080,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 152,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "SHP-03_LOD1": {
+      "triangles": 6028,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 113,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "SHP-02_LOD1": {
+      "triangles": 7584,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 343,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "SHP-01_LOD2": {
+      "triangles": 2216,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 43,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "SHP-03_LOD2": {
+      "triangles": 648,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 8,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "SHP-02_LOD2": {
+      "triangles": 1800,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 87,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-03_Deck": {
+      "triangles": 132,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-01_Sill": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-02_Wall-1": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-02_Pier-1": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-01_Rail_-1_0_00": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-01_Rail_-1_0_01": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-01_Rail_-1_0_02": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-01_Rail_-1_0_03": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-01_Rail_-1_0_04": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-01_Rail_-1_0_05": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-01_Rail_-1_0_06": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-01_Rail_-1_0_07": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-01_Rail_-1_0_08": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-01_Rail_-1_0_09": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-01_Rail_-1_0_10": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-01_Rail_-1_0_11": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-01_Stop-1": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-02_Wall1": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-02_Pier1": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-01_Rail_1_0_00": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-01_Rail_1_0_01": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-01_Rail_1_0_02": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-01_Rail_1_0_03": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-01_Rail_1_0_04": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-01_Rail_1_0_05": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-01_Rail_1_0_06": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-01_Rail_1_1_00": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-01_Rail_1_1_01": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-01_Rail_1_1_02": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-01_Rail_1_1_03": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-01_Stop1": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-02_Aft": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-02_Roof": {
+      "triangles": 12,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-01_Hull_0": {
+      "triangles": 20,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-01_Hull_1": {
+      "triangles": 20,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-01_Hull_2": {
+      "triangles": 20,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    },
+    "UCX_SHP-01_Hull_3": {
+      "triangles": 20,
+      "boundary_or_nonmanifold": 0,
+      "inconsistent_edges": 0,
+      "unreferenced": 0,
+      "connected_components": 1,
+      "inverted_components": 0,
+      "zero_volume_components": 0
+    }
+  },
+  "geometry_hashes": {
+    "SHP-01_LOD0.glb": "b3057e89afed1885c49ae70cb75a5290d6d98677680552a3f8adbca759550cc0",
+    "SHP-01_LOD1.glb": "8c0ef3df131f05eb88b047253537e287a3bf49aa8b9a47df53486b3db63aab22",
+    "SHP-01_LOD2.glb": "b76eebcaccd3ad2501fe68ad0131add2b7fc9dde7d361c22daf005a67cad4f04",
+    "SHP-02_LOD0.glb": "661c61e501ca5c258b5f5863b63df1f49030b78c92fc8db829bdbe5131319e20",
+    "SHP-02_LOD1.glb": "e9c47ec6025eaf170e5da0f8065b7db1f017a0fb2ee815564723c3ef8dbd6779",
+    "SHP-02_LOD2.glb": "540518e311d041c12d28effec6c8fc9acf56c76676a92b93416584ed31f3879e",
+    "SHP-03_LOD0.glb": "cb3f840501cbe1936c53dfea403e5937012dbef661ba440f0dd66f68b4a82641",
+    "SHP-03_LOD1.glb": "7e8a8e2db2525cf20c76d6f02111bf13386cd89b28340fbbd26f38117bec5afa",
+    "SHP-03_LOD2.glb": "21be12a6a92cae0849719f45745272de63c937952acb21b4089cc6ba3c3c0405",
+    "SK-01_Collision.glb": "898e10556a35d020622a45c04f95517ca696690169d4fd2a99b890ea1c70adc1",
+    "SK-01_LOD0.glb": "482975515f6587c4ae4993c8646e15514a6eab62f6c558333fb1e3c70a5db629",
+    "SK-01_LOD1.glb": "d5d558b9e5416fc12b62229c62c9947db04fb91923e7a44f5595bcbda80a6da8",
+    "SK-01_LOD2.glb": "9e541a1e6e9244215ffc3b73ad34624a841f20b3227f51c3caa1f3c09cb166e7"
+  },
+  "sources": {}
+}

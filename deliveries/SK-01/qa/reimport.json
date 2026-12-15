@@ -10,7 +10,7 @@
         ]
       ]
     ],
-    "embedded_images": 3,
+    "embedded_images": 4,
     "external_uris": [],
     "sockets": {
       "SKT_Board_STBD": [
@@ -49,7 +49,7 @@
         -5.45
       ]
     },
-    "primitives": 5,
+    "primitives": 7,
     "tangents": true,
     "parts": {
       "SHP-01_LOD0": {
@@ -68,21 +68,21 @@
           2.5,
           11.0
         ],
-        "tri": 18856,
+        "tri": 20960,
         "UV": [
           {
             "finite": true,
             "range": [
               -14.02379322052002,
-              35.44688415527344
+              35.827674865722656
             ],
             "zero": 0
           },
           {
             "finite": true,
             "range": [
-              0.00021080774604342878,
-              0.9997891783714294
+              0.00020465455600060523,
+              0.9997953176498413
             ],
             "zero": 0
           }
@@ -91,7 +91,9 @@
           "MAT-08 \u2022 Bronze",
           "MAT-05 \u2022 Keel tar",
           "MAT-04 \u2022 Brushed brass",
+          "MAT-03 \u2022 Lapis enamel",
           "MAT-05 \u2022 Oak",
+          "MAT-05 \u2022 Burnished rim",
           "MAT-11 \u2022 Marine teal"
         ],
         "zero_area": 0,
@@ -111,7 +113,7 @@
         ]
       ]
     ],
-    "embedded_images": 3,
+    "embedded_images": 4,
     "external_uris": [],
     "sockets": {
       "SKT_Board_STBD": [
@@ -150,7 +152,7 @@
         -5.45
       ]
     },
-    "primitives": 5,
+    "primitives": 7,
     "tangents": true,
     "parts": {
       "SHP-01_LOD1": {
@@ -169,21 +171,21 @@
           2.5,
           11.0
         ],
-        "tri": 5256,
+        "tri": 8080,
         "UV": [
           {
             "finite": true,
             "range": [
               -14.023796081542969,
-              35.13335037231445
+              35.65168762207031
             ],
             "zero": 0
           },
           {
             "finite": true,
             "range": [
-              0.000241444242419675,
-              0.9997585415840149
+              0.00020825692627113312,
+              0.9997917413711548
             ],
             "zero": 0
           }
@@ -192,7 +194,9 @@
           "MAT-08 \u2022 Bronze",
           "MAT-05 \u2022 Keel tar",
           "MAT-04 \u2022 Brushed brass",
+          "MAT-03 \u2022 Lapis enamel",
           "MAT-05 \u2022 Oak",
+          "MAT-05 \u2022 Burnished rim",
           "MAT-11 \u2022 Marine teal"
         ],
         "zero_area": 0,
@@ -251,7 +255,7 @@
         -5.45
       ]
     },
-    "primitives": 5,
+    "primitives": 6,
     "tangents": true,
     "parts": {
       "SHP-01_LOD2": {
@@ -270,21 +274,21 @@
           2.5,
           11.0
         ],
-        "tri": 1948,
+        "tri": 2216,
         "UV": [
           {
             "finite": true,
             "range": [
               -14.023796081542969,
-              35.00742721557617
+              35.646785736083984
             ],
             "zero": 0
           },
           {
             "finite": true,
             "range": [
-              0.0002816319465637207,
-              0.9997183680534363
+              0.0002598762512207031,
+              0.9997401237487793
             ],
             "zero": 0
           }
@@ -294,6 +298,7 @@
           "MAT-05 \u2022 Keel tar",
           "MAT-04 \u2022 Brushed brass",
           "MAT-05 \u2022 Oak",
+          "MAT-05 \u2022 Burnished rim",
           "MAT-11 \u2022 Marine teal"
         ],
         "zero_area": 0,
@@ -352,7 +357,7 @@
         -5.45
       ]
     },
-    "primitives": 7,
+    "primitives": 8,
     "tangents": true,
     "parts": {
       "SHP-02_LOD0": {
@@ -371,12 +376,12 @@
           2.4,
           4.0
         ],
-        "tri": 21176,
+        "tri": 22124,
         "UV": [
           {
             "finite": true,
             "range": [
-              -7.550000190734863,
+              -7.6064453125,
               10.508684158325195
             ],
             "zero": 0
@@ -384,8 +389,8 @@
           {
             "finite": true,
             "range": [
-              0.000235012688790448,
-              0.9997649788856506
+              0.0002283862850163132,
+              0.9997715950012207
             ],
             "zero": 0
           }
@@ -396,6 +401,7 @@
           "MAT-04 \u2022 Brushed brass",
           "MAT-03 \u2022 Lapis enamel",
           "MAT-05 \u2022 Oak",
+          "MAT-05 \u2022 Burnished rim",
           "MAT-11 \u2022 Marine teal",
           "MAT-09 \u2022 Lit amber glass"
         ],
@@ -455,7 +461,7 @@
         -5.45
       ]
     },
-    "primitives": 7,
+    "primitives": 8,
     "tangents": true,
     "parts": {
       "SHP-02_LOD1": {
@@ -474,7 +480,7 @@
           2.4,
           4.0
         ],
-        "tri": 6812,
+        "tri": 7584,
         "UV": [
           {
             "finite": true,
@@ -487,8 +493,8 @@
           {
             "finite": true,
             "range": [
-              0.0002633834083098918,
-              0.9997366070747375
+              0.0002505779266357422,
+              0.9997494220733643
             ],
             "zero": 0
           }
@@ -499,6 +505,7 @@
           "MAT-04 \u2022 Brushed brass",
           "MAT-03 \u2022 Lapis enamel",
           "MAT-05 \u2022 Oak",
+          "MAT-05 \u2022 Burnished rim",
           "MAT-11 \u2022 Marine teal",
           "MAT-09 \u2022 Lit amber glass"
         ],
@@ -558,7 +565,7 @@
         -5.45
       ]
     },
-    "primitives": 7,
+    "primitives": 8,
     "tangents": true,
     "parts": {
       "SHP-02_LOD2": {
@@ -602,6 +609,7 @@
           "MAT-04 \u2022 Brushed brass",
           "MAT-03 \u2022 Lapis enamel",
           "MAT-05 \u2022 Oak",
+          "MAT-05 \u2022 Burnished rim",
           "MAT-11 \u2022 Marine teal",
           "MAT-09 \u2022 Lit amber glass"
         ],
@@ -661,7 +669,7 @@
         -5.45
       ]
     },
-    "primitives": 4,
+    "primitives": 5,
     "tangents": true,
     "parts": {
       "SHP-03_LOD0": {
@@ -680,7 +688,7 @@
           0.25,
           9.0
         ],
-        "tri": 20732,
+        "tri": 21548,
         "UV": [
           {
             "finite": true,
@@ -693,8 +701,8 @@
           {
             "finite": true,
             "range": [
-              0.00029462575912475586,
-              0.9997053742408752
+              0.00029015541076660156,
+              0.9997098445892334
             ],
             "zero": 0
           }
@@ -703,7 +711,8 @@
           "MAT-08 \u2022 Bronze",
           "MAT-05 \u2022 Keel tar",
           "MAT-04 \u2022 Brushed brass",
-          "MAT-05 \u2022 Oak"
+          "MAT-05 \u2022 Oak",
+          "MAT-05 \u2022 Burnished rim"
         ],
         "zero_area": 0,
         "bad_normals": 0,
@@ -761,7 +770,7 @@
         -5.45
       ]
     },
-    "primitives": 4,
+    "primitives": 5,
     "tangents": true,
     "parts": {
       "SHP-03_LOD1": {
@@ -780,12 +789,12 @@
           0.25,
           9.0
         ],
-        "tri": 5564,
+        "tri": 6028,
         "UV": [
           {
             "finite": true,
             "range": [
-              -2.5616815090179443,
+              -9.767499923706055,
               23.604270935058594
             ],
             "zero": 0
@@ -793,8 +802,8 @@
           {
             "finite": true,
             "range": [
-              0.0003018975257873535,
-              0.9996981024742126
+              0.00029844045639038086,
+              0.9997015595436096
             ],
             "zero": 0
           }
@@ -803,7 +812,8 @@
           "MAT-08 \u2022 Bronze",
           "MAT-05 \u2022 Keel tar",
           "MAT-04 \u2022 Brushed brass",
-          "MAT-05 \u2022 Oak"
+          "MAT-05 \u2022 Oak",
+          "MAT-05 \u2022 Burnished rim"
         ],
         "zero_area": 0,
         "bad_normals": 0,
@@ -2534,7 +2544,7 @@
         -5.45
       ]
     },
-    "primitives": 16,
+    "primitives": 20,
     "tangents": true,
     "parts": {
       "SHP-01_LOD0": {
@@ -2553,21 +2563,21 @@
           2.5,
           11.0
         ],
-        "tri": 18856,
+        "tri": 20960,
         "UV": [
           {
             "finite": true,
             "range": [
               -14.02379322052002,
-              35.44688415527344
+              35.827674865722656
             ],
             "zero": 0
           },
           {
             "finite": true,
             "range": [
-              0.00021080774604342878,
-              0.9997891783714294
+              0.00020465455600060523,
+              0.9997953176498413
             ],
             "zero": 0
           }
@@ -2576,7 +2586,9 @@
           "MAT-08 \u2022 Bronze",
           "MAT-05 \u2022 Keel tar",
           "MAT-04 \u2022 Brushed brass",
+          "MAT-03 \u2022 Lapis enamel",
           "MAT-05 \u2022 Oak",
+          "MAT-05 \u2022 Burnished rim",
           "MAT-11 \u2022 Marine teal"
         ],
         "zero_area": 0,
@@ -2599,12 +2611,12 @@
           2.4,
           4.0
         ],
-        "tri": 21176,
+        "tri": 22124,
         "UV": [
           {
             "finite": true,
             "range": [
-              -7.550000190734863,
+              -7.6064453125,
               10.508684158325195
             ],
             "zero": 0
@@ -2612,8 +2624,8 @@
           {
             "finite": true,
             "range": [
-              0.000235012688790448,
-              0.9997649788856506
+              0.0002283862850163132,
+              0.9997715950012207
             ],
             "zero": 0
           }
@@ -2624,6 +2636,7 @@
           "MAT-04 \u2022 Brushed brass",
           "MAT-03 \u2022 Lapis enamel",
           "MAT-05 \u2022 Oak",
+          "MAT-05 \u2022 Burnished rim",
           "MAT-11 \u2022 Marine teal",
           "MAT-09 \u2022 Lit amber glass"
         ],
@@ -2647,7 +2660,7 @@
           0.25,
           9.0
         ],
-        "tri": 20732,
+        "tri": 21548,
         "UV": [
           {
             "finite": true,
@@ -2660,8 +2673,8 @@
           {
             "finite": true,
             "range": [
-              0.00029462575912475586,
-              0.9997053742408752
+              0.00029015541076660156,
+              0.9997098445892334
             ],
             "zero": 0
           }
@@ -2670,7 +2683,8 @@
           "MAT-08 \u2022 Bronze",
           "MAT-05 \u2022 Keel tar",
           "MAT-04 \u2022 Brushed brass",
-          "MAT-05 \u2022 Oak"
+          "MAT-05 \u2022 Oak",
+          "MAT-05 \u2022 Burnished rim"
         ],
         "zero_area": 0,
         "bad_normals": 0,
@@ -2728,7 +2742,7 @@
         -5.45
       ]
     },
-    "primitives": 16,
+    "primitives": 20,
     "tangents": true,
     "parts": {
       "SHP-01_LOD1": {
@@ -2747,21 +2761,21 @@
           2.5,
           11.0
         ],
-        "tri": 5256,
+        "tri": 8080,
         "UV": [
           {
             "finite": true,
             "range": [
               -14.023796081542969,
-              35.13335037231445
+              35.65168762207031
             ],
             "zero": 0
           },
           {
             "finite": true,
             "range": [
-              0.000241444242419675,
-              0.9997585415840149
+              0.00020825692627113312,
+              0.9997917413711548
             ],
             "zero": 0
           }
@@ -2770,7 +2784,9 @@
           "MAT-08 \u2022 Bronze",
           "MAT-05 \u2022 Keel tar",
           "MAT-04 \u2022 Brushed brass",
+          "MAT-03 \u2022 Lapis enamel",
           "MAT-05 \u2022 Oak",
+          "MAT-05 \u2022 Burnished rim",
           "MAT-11 \u2022 Marine teal"
         ],
         "zero_area": 0,
@@ -2793,7 +2809,7 @@
           2.4,
           4.0
         ],
-        "tri": 6812,
+        "tri": 7584,
         "UV": [
           {
             "finite": true,
@@ -2806,8 +2822,8 @@
           {
             "finite": true,
             "range": [
-              0.0002633834083098918,
-              0.9997366070747375
+              0.0002505779266357422,
+              0.9997494220733643
             ],
             "zero": 0
           }
@@ -2818,6 +2834,7 @@
           "MAT-04 \u2022 Brushed brass",
           "MAT-03 \u2022 Lapis enamel",
           "MAT-05 \u2022 Oak",
+          "MAT-05 \u2022 Burnished rim",
           "MAT-11 \u2022 Marine teal",
           "MAT-09 \u2022 Lit amber glass"
         ],
@@ -2841,12 +2858,12 @@
           0.25,
           9.0
         ],
-        "tri": 5564,
+        "tri": 6028,
         "UV": [
           {
             "finite": true,
             "range": [
-              -2.5616815090179443,
+              -9.767499923706055,
               23.604270935058594
             ],
             "zero": 0
@@ -2854,8 +2871,8 @@
           {
             "finite": true,
             "range": [
-              0.0003018975257873535,
-              0.9996981024742126
+              0.00029844045639038086,
+              0.9997015595436096
             ],
             "zero": 0
           }
@@ -2864,7 +2881,8 @@
           "MAT-08 \u2022 Bronze",
           "MAT-05 \u2022 Keel tar",
           "MAT-04 \u2022 Brushed brass",
-          "MAT-05 \u2022 Oak"
+          "MAT-05 \u2022 Oak",
+          "MAT-05 \u2022 Burnished rim"
         ],
         "zero_area": 0,
         "bad_normals": 0,
@@ -2922,7 +2940,7 @@
         -5.45
       ]
     },
-    "primitives": 16,
+    "primitives": 18,
     "tangents": true,
     "parts": {
       "SHP-01_LOD2": {
@@ -2941,21 +2959,21 @@
           2.5,
           11.0
         ],
-        "tri": 1948,
+        "tri": 2216,
         "UV": [
           {
             "finite": true,
             "range": [
               -14.023796081542969,
-              35.00742721557617
+              35.646785736083984
             ],
             "zero": 0
           },
           {
             "finite": true,
             "range": [
-              0.0002816319465637207,
-              0.9997183680534363
+              0.0002598762512207031,
+              0.9997401237487793
             ],
             "zero": 0
           }
@@ -2965,6 +2983,7 @@
           "MAT-05 \u2022 Keel tar",
           "MAT-04 \u2022 Brushed brass",
           "MAT-05 \u2022 Oak",
+          "MAT-05 \u2022 Burnished rim",
           "MAT-11 \u2022 Marine teal"
         ],
         "zero_area": 0,
@@ -3012,6 +3031,7 @@
           "MAT-04 \u2022 Brushed brass",
           "MAT-03 \u2022 Lapis enamel",
           "MAT-05 \u2022 Oak",
+          "MAT-05 \u2022 Burnished rim",
           "MAT-11 \u2022 Marine teal",
           "MAT-09 \u2022 Lit amber glass"
         ],

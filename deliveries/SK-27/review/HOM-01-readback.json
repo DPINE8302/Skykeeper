@@ -1,0 +1,487 @@
+[
+  {
+    "sha256": "d8b0dc2c0b199d3f0097d1b3bc7cf3b05155a4556fd5a376f405bc97b378d8da",
+    "bytes": 628828,
+    "mapCount": 14,
+    "materialIDs": [
+      "MAT-31_FlameDarkened",
+      "MAT-30_Char",
+      "MAT-06_FireBrick",
+      "MAT-31_Cobalt",
+      "MAT-30_Iron",
+      "MAT-08_Bronze",
+      "MAT-01_Shell",
+      "MAT-31_Alabaster",
+      "MAT-31_Eggshell",
+      "MAT-04_Brass",
+      "MAT-06_BareClay",
+      "MAT-31_Floret",
+      "MAT-31_Frieze",
+      "MAT-31_MilkBlue"
+    ],
+    "primitives": 24,
+    "nodes": {
+      "AshBed": [
+        0,
+        0,
+        0
+      ],
+      "BridgeHob": [
+        0,
+        0,
+        0
+      ],
+      "Chamotte": [
+        0,
+        0,
+        0
+      ],
+      "COL_Box": [
+        0,
+        0.800000011920929,
+        0.4000000059604645
+      ],
+      "Enamel": [
+        0,
+        0,
+        0
+      ],
+      "HarvestSun": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Stew": [
+        0,
+        0.5600000023841858,
+        0.49399998784065247
+      ],
+      "SOCKET_Work": [
+        0,
+        0,
+        1.2619999647140503
+      ],
+      "Voussoirs": [
+        0,
+        0,
+        0
+      ],
+      "HOM-01_LOD0": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "AshBed": {
+        "triangles": 240,
+        "boundsMin": [
+          -0.324,
+          -0.6705,
+          0.155686
+        ],
+        "boundsMax": [
+          0.324,
+          -0.204768,
+          0.287954
+        ]
+      },
+      "BridgeHob": {
+        "triangles": 340,
+        "boundsMin": [
+          -0.655,
+          -0.768,
+          0.355
+        ],
+        "boundsMax": [
+          0.655,
+          -0.1255,
+          0.56
+        ]
+      },
+      "Chamotte": {
+        "triangles": 1556,
+        "boundsMin": [
+          -0.7,
+          -0.8,
+          0.0
+        ],
+        "boundsMax": [
+          0.7,
+          0.0,
+          1.6
+        ]
+      },
+      "Enamel": {
+        "triangles": 10,
+        "boundsMin": [
+          -0.6325,
+          -0.8,
+          0.137
+        ],
+        "boundsMax": [
+          0.6325,
+          -0.7565,
+          0.9855
+        ]
+      },
+      "HarvestSun": {
+        "triangles": 560,
+        "boundsMin": [
+          -0.431961,
+          -0.747,
+          1.020289
+        ],
+        "boundsMax": [
+          0.431961,
+          -0.724,
+          1.312
+        ]
+      },
+      "Voussoirs": {
+        "triangles": 208,
+        "boundsMin": [
+          -0.632997,
+          -0.756,
+          0.957
+        ],
+        "boundsMax": [
+          0.632997,
+          -0.01,
+          1.491319
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 2914,
+    "minimumXYZ": [
+      -0.7,
+      -0.8,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.7,
+      0.0,
+      1.6
+    ],
+    "boundsXYZ_glTF": [
+      1.4,
+      1.6,
+      0.8
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "1a96d41a52276700ebb31390f5a4910bb9a2ef082bc66a563e19b5be24f452cf",
+    "bytes": 376864,
+    "mapCount": 12,
+    "materialIDs": [
+      "MAT-30_Char",
+      "MAT-31_FlameDarkened",
+      "MAT-30_Iron",
+      "MAT-01_Shell",
+      "MAT-06_FireBrick",
+      "MAT-31_Alabaster",
+      "MAT-31_Eggshell",
+      "MAT-31_Cobalt",
+      "MAT-31_Floret",
+      "MAT-31_Frieze",
+      "MAT-31_MilkBlue",
+      "MAT-04_Brass"
+    ],
+    "primitives": 17,
+    "nodes": {
+      "AshBed": [
+        0,
+        0,
+        0
+      ],
+      "BridgeHob": [
+        0,
+        0,
+        0
+      ],
+      "Chamotte": [
+        0,
+        0,
+        0
+      ],
+      "COL_Box": [
+        0,
+        0.800000011920929,
+        0.4000000059604645
+      ],
+      "Enamel": [
+        0,
+        0,
+        0
+      ],
+      "HarvestSun": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Stew": [
+        0,
+        0.5600000023841858,
+        0.49399998784065247
+      ],
+      "SOCKET_Work": [
+        0,
+        0,
+        1.2619999647140503
+      ],
+      "Voussoirs": [
+        0,
+        0,
+        0
+      ],
+      "HOM-01_LOD1": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "AshBed": {
+        "triangles": 12,
+        "boundsMin": [
+          -0.305,
+          -0.522,
+          0.129
+        ],
+        "boundsMax": [
+          0.305,
+          -0.188,
+          0.265
+        ]
+      },
+      "BridgeHob": {
+        "triangles": 92,
+        "boundsMin": [
+          -0.4705,
+          -0.7565,
+          0.473
+        ],
+        "boundsMax": [
+          0.4705,
+          -0.1255,
+          0.56
+        ]
+      },
+      "Chamotte": {
+        "triangles": 156,
+        "boundsMin": [
+          -0.7,
+          -0.8,
+          0.0
+        ],
+        "boundsMax": [
+          0.7,
+          0.0,
+          1.6
+        ]
+      },
+      "Enamel": {
+        "triangles": 6,
+        "boundsMin": [
+          -0.6325,
+          -0.8,
+          0.637
+        ],
+        "boundsMax": [
+          0.6325,
+          -0.7565,
+          0.9855
+        ]
+      },
+      "HarvestSun": {
+        "triangles": 68,
+        "boundsMin": [
+          -0.136,
+          -0.747,
+          1.046656
+        ],
+        "boundsMax": [
+          0.136,
+          -0.732,
+          1.305344
+        ]
+      },
+      "Voussoirs": {
+        "triangles": 144,
+        "boundsMin": [
+          -0.632997,
+          -0.756,
+          0.957
+        ],
+        "boundsMax": [
+          0.632997,
+          -0.01,
+          1.487154
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 478,
+    "minimumXYZ": [
+      -0.7,
+      -0.8,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.7,
+      0.0,
+      1.6
+    ],
+    "boundsXYZ_glTF": [
+      1.4,
+      1.6,
+      0.8
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "be27eac0e72677cf74b92995c556aab002d41d33fb35611e1ba56e4204bfcf81",
+    "bytes": 287884,
+    "mapCount": 9,
+    "materialIDs": [
+      "MAT-31_FlameDarkened",
+      "MAT-30_Iron",
+      "MAT-01_Shell",
+      "MAT-06_FireBrick",
+      "MAT-31_Eggshell",
+      "MAT-31_Alabaster",
+      "MAT-31_Cobalt",
+      "MAT-31_Floret",
+      "MAT-31_Frieze"
+    ],
+    "primitives": 11,
+    "nodes": {
+      "BridgeHob": [
+        0,
+        0,
+        0
+      ],
+      "Chamotte": [
+        0,
+        0,
+        0
+      ],
+      "COL_Box": [
+        0,
+        0.800000011920929,
+        0.4000000059604645
+      ],
+      "Enamel": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Stew": [
+        0,
+        0.5600000023841858,
+        0.49399998784065247
+      ],
+      "SOCKET_Work": [
+        0,
+        0,
+        1.2619999647140503
+      ],
+      "Voussoirs": [
+        0,
+        0,
+        0
+      ],
+      "HOM-01_LOD2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "BridgeHob": {
+        "triangles": 40,
+        "boundsMin": [
+          -0.4705,
+          -0.7405,
+          0.473
+        ],
+        "boundsMax": [
+          0.4705,
+          -0.1255,
+          0.56
+        ]
+      },
+      "Chamotte": {
+        "triangles": 84,
+        "boundsMin": [
+          -0.7,
+          -0.798,
+          0.0
+        ],
+        "boundsMax": [
+          0.7,
+          0.0,
+          1.6
+        ]
+      },
+      "Enamel": {
+        "triangles": 4,
+        "boundsMin": [
+          -0.5955,
+          -0.8,
+          0.9065
+        ],
+        "boundsMax": [
+          0.5955,
+          -0.725,
+          1.3335
+        ]
+      },
+      "Voussoirs": {
+        "triangles": 20,
+        "boundsMin": [
+          -0.626,
+          -0.722,
+          0.957
+        ],
+        "boundsMax": [
+          0.626,
+          -0.014,
+          1.463057
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 148,
+    "minimumXYZ": [
+      -0.7,
+      -0.8,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.7,
+      0.0,
+      1.6
+    ],
+    "boundsXYZ_glTF": [
+      1.4,
+      1.6,
+      0.8
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  }
+]

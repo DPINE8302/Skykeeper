@@ -1,0 +1,56 @@
+[
+  {
+    "file": "HOM-01_LOD0.glb",
+    "triangles": 2914,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK27_Hearth_PBR"
+    ],
+    "sha256": "8f8c3a0e9455de939229a3df884691148f393b56d88acfd0abcdec34354b88de"
+  },
+  {
+    "file": "HOM-01_LOD1.glb",
+    "triangles": 478,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK27_Hearth_PBR"
+    ],
+    "sha256": "e0ae2fe4054e6c569afa24600a5bbc6a66d6f24a56d29bf1ec6bac0039419069"
+  },
+  {
+    "file": "HOM-01_LOD2.glb",
+    "triangles": 148,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK27_Hearth_PBR"
+    ],
+    "sha256": "baf88dff1cdec438058fae31ff8d8d4d82d907704889af93853794cc978ebf33"
+  },
+  {
+    "file": "KIT-03_LOD0.glb",
+    "triangles": 2960,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK27_Hearth_PBR"
+    ],
+    "sha256": "a273f589c0680361af2cef1957e07b050cb1a0284a4a061e1ad763879ede9a58"
+  },
+  {
+    "file": "KIT-03_LOD1.glb",
+    "triangles": 872,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK27_Hearth_PBR"
+    ],
+    "sha256": "0b591ba527be618b35e2700bf1764ed57ef3bcd56964d819c7b936d2fea76847"
+  },
+  {
+    "file": "KIT-03_LOD2.glb",
+    "triangles": 236,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK27_Hearth_PBR"
+    ],
+    "sha256": "253193381379831adc2725175e1303c02ae8f299bbbc5df3c4f368c57c98557e"
+  }
+]

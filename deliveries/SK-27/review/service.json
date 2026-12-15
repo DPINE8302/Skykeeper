@@ -1,0 +1,65 @@
+{
+  "stats": [
+    {
+      "lod": 0,
+      "bearingVertices": 192,
+      "maxGapM": 0.0,
+      "eyeNearestM": [
+        0.010789,
+        0.010789
+      ],
+      "loopProbeRadiiM": [
+        0.01,
+        0.01
+      ],
+      "lidFirstSteps": 130,
+      "lidFirstHits": 0,
+      "lidSteps": 85,
+      "lidHits": 0,
+      "clearanceSteps": 214,
+      "stoveHits": 0,
+      "overheadM": 0.045
+    },
+    {
+      "lod": 1,
+      "bearingVertices": 112,
+      "maxGapM": 0.0,
+      "eyeNearestM": [
+        0.013455,
+        0.013455
+      ],
+      "loopProbeRadiiM": [
+        0.012,
+        0.012
+      ],
+      "lidFirstSteps": 130,
+      "lidFirstHits": 0,
+      "lidSteps": 85,
+      "lidHits": 0,
+      "clearanceSteps": 214,
+      "stoveHits": 0,
+      "overheadM": 0.045
+    },
+    {
+      "lod": 2,
+      "bearingVertices": 24,
+      "maxGapM": 0.0,
+      "eyeNearestM": [
+        0.009154,
+        0.009154
+      ],
+      "loopProbeRadiiM": [
+        0.009,
+        0.009
+      ],
+      "lidFirstSteps": 130,
+      "lidFirstHits": 0,
+      "lidSteps": 85,
+      "lidHits": 0,
+      "clearanceSteps": 214,
+      "stoveHits": 0,
+      "overheadM": 0.045
+    }
+  ],
+  "scope": "Actual GLB contacts. Bore radii are 24 rays along Y in Blender, not a grasp solver. Excludes rig and fire effects."
+}

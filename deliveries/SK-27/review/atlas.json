@@ -1,0 +1,167 @@
+{
+  "size": [
+    2048,
+    1024
+  ],
+  "pad": 10,
+  "region_xywh": {
+    "cream": [
+      0,
+      0,
+      338,
+      503
+    ],
+    "tile": [
+      340,
+      0,
+      335,
+      500
+    ],
+    "blue": [
+      676,
+      0,
+      299,
+      468
+    ],
+    "ashlar": [
+      976,
+      0,
+      412,
+      404
+    ],
+    "iron": [
+      1388,
+      0,
+      252,
+      368
+    ],
+    "brick": [
+      1640,
+      0,
+      376,
+      367
+    ],
+    "blueglass": [
+      1640,
+      367,
+      290,
+      367
+    ],
+    "clay": [
+      1388,
+      368,
+      177,
+      313
+    ],
+    "burn": [
+      976,
+      404,
+      178,
+      308
+    ],
+    "coal": [
+      1156,
+      404,
+      177,
+      249
+    ],
+    "hammer": [
+      676,
+      468,
+      250,
+      212
+    ],
+    "sun": [
+      340,
+      500,
+      180,
+      180
+    ],
+    "frieze": [
+      0,
+      680,
+      820,
+      180
+    ],
+    "gold": [
+      1156,
+      653,
+      173,
+      145
+    ],
+    "rim": [
+      820,
+      680,
+      144,
+      116
+    ],
+    "bronze": [
+      1332,
+      681,
+      127,
+      114
+    ]
+  },
+  "results": [
+    {
+      "file": "HOM-01_LOD0.glb",
+      "sha256": "8f8c3a0e9455de939229a3df884691148f393b56d88acfd0abcdec34354b88de",
+      "bytes": 1366872,
+      "triangles": 2914,
+      "sourcePrimitives": 24,
+      "runtimePrimitives": 6,
+      "uvSamples": 5032,
+      "maxTexelDrift": 6.103515627842171e-05
+    },
+    {
+      "file": "HOM-01_LOD1.glb",
+      "sha256": "e0ae2fe4054e6c569afa24600a5bbc6a66d6f24a56d29bf1ec6bac0039419069",
+      "bytes": 1155824,
+      "triangles": 478,
+      "sourcePrimitives": 17,
+      "runtimePrimitives": 6,
+      "uvSamples": 943,
+      "maxTexelDrift": 6.103515625e-05
+    },
+    {
+      "file": "HOM-01_LOD2.glb",
+      "sha256": "baf88dff1cdec438058fae31ff8d8d4d82d907704889af93853794cc978ebf33",
+      "bytes": 1120324,
+      "triangles": 148,
+      "sourcePrimitives": 11,
+      "runtimePrimitives": 4,
+      "uvSamples": 288,
+      "maxTexelDrift": 6.103515625e-05
+    },
+    {
+      "file": "KIT-03_LOD0.glb",
+      "sha256": "a273f589c0680361af2cef1957e07b050cb1a0284a4a061e1ad763879ede9a58",
+      "bytes": 1379856,
+      "triangles": 2960,
+      "sourcePrimitives": 9,
+      "runtimePrimitives": 3,
+      "uvSamples": 5361,
+      "maxTexelDrift": 6.103515627842171e-05
+    },
+    {
+      "file": "KIT-03_LOD1.glb",
+      "sha256": "0b591ba527be618b35e2700bf1764ed57ef3bcd56964d819c7b936d2fea76847",
+      "bytes": 1182828,
+      "triangles": 872,
+      "sourcePrimitives": 8,
+      "runtimePrimitives": 3,
+      "uvSamples": 1518,
+      "maxTexelDrift": 6.103515625710543e-05
+    },
+    {
+      "file": "KIT-03_LOD2.glb",
+      "sha256": "253193381379831adc2725175e1303c02ae8f299bbbc5df3c4f368c57c98557e",
+      "bytes": 1125032,
+      "triangles": 236,
+      "sourcePrimitives": 8,
+      "runtimePrimitives": 3,
+      "uvSamples": 394,
+      "maxTexelDrift": 6.008148193359375e-05
+    }
+  ]
+}

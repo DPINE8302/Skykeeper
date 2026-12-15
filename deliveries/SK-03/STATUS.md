@@ -18,3 +18,6 @@ AGR-02 [readback](review/AGR-02-readback.json) [door](review/Door.jpg) [apple tr
 
 ### Texture consolidation • 17:04 UTC
 [Workshop](review/Workshop.jpg) · [Perspective](review/Perspective.jpg) · [1.75 m reference](review/Scale.jpg) · [Tree fit](review/Harvest.jpg) · [PBR map pair](review/Materials.jpg). Optimized import alternative: 60 → 17 near glTF primitives total; all nine optional atlas GLBs clean-imported with matching vertex positions. Local staged source and receipts only. [Next-order notes](Lantern-backlog.md).
+
+### SK-03-v001 • 17:05 UTC
+Local immutable archive 31,232,031 B, with per-file hashes and verified manifest. [Receipt](v001.json) · [Readback and review guide](README.md). 3/3 IDs at clean GLB reimport. Awaiting OneDrive web readback by Alise. CORE to check Unity URP import, colliders, interaction height, camera, LOD and gameplay. No native approval or integration by Pippa.

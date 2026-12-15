@@ -1,0 +1,52 @@
+{
+  "editor": "4.3.2",
+  "packed_images": [
+    [
+      "MAT-05_End_color.png",
+      [
+        512,
+        512
+      ]
+    ],
+    [
+      "MAT-05_End_normal.png",
+      [
+        512,
+        512
+      ]
+    ],
+    [
+      "MAT-05_Long_color.png",
+      [
+        1024,
+        1024
+      ]
+    ],
+    [
+      "MAT-05_Long_normal.png",
+      [
+        1024,
+        1024
+      ]
+    ]
+  ],
+  "tiers": {
+    "0": {
+      "closed_members": 157,
+      "triangles": 9484,
+      "sum_component_volumes_with_joint_overlaps_m3": 0.89367
+    },
+    "1": {
+      "closed_members": 71,
+      "triangles": 1988,
+      "sum_component_volumes_with_joint_overlaps_m3": 0.89593
+    },
+    "2": {
+      "closed_members": 42,
+      "triangles": 504,
+      "sum_component_volumes_with_joint_overlaps_m3": 0.86922
+    }
+  },
+  "collision_nodes": 3,
+  "sockets": 6
+}

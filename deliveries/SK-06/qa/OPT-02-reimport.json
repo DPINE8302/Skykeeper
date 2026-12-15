@@ -1,0 +1,218 @@
+[
+ {
+  "file": "OPT-02_LOD0.glb",
+  "bounds": [
+   [
+    -1.5,
+    1.5
+   ],
+   [
+    0.0,
+    4.0
+   ],
+   [
+    -0.75,
+    0.75
+   ]
+  ],
+  "dimensions": [
+   3.0,
+   4.0,
+   1.5
+  ],
+  "triangles": 12684,
+  "meshes": [
+   "OPT-02 | Fixed footing",
+   "OPT-02 | Tuning wheel",
+   "OPT-02 | Arch and belt",
+   "OPT-02 | Index and spindle"
+  ],
+  "nodes": {
+   "OPT-02_LOD0": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "Yaw_Y": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "Handwheel_X": [
+    0.0,
+    1.27,
+    -0.0
+   ],
+   "Socket_Use": [
+    1.5,
+    1.27,
+    -0.0
+   ],
+   "Tilt_X": [
+    0.0,
+    3.42,
+    -0.0
+   ],
+   "Aim_Fork": [
+    0.0,
+    3.42,
+    0.99
+   ],
+   "Socket_Dish": [
+    0.0,
+    3.42,
+    0.53
+   ]
+  },
+  "missingUV": 0,
+  "degenerateFaces": 0,
+  "zeroAreaUV": 0,
+  "badNormals": 0,
+  "images": 10,
+  "missingImages": []
+ },
+ {
+  "file": "OPT-02_LOD1.glb",
+  "bounds": [
+   [
+    -1.5,
+    1.5
+   ],
+   [
+    0.0,
+    4.0
+   ],
+   [
+    -0.75,
+    0.75
+   ]
+  ],
+  "dimensions": [
+   3.0,
+   4.0,
+   1.5
+  ],
+  "triangles": 4828,
+  "meshes": [
+   "OPT-02 | Fixed footing",
+   "OPT-02 | Tuning wheel",
+   "OPT-02 | Arch and belt",
+   "OPT-02 | Index and spindle"
+  ],
+  "nodes": {
+   "OPT-02_LOD1": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "Yaw_Y": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "Handwheel_X": [
+    0.0,
+    1.27,
+    -0.0
+   ],
+   "Socket_Use": [
+    1.5,
+    1.27,
+    -0.0
+   ],
+   "Tilt_X": [
+    0.0,
+    3.42,
+    -0.0
+   ],
+   "Aim_Fork": [
+    0.0,
+    3.42,
+    0.99
+   ],
+   "Socket_Dish": [
+    0.0,
+    3.42,
+    0.53
+   ]
+  },
+  "missingUV": 0,
+  "degenerateFaces": 0,
+  "zeroAreaUV": 0,
+  "badNormals": 0,
+  "images": 10,
+  "missingImages": []
+ },
+ {
+  "file": "OPT-02_LOD2.glb",
+  "bounds": [
+   [
+    -1.5,
+    1.5
+   ],
+   [
+    0.0,
+    4.0
+   ],
+   [
+    -0.75,
+    0.75
+   ]
+  ],
+  "dimensions": [
+   3.0,
+   4.0,
+   1.5
+  ],
+  "triangles": 1536,
+  "meshes": [
+   "OPT-02 | Fixed footing",
+   "OPT-02 | Tuning wheel",
+   "OPT-02 | Arch and belt",
+   "OPT-02 | Index and spindle"
+  ],
+  "nodes": {
+   "OPT-02_LOD2": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "Yaw_Y": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "Handwheel_X": [
+    0.0,
+    1.27,
+    -0.0
+   ],
+   "Socket_Use": [
+    1.5,
+    1.27,
+    -0.0
+   ],
+   "Tilt_X": [
+    0.0,
+    3.42,
+    -0.0
+   ],
+   "Aim_Fork": [
+    0.0,
+    3.42,
+    0.99
+   ],
+   "Socket_Dish": [
+    0.0,
+    3.42,
+    0.53
+   ]
+  },
+  "missingUV": 0,
+  "degenerateFaces": 0,
+  "zeroAreaUV": 0,
+  "badNormals": 0,
+  "images": 10,
+  "missingImages": []
+ }
+]

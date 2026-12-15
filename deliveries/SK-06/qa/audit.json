@@ -1,0 +1,312 @@
+[
+  {
+    "file": "OPT-01_LOD0.glb",
+    "sha256": "910a126ad73d92acdac71b3388ddacfd503ca2d601b66c0207aa1e153ffb8546",
+    "triangles": 12080,
+    "surfaces": {
+      "MAT-04 | Bowl": 2016,
+      "MAT-04 | Brass": 4808,
+      "MAT-08 | Bronze": 1392,
+      "MAT-04 | Burnish": 3528,
+      "MAT-03 | Lapis": 336
+    },
+    "images": 10,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 508.56,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "OPT-01 | Solar bowl",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  },
+  {
+    "file": "OPT-01_LOD1.glb",
+    "sha256": "65b44581ea2cfcede16a6b45893c9802bfc6aac0bbc4db19788eb1ac9b65e1c5",
+    "triangles": 4032,
+    "surfaces": {
+      "MAT-04 | Bowl": 832,
+      "MAT-04 | Brass": 1984,
+      "MAT-08 | Bronze": 576,
+      "MAT-04 | Burnish": 640
+    },
+    "images": 8,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 507.68,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "OPT-01 | Solar bowl.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  },
+  {
+    "file": "OPT-01_LOD2.glb",
+    "sha256": "b472cccd2ad997d396249495279ec760feb493ee15e56883237309ea41dc1908",
+    "triangles": 1096,
+    "surfaces": {
+      "MAT-04 | Bowl": 288,
+      "MAT-04 | Brass": 424,
+      "MAT-08 | Bronze": 208,
+      "MAT-04 | Burnish": 176
+    },
+    "images": 8,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 504.9,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "OPT-01 | Solar bowl.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  },
+  {
+    "file": "OPT-02_LOD0.glb",
+    "sha256": "330fdcb281df7a21a0250dad752b842beee2133e3b31cba9d26cb77866b5dc61",
+    "triangles": 12492,
+    "surfaces": {
+      "MAT-01 | Ashlar": 56,
+      "MAT-08 | Bronze": 3600,
+      "MAT-04 | Burnish": 1980,
+      "MAT-04 | Brass": 5952,
+      "MAT-03 | Lapis": 904
+    },
+    "images": 10,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 512.21,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "OPT-02 | Fixed footing",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "OPT-02 | Tuning wheel",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "OPT-02 | Arch and belt",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "OPT-02 | Index and spindle",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  },
+  {
+    "file": "OPT-02_LOD1.glb",
+    "sha256": "03038fc4c77841427f8bdb22104d750ba7f8ca597796bf544f2d7e091ba209cd",
+    "triangles": 4828,
+    "surfaces": {
+      "MAT-01 | Ashlar": 56,
+      "MAT-08 | Bronze": 1896,
+      "MAT-04 | Burnish": 396,
+      "MAT-04 | Brass": 1880,
+      "MAT-03 | Lapis": 600
+    },
+    "images": 10,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 512.27,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "OPT-02 | Fixed footing.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "OPT-02 | Tuning wheel.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "OPT-02 | Arch and belt.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "OPT-02 | Index and spindle.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  },
+  {
+    "file": "OPT-02_LOD2.glb",
+    "sha256": "d4e8c370a1bbba388dd14fa6978a1542370589a45b16581f5e4a670d069b47b7",
+    "triangles": 1536,
+    "surfaces": {
+      "MAT-01 | Ashlar": 56,
+      "MAT-08 | Bronze": 780,
+      "MAT-04 | Brass": 508,
+      "MAT-04 | Burnish": 136,
+      "MAT-03 | Lapis": 56
+    },
+    "images": 10,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 512.59,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "OPT-02 | Fixed footing.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "OPT-02 | Tuning wheel.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "OPT-02 | Arch and belt.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "OPT-02 | Index and spindle.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  },
+  {
+    "file": "OPT-04_LOD0.glb",
+    "sha256": "96935dcd1d7202c22e2c4c735f025324d8a9eb63395dd86f9039d9da65898988",
+    "triangles": 8416,
+    "surfaces": {
+      "MAT-01 | Ashlar": 336,
+      "MAT-04 | Brass": 2352,
+      "MAT-08 | Bronze": 1616,
+      "MAT-04 | Burnish": 3328,
+      "MAT-03 | Lapis": 704,
+      "MAT-27 | Star cut": 80
+    },
+    "images": 11,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 513.52,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "OPT-04 | Fixed ashlar and cup",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "OPT-04 | Guard and register",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "OPT-04 | Removable crystal",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  },
+  {
+    "file": "OPT-04_LOD1.glb",
+    "sha256": "23e7225f28d61c817e94a159cedd150d2d11c8db5397bf72de6d46e2bc061b31",
+    "triangles": 2496,
+    "surfaces": {
+      "MAT-01 | Ashlar": 336,
+      "MAT-04 | Brass": 744,
+      "MAT-08 | Bronze": 520,
+      "MAT-04 | Burnish": 352,
+      "MAT-03 | Lapis": 464,
+      "MAT-27 | Star cut": 80
+    },
+    "images": 11,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 511.38,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "OPT-04 | Fixed ashlar and cup.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "OPT-04 | Guard and register.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "OPT-04 | Removable crystal.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  },
+  {
+    "file": "OPT-04_LOD2.glb",
+    "sha256": "4d29158d29942fecf6a1d5cf47afadd3b302be83fd8fba359e40936d87d6b552",
+    "triangles": 1184,
+    "surfaces": {
+      "MAT-01 | Ashlar": 112,
+      "MAT-04 | Brass": 400,
+      "MAT-08 | Bronze": 352,
+      "MAT-04 | Burnish": 96,
+      "MAT-03 | Lapis": 144,
+      "MAT-27 | Star cut": 80
+    },
+    "images": 11,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 511.55,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "OPT-04 | Fixed ashlar and cup.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "OPT-04 | Guard and register.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "OPT-04 | Removable crystal.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  }
+]

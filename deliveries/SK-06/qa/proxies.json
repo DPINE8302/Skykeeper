@@ -1,0 +1,364 @@
+{
+  "meshes": [
+    {
+      "name": "COL_Plate",
+      "asset": "OPT-01_COL.glb",
+      "parent": "Dish",
+      "role": "Motion",
+      "triangles": 128,
+      "centre": [
+        0.0,
+        0.0,
+        0.217
+      ]
+    },
+    {
+      "name": "COL_Rear",
+      "asset": "OPT-01_COL.glb",
+      "parent": "Dish",
+      "role": "Motion",
+      "triangles": 48,
+      "centre": [
+        0.0,
+        0.0,
+        -0.256
+      ]
+    },
+    {
+      "name": "COL_Foot",
+      "asset": "OPT-02_COL.glb",
+      "parent": "Saddle",
+      "role": "Fixed",
+      "triangles": 12,
+      "centre": [
+        0.0,
+        0.17,
+        -0.0
+      ]
+    },
+    {
+      "name": "COL_Arm_L",
+      "asset": "OPT-02_COL.glb",
+      "parent": "Yaw_Y",
+      "role": "Motion",
+      "triangles": 12,
+      "centre": [
+        -0.91,
+        2.3,
+        0.0
+      ]
+    },
+    {
+      "name": "COL_Arm_R",
+      "asset": "OPT-02_COL.glb",
+      "parent": "Yaw_Y",
+      "role": "Motion",
+      "triangles": 12,
+      "centre": [
+        0.91,
+        2.3,
+        -0.0
+      ]
+    },
+    {
+      "name": "COL_Drive",
+      "asset": "OPT-02_COL.glb",
+      "parent": "Yaw_Y",
+      "role": "Motion",
+      "triangles": 12,
+      "centre": [
+        1.338,
+        2.31,
+        -0.0
+      ]
+    },
+    {
+      "name": "COL_Keel",
+      "asset": "OPT-02_COL.glb",
+      "parent": "Yaw_Y",
+      "role": "Motion",
+      "triangles": 12,
+      "centre": [
+        0.0,
+        0.68,
+        -0.0
+      ]
+    },
+    {
+      "name": "COL_Neck",
+      "asset": "OPT-02_COL.glb",
+      "parent": "Tilt_X",
+      "role": "Motion",
+      "triangles": 48,
+      "centre": [
+        0.0,
+        0.0,
+        0.125
+      ]
+    },
+    {
+      "name": "COL_Trunnion",
+      "asset": "OPT-02_COL.glb",
+      "parent": "Tilt_X",
+      "role": "Motion",
+      "triangles": 48,
+      "centre": [
+        0.0,
+        0.0,
+        -0.0
+      ]
+    },
+    {
+      "name": "USE_Control",
+      "asset": "OPT-02_COL.glb",
+      "parent": "Yaw_Y",
+      "role": "Trigger",
+      "triangles": 12,
+      "centre": [
+        1.952,
+        1.27,
+        -0.0
+      ]
+    },
+    {
+      "name": "COL_Base",
+      "asset": "OPT-04_COL.glb",
+      "parent": "Receiver",
+      "role": "Fixed",
+      "triangles": 32,
+      "centre": [
+        0.0,
+        0.26,
+        -0.0
+      ]
+    },
+    {
+      "name": "COL_Guard",
+      "asset": "OPT-04_COL.glb",
+      "parent": "Receiver_Y",
+      "role": "Motion",
+      "triangles": 48,
+      "centre": [
+        0.0,
+        0.955,
+        -0.0
+      ]
+    },
+    {
+      "name": "COL_Lens",
+      "asset": "OPT-04_COL.glb",
+      "parent": "Receiver_Y",
+      "role": "Motion",
+      "triangles": 32,
+      "centre": [
+        0.0,
+        1.681,
+        -0.0
+      ]
+    },
+    {
+      "name": "USE_Mount",
+      "asset": "OPT-04_COL.glb",
+      "parent": "Receiver_Y",
+      "role": "Trigger",
+      "triangles": 12,
+      "centre": [
+        0.0,
+        0.863,
+        -1.26
+      ]
+    }
+  ],
+  "elevation": [
+    {
+      "degrees": 5,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 6,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 7,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 8,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 9,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 10,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 11,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 12,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 13,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 14,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 15,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 16,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 17,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 18,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 19,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 20,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 21,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 22,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 23,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 24,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 25,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 26,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 27,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 28,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 29,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 30,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 31,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 32,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 33,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 34,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 35,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 36,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 37,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 38,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 39,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 40,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 41,
+      "intersections": 0,
+      "pairs": {}
+    },
+    {
+      "degrees": 42,
+      "intersections": 0,
+      "pairs": {}
+    }
+  ]
+}

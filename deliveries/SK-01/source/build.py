@@ -264,7 +264,7 @@ def hull():
     # keel, curved forefoot and rising brass-capped stem
     tail=[(z,keel(z)) for z in zz]
     path=[(-5.445,1.34),(-5.445,.49),(-5.425,.058)]+tail+[(5.447,.51),(5.449,1.372),(5.402,1.605)]
-    for mat,w,off,h in [('o',.205,0,.12),('g',.113,.002,.039)]:
+    for mat,w,off,h in [('o',.205,0,.12),('g',.133,.002,.039)]:
         looprows=[]
         for i,(z,y) in enumerate(path):
             prev=path[max(i-1,0)];nxt=path[min(i+1,len(path)-1)];ny=nxt[0]-prev[0];nz=prev[1]-nxt[1];sc=hypot(ny,nz)
@@ -273,9 +273,20 @@ def hull():
             # slim metal protective edge clears outer keel by eight mm, except at datum
             looprows=[[(x,max(-.780,y-.006),z) for x,y,z in row] for row in looprows]
         F.sweep(looprows,mat,True)
+    # Hand-fitted raised stem cheeks close the angle where the gunwale meets the forward stem.
+    for side in (-1,1):
+        def return_row(z):
+            x=max(.0,beam(z)-.025)
+            return [(side*a,b,z) for a,b in rect(x-.097,sheer(z)+.064,.166,.412,.027 if LOD==0 else 0)]
+        F.sweep([return_row(z) for z in line(4.92,5.365,lvl(7,4,2))],'o',True)
+        if LOD<2:
+            # Tapered brass cap and shoulder bolsters on the raised cheeks.
+            for z in [5.00,5.19,5.322]:
+                w=beam(z);y=sheer(z)+.092
+                R((side*(w-.068),y,z),(side*w,y,z),.056,'g',lvl(10,7,6),.046)
     # threshold set into +X bulwark. End grain warning on sill, no rail across it.
     B((1.918,.65,.90),(.164,.10,1.40),'o',.007 if LOD==0 else 0)
-    B((1.977,.6925,.90),(.033,.015,1.4),'g')
+    B((1.977,.6925,.90),(.033,.0151,1.4),'g')
     # Through bolt at the stem and port/starboard tapered cheek sleeves.
     R((0,1.38,5.385),(0,1.634,5.385),.115,'b',lvl(24,16,8),.096)
     R((0,1.634,5.385),(0,1.695,5.385),.115,'g',lvl(24,16,8),.103)
@@ -305,17 +316,69 @@ def writeglb(filename,obs):
 root=make_root()
 
 
+def dk(z):return min(1.85,beam(z)-.131)
+def deck():
+    F=Build('SHP-03_LOD'+str(LOD));B=F.box;R=F.rod
+    zz=stations(-4.5,4.5,lvl(30,18,10))
+    # One recessed sprung cassette, caulking visible between individual fore-aft planks.
+    F.sweep([[(x,y,z) for x,y in rect(0,.5695,2*dk(z),.239,.012 if LOD==0 else 0)] for z in zz],'d',True)
+    if LOD==2:
+        F.sweep([[(x,y,z) for x,y in rect(0,.689,2*dk(z),.02)] for z in zz],'o',True)
+    else:
+        for s in [-1,1]:
+            for j in range(11):
+                X=j*.1575+.003; U=X+.151
+                # Rectangular boards at varying stations, coped to inside perimeter strakes
+                def cut(z):return min(U,dk(z)-.110)
+                run=[z for z in zz if cut(z)-X>.011]
+                def last(ok,bad):
+                    for _ in range(14):
+                        m=(ok+bad)*.5
+                        if cut(m)-X>.011:ok=m
+                        else:bad=m
+                    return ok
+                if run[0]>-4.5: run.insert(0,last(run[0],-4.50))
+                if run[-1]<4.5:run.append(last(run[-1],4.50))
+                head=run[0];foot=run[-1]
+                splits=[head]+[t for t in [-2.74+.66*(j%4),.65+.73*(j%4)] if head+.40<t<foot-.40]+[foot]
+                for a,b in zip(splits,splits[1:]):
+                    s0=a+.003;s1=b-.003
+                    edges=[s0]+[z for z in run if s0+.005<z<s1-.005]+[s1]
+                    rows=[]
+                    for z in edges:
+                        w=cut(z)-X
+                        rows.append([(x,y,z) for x,y in rect(s*(X+.5*w),.685,w,.028,.004 if LOD==0 else 0)])
+                    F.sweep(rows,'o',True)
+                    if LOD==0:
+                        for z in [s0+.066,s1-.066]:
+                            if cut(z)>X+.110:R((s*(X+.075),.697,z),(s*(X+.075),.700,z),.012,'b',7)
+            for m,d,w,ht in [('o',.056,.105,.04),('g',.091,.014,.042)]:
+                F.sweep([[(x,y,z) for x,y in rect(s*(dk(z)-d),.699-ht/2,w,ht,.003 if LOD==0 else 0)] for z in zz],m,True)
+    # Two circular, flush socket reinforcement doublers and cut-in keyways, no external gear.
+    for x,z,r in [(0,2.61,.262),(.41,1.61,.175)]:
+        for a,b,k in [(.76,1.,'g'),(.28,.76,'b'),(.135,.28,'g')]:
+            ring=[]
+            for i in range(lvl(32,16,8)):
+                t=tau*i/lvl(32,16,8)
+                ring.append([(x+d*r*cos(t),y,z+d*r*sin(t)) for d,y in [(a,.686),(b,.686),(b,.700),(a,.700)]])
+            F.sweep(ring,k,True,loop=True)
+    if LOD==0:
+        # Flush cleat sockets integral to edge trim. Metal fasteners on well-used outer planks.
+        for s in [-1,1]:
+            for z in line(-4.1,4.1,18):R((s*(dk(z)-.045),.695,z),(s*(dk(z)-.045),.700,z),.018,'g',8)
+    return F.finish(root)
+
 first='hull' in sys.argv
 masters=[]
 for LOD in range(3):
     obs=[hull()]
-    if not first:obs.extend([deck(),cabin()])
+    if not first:obs.append(deck())
     for obj in obs:writeglb(obj.name,[root,*[o for o in root.children if o.type=='EMPTY'],obj])
     if not first:writeglb('SK-01_LOD'+str(LOD),[root,*[o for o in root.children if o.type=='EMPTY'],*obs])
     if LOD>0:
         for o in obs:o.hide_render=True;o.hide_set(True)
     else:masters=obs
-if not first:collision()
+#
 with open('qa/generator.json','w') as f:json.dump(stats,f,indent=2)
 print('STATS',json.dumps(stats))
 bpy.ops.object.select_all(action='DESELECT')

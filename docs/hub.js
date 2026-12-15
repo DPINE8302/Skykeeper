@@ -220,7 +220,7 @@
    const pos=t=>span?100*(t-start)/(span*3600):0
    signals.forEach(t=>bins[Math.min(15,Math.floor(pos(t)*.16))]++)
    const clock=t=>stamp(t).slice(-5)
-   box.innerHTML=`<div class=hubLine><h2>Runtime & cost</h2><span class=simPill>Simulated · THB</span></div>
+   box.innerHTML=`<div class=hubLine><h2>Runtime & cost</h2><span class=simPill>Estimated · THB</span></div>
    <div class=runSub>Astra 6.3 Ultra · Six agents · ${stamp(progress.asOf)} Bangkok</div>
    <div id=runTotals></div>
    <section class=runPanel><div class=hubLine><h3>Parallel activity</h3><small>Bangkok · ${starts.length?clock(start)+' – '+clock(end):'—'}</small></div>

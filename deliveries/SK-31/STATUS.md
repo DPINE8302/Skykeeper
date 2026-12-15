@@ -18,4 +18,4 @@ Close inspection caught the rib’s sliding brass strip extending beyond its own
 
 [SK-31-v001 receipt](v001.json) • 6,046,288 B, 62 member hashes and ZIP CRC verified. No gameplay, flight or Unity acceptance implied.
 
-OneDrive batch upload / fresh readback pending Alise.
+[Alise website verification](https://github.com/DPINE8302/Skykeeper/issues/65#issuecomment-7745411702): private OneDrive fresh download compared byte-for-byte. 6,046,288 bytes, SHA-256 29b23b25e67d2062706b8cab06b538687cd589ebb9edbac7794afac13d52ef4e. Archive unchanged; CORE review remains open.

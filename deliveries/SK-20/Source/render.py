@@ -92,3 +92,4 @@ def elevation(id):
             do(id+'-'+kind,680 if not sh else 298,213 if p else 549 if sh else 268,8)
 if __name__=='__main__':
     for id in sys.argv[sys.argv.index('--')+1:]:elevation(id)
+

@@ -59,3 +59,4 @@ for id in parts:
 report['editable_blends_reopened']=2
 report.pop('seamChecks')
 (P/'Tests'/'reimport.json').write_text(json.dumps(report,indent=2))
+

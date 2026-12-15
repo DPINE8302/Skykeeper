@@ -1,0 +1,2317 @@
+{
+  "model_sha256": {
+    "WAL-03_LOD0.glb": "c974f814ef9d1d53db5295314f122eae30a2ea14ce6687bb3b24a11b0c551f2e",
+    "WIN-01_LOD0.glb": "722b377d4b2226e548a5ce0050fb2e605ebb086a9921e882ddf6e3bdec8b0282",
+    "WAL-02_LOD0.glb": "ae485a72b2c21bd2f4b16fcf34306cbac36c54db3a74b564469478439a7b7991",
+    "DOR-01_LOD0.glb": "764c9b442103fc8395064c0ca2eda1c981c76f396ea0ed93b56521e9efdc7ebd",
+    "WAL-01_LOD0.glb": "762f40fa47613f4110ac8125103350d5a0ee49b85399eb3e5f6717509fa10c2c",
+    "FLR-01_LOD0.glb": "275d39ba5adfe70d8bde1bd5a48e1dcf869d6228ed74554aaa0d619ee4cd3952",
+    "TRM-01_LOD0.glb": "8c12da4218cfff4522d8126be525032875c1eca34272f65406542216e12ac536",
+    "AGR-04_LOD0.glb": "b5c521ad1ac82fedff26bee9df8ef340a069604a753f398cb2483e93a62555e9",
+    "LMP-01_LOD0.glb": "169a36d87dec059f32154a89185684d5d47ff4b79639ad1333f629ae44918f7b",
+    "FUR-04_LOD0.glb": "3bd114d38f7a4a06f6e3c7ac94c9619e4358d5203840da7433b849e1c676007b",
+    "FUR-06_LOD0.glb": "ceb2579927195b1ad6b49eff8d16636e45d16dd1396011e0a3f3a386d9cc57b9",
+    "HOM-03_LOD0.glb": "d8c17c5dd34a5ada22b51489cb147b06bd679625309a210dccb2b88335fcd372",
+    "KIT-05_LOD0.glb": "0a91b7b8acdcc24ad2038a9a946844be39d5cb544b2bf8ef67cc5bd0aadd1460",
+    "WAL-03_LOD1.glb": "ab29d6bc99a30e0b5f9daa5043f92ca11776554b5a044d1d329ccb1759500764",
+    "WIN-01_LOD1.glb": "5a18dcb588cb4484a9c54e466caf5a5a44ab3d7f0f342dae1c08c81eb0ac9235",
+    "WAL-02_LOD1.glb": "39efb6dbf71f38b514271b34fa6c7cf715cb87a895f52ac21d48fd9ce71c17f2",
+    "DOR-01_LOD1.glb": "a4a8ebf7cd6f22099fddbbc8fa0776485785273ab1cbfb4150e43a7947dbba3f",
+    "WAL-01_LOD1.glb": "a97ee0e875665954cdfbdd952da3317b3e461d1297e5a8e9a2b242ac400a0324",
+    "FLR-01_LOD1.glb": "06ce3d87cfd0e1e6a90872173b5b03be539359868146123d55c0697d63bf03a2",
+    "TRM-01_LOD1.glb": "86fdc985b743a4042c61d67aafea0436a649725d1b7417aaf0e1843dc77d3c04",
+    "AGR-04_LOD1.glb": "f7f22c1082508f037f4dfdf2e7c3d9788d2b93b2b0e97f4f1d53fe916bbe57c1",
+    "LMP-01_LOD1.glb": "879738e306c4f43075e26d7be6cc7cd8f04d83c87a0502ab1c3a5b547a43c394",
+    "FUR-04_LOD1.glb": "919fe27f030740431cdbd5021e35b57c4145de874b85adfb075c253779e19361",
+    "FUR-06_LOD1.glb": "eb7d57ac3be56afa3c4bc54199b8bea8f6005d2c8350fe903712bf3f1f6f7128",
+    "HOM-03_LOD1.glb": "e919a88ba77110b0f2de5fc26d27a810e9520b2417678ca54364b5f381a4f389",
+    "KIT-05_LOD1.glb": "89a3fb82cbddbeec81e5e05abbd608dafa88eee826e6afe6f0eb1eb804de9a5f",
+    "WAL-03_LOD2.glb": "f202a39481e7503627c8795488980bac47fc23ec961659b42229e906f10710a6",
+    "WIN-01_LOD2.glb": "f973cc28f34c94e8de6743999473af75914ffdeeb30c8bc78f7323ba30916501",
+    "WAL-02_LOD2.glb": "c5b90f27a5b8c28355748727104b3c3434510e49d42a12d40bf0481367d619cb",
+    "DOR-01_LOD2.glb": "a2ec4a6bc1230fb06876d87c927581904a2fa83782026437b208cb8afa11923b",
+    "WAL-01_LOD2.glb": "91b98cdcd7925316c8dfe2f34861c774694da59afc936749d2635075bb5bf5e2",
+    "FLR-01_LOD2.glb": "32249b33d5385956d083245e7116baeb66f889ea32b75e79751b0c964c488474",
+    "TRM-01_LOD2.glb": "133a5073278b9c33eeaf1b3d5c26fea2fb446c859d5e6755c30849c7ad9cad66",
+    "AGR-04_LOD2.glb": "2406f6d119cfc0d154bbbb29f84e26e55e9d5aec4d622e76c5dd3179dbb9c4b4",
+    "LMP-01_LOD2.glb": "7f47dc979c8e6a911d6ec2e4bc9940eed5ee4aaa373665788c28e9b713989fe3",
+    "FUR-04_LOD2.glb": "b3909942d798630a4fa7fb518665ac5d66f8e5d97675a86cd3ea61e5b704f7a9",
+    "FUR-06_LOD2.glb": "9833d1636c74516dd40b0f44e256469de592379d9caae19a7a830213912c08f1",
+    "HOM-03_LOD2.glb": "9bd55d83528dcd1e9ba34177a9929dbe85d5411e47b433b998e8c0f9deeb08b7",
+    "KIT-05_LOD2.glb": "b9a07bad51dae68f1c1e2c91532cd09abde7e43e958b8147efa5c3d4ccaf0a6d"
+  },
+  "geometry": {
+    "lod": 0,
+    "anchor": {
+      "local_door": [
+        4.5,
+        0.0,
+        -0.0
+      ],
+      "expected": [
+        -2680.82,
+        321,
+        -670.21
+      ],
+      "actual": [
+        -2680.819824,
+        321.0,
+        -670.210022
+      ],
+      "error_m": 0.00017736967046598845,
+      "yaw": 105,
+      "world_center_from_door": [
+        -2674.740234,
+        321.0,
+        -676.497803
+      ],
+      "atlas_center_XZ": [
+        -2674.74,
+        -676.5
+      ],
+      "center_residual_m": 0.002209426396182312
+    },
+    "required_kit": {
+      "WAL-03": 8,
+      "WIN-01": 8,
+      "WAL-02": 1,
+      "DOR-01": 1,
+      "WAL-01": 13,
+      "FLR-01": 30,
+      "AGR-04": 1,
+      "LMP-01": 1
+    },
+    "placements": {
+      "edge.0.0": {
+        "id": "WAL-03",
+        "at": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "edge.0.0.sash": {
+        "id": "WIN-01",
+        "at": [
+          1.5,
+          0.85,
+          -0.0
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "edge.0.1": {
+        "id": "WAL-02",
+        "at": [
+          3.0,
+          0.0,
+          -0.0
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "edge.0.1.leaf": {
+        "id": "DOR-01",
+        "at": [
+          3.667,
+          0.0,
+          0.248
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "edge.0.2": {
+        "id": "WAL-03",
+        "at": [
+          6.0,
+          0.0,
+          -0.0
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "edge.0.2.sash": {
+        "id": "WIN-01",
+        "at": [
+          7.5,
+          0.85,
+          -0.0
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "edge.0.3": {
+        "id": "WAL-01",
+        "at": [
+          9.0,
+          0.0,
+          -0.0
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "edge.0.4": {
+        "id": "WAL-03",
+        "at": [
+          12.0,
+          0.0,
+          -0.0
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "edge.0.4.sash": {
+        "id": "WIN-01",
+        "at": [
+          13.5,
+          0.85,
+          -0.0
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "edge.0.5": {
+        "id": "WAL-01",
+        "at": [
+          15.0,
+          0.0,
+          -0.0
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "edge.1.0": {
+        "id": "WAL-03",
+        "at": [
+          18.0,
+          0.0,
+          -0.0
+        ],
+        "yaw": -90,
+        "scope": "specified"
+      },
+      "edge.1.0.sash": {
+        "id": "WIN-01",
+        "at": [
+          18.0,
+          0.85,
+          1.5
+        ],
+        "yaw": -90,
+        "scope": "specified"
+      },
+      "edge.1.1": {
+        "id": "WAL-03",
+        "at": [
+          18.0,
+          0.0,
+          3.0
+        ],
+        "yaw": -90,
+        "scope": "specified"
+      },
+      "edge.1.1.sash": {
+        "id": "WIN-01",
+        "at": [
+          18.0,
+          0.85,
+          4.5
+        ],
+        "yaw": -90,
+        "scope": "specified"
+      },
+      "edge.1.2": {
+        "id": "WAL-03",
+        "at": [
+          18.0,
+          0.0,
+          6.0
+        ],
+        "yaw": -90,
+        "scope": "specified"
+      },
+      "edge.1.2.sash": {
+        "id": "WIN-01",
+        "at": [
+          18.0,
+          0.85,
+          7.5
+        ],
+        "yaw": -90,
+        "scope": "specified"
+      },
+      "edge.1.3": {
+        "id": "WAL-03",
+        "at": [
+          18.0,
+          0.0,
+          9.0
+        ],
+        "yaw": -90,
+        "scope": "specified"
+      },
+      "edge.1.3.sash": {
+        "id": "WIN-01",
+        "at": [
+          18.0,
+          0.85,
+          10.5
+        ],
+        "yaw": -90,
+        "scope": "specified"
+      },
+      "edge.1.4": {
+        "id": "WAL-03",
+        "at": [
+          18.0,
+          0.0,
+          12.0
+        ],
+        "yaw": -90,
+        "scope": "specified"
+      },
+      "edge.1.4.sash": {
+        "id": "WIN-01",
+        "at": [
+          18.0,
+          0.85,
+          13.5
+        ],
+        "yaw": -90,
+        "scope": "specified"
+      },
+      "edge.2.0": {
+        "id": "WAL-01",
+        "at": [
+          18.0,
+          0.0,
+          15.0
+        ],
+        "yaw": 180,
+        "scope": "specified"
+      },
+      "edge.2.1": {
+        "id": "WAL-01",
+        "at": [
+          15.0,
+          0.0,
+          15.0
+        ],
+        "yaw": 180,
+        "scope": "specified"
+      },
+      "edge.2.2": {
+        "id": "WAL-01",
+        "at": [
+          12.0,
+          0.0,
+          14.999999
+        ],
+        "yaw": 180,
+        "scope": "specified"
+      },
+      "edge.2.3": {
+        "id": "WAL-01",
+        "at": [
+          9.0,
+          0.0,
+          14.999999
+        ],
+        "yaw": 180,
+        "scope": "specified"
+      },
+      "edge.2.4": {
+        "id": "WAL-01",
+        "at": [
+          6.0,
+          0.0,
+          14.999999
+        ],
+        "yaw": 180,
+        "scope": "specified"
+      },
+      "edge.2.5": {
+        "id": "WAL-01",
+        "at": [
+          3.0,
+          0.0,
+          14.999999
+        ],
+        "yaw": 180,
+        "scope": "specified"
+      },
+      "edge.3.0": {
+        "id": "WAL-01",
+        "at": [
+          0.0,
+          0.0,
+          15.0
+        ],
+        "yaw": 90,
+        "scope": "specified"
+      },
+      "edge.3.1": {
+        "id": "WAL-01",
+        "at": [
+          0.0,
+          0.0,
+          12.0
+        ],
+        "yaw": 90,
+        "scope": "specified"
+      },
+      "edge.3.2": {
+        "id": "WAL-01",
+        "at": [
+          0.0,
+          0.0,
+          9.0
+        ],
+        "yaw": 90,
+        "scope": "specified"
+      },
+      "edge.3.3": {
+        "id": "WAL-01",
+        "at": [
+          1e-06,
+          0.0,
+          6.0
+        ],
+        "yaw": 90,
+        "scope": "specified"
+      },
+      "edge.3.4": {
+        "id": "WAL-01",
+        "at": [
+          1e-06,
+          0.0,
+          3.0
+        ],
+        "yaw": 90,
+        "scope": "specified"
+      },
+      "flags.0.0": {
+        "id": "FLR-01",
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "flags.0.1": {
+        "id": "FLR-01",
+        "at": [
+          0,
+          0,
+          3
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "flags.0.2": {
+        "id": "FLR-01",
+        "at": [
+          0,
+          0,
+          6
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "flags.0.3": {
+        "id": "FLR-01",
+        "at": [
+          0,
+          0,
+          9
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "flags.0.4": {
+        "id": "FLR-01",
+        "at": [
+          0,
+          0,
+          12
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "flags.1.0": {
+        "id": "FLR-01",
+        "at": [
+          3,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "flags.1.1": {
+        "id": "FLR-01",
+        "at": [
+          3,
+          0,
+          3
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "flags.1.2": {
+        "id": "FLR-01",
+        "at": [
+          3,
+          0,
+          6
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "flags.1.3": {
+        "id": "FLR-01",
+        "at": [
+          3,
+          0,
+          9
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "flags.1.4": {
+        "id": "FLR-01",
+        "at": [
+          3,
+          0,
+          12
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "flags.2.0": {
+        "id": "FLR-01",
+        "at": [
+          6,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "flags.2.1": {
+        "id": "FLR-01",
+        "at": [
+          6,
+          0,
+          3
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "flags.2.2": {
+        "id": "FLR-01",
+        "at": [
+          6,
+          0,
+          6
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "flags.2.3": {
+        "id": "FLR-01",
+        "at": [
+          6,
+          0,
+          9
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "flags.2.4": {
+        "id": "FLR-01",
+        "at": [
+          6,
+          0,
+          12
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "flags.3.0": {
+        "id": "FLR-01",
+        "at": [
+          9,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "flags.3.1": {
+        "id": "FLR-01",
+        "at": [
+          9,
+          0,
+          3
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "flags.3.2": {
+        "id": "FLR-01",
+        "at": [
+          9,
+          0,
+          6
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "flags.3.3": {
+        "id": "FLR-01",
+        "at": [
+          9,
+          0,
+          9
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "flags.3.4": {
+        "id": "FLR-01",
+        "at": [
+          9,
+          0,
+          12
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "flags.4.0": {
+        "id": "FLR-01",
+        "at": [
+          12,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "flags.4.1": {
+        "id": "FLR-01",
+        "at": [
+          12,
+          0,
+          3
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "flags.4.2": {
+        "id": "FLR-01",
+        "at": [
+          12,
+          0,
+          6
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "flags.4.3": {
+        "id": "FLR-01",
+        "at": [
+          12,
+          0,
+          9
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "flags.4.4": {
+        "id": "FLR-01",
+        "at": [
+          12,
+          0,
+          12
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "flags.5.0": {
+        "id": "FLR-01",
+        "at": [
+          15,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "flags.5.1": {
+        "id": "FLR-01",
+        "at": [
+          15,
+          0,
+          3
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "flags.5.2": {
+        "id": "FLR-01",
+        "at": [
+          15,
+          0,
+          6
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "flags.5.3": {
+        "id": "FLR-01",
+        "at": [
+          15,
+          0,
+          9
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "flags.5.4": {
+        "id": "FLR-01",
+        "at": [
+          15,
+          0,
+          12
+        ],
+        "yaw": 0,
+        "scope": "specified"
+      },
+      "threshold.base": {
+        "id": "TRM-01",
+        "at": [
+          3,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "scope": "support trial"
+      },
+      "pantry": {
+        "id": "WAL-02",
+        "at": [
+          12,
+          0,
+          6
+        ],
+        "yaw": 90,
+        "scope": "interior door trial"
+      },
+      "pantry.leaf": {
+        "id": "DOR-01",
+        "at": [
+          12.248,
+          0.0,
+          5.333
+        ],
+        "yaw": 90,
+        "scope": "interior door trial"
+      },
+      "sleep": {
+        "id": "WAL-02",
+        "at": [
+          12,
+          0,
+          9
+        ],
+        "yaw": 0,
+        "scope": "interior door trial"
+      },
+      "sleep.leaf": {
+        "id": "DOR-01",
+        "at": [
+          12.667,
+          0.0,
+          9.248
+        ],
+        "yaw": 0,
+        "scope": "interior door trial"
+      },
+      "QA.partition.02": {
+        "id": "QA",
+        "at": [
+          16.425,
+          1.8,
+          9.0
+        ],
+        "size": [
+          2.8500000000000014,
+          3.6,
+          0.2
+        ],
+        "scope": "partition proxy"
+      },
+      "QA.partition.03": {
+        "id": "QA",
+        "at": [
+          12.0,
+          1.8,
+          1.575
+        ],
+        "size": [
+          0.2,
+          3.6,
+          2.85
+        ],
+        "scope": "partition proxy"
+      },
+      "QA.partition.06": {
+        "id": "QA",
+        "at": [
+          12.0,
+          1.8,
+          7.5
+        ],
+        "size": [
+          0.2,
+          3.6,
+          3
+        ],
+        "scope": "partition proxy"
+      },
+      "QA.partition.07": {
+        "id": "QA",
+        "at": [
+          12.0,
+          1.8,
+          10.5
+        ],
+        "size": [
+          0.2,
+          3.6,
+          3
+        ],
+        "scope": "partition proxy"
+      },
+      "QA.partition.08": {
+        "id": "QA",
+        "at": [
+          12.0,
+          1.8,
+          13.425
+        ],
+        "size": [
+          0.2,
+          3.6,
+          2.8499999999999996
+        ],
+        "scope": "partition proxy"
+      },
+      "bench": {
+        "id": "AGR-04",
+        "at": [
+          7.5,
+          0,
+          12.32
+        ],
+        "yaw": 180,
+        "scope": "specified"
+      },
+      "lamp": {
+        "id": "LMP-01",
+        "at": [
+          7.012,
+          0.823,
+          12.45
+        ],
+        "yaw": 180,
+        "scope": "specified"
+      },
+      "bed": {
+        "id": "FUR-04",
+        "at": [
+          16.32,
+          0,
+          13.6
+        ],
+        "yaw": 180,
+        "scope": "dressing"
+      },
+      "chest": {
+        "id": "FUR-06",
+        "at": [
+          16.32,
+          0,
+          11.78
+        ],
+        "yaw": 180,
+        "scope": "dressing"
+      },
+      "rack": {
+        "id": "HOM-03",
+        "at": [
+          12.12,
+          0,
+          2.05
+        ],
+        "yaw": 90,
+        "scope": "dressing"
+      },
+      "pitcher": {
+        "id": "KIT-05",
+        "at": [
+          12.464,
+          1.004,
+          1.727
+        ],
+        "yaw": 90,
+        "scope": "dressing"
+      }
+    }
+  },
+  "waypoints": [
+    [
+      4.5,
+      -1.0
+    ],
+    [
+      4.5,
+      4.5
+    ],
+    [
+      7.5,
+      4.5
+    ],
+    [
+      7.5,
+      11.25
+    ],
+    [
+      7.5,
+      4.5
+    ],
+    [
+      14.2,
+      4.5
+    ],
+    [
+      14.2,
+      1.73
+    ],
+    [
+      13.13,
+      1.73
+    ],
+    [
+      14.2,
+      1.73
+    ],
+    [
+      14.2,
+      4.5
+    ],
+    [
+      14.55,
+      4.5
+    ],
+    [
+      14.55,
+      7.25
+    ],
+    [
+      13.5,
+      7.25
+    ],
+    [
+      13.5,
+      9.0
+    ],
+    [
+      13.5,
+      11.04
+    ],
+    [
+      16.32,
+      11.04
+    ],
+    [
+      17.44,
+      11.04
+    ],
+    [
+      17.44,
+      13.5
+    ],
+    [
+      17.44,
+      11.04
+    ],
+    [
+      13.5,
+      11.04
+    ],
+    [
+      13.5,
+      7.25
+    ],
+    [
+      14.55,
+      7.25
+    ],
+    [
+      14.55,
+      4.5
+    ],
+    [
+      4.5,
+      4.5
+    ],
+    [
+      4.5,
+      -1.0
+    ]
+  ],
+  "method": "Continuous box sweeps using imported triangle bounds plus collider boxes, excluding flush supports. Floor rays every <=25 mm at centre and 4 corners. Swing sampled every 5 deg against own bay, fixtures and floor; moving meshes only. Chest tested at 4 deg against bed. Not gameplay. QA partition masses and extra trial door assemblies not production counts.",
+  "levels": [
+    {
+      "lod": 0,
+      "actual_triangles": 199402,
+      "obstacle_boxes": 93,
+      "walk_m": 80.26,
+      "route_prism_xyz": [
+        0.7,
+        1.83,
+        0.7
+      ],
+      "prism_sweeps": 24,
+      "min_extra_margin_m": 0.06,
+      "nearest": {
+        "a": [
+          16.32,
+          11.04
+        ],
+        "b": [
+          17.44,
+          11.04
+        ],
+        "closest": "edge.1.3",
+        "margin_m": 0.06
+      },
+      "samples": 3218,
+      "floor": {
+        "plane_hits": 15686,
+        "courtyard_boxes": 30,
+        "render_mesh_hits": 15686,
+        "mesh_seam_misses": 0,
+        "mesh_miss_examples": [],
+        "mesh_y_minmax_m": [
+          -0.004,
+          0.0
+        ],
+        "excluded_exterior_rays": 404
+      },
+      "furnishing_bounds": {
+        "bed": [
+          [
+            15.62,
+            0.0,
+            12.55
+          ],
+          [
+            17.02,
+            0.85,
+            14.65
+          ]
+        ],
+        "chest": [
+          [
+            15.82,
+            0.0,
+            11.529999
+          ],
+          [
+            16.82,
+            0.874289,
+            12.243143
+          ]
+        ],
+        "rack": [
+          [
+            12.12,
+            0.0,
+            1.3
+          ],
+          [
+            12.67,
+            2.0,
+            2.8
+          ]
+        ],
+        "pitcher": [
+          [
+            12.369,
+            1.004,
+            1.607
+          ],
+          [
+            12.559,
+            1.324,
+            1.847
+          ]
+        ],
+        "bench": [
+          [
+            6.75,
+            0.0,
+            11.97
+          ],
+          [
+            8.25,
+            0.9,
+            12.67
+          ]
+        ],
+        "lamp": [
+          [
+            6.892,
+            0.823,
+            12.33
+          ],
+          [
+            7.132,
+            1.273,
+            12.57
+          ]
+        ]
+      },
+      "doors": {
+        "edge.0.1": {
+          "degrees": [
+            0,
+            -100
+          ],
+          "poses": 21,
+          "fixture_hits": 0,
+          "bay_hits": 0,
+          "floor_hits": 0
+        },
+        "pantry": {
+          "degrees": [
+            0,
+            -100
+          ],
+          "poses": 21,
+          "fixture_hits": 0,
+          "bay_hits": 0,
+          "floor_hits": 0
+        },
+        "sleep": {
+          "degrees": [
+            0,
+            -100
+          ],
+          "poses": 21,
+          "fixture_hits": 0,
+          "bay_hits": 0,
+          "floor_hits": 0
+        }
+      },
+      "trunk_lid_poses": 27,
+      "trunk_to_bed_min_m": 0.306857,
+      "latch_retracted_m": 0.133,
+      "door_open_deg": 100,
+      "corner_triangle_pair_counts": {
+        "edge.0.0 x edge.3.4": 3305,
+        "edge.0.5 x edge.1.0": 3304,
+        "edge.1.4 x edge.2.0": 3332,
+        "edge.2.5 x edge.3.0": 3093,
+        "sleep x QA.partition.06": 550
+      },
+      "segments": [
+        {
+          "a": [
+            4.5,
+            -1.0
+          ],
+          "b": [
+            4.5,
+            4.5
+          ],
+          "closest": "edge.0.1",
+          "margin_m": 0.4
+        },
+        {
+          "a": [
+            4.5,
+            4.5
+          ],
+          "b": [
+            7.5,
+            4.5
+          ],
+          "closest": "COL_Leaf",
+          "margin_m": 2.367345
+        },
+        {
+          "a": [
+            7.5,
+            4.5
+          ],
+          "b": [
+            7.5,
+            11.25
+          ],
+          "closest": "COL_Box",
+          "margin_m": 0.369999
+        },
+        {
+          "a": [
+            7.5,
+            11.25
+          ],
+          "b": [
+            7.5,
+            4.5
+          ],
+          "closest": "COL_Box",
+          "margin_m": 0.369999
+        },
+        {
+          "a": [
+            7.5,
+            4.5
+          ],
+          "b": [
+            14.2,
+            4.5
+          ],
+          "closest": "pantry.leaf",
+          "margin_m": 0.4
+        },
+        {
+          "a": [
+            14.2,
+            4.5
+          ],
+          "b": [
+            14.2,
+            1.73
+          ],
+          "closest": "COL_Leaf.001",
+          "margin_m": 0.406197
+        },
+        {
+          "a": [
+            14.2,
+            1.73
+          ],
+          "b": [
+            13.13,
+            1.73
+          ],
+          "closest": "rack",
+          "margin_m": 0.11
+        },
+        {
+          "a": [
+            13.13,
+            1.73
+          ],
+          "b": [
+            14.2,
+            1.73
+          ],
+          "closest": "rack",
+          "margin_m": 0.11
+        },
+        {
+          "a": [
+            14.2,
+            1.73
+          ],
+          "b": [
+            14.2,
+            4.5
+          ],
+          "closest": "COL_Leaf.001",
+          "margin_m": 0.406197
+        },
+        {
+          "a": [
+            14.2,
+            4.5
+          ],
+          "b": [
+            14.55,
+            4.5
+          ],
+          "closest": "COL_Leaf.001",
+          "margin_m": 0.406197
+        },
+        {
+          "a": [
+            14.55,
+            4.5
+          ],
+          "b": [
+            14.55,
+            7.25
+          ],
+          "closest": "COL_Leaf.001",
+          "margin_m": 0.382462
+        },
+        {
+          "a": [
+            14.55,
+            7.25
+          ],
+          "b": [
+            13.5,
+            7.25
+          ],
+          "closest": "QA.partition.06",
+          "margin_m": 1.05
+        },
+        {
+          "a": [
+            13.5,
+            7.25
+          ],
+          "b": [
+            13.5,
+            9.0
+          ],
+          "closest": "sleep.leaf",
+          "margin_m": 0.4
+        },
+        {
+          "a": [
+            13.5,
+            9.0
+          ],
+          "b": [
+            13.5,
+            11.04
+          ],
+          "closest": "sleep.leaf",
+          "margin_m": 0.4
+        },
+        {
+          "a": [
+            13.5,
+            11.04
+          ],
+          "b": [
+            16.32,
+            11.04
+          ],
+          "closest": "chest",
+          "margin_m": 0.139999
+        },
+        {
+          "a": [
+            16.32,
+            11.04
+          ],
+          "b": [
+            17.44,
+            11.04
+          ],
+          "closest": "edge.1.3",
+          "margin_m": 0.06
+        },
+        {
+          "a": [
+            17.44,
+            11.04
+          ],
+          "b": [
+            17.44,
+            13.5
+          ],
+          "closest": "edge.1.3",
+          "margin_m": 0.06
+        },
+        {
+          "a": [
+            17.44,
+            13.5
+          ],
+          "b": [
+            17.44,
+            11.04
+          ],
+          "closest": "edge.1.3",
+          "margin_m": 0.06
+        },
+        {
+          "a": [
+            17.44,
+            11.04
+          ],
+          "b": [
+            13.5,
+            11.04
+          ],
+          "closest": "edge.1.3",
+          "margin_m": 0.06
+        },
+        {
+          "a": [
+            13.5,
+            11.04
+          ],
+          "b": [
+            13.5,
+            7.25
+          ],
+          "closest": "sleep.leaf",
+          "margin_m": 0.4
+        },
+        {
+          "a": [
+            13.5,
+            7.25
+          ],
+          "b": [
+            14.55,
+            7.25
+          ],
+          "closest": "QA.partition.06",
+          "margin_m": 1.05
+        },
+        {
+          "a": [
+            14.55,
+            7.25
+          ],
+          "b": [
+            14.55,
+            4.5
+          ],
+          "closest": "COL_Leaf.001",
+          "margin_m": 0.382462
+        },
+        {
+          "a": [
+            14.55,
+            4.5
+          ],
+          "b": [
+            4.5,
+            4.5
+          ],
+          "closest": "pantry.leaf",
+          "margin_m": 0.4
+        },
+        {
+          "a": [
+            4.5,
+            4.5
+          ],
+          "b": [
+            4.5,
+            -1.0
+          ],
+          "closest": "edge.0.1",
+          "margin_m": 0.4
+        }
+      ]
+    },
+    {
+      "lod": 1,
+      "actual_triangles": 72198,
+      "obstacle_boxes": 93,
+      "walk_m": 80.26,
+      "route_prism_xyz": [
+        0.7,
+        1.83,
+        0.7
+      ],
+      "prism_sweeps": 24,
+      "min_extra_margin_m": 0.06,
+      "nearest": {
+        "a": [
+          16.32,
+          11.04
+        ],
+        "b": [
+          17.44,
+          11.04
+        ],
+        "closest": "edge.1.3",
+        "margin_m": 0.06
+      },
+      "samples": 3218,
+      "floor": {
+        "plane_hits": 15686,
+        "courtyard_boxes": 30,
+        "render_mesh_hits": 15686,
+        "mesh_seam_misses": 0,
+        "mesh_miss_examples": [],
+        "mesh_y_minmax_m": [
+          -0.004,
+          0.0
+        ],
+        "excluded_exterior_rays": 404
+      },
+      "furnishing_bounds": {
+        "bed": [
+          [
+            15.62,
+            0.0,
+            12.55
+          ],
+          [
+            17.02,
+            0.85,
+            14.65
+          ]
+        ],
+        "chest": [
+          [
+            15.82,
+            0.0,
+            11.529999
+          ],
+          [
+            16.82,
+            0.860431,
+            12.249582
+          ]
+        ],
+        "rack": [
+          [
+            12.12,
+            0.0,
+            1.3
+          ],
+          [
+            12.67,
+            2.0,
+            2.8
+          ]
+        ],
+        "pitcher": [
+          [
+            12.369,
+            1.004,
+            1.607
+          ],
+          [
+            12.559,
+            1.324,
+            1.847
+          ]
+        ],
+        "bench": [
+          [
+            6.75,
+            0.0,
+            11.97
+          ],
+          [
+            8.25,
+            0.9,
+            12.67
+          ]
+        ],
+        "lamp": [
+          [
+            6.892,
+            0.823,
+            12.33
+          ],
+          [
+            7.132,
+            1.273,
+            12.57
+          ]
+        ]
+      },
+      "doors": {
+        "edge.0.1": {
+          "degrees": [
+            0,
+            -100
+          ],
+          "poses": 21,
+          "fixture_hits": 0,
+          "bay_hits": 0,
+          "floor_hits": 0
+        },
+        "pantry": {
+          "degrees": [
+            0,
+            -100
+          ],
+          "poses": 21,
+          "fixture_hits": 0,
+          "bay_hits": 0,
+          "floor_hits": 0
+        },
+        "sleep": {
+          "degrees": [
+            0,
+            -100
+          ],
+          "poses": 21,
+          "fixture_hits": 0,
+          "bay_hits": 0,
+          "floor_hits": 0
+        }
+      },
+      "trunk_lid_poses": 27,
+      "trunk_to_bed_min_m": 0.300419,
+      "latch_retracted_m": 0.133,
+      "door_open_deg": 100,
+      "corner_triangle_pair_counts": {
+        "edge.0.0 x edge.3.4": 1688,
+        "edge.0.5 x edge.1.0": 1688,
+        "edge.1.4 x edge.2.0": 1727,
+        "edge.2.5 x edge.3.0": 1566,
+        "sleep x QA.partition.06": 324
+      },
+      "segments": [
+        {
+          "a": [
+            4.5,
+            -1.0
+          ],
+          "b": [
+            4.5,
+            4.5
+          ],
+          "closest": "edge.0.1",
+          "margin_m": 0.4
+        },
+        {
+          "a": [
+            4.5,
+            4.5
+          ],
+          "b": [
+            7.5,
+            4.5
+          ],
+          "closest": "COL_Leaf",
+          "margin_m": 2.367345
+        },
+        {
+          "a": [
+            7.5,
+            4.5
+          ],
+          "b": [
+            7.5,
+            11.25
+          ],
+          "closest": "COL_Box",
+          "margin_m": 0.369999
+        },
+        {
+          "a": [
+            7.5,
+            11.25
+          ],
+          "b": [
+            7.5,
+            4.5
+          ],
+          "closest": "COL_Box",
+          "margin_m": 0.369999
+        },
+        {
+          "a": [
+            7.5,
+            4.5
+          ],
+          "b": [
+            14.2,
+            4.5
+          ],
+          "closest": "pantry.leaf",
+          "margin_m": 0.4
+        },
+        {
+          "a": [
+            14.2,
+            4.5
+          ],
+          "b": [
+            14.2,
+            1.73
+          ],
+          "closest": "COL_Leaf.001",
+          "margin_m": 0.406197
+        },
+        {
+          "a": [
+            14.2,
+            1.73
+          ],
+          "b": [
+            13.13,
+            1.73
+          ],
+          "closest": "rack",
+          "margin_m": 0.11
+        },
+        {
+          "a": [
+            13.13,
+            1.73
+          ],
+          "b": [
+            14.2,
+            1.73
+          ],
+          "closest": "rack",
+          "margin_m": 0.11
+        },
+        {
+          "a": [
+            14.2,
+            1.73
+          ],
+          "b": [
+            14.2,
+            4.5
+          ],
+          "closest": "COL_Leaf.001",
+          "margin_m": 0.406197
+        },
+        {
+          "a": [
+            14.2,
+            4.5
+          ],
+          "b": [
+            14.55,
+            4.5
+          ],
+          "closest": "COL_Leaf.001",
+          "margin_m": 0.406197
+        },
+        {
+          "a": [
+            14.55,
+            4.5
+          ],
+          "b": [
+            14.55,
+            7.25
+          ],
+          "closest": "COL_Leaf.001",
+          "margin_m": 0.382462
+        },
+        {
+          "a": [
+            14.55,
+            7.25
+          ],
+          "b": [
+            13.5,
+            7.25
+          ],
+          "closest": "QA.partition.06",
+          "margin_m": 1.05
+        },
+        {
+          "a": [
+            13.5,
+            7.25
+          ],
+          "b": [
+            13.5,
+            9.0
+          ],
+          "closest": "sleep.leaf",
+          "margin_m": 0.4
+        },
+        {
+          "a": [
+            13.5,
+            9.0
+          ],
+          "b": [
+            13.5,
+            11.04
+          ],
+          "closest": "sleep.leaf",
+          "margin_m": 0.4
+        },
+        {
+          "a": [
+            13.5,
+            11.04
+          ],
+          "b": [
+            16.32,
+            11.04
+          ],
+          "closest": "chest",
+          "margin_m": 0.139999
+        },
+        {
+          "a": [
+            16.32,
+            11.04
+          ],
+          "b": [
+            17.44,
+            11.04
+          ],
+          "closest": "edge.1.3",
+          "margin_m": 0.06
+        },
+        {
+          "a": [
+            17.44,
+            11.04
+          ],
+          "b": [
+            17.44,
+            13.5
+          ],
+          "closest": "edge.1.3",
+          "margin_m": 0.06
+        },
+        {
+          "a": [
+            17.44,
+            13.5
+          ],
+          "b": [
+            17.44,
+            11.04
+          ],
+          "closest": "edge.1.3",
+          "margin_m": 0.06
+        },
+        {
+          "a": [
+            17.44,
+            11.04
+          ],
+          "b": [
+            13.5,
+            11.04
+          ],
+          "closest": "edge.1.3",
+          "margin_m": 0.06
+        },
+        {
+          "a": [
+            13.5,
+            11.04
+          ],
+          "b": [
+            13.5,
+            7.25
+          ],
+          "closest": "sleep.leaf",
+          "margin_m": 0.4
+        },
+        {
+          "a": [
+            13.5,
+            7.25
+          ],
+          "b": [
+            14.55,
+            7.25
+          ],
+          "closest": "QA.partition.06",
+          "margin_m": 1.05
+        },
+        {
+          "a": [
+            14.55,
+            7.25
+          ],
+          "b": [
+            14.55,
+            4.5
+          ],
+          "closest": "COL_Leaf.001",
+          "margin_m": 0.382462
+        },
+        {
+          "a": [
+            14.55,
+            4.5
+          ],
+          "b": [
+            4.5,
+            4.5
+          ],
+          "closest": "pantry.leaf",
+          "margin_m": 0.4
+        },
+        {
+          "a": [
+            4.5,
+            4.5
+          ],
+          "b": [
+            4.5,
+            -1.0
+          ],
+          "closest": "edge.0.1",
+          "margin_m": 0.4
+        }
+      ]
+    },
+    {
+      "lod": 2,
+      "actual_triangles": 22442,
+      "obstacle_boxes": 93,
+      "walk_m": 80.26,
+      "route_prism_xyz": [
+        0.7,
+        1.83,
+        0.7
+      ],
+      "prism_sweeps": 24,
+      "min_extra_margin_m": 0.06,
+      "nearest": {
+        "a": [
+          16.32,
+          11.04
+        ],
+        "b": [
+          17.44,
+          11.04
+        ],
+        "closest": "edge.1.3",
+        "margin_m": 0.06
+      },
+      "samples": 3218,
+      "floor": {
+        "plane_hits": 15686,
+        "courtyard_boxes": 30,
+        "render_mesh_hits": 15686,
+        "mesh_seam_misses": 0,
+        "mesh_miss_examples": [],
+        "mesh_y_minmax_m": [
+          -0.004,
+          0.0
+        ],
+        "excluded_exterior_rays": 404
+      },
+      "furnishing_bounds": {
+        "bed": [
+          [
+            15.62,
+            0.0,
+            12.55
+          ],
+          [
+            17.02,
+            0.85,
+            14.65
+          ]
+        ],
+        "chest": [
+          [
+            15.82,
+            0.0,
+            11.53
+          ],
+          [
+            16.82,
+            0.86285,
+            12.249582
+          ]
+        ],
+        "rack": [
+          [
+            12.12,
+            0.0,
+            1.3
+          ],
+          [
+            12.67,
+            2.0,
+            2.8
+          ]
+        ],
+        "pitcher": [
+          [
+            12.369,
+            1.004,
+            1.607
+          ],
+          [
+            12.559,
+            1.324,
+            1.847
+          ]
+        ],
+        "bench": [
+          [
+            6.75,
+            0.0,
+            11.97
+          ],
+          [
+            8.25,
+            0.9,
+            12.67
+          ]
+        ],
+        "lamp": [
+          [
+            6.892,
+            0.823,
+            12.33
+          ],
+          [
+            7.132,
+            1.273,
+            12.57
+          ]
+        ]
+      },
+      "doors": {
+        "edge.0.1": {
+          "degrees": [
+            0,
+            -100
+          ],
+          "poses": 21,
+          "fixture_hits": 0,
+          "bay_hits": 0,
+          "floor_hits": 0
+        },
+        "pantry": {
+          "degrees": [
+            0,
+            -100
+          ],
+          "poses": 21,
+          "fixture_hits": 0,
+          "bay_hits": 0,
+          "floor_hits": 0
+        },
+        "sleep": {
+          "degrees": [
+            0,
+            -100
+          ],
+          "poses": 21,
+          "fixture_hits": 0,
+          "bay_hits": 0,
+          "floor_hits": 0
+        }
+      },
+      "trunk_lid_poses": 27,
+      "trunk_to_bed_min_m": 0.300419,
+      "latch_retracted_m": 0.133,
+      "door_open_deg": 100,
+      "corner_triangle_pair_counts": {
+        "edge.0.0 x edge.3.4": 580,
+        "edge.0.5 x edge.1.0": 580,
+        "edge.1.4 x edge.2.0": 602,
+        "edge.2.5 x edge.3.0": 512,
+        "sleep x QA.partition.06": 115
+      },
+      "segments": [
+        {
+          "a": [
+            4.5,
+            -1.0
+          ],
+          "b": [
+            4.5,
+            4.5
+          ],
+          "closest": "edge.0.1",
+          "margin_m": 0.4
+        },
+        {
+          "a": [
+            4.5,
+            4.5
+          ],
+          "b": [
+            7.5,
+            4.5
+          ],
+          "closest": "COL_Leaf",
+          "margin_m": 2.367345
+        },
+        {
+          "a": [
+            7.5,
+            4.5
+          ],
+          "b": [
+            7.5,
+            11.25
+          ],
+          "closest": "COL_Box",
+          "margin_m": 0.369999
+        },
+        {
+          "a": [
+            7.5,
+            11.25
+          ],
+          "b": [
+            7.5,
+            4.5
+          ],
+          "closest": "COL_Box",
+          "margin_m": 0.369999
+        },
+        {
+          "a": [
+            7.5,
+            4.5
+          ],
+          "b": [
+            14.2,
+            4.5
+          ],
+          "closest": "pantry.leaf",
+          "margin_m": 0.4
+        },
+        {
+          "a": [
+            14.2,
+            4.5
+          ],
+          "b": [
+            14.2,
+            1.73
+          ],
+          "closest": "COL_Leaf.001",
+          "margin_m": 0.406197
+        },
+        {
+          "a": [
+            14.2,
+            1.73
+          ],
+          "b": [
+            13.13,
+            1.73
+          ],
+          "closest": "rack",
+          "margin_m": 0.11
+        },
+        {
+          "a": [
+            13.13,
+            1.73
+          ],
+          "b": [
+            14.2,
+            1.73
+          ],
+          "closest": "rack",
+          "margin_m": 0.11
+        },
+        {
+          "a": [
+            14.2,
+            1.73
+          ],
+          "b": [
+            14.2,
+            4.5
+          ],
+          "closest": "COL_Leaf.001",
+          "margin_m": 0.406197
+        },
+        {
+          "a": [
+            14.2,
+            4.5
+          ],
+          "b": [
+            14.55,
+            4.5
+          ],
+          "closest": "COL_Leaf.001",
+          "margin_m": 0.406197
+        },
+        {
+          "a": [
+            14.55,
+            4.5
+          ],
+          "b": [
+            14.55,
+            7.25
+          ],
+          "closest": "COL_Leaf.001",
+          "margin_m": 0.382462
+        },
+        {
+          "a": [
+            14.55,
+            7.25
+          ],
+          "b": [
+            13.5,
+            7.25
+          ],
+          "closest": "QA.partition.06",
+          "margin_m": 1.05
+        },
+        {
+          "a": [
+            13.5,
+            7.25
+          ],
+          "b": [
+            13.5,
+            9.0
+          ],
+          "closest": "sleep.leaf",
+          "margin_m": 0.4
+        },
+        {
+          "a": [
+            13.5,
+            9.0
+          ],
+          "b": [
+            13.5,
+            11.04
+          ],
+          "closest": "sleep.leaf",
+          "margin_m": 0.4
+        },
+        {
+          "a": [
+            13.5,
+            11.04
+          ],
+          "b": [
+            16.32,
+            11.04
+          ],
+          "closest": "chest",
+          "margin_m": 0.14
+        },
+        {
+          "a": [
+            16.32,
+            11.04
+          ],
+          "b": [
+            17.44,
+            11.04
+          ],
+          "closest": "edge.1.3",
+          "margin_m": 0.06
+        },
+        {
+          "a": [
+            17.44,
+            11.04
+          ],
+          "b": [
+            17.44,
+            13.5
+          ],
+          "closest": "edge.1.3",
+          "margin_m": 0.06
+        },
+        {
+          "a": [
+            17.44,
+            13.5
+          ],
+          "b": [
+            17.44,
+            11.04
+          ],
+          "closest": "edge.1.3",
+          "margin_m": 0.06
+        },
+        {
+          "a": [
+            17.44,
+            11.04
+          ],
+          "b": [
+            13.5,
+            11.04
+          ],
+          "closest": "edge.1.3",
+          "margin_m": 0.06
+        },
+        {
+          "a": [
+            13.5,
+            11.04
+          ],
+          "b": [
+            13.5,
+            7.25
+          ],
+          "closest": "sleep.leaf",
+          "margin_m": 0.4
+        },
+        {
+          "a": [
+            13.5,
+            7.25
+          ],
+          "b": [
+            14.55,
+            7.25
+          ],
+          "closest": "QA.partition.06",
+          "margin_m": 1.05
+        },
+        {
+          "a": [
+            14.55,
+            7.25
+          ],
+          "b": [
+            14.55,
+            4.5
+          ],
+          "closest": "COL_Leaf.001",
+          "margin_m": 0.382462
+        },
+        {
+          "a": [
+            14.55,
+            4.5
+          ],
+          "b": [
+            4.5,
+            4.5
+          ],
+          "closest": "pantry.leaf",
+          "margin_m": 0.4
+        },
+        {
+          "a": [
+            4.5,
+            4.5
+          ],
+          "b": [
+            4.5,
+            -1.0
+          ],
+          "closest": "edge.0.1",
+          "margin_m": 0.4
+        }
+      ]
+    }
+  ]
+}

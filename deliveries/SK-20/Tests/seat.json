@@ -1,0 +1,818 @@
+{
+  "method": "Positive is overlap, negative is air gap. Sole readings are height relative to Y=0. Upper assembly is lifted 12.1 mm off the earlier E3.5999 dry datum to seat steel on 3.6 m cap without a housing. The central 2 mm cap bevel/reveal is excluded; four centreline topmost-hit differences are reported separately. One 6 m span, not an 18 x 15 m roof.",
+  "levels": [
+    {
+      "lod": 0,
+      "former_E3_5999_wall_heel_conflict": {
+        "samples": 112,
+        "minimum_mm": 12.1,
+        "maximum_mm": 12.1
+      },
+      "centre_cap_seam_not_load_surface": {
+        "rays": 4,
+        "below_3_59m_or_miss": 2,
+        "remaining_hits": {
+          "samples": 2,
+          "minimum_mm": -0.0999,
+          "maximum_mm": -0.0999
+        }
+      },
+      "roof_principals": {
+        "samples": 1620,
+        "minimum_mm": -0.0005,
+        "maximum_mm": 0.0005
+      },
+      "wall_heel_at_E3_612": {
+        "samples": 112,
+        "minimum_mm": 0.0,
+        "maximum_mm": 0.0
+      },
+      "floor_slab": {
+        "samples": 560,
+        "minimum_mm": -0.0001,
+        "maximum_mm": 0.0001
+      },
+      "masonry": {
+        "samples": 408,
+        "minimum_mm": -0.0001,
+        "maximum_mm": 0.0001
+      },
+      "underside_datum": {
+        "samples": 560,
+        "minimum_mm": -300.0001,
+        "maximum_mm": -300.0
+      },
+      "tie_low_m": 2.962,
+      "section": {
+        "level": 0,
+        "sources": {
+          "ROF-01_LOD0.glb": "e25f223999322de3bfa4e5679ef399207cd14cd5973f2769fa7678f84c4ab3dd",
+          "ROF-02_LOD0.glb": "d6b0fae27d6f0484be14e31b27070dd1cc77d895f99fb393a2286d425b2dac19",
+          "ROF-06_LOD0.glb": "0e4f887c8f426116b5cb3c23c1a20adfa8266135e61329ed86a3d5e1a65226c8",
+          "ROF-07_LOD0.glb": "ec61a89eb0214a425d3f22e61fa9fa15d73ff66c79918117fa5f7e1c49d5be34",
+          "WAL-02_LOD0.glb": "ae485a72b2c21bd2f4b16fcf34306cbac36c54db3a74b564469478439a7b7991",
+          "DOR-01_LOD0.glb": "764c9b442103fc8395064c0ca2eda1c981c76f396ea0ed93b56521e9efdc7ebd",
+          "WAL-01_LOD0.glb": "762f40fa47613f4110ac8125103350d5a0ee49b85399eb3e5f6717509fa10c2c",
+          "WAL-03_LOD0.glb": "c974f814ef9d1d53db5295314f122eae30a2ea14ce6687bb3b24a11b0c551f2e",
+          "WIN-01_LOD0.glb": "722b377d4b2226e548a5ce0050fb2e605ebb086a9921e882ddf6e3bdec8b0282",
+          "FLR-01_LOD0.glb": "275d39ba5adfe70d8bde1bd5a48e1dcf869d6228ed74554aaa0d619ee4cd3952",
+          "TRS-01_LOD0.glb": "7b0cfa42b5c9591bfec9a8c03810ccb02d0106edb85fb206c6c5f2b9272f0fab",
+          "TRM-01_LOD0.glb": "8c12da4218cfff4522d8126be525032875c1eca34272f65406542216e12ac536"
+        },
+        "placements": [
+          {
+            "part": "ROF-01",
+            "occurrence": "run.A",
+            "origin": [
+              0,
+              3.612,
+              0
+            ],
+            "yaw_Y": 0,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "ROF-01",
+            "occurrence": "run.B",
+            "origin": [
+              3,
+              3.612,
+              6
+            ],
+            "yaw_Y": 180,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "ROF-02",
+            "occurrence": "ridge",
+            "origin": [
+              0,
+              4.927,
+              3
+            ],
+            "yaw_Y": 0,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "ROF-06",
+            "occurrence": "gable.A",
+            "origin": [
+              -0.15,
+              3.612,
+              0
+            ],
+            "yaw_Y": -90,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "ROF-07",
+            "occurrence": "verge.A",
+            "origin": [
+              -0.15,
+              3.6937,
+              0.126
+            ],
+            "yaw_Y": -90,
+            "first_rotate_Z": 24.22774531795417
+          },
+          {
+            "part": "ROF-06",
+            "occurrence": "gable.B",
+            "origin": [
+              -0.15,
+              3.612,
+              6
+            ],
+            "yaw_Y": 90,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "ROF-07",
+            "occurrence": "verge.B",
+            "origin": [
+              -0.15,
+              3.6937,
+              5.874
+            ],
+            "yaw_Y": 90,
+            "first_rotate_Z": 24.22774531795417
+          },
+          {
+            "part": "WAL-02",
+            "occurrence": "entry",
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "yaw_Y": 0,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "DOR-01",
+            "occurrence": "leaf",
+            "origin": [
+              0.667,
+              0,
+              0.248
+            ],
+            "yaw_Y": 0,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "WAL-01",
+            "occurrence": "rear",
+            "origin": [
+              3,
+              0,
+              6
+            ],
+            "yaw_Y": 180,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "WAL-03",
+            "occurrence": "window.0",
+            "origin": [
+              -0.15,
+              0.0,
+              3
+            ],
+            "yaw_Y": 90,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "WIN-01",
+            "occurrence": "unit.0",
+            "origin": [
+              -0.15,
+              0.85,
+              1.5
+            ],
+            "yaw_Y": 90,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "FLR-01",
+            "occurrence": "floor.0",
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "yaw_Y": 0,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "WAL-03",
+            "occurrence": "window.1",
+            "origin": [
+              -0.15,
+              0.0,
+              6
+            ],
+            "yaw_Y": 90,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "WIN-01",
+            "occurrence": "unit.1",
+            "origin": [
+              -0.15,
+              0.85,
+              4.5
+            ],
+            "yaw_Y": 90,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "FLR-01",
+            "occurrence": "floor.1",
+            "origin": [
+              0,
+              0,
+              3
+            ],
+            "yaw_Y": 0,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "TRS-01",
+            "occurrence": "truss",
+            "origin": [
+              1.5,
+              3.612,
+              0
+            ],
+            "yaw_Y": -90,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "TRM-01",
+            "occurrence": "front_foot",
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "yaw_Y": 0,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "TRM-01",
+            "occurrence": "rear_foot",
+            "origin": [
+              3,
+              0,
+              6
+            ],
+            "yaw_Y": 180,
+            "first_rotate_Z": 0
+          }
+        ]
+      }
+    },
+    {
+      "lod": 1,
+      "former_E3_5999_wall_heel_conflict": {
+        "samples": 112,
+        "minimum_mm": 12.1,
+        "maximum_mm": 12.1
+      },
+      "centre_cap_seam_not_load_surface": {
+        "rays": 4,
+        "below_3_59m_or_miss": 2,
+        "remaining_hits": {
+          "samples": 2,
+          "minimum_mm": -0.0999,
+          "maximum_mm": -0.0999
+        }
+      },
+      "roof_principals": {
+        "samples": 1620,
+        "minimum_mm": -0.0005,
+        "maximum_mm": 0.0005
+      },
+      "wall_heel_at_E3_612": {
+        "samples": 112,
+        "minimum_mm": 0.0,
+        "maximum_mm": 0.0
+      },
+      "floor_slab": {
+        "samples": 560,
+        "minimum_mm": -0.0001,
+        "maximum_mm": 0.0001
+      },
+      "masonry": {
+        "samples": 408,
+        "minimum_mm": -0.0001,
+        "maximum_mm": 0.0001
+      },
+      "underside_datum": {
+        "samples": 560,
+        "minimum_mm": -300.0001,
+        "maximum_mm": -300.0
+      },
+      "tie_low_m": 2.962,
+      "section": {
+        "level": 1,
+        "sources": {
+          "ROF-01_LOD1.glb": "e6f0ac487c0561de9d65c9e1a36ac5ff49d8f15cf842d8077b822bb7db89c114",
+          "ROF-02_LOD1.glb": "ade7f68031a9c9ef4f0b4c9b707fe918e021a1ad63026bdb5c00f6865481cbb1",
+          "ROF-06_LOD1.glb": "86c2863033f7f01b4cd64a6cb61ae7323a2b1542a8dd37cd5aa2278a63eae79f",
+          "ROF-07_LOD1.glb": "6260f88ae7be683a5520c73c65e22c653ccd23c3f28e81b1c72bd55f3c9a3443",
+          "WAL-02_LOD1.glb": "39efb6dbf71f38b514271b34fa6c7cf715cb87a895f52ac21d48fd9ce71c17f2",
+          "DOR-01_LOD1.glb": "a4a8ebf7cd6f22099fddbbc8fa0776485785273ab1cbfb4150e43a7947dbba3f",
+          "WAL-01_LOD1.glb": "a97ee0e875665954cdfbdd952da3317b3e461d1297e5a8e9a2b242ac400a0324",
+          "WAL-03_LOD1.glb": "ab29d6bc99a30e0b5f9daa5043f92ca11776554b5a044d1d329ccb1759500764",
+          "WIN-01_LOD1.glb": "5a18dcb588cb4484a9c54e466caf5a5a44ab3d7f0f342dae1c08c81eb0ac9235",
+          "FLR-01_LOD1.glb": "06ce3d87cfd0e1e6a90872173b5b03be539359868146123d55c0697d63bf03a2",
+          "TRS-01_LOD1.glb": "fba025156fbb9c74ae23692328cba72f6d782abdf8e21534199c2fb3c67e833f",
+          "TRM-01_LOD1.glb": "86fdc985b743a4042c61d67aafea0436a649725d1b7417aaf0e1843dc77d3c04"
+        },
+        "placements": [
+          {
+            "part": "ROF-01",
+            "occurrence": "run.A",
+            "origin": [
+              0,
+              3.612,
+              0
+            ],
+            "yaw_Y": 0,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "ROF-01",
+            "occurrence": "run.B",
+            "origin": [
+              3,
+              3.612,
+              6
+            ],
+            "yaw_Y": 180,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "ROF-02",
+            "occurrence": "ridge",
+            "origin": [
+              0,
+              4.927,
+              3
+            ],
+            "yaw_Y": 0,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "ROF-06",
+            "occurrence": "gable.A",
+            "origin": [
+              -0.15,
+              3.612,
+              0
+            ],
+            "yaw_Y": -90,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "ROF-07",
+            "occurrence": "verge.A",
+            "origin": [
+              -0.15,
+              3.6937,
+              0.126
+            ],
+            "yaw_Y": -90,
+            "first_rotate_Z": 24.22774531795417
+          },
+          {
+            "part": "ROF-06",
+            "occurrence": "gable.B",
+            "origin": [
+              -0.15,
+              3.612,
+              6
+            ],
+            "yaw_Y": 90,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "ROF-07",
+            "occurrence": "verge.B",
+            "origin": [
+              -0.15,
+              3.6937,
+              5.874
+            ],
+            "yaw_Y": 90,
+            "first_rotate_Z": 24.22774531795417
+          },
+          {
+            "part": "WAL-02",
+            "occurrence": "entry",
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "yaw_Y": 0,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "DOR-01",
+            "occurrence": "leaf",
+            "origin": [
+              0.667,
+              0,
+              0.248
+            ],
+            "yaw_Y": 0,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "WAL-01",
+            "occurrence": "rear",
+            "origin": [
+              3,
+              0,
+              6
+            ],
+            "yaw_Y": 180,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "WAL-03",
+            "occurrence": "window.0",
+            "origin": [
+              -0.15,
+              0.0,
+              3
+            ],
+            "yaw_Y": 90,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "WIN-01",
+            "occurrence": "unit.0",
+            "origin": [
+              -0.15,
+              0.85,
+              1.5
+            ],
+            "yaw_Y": 90,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "FLR-01",
+            "occurrence": "floor.0",
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "yaw_Y": 0,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "WAL-03",
+            "occurrence": "window.1",
+            "origin": [
+              -0.15,
+              0.0,
+              6
+            ],
+            "yaw_Y": 90,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "WIN-01",
+            "occurrence": "unit.1",
+            "origin": [
+              -0.15,
+              0.85,
+              4.5
+            ],
+            "yaw_Y": 90,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "FLR-01",
+            "occurrence": "floor.1",
+            "origin": [
+              0,
+              0,
+              3
+            ],
+            "yaw_Y": 0,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "TRS-01",
+            "occurrence": "truss",
+            "origin": [
+              1.5,
+              3.612,
+              0
+            ],
+            "yaw_Y": -90,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "TRM-01",
+            "occurrence": "front_foot",
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "yaw_Y": 0,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "TRM-01",
+            "occurrence": "rear_foot",
+            "origin": [
+              3,
+              0,
+              6
+            ],
+            "yaw_Y": 180,
+            "first_rotate_Z": 0
+          }
+        ]
+      }
+    },
+    {
+      "lod": 2,
+      "former_E3_5999_wall_heel_conflict": {
+        "samples": 112,
+        "minimum_mm": 12.1,
+        "maximum_mm": 12.1
+      },
+      "centre_cap_seam_not_load_surface": {
+        "rays": 4,
+        "below_3_59m_or_miss": 0,
+        "remaining_hits": {
+          "samples": 4,
+          "minimum_mm": 0.0,
+          "maximum_mm": 0.0
+        }
+      },
+      "roof_principals": {
+        "samples": 1620,
+        "minimum_mm": -0.0005,
+        "maximum_mm": 0.0005
+      },
+      "wall_heel_at_E3_612": {
+        "samples": 112,
+        "minimum_mm": 0.0,
+        "maximum_mm": 0.0
+      },
+      "floor_slab": {
+        "samples": 560,
+        "minimum_mm": -0.0001,
+        "maximum_mm": 0.0001
+      },
+      "masonry": {
+        "samples": 408,
+        "minimum_mm": -0.0001,
+        "maximum_mm": 0.0001
+      },
+      "underside_datum": {
+        "samples": 560,
+        "minimum_mm": -300.0001,
+        "maximum_mm": -300.0
+      },
+      "tie_low_m": 2.962,
+      "section": {
+        "level": 2,
+        "sources": {
+          "ROF-01_LOD2.glb": "b476dd2a57d31eee13c023860f07e70a9ca5480fb240470ea2da963c54a43175",
+          "ROF-02_LOD2.glb": "f34e841fef11338eb0108dfc4d530a6de4eb66a7caf391127b3da79a8968282f",
+          "ROF-06_LOD2.glb": "60ed5128a67516003e84cd84ed1996980c13ff30987fb8ea036a389e2be61907",
+          "ROF-07_LOD2.glb": "061e1c4f88b0583fee6cc4c1c3e94e29598815b044232064655cccf6976f724f",
+          "WAL-02_LOD2.glb": "c5b90f27a5b8c28355748727104b3c3434510e49d42a12d40bf0481367d619cb",
+          "DOR-01_LOD2.glb": "a2ec4a6bc1230fb06876d87c927581904a2fa83782026437b208cb8afa11923b",
+          "WAL-01_LOD2.glb": "91b98cdcd7925316c8dfe2f34861c774694da59afc936749d2635075bb5bf5e2",
+          "WAL-03_LOD2.glb": "f202a39481e7503627c8795488980bac47fc23ec961659b42229e906f10710a6",
+          "WIN-01_LOD2.glb": "f973cc28f34c94e8de6743999473af75914ffdeeb30c8bc78f7323ba30916501",
+          "FLR-01_LOD2.glb": "32249b33d5385956d083245e7116baeb66f889ea32b75e79751b0c964c488474",
+          "TRS-01_LOD2.glb": "e32999941aeabc6e8c75a59c25a43caa16b666c0dcd7319e98fb4949b66e60ee",
+          "TRM-01_LOD2.glb": "133a5073278b9c33eeaf1b3d5c26fea2fb446c859d5e6755c30849c7ad9cad66"
+        },
+        "placements": [
+          {
+            "part": "ROF-01",
+            "occurrence": "run.A",
+            "origin": [
+              0,
+              3.612,
+              0
+            ],
+            "yaw_Y": 0,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "ROF-01",
+            "occurrence": "run.B",
+            "origin": [
+              3,
+              3.612,
+              6
+            ],
+            "yaw_Y": 180,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "ROF-02",
+            "occurrence": "ridge",
+            "origin": [
+              0,
+              4.927,
+              3
+            ],
+            "yaw_Y": 0,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "ROF-06",
+            "occurrence": "gable.A",
+            "origin": [
+              -0.15,
+              3.612,
+              0
+            ],
+            "yaw_Y": -90,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "ROF-07",
+            "occurrence": "verge.A",
+            "origin": [
+              -0.15,
+              3.6937,
+              0.126
+            ],
+            "yaw_Y": -90,
+            "first_rotate_Z": 24.22774531795417
+          },
+          {
+            "part": "ROF-06",
+            "occurrence": "gable.B",
+            "origin": [
+              -0.15,
+              3.612,
+              6
+            ],
+            "yaw_Y": 90,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "ROF-07",
+            "occurrence": "verge.B",
+            "origin": [
+              -0.15,
+              3.6937,
+              5.874
+            ],
+            "yaw_Y": 90,
+            "first_rotate_Z": 24.22774531795417
+          },
+          {
+            "part": "WAL-02",
+            "occurrence": "entry",
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "yaw_Y": 0,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "DOR-01",
+            "occurrence": "leaf",
+            "origin": [
+              0.667,
+              0,
+              0.248
+            ],
+            "yaw_Y": 0,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "WAL-01",
+            "occurrence": "rear",
+            "origin": [
+              3,
+              0,
+              6
+            ],
+            "yaw_Y": 180,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "WAL-03",
+            "occurrence": "window.0",
+            "origin": [
+              -0.15,
+              0.0,
+              3
+            ],
+            "yaw_Y": 90,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "WIN-01",
+            "occurrence": "unit.0",
+            "origin": [
+              -0.15,
+              0.85,
+              1.5
+            ],
+            "yaw_Y": 90,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "FLR-01",
+            "occurrence": "floor.0",
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "yaw_Y": 0,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "WAL-03",
+            "occurrence": "window.1",
+            "origin": [
+              -0.15,
+              0.0,
+              6
+            ],
+            "yaw_Y": 90,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "WIN-01",
+            "occurrence": "unit.1",
+            "origin": [
+              -0.15,
+              0.85,
+              4.5
+            ],
+            "yaw_Y": 90,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "FLR-01",
+            "occurrence": "floor.1",
+            "origin": [
+              0,
+              0,
+              3
+            ],
+            "yaw_Y": 0,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "TRS-01",
+            "occurrence": "truss",
+            "origin": [
+              1.5,
+              3.612,
+              0
+            ],
+            "yaw_Y": -90,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "TRM-01",
+            "occurrence": "front_foot",
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "yaw_Y": 0,
+            "first_rotate_Z": 0
+          },
+          {
+            "part": "TRM-01",
+            "occurrence": "rear_foot",
+            "origin": [
+              3,
+              0,
+              6
+            ],
+            "yaw_Y": 180,
+            "first_rotate_Z": 0
+          }
+        ]
+      }
+    }
+  ]
+}

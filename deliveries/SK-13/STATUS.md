@@ -12,4 +12,11 @@ Corrections: initial axle mapped to up instead of forward; corrected after raw q
 
 Existing 841-point perimeter/cabin route, 0.60 × 1.80 m proxy, 39 mm minimum visual clearance / 40 mm collision. Standing test: nearest grip at most .710 m away from an assumed shoulder point, not proof of an IK reach. Lamp trial only at (+.160,+1.433,−5.359), 15/15 sampled rear rays reached the lamp before the vessel. No active game light. Final socket, camera, moving controller, IK, materials, LOD switching and engine acceptance remain with CORE.
 
-Handoff views and browser receipt pending.
+| Candidate | Elevations | Materials & mesh | In place |
+|---|---|---|---|
+| SHP-09 | [Front](previews/HelmFront.webp) / [Side](previews/HelmSide.webp) / [Rear](previews/HelmRear.webp) | [Swatches](previews/HelmMaterials.webp) / [Wire](previews/HelmWire.webp) | [Helm](previews/HelmFit1.webp) |
+| SHP-12 | [Front](previews/LampFront.webp) / [Side](previews/LampSide.webp) / [Rear](previews/LampRear.webp) | [Swatches](previews/LampMaterials.webp) / [Wire](previews/LampWire.webp) | [Stern](previews/Lantern1.webp) |
+
+[Usage and open decisions](README.md) • [Editable generator](source/build.py) • [Reproduction and verification](source/fit.py)
+
+Player-scale and package evidence pending.

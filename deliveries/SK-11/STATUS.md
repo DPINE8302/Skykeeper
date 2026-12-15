@@ -1,5 +1,5 @@
 # SK-11 · Cloudwood Moss trail · Fern
-**Batch 02 · 2/2 modelled, exported, reimported and source-checked.** [Order #16](https://github.com/DPINE8302/Skykeeper/issues/16) · [Integration notes](README.md) · [v001 receipt](v001.json). Website transfer/readback pending with Alise. CORE owns Unity acceptance.
+**Batch 02 · 2/2 modelled, exported, reimported and source-checked.** [Order #16](https://github.com/DPINE8302/Skykeeper/issues/16) · [Integration notes](README.md) · [v001 receipt](v001.json). [OneDrive website fresh download](https://github.com/DPINE8302/Skykeeper/issues/16#issuecomment-7744042731) verified byte-for-byte by Alise. CORE owns Unity acceptance.
 
 ![Near models](Preview/SK-11_Showcase.jpg)
 
@@ -14,4 +14,5 @@
 
 New far bramble uses individually projected cane cards (one material, 10th map). Previous minimum projected overlap ≈.55; now [≈.68](Tests/silhouettes.json) over four directions. [33,240 position and UV corner signatures](Tests/corners.json) preserved, two packed masters reopened, [all 6 GLBs and 10 maps rebuilt identically](Tests/repeat.json). Source and scene checks in [README](README.md).
 
-**Release:** SK-11-v001.zip • 72 entries • 10,409,365 bytes • SHA-256 `1ae787f7f3a6e29fab4fb9f969faf7795b5fae13183cbb50a3cc6194a393dea7`. No production binary in Git. CORE: review URP mips/coverage, dense alpha overdraw, wind attachment continuity, switching distance, surface fit and path on the actual target hardware. No native or external verification asserted.
+**Release:** SK-11-v001.zip • 72 entries • 10,409,365 bytes • SHA-256 `1ae787f7f3a6e29fab4fb9f969faf7795b5fae13183cbb50a3cc6194a393dea7`. No production binary in Git. CORE: review URP mips/coverage, dense alpha overdraw, wind attachment continuity, switching distance, surface fit and path on the actual target hardware. No native verification asserted.
+

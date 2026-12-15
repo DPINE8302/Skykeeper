@@ -20,3 +20,9 @@ LOD0 front marker: eye at 1.612 m, 52° vertical field, calculated zero-glyph he
 ![Approach](preview/station.jpg)
 ![Numbered stops](preview/register.jpg)
 ![Diagnostic poses](preview/motion.jpg)
+
+## v001 • Staged for CORE review
+
+![The procession](preview/procession.jpg)
+
+[Private delivery receipt](v001.json) • 33,343,369 bytes • SHA-256 `32637e99fd7979fdd435db64e1b733d73cc411dea793a176a92a89cc05c580c9`. ZIP members read back byte-for-byte locally; 216 motion frames decoded; packed asset and stage reopened. No browser transfer or native acceptance claimed.

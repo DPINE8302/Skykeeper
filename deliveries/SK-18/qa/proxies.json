@@ -1,0 +1,28 @@
+[
+ {
+  "file": "AST-05_COL.glb",
+  "roles": {
+   "Fixed": 17,
+   "Motion": 3,
+   "Trigger": 1
+  },
+  "triangles": 536,
+  "pose_samples": 360,
+  "pairs": 1080,
+  "contact_poses": 0,
+  "first_hits": []
+ },
+ {
+  "file": "AST-10_COL.glb",
+  "roles": {
+   "Fixed": 14,
+   "Motion": 3,
+   "Trigger": 1
+  },
+  "triangles": 372,
+  "pose_samples": 360,
+  "pairs": 1080,
+  "contact_poses": 0,
+  "first_hits": []
+ }
+]

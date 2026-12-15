@@ -1,0 +1,68 @@
+[
+  {
+    "name": "AST-05_LOD0.glb",
+    "main_axis_values": 360,
+    "secondary_axis_values": 360,
+    "poses": 360,
+    "pairs": 1080,
+    "contacts": 0,
+    "first_failures": [],
+    "readout_checks": 8,
+    "readout_residual_m": 6.7e-08
+  },
+  {
+    "name": "AST-05_LOD1.glb",
+    "main_axis_values": 360,
+    "secondary_axis_values": 360,
+    "poses": 360,
+    "pairs": 1080,
+    "contacts": 0,
+    "first_failures": [],
+    "readout_checks": 8,
+    "readout_residual_m": 6.7e-08
+  },
+  {
+    "name": "AST-05_LOD2.glb",
+    "main_axis_values": 360,
+    "secondary_axis_values": 360,
+    "poses": 360,
+    "pairs": 1080,
+    "contacts": 0,
+    "first_failures": [],
+    "readout_checks": 8,
+    "readout_residual_m": 6.7e-08
+  },
+  {
+    "name": "AST-10_LOD0.glb",
+    "main_axis_values": 81,
+    "secondary_axis_values": 360,
+    "poses": 360,
+    "pairs": 1080,
+    "contacts": 0,
+    "first_failures": [],
+    "readout_checks": 41,
+    "readout_residual_m": 4.5e-08
+  },
+  {
+    "name": "AST-10_LOD1.glb",
+    "main_axis_values": 81,
+    "secondary_axis_values": 360,
+    "poses": 360,
+    "pairs": 1080,
+    "contacts": 0,
+    "first_failures": [],
+    "readout_checks": 41,
+    "readout_residual_m": 4.5e-08
+  },
+  {
+    "name": "AST-10_LOD2.glb",
+    "main_axis_values": 81,
+    "secondary_axis_values": 360,
+    "poses": 360,
+    "pairs": 1080,
+    "contacts": 0,
+    "first_failures": [],
+    "readout_checks": 41,
+    "readout_residual_m": 4.5e-08
+  }
+]

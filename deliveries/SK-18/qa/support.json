@@ -1,0 +1,122 @@
+[
+ {
+  "file": "AST-05_LOD0.glb",
+  "tests": {
+   "back_vs_moon": {
+    "parent_triangles": 9052,
+    "unresolved": 0,
+    "min_bound_mm": 3.0
+   },
+   "back_vs_hand": {
+    "parent_triangles": 9052,
+    "unresolved": 0,
+    "min_bound_mm": 3.93535
+   },
+   "moon_vs_hand": {
+    "parent_triangles": 6128,
+    "unresolved": 0,
+    "min_bound_mm": 9.0
+   }
+  }
+ },
+ {
+  "file": "AST-05_LOD1.glb",
+  "tests": {
+   "back_vs_moon": {
+    "parent_triangles": 3656,
+    "unresolved": 0,
+    "min_bound_mm": 3.0
+   },
+   "back_vs_hand": {
+    "parent_triangles": 3656,
+    "unresolved": 0,
+    "min_bound_mm": 3.93535
+   },
+   "moon_vs_hand": {
+    "parent_triangles": 2944,
+    "unresolved": 0,
+    "min_bound_mm": 9.0
+   }
+  }
+ },
+ {
+  "file": "AST-05_LOD2.glb",
+  "tests": {
+   "back_vs_moon": {
+    "parent_triangles": 856,
+    "unresolved": 0,
+    "min_bound_mm": 3.0
+   },
+   "back_vs_hand": {
+    "parent_triangles": 856,
+    "unresolved": 0,
+    "min_bound_mm": 3.93535
+   },
+   "moon_vs_hand": {
+    "parent_triangles": 896,
+    "unresolved": 0,
+    "min_bound_mm": 13.0
+   }
+  }
+ },
+ {
+  "file": "AST-10_LOD0.glb",
+  "tests": {
+   "frame_vs_index": {
+    "parent_triangles": 8916,
+    "unresolved": 0,
+    "min_bound_mm": 1.34126
+   },
+   "index_vs_wheel": {
+    "parent_triangles": 436,
+    "unresolved": 0,
+    "min_bound_mm": 3.0
+   },
+   "frame_vs_wheel": {
+    "parent_triangles": 8916,
+    "unresolved": 0,
+    "min_bound_mm": 15.6
+   }
+  }
+ },
+ {
+  "file": "AST-10_LOD1.glb",
+  "tests": {
+   "frame_vs_index": {
+    "parent_triangles": 3816,
+    "unresolved": 0,
+    "min_bound_mm": 1.26719
+   },
+   "index_vs_wheel": {
+    "parent_triangles": 244,
+    "unresolved": 0,
+    "min_bound_mm": 3.0
+   },
+   "frame_vs_wheel": {
+    "parent_triangles": 3816,
+    "unresolved": 0,
+    "min_bound_mm": 15.6
+   }
+  }
+ },
+ {
+  "file": "AST-10_LOD2.glb",
+  "tests": {
+   "frame_vs_index": {
+    "parent_triangles": 548,
+    "unresolved": 0,
+    "min_bound_mm": 1.0
+   },
+   "index_vs_wheel": {
+    "parent_triangles": 124,
+    "unresolved": 0,
+    "min_bound_mm": 3.0
+   },
+   "frame_vs_wheel": {
+    "parent_triangles": 548,
+    "unresolved": 0,
+    "min_bound_mm": 17.5
+   }
+  }
+ }
+]

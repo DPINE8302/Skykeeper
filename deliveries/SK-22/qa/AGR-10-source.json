@@ -1,0 +1,45 @@
+{
+  "id": "AGR-10",
+  "editor": "4.3.2",
+  "packed": [
+    "Orchard_base.png",
+    "Orchard_normal.png",
+    "Orchard_orm.png"
+  ],
+  "lod": {
+    "0": {
+      "closed_editable_members": 102,
+      "triangles": 2440,
+      "ground": [
+        "East foot",
+        "East shoe",
+        "East shoe.001",
+        "West foot",
+        "West shoe",
+        "West shoe.001"
+      ],
+      "reachable_by_triangle_contact": 102,
+      "detached": []
+    },
+    "1": {
+      "closed_editable_members": 50,
+      "triangles": 696,
+      "ground": [
+        "East foot.001",
+        "West foot.001"
+      ],
+      "reachable_by_triangle_contact": 50,
+      "detached": []
+    },
+    "2": {
+      "closed_editable_members": 20,
+      "triangles": 240,
+      "ground": [
+        "East support",
+        "West support"
+      ],
+      "reachable_by_triangle_contact": 20,
+      "detached": []
+    }
+  }
+}

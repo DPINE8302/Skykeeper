@@ -27,3 +27,18 @@ Private annotated stock views, wire, scale, source, measured fresh GLB checks, v
 - [AGR-10 front](proof/AGR-10-front.jpg) · [side](proof/AGR-10-side.jpg) · [rear](proof/AGR-10-rear.jpg) · [wire](proof/AGR-10-wire.jpg) · [scupper](proof/AGR-10-detail.jpg) · [bed](proof/AGR-10-invert.jpg)
 
 Next: private contact and visitor studies; active context uses Fern’s consented TRE-02 as a reference, not an assigned deliverable.
+
+## 17:52 UTC • archive handoff
+AGR-09 and AGR-10 → modelled → exported → reimported → isolated grade check → [private evidence](README.md) → sealed. **STAGED; OneDrive upload and fresh downloaded SHA verification pending with Alise**. Two IDs only, not Unity-approved.
+
+```json
+{
+  "order": "SK-22",
+  "revision": "001",
+  "bytes": 34353264,
+  "sha256": "fa6f097cc7dfe8c719559b1eec3a7bb2b2e645ed0c6ea1cf434b73c299e8f074",
+  "relativePath": "01 - Incoming/Batch-04/SK-22/SK-22-v001.zip"
+}
+```
+
+[Context](proof/Lane-context.jpg) uses the authorised hash-checked SK-05 tree only as a reference. [Camera](proof/route.gif) uses the measured path with a simplified inspection grid. Corrected the diagnostic rasterizer’s V convention and camera turn before sealing. CORE to verify native import, lighting, movement, actual grade and discharge. No changes to shared systems, terrain or world water.

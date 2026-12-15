@@ -1,0 +1,149 @@
+[
+  {
+    "file": "AST-03_LOD0.glb",
+    "sha256": "a8d1c3f28c1a31195b4153cb5501517ea7e2cadf5850bd4f6ba5c107604d0595",
+    "triangles": 17436,
+    "surfaces": {
+      "MAT-04 | Brass": 3144,
+      "MAT-08 | Bronze": 3528,
+      "MAT-04 | Burnish": 7580,
+      "MAT-06 | Ember": 440,
+      "MAT-01 | Ashlar": 1188,
+      "MAT-03 | Lapis": 420,
+      "MAT-42 | Light": 624,
+      "MAT-11 | Tide": 512
+    },
+    "images": 16,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 512.48,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "Turn | Ember_Y",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Fixed | astral drum",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | Index_Y",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | Ivory_Y",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | Tide_Y",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  },
+  {
+    "file": "AST-03_LOD1.glb",
+    "sha256": "fa430523fc92214f2d277aa3ecdf1dec611e6a0cd3ce0e6a72d2a5c5f3cb34fd",
+    "triangles": 6044,
+    "surfaces": {
+      "MAT-04 | Brass": 1200,
+      "MAT-08 | Bronze": 354,
+      "MAT-04 | Burnish": 3046,
+      "MAT-06 | Ember": 196,
+      "MAT-01 | Ashlar": 560,
+      "MAT-03 | Lapis": 118,
+      "MAT-42 | Light": 324,
+      "MAT-11 | Tide": 246
+    },
+    "images": 16,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 512.09,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "Turn | Ember_Y.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Fixed | astral drum.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | Index_Y.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | Ivory_Y.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | Tide_Y.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  },
+  {
+    "file": "AST-03_LOD2.glb",
+    "sha256": "ac2e434bf2062986c78d67b0468aadb8c720cffe427c910889173b5a5647b80a",
+    "triangles": 1228,
+    "surfaces": {
+      "MAT-04 | Brass": 528,
+      "MAT-06 | Ember": 72,
+      "MAT-01 | Ashlar": 114,
+      "MAT-08 | Bronze": 130,
+      "MAT-04 | Burnish": 138,
+      "MAT-03 | Lapis": 60,
+      "MAT-42 | Light": 100,
+      "MAT-11 | Tide": 86
+    },
+    "images": 16,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 512.25,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "Turn | Ember_Y.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Fixed | astral drum.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | Index_Y.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | Ivory_Y.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | Tide_Y.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  }
+]

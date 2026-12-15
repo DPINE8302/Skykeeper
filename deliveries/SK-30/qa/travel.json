@@ -1,0 +1,87 @@
+[
+  {
+    "file": "AST-03_LOD0.glb",
+    "rotation_axes": [
+      "Ember_Y",
+      "Tide_Y",
+      "Ivory_Y",
+      "Index_Y"
+    ],
+    "pairs_per_step": 10,
+    "group_pair_tests": 3600,
+    "contacts": 0,
+    "first_contacts": [],
+    "proxy_roles": {},
+    "front_index_ray_clear_of_individual_orbit_and_fixed_geometry": 360,
+    "front_00_cap_pair_ray_clear": 360,
+    "near_index_ray_range_parked_orbits": [
+      -67,
+      67
+    ],
+    "near_index_ray_count_parked_orbits": 260
+  },
+  {
+    "file": "AST-03_LOD1.glb",
+    "rotation_axes": [
+      "Ember_Y",
+      "Tide_Y",
+      "Ivory_Y",
+      "Index_Y"
+    ],
+    "pairs_per_step": 10,
+    "group_pair_tests": 3600,
+    "contacts": 0,
+    "first_contacts": [],
+    "proxy_roles": {},
+    "front_index_ray_clear_of_individual_orbit_and_fixed_geometry": 360,
+    "front_00_cap_pair_ray_clear": 360,
+    "near_index_ray_range_parked_orbits": [
+      -67,
+      67
+    ],
+    "near_index_ray_count_parked_orbits": 263
+  },
+  {
+    "file": "AST-03_LOD2.glb",
+    "rotation_axes": [
+      "Ember_Y",
+      "Tide_Y",
+      "Ivory_Y",
+      "Index_Y"
+    ],
+    "pairs_per_step": 10,
+    "group_pair_tests": 3600,
+    "contacts": 0,
+    "first_contacts": [],
+    "proxy_roles": {},
+    "front_index_ray_clear_of_individual_orbit_and_fixed_geometry": 360,
+    "front_00_cap_pair_ray_clear": 360,
+    "near_index_ray_range_parked_orbits": [
+      -114,
+      119
+    ],
+    "near_index_ray_count_parked_orbits": 323
+  },
+  {
+    "file": "AST-03_COL.glb",
+    "rotation_axes": [
+      "Ember_Y",
+      "Tide_Y",
+      "Ivory_Y",
+      "Index_Y"
+    ],
+    "pairs_per_step": 10,
+    "group_pair_tests": 3600,
+    "contacts": 0,
+    "first_contacts": [],
+    "proxy_roles": {
+      "Fixed": 6,
+      "Motion": 10,
+      "Trigger": 1
+    },
+    "front_index_ray_clear_of_individual_orbit_and_fixed_geometry": null,
+    "front_00_cap_pair_ray_clear": null,
+    "near_index_ray_range_parked_orbits": null,
+    "near_index_ray_count_parked_orbits": null
+  }
+]

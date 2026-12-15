@@ -1,0 +1,296 @@
+[
+  {
+    "file": "AST-03_LOD0.glb",
+    "bounds": [
+      [
+        -0.7,
+        0.7
+      ],
+      [
+        0.0,
+        1.6
+      ],
+      [
+        -0.7,
+        0.7
+      ]
+    ],
+    "dimensions": [
+      1.4,
+      1.6,
+      1.4
+    ],
+    "triangles": 17436,
+    "meshes": [
+      "Turn | Ember_Y",
+      "Fixed | astral drum",
+      "Turn | Index_Y",
+      "Turn | Ivory_Y",
+      "Turn | Tide_Y"
+    ],
+    "nodes": {
+      "AST-03_LOD0": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Ember_Y": [
+        0.0,
+        1.055,
+        -0.0
+      ],
+      "Centre_Ember": [
+        0.225602,
+        1.25,
+        0.146508
+      ],
+      "Index_Y": [
+        0.0,
+        0.854,
+        -0.0
+      ],
+      "Index_Tip": [
+        0.0,
+        0.854,
+        0.618
+      ],
+      "Ivory_Y": [
+        0.0,
+        0.915,
+        -0.0
+      ],
+      "Centre_Ivory": [
+        0.541972,
+        1.232,
+        -0.252726
+      ],
+      "Sight_Centre": [
+        0.0,
+        1.375,
+        -0.0
+      ],
+      "Socket_Floor": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Socket_Use": [
+        0.0,
+        0.789,
+        0.699
+      ],
+      "Tide_Y": [
+        0.0,
+        0.982,
+        -0.0
+      ],
+      "Centre_Tide": [
+        -0.374554,
+        1.306,
+        0.166762
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 16,
+    "missingImages": []
+  },
+  {
+    "file": "AST-03_LOD1.glb",
+    "bounds": [
+      [
+        -0.7,
+        0.7
+      ],
+      [
+        0.0,
+        1.6
+      ],
+      [
+        -0.7,
+        0.7
+      ]
+    ],
+    "dimensions": [
+      1.4,
+      1.6,
+      1.4
+    ],
+    "triangles": 6044,
+    "meshes": [
+      "Turn | Ember_Y",
+      "Fixed | astral drum",
+      "Turn | Index_Y",
+      "Turn | Ivory_Y",
+      "Turn | Tide_Y"
+    ],
+    "nodes": {
+      "AST-03_LOD1": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Ember_Y": [
+        0.0,
+        1.055,
+        -0.0
+      ],
+      "Centre_Ember": [
+        0.225602,
+        1.25,
+        0.146508
+      ],
+      "Index_Y": [
+        0.0,
+        0.854,
+        -0.0
+      ],
+      "Index_Tip": [
+        0.0,
+        0.854,
+        0.618
+      ],
+      "Ivory_Y": [
+        0.0,
+        0.915,
+        -0.0
+      ],
+      "Centre_Ivory": [
+        0.541972,
+        1.232,
+        -0.252726
+      ],
+      "Sight_Centre": [
+        0.0,
+        1.375,
+        -0.0
+      ],
+      "Socket_Floor": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Socket_Use": [
+        0.0,
+        0.789,
+        0.699
+      ],
+      "Tide_Y": [
+        0.0,
+        0.982,
+        -0.0
+      ],
+      "Centre_Tide": [
+        -0.374554,
+        1.306,
+        0.166762
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 16,
+    "missingImages": []
+  },
+  {
+    "file": "AST-03_LOD2.glb",
+    "bounds": [
+      [
+        -0.7,
+        0.7
+      ],
+      [
+        0.0,
+        1.6
+      ],
+      [
+        -0.7,
+        0.7
+      ]
+    ],
+    "dimensions": [
+      1.4,
+      1.6,
+      1.4
+    ],
+    "triangles": 1228,
+    "meshes": [
+      "Turn | Ember_Y",
+      "Fixed | astral drum",
+      "Turn | Index_Y",
+      "Turn | Ivory_Y",
+      "Turn | Tide_Y"
+    ],
+    "nodes": {
+      "AST-03_LOD2": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Ember_Y": [
+        0.0,
+        1.055,
+        -0.0
+      ],
+      "Centre_Ember": [
+        0.225602,
+        1.25,
+        0.146508
+      ],
+      "Index_Y": [
+        0.0,
+        0.854,
+        -0.0
+      ],
+      "Index_Tip": [
+        0.0,
+        0.854,
+        0.618
+      ],
+      "Ivory_Y": [
+        0.0,
+        0.915,
+        -0.0
+      ],
+      "Centre_Ivory": [
+        0.541972,
+        1.232,
+        -0.252726
+      ],
+      "Sight_Centre": [
+        0.0,
+        1.375,
+        -0.0
+      ],
+      "Socket_Floor": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Socket_Use": [
+        0.0,
+        0.789,
+        0.699
+      ],
+      "Tide_Y": [
+        0.0,
+        0.982,
+        -0.0
+      ],
+      "Centre_Tide": [
+        -0.374554,
+        1.306,
+        0.166762
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 16,
+    "missingImages": []
+  }
+]

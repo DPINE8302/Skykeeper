@@ -1,0 +1,305 @@
+{
+  "SHP-01_LOD0.glb": {
+    "root": [
+      [
+        "Cutter_WL",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "embedded_images": 3,
+    "external_uris": [],
+    "sockets": {
+      "SKT_Board_STBD": [
+        2.0,
+        0.7,
+        0.9
+      ],
+      "SKT_Bow": [
+        0.0,
+        1.72,
+        5.385
+      ],
+      "SKT_Fin_Hinge_L": [
+        -1.93,
+        0.745,
+        2.38
+      ],
+      "SKT_Fin_Hinge_R": [
+        1.93,
+        0.745,
+        2.38
+      ],
+      "SKT_Helm": [
+        0.41,
+        0.7,
+        1.61
+      ],
+      "SKT_MastFoot": [
+        0.0,
+        0.7,
+        2.61
+      ],
+      "SKT_Rudder": [
+        0.0,
+        0.44,
+        -5.45
+      ]
+    },
+    "primitives": 5,
+    "tangents": true,
+    "parts": {
+      "SHP-01_LOD0": {
+        "min": [
+          -2.0,
+          -0.78,
+          -5.5
+        ],
+        "max": [
+          2.0,
+          1.72,
+          5.5
+        ],
+        "size": [
+          4.0,
+          2.5,
+          11.0
+        ],
+        "tri": 18392,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -14.023794174194336,
+              35.39418411254883
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.00021219253540039062,
+              0.9997878074645996
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-05 \u2022 Keel tar",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-05 \u2022 Oak",
+          "MAT-11 \u2022 Marine teal"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      }
+    }
+  },
+  "SHP-01_LOD1.glb": {
+    "root": [
+      [
+        "Cutter_WL",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "embedded_images": 3,
+    "external_uris": [],
+    "sockets": {
+      "SKT_Board_STBD": [
+        2.0,
+        0.7,
+        0.9
+      ],
+      "SKT_Bow": [
+        0.0,
+        1.72,
+        5.385
+      ],
+      "SKT_Fin_Hinge_L": [
+        -1.93,
+        0.745,
+        2.38
+      ],
+      "SKT_Fin_Hinge_R": [
+        1.93,
+        0.745,
+        2.38
+      ],
+      "SKT_Helm": [
+        0.41,
+        0.7,
+        1.61
+      ],
+      "SKT_MastFoot": [
+        0.0,
+        0.7,
+        2.61
+      ],
+      "SKT_Rudder": [
+        0.0,
+        0.44,
+        -5.45
+      ]
+    },
+    "primitives": 5,
+    "tangents": true,
+    "parts": {
+      "SHP-01_LOD1": {
+        "min": [
+          -2.0,
+          -0.78,
+          -5.5
+        ],
+        "max": [
+          2.0,
+          1.72,
+          5.5
+        ],
+        "size": [
+          4.0,
+          2.5,
+          11.0
+        ],
+        "tri": 5040,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -14.023797035217285,
+              35.106998443603516
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.0002440810203552246,
+              0.9997559189796448
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-05 \u2022 Keel tar",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-05 \u2022 Oak",
+          "MAT-11 \u2022 Marine teal"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      }
+    }
+  },
+  "SHP-01_LOD2.glb": {
+    "root": [
+      [
+        "Cutter_WL",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "embedded_images": 3,
+    "external_uris": [],
+    "sockets": {
+      "SKT_Board_STBD": [
+        2.0,
+        0.7,
+        0.9
+      ],
+      "SKT_Bow": [
+        0.0,
+        1.72,
+        5.385
+      ],
+      "SKT_Fin_Hinge_L": [
+        -1.93,
+        0.745,
+        2.38
+      ],
+      "SKT_Fin_Hinge_R": [
+        1.93,
+        0.745,
+        2.38
+      ],
+      "SKT_Helm": [
+        0.41,
+        0.7,
+        1.61
+      ],
+      "SKT_MastFoot": [
+        0.0,
+        0.7,
+        2.61
+      ],
+      "SKT_Rudder": [
+        0.0,
+        0.44,
+        -5.45
+      ]
+    },
+    "primitives": 5,
+    "tangents": true,
+    "parts": {
+      "SHP-01_LOD2": {
+        "min": [
+          -2.0,
+          -0.78,
+          -5.5
+        ],
+        "max": [
+          2.0,
+          1.72,
+          5.5
+        ],
+        "size": [
+          4.0,
+          2.5,
+          11.0
+        ],
+        "tri": 1908,
+        "UV": [
+          {
+            "finite": true,
+            "range": [
+              -14.023797035217285,
+              34.981075286865234
+            ],
+            "zero": 0
+          },
+          {
+            "finite": true,
+            "range": [
+              0.0002720952033996582,
+              0.9997279047966003
+            ],
+            "zero": 0
+          }
+        ],
+        "materials": [
+          "MAT-08 \u2022 Bronze",
+          "MAT-05 \u2022 Keel tar",
+          "MAT-04 \u2022 Brushed brass",
+          "MAT-05 \u2022 Oak",
+          "MAT-11 \u2022 Marine teal"
+        ],
+        "zero_area": 0,
+        "bad_normals": 0,
+        "finite_positions": true
+      }
+    }
+  }
+}

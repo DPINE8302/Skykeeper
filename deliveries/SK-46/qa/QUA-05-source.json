@@ -1,0 +1,42 @@
+{
+  "id": "QUA-05",
+  "editor": "4.3.2",
+  "packed": [
+    "MAT-05_End_color.png",
+    "MAT-05_End_normal.png",
+    "MAT-05_Long_color.png",
+    "MAT-05_Long_normal.png"
+  ],
+  "lod": {
+    "0": {
+      "closed_editable_members": 132,
+      "triangles": 8030,
+      "ground": [
+        "Transverse oak bearer",
+        "Transverse oak bearer.001"
+      ],
+      "reachable_by_triangle_contact": 132,
+      "detached": []
+    },
+    "1": {
+      "closed_editable_members": 85,
+      "triangles": 1712,
+      "ground": [
+        "Transverse oak bearer.002",
+        "Transverse oak bearer.003"
+      ],
+      "reachable_by_triangle_contact": 85,
+      "detached": []
+    },
+    "2": {
+      "closed_editable_members": 49,
+      "triangles": 944,
+      "ground": [
+        "Transverse oak bearer.004",
+        "Transverse oak bearer.005"
+      ],
+      "reachable_by_triangle_contact": 49,
+      "detached": []
+    }
+  }
+}

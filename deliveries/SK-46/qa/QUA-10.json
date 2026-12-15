@@ -1,0 +1,231 @@
+{
+  "id": "QUA-10",
+  "Blender": "4.3.2",
+  "units": "metre, Y up",
+  "environment": "Cloud / clean Blender import (not Unity)",
+  "LOD0": {
+    "file": "QUA-10.glb",
+    "sha256": "49ad80f3ef0224d44579bd7d20360d891fed6ec7203f836d1ff18e87994d9dab",
+    "triangles": 4288,
+    "bounds": [
+      [
+        -0.5,
+        0.7,
+        -0.5
+      ],
+      [
+        0.5,
+        8.7,
+        0.5
+      ]
+    ],
+    "XYZ": [
+      1.0,
+      8.0,
+      1.0
+    ],
+    "texels_per_m_wood_area_mean": 510.59,
+    "degenerate_faces": 0,
+    "degenerate_uv_triangles": 0,
+    "images": 4,
+    "external_files": 0,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "sockets": {
+      "SOCKET_BITT": [
+        0.0,
+        2.291,
+        0.107
+      ],
+      "SOCKET_DECK": [
+        0.0,
+        0.7,
+        -0.0
+      ],
+      "SOCKET_EYE": [
+        0.0,
+        8.451,
+        -0.0
+      ]
+    },
+    "materials": [
+      "MAT-05.Long",
+      "MAT-05.End",
+      "MAT-04.Honey bronze",
+      "Cordage.Raw flax",
+      "Metal.Weathered collar"
+    ],
+    "bearing_samples": 1495
+  },
+  "LOD1": {
+    "file": "QUA-10_LOD1.glb",
+    "sha256": "b96b73f89befbdf7691750ada19cbeac830cec338d698a54001e2e333c2fc7ff",
+    "triangles": 1072,
+    "bounds": [
+      [
+        -0.5,
+        0.7,
+        -0.5
+      ],
+      [
+        0.5,
+        8.7,
+        0.5
+      ]
+    ],
+    "XYZ": [
+      1.0,
+      8.0,
+      1.0
+    ],
+    "texels_per_m_wood_area_mean": 511.99,
+    "degenerate_faces": 0,
+    "degenerate_uv_triangles": 0,
+    "images": 4,
+    "external_files": 0,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "sockets": {
+      "SOCKET_BITT": [
+        0.0,
+        2.291,
+        0.107
+      ],
+      "SOCKET_DECK": [
+        0.0,
+        0.7,
+        -0.0
+      ],
+      "SOCKET_EYE": [
+        0.0,
+        8.451,
+        -0.0
+      ]
+    },
+    "materials": [
+      "MAT-05.Long",
+      "MAT-05.End",
+      "MAT-04.Honey bronze",
+      "Cordage.Raw flax",
+      "Metal.Weathered collar"
+    ],
+    "bearing_samples": 1495
+  },
+  "LOD2": {
+    "file": "QUA-10_LOD2.glb",
+    "sha256": "24915b91a4a9db78855b6a5cbb0ac9ebb41d49eb1e30f23729fa25db311820ac",
+    "triangles": 436,
+    "bounds": [
+      [
+        -0.5,
+        0.7,
+        -0.5
+      ],
+      [
+        0.5,
+        8.7,
+        0.5
+      ]
+    ],
+    "XYZ": [
+      1.0,
+      8.0,
+      1.0
+    ],
+    "texels_per_m_wood_area_mean": 511.99,
+    "degenerate_faces": 0,
+    "degenerate_uv_triangles": 0,
+    "images": 4,
+    "external_files": 0,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "sockets": {
+      "SOCKET_BITT": [
+        0.0,
+        2.291,
+        0.107
+      ],
+      "SOCKET_DECK": [
+        0.0,
+        0.7,
+        -0.0
+      ],
+      "SOCKET_EYE": [
+        0.0,
+        8.451,
+        -0.0
+      ]
+    },
+    "materials": [
+      "MAT-05.Long",
+      "MAT-05.End",
+      "MAT-04.Honey bronze",
+      "Cordage.Raw flax",
+      "Metal.Weathered collar"
+    ],
+    "bearing_samples": 1495
+  },
+  "collider": {
+    "file": "QUA-10_Collision.glb",
+    "sha256": "3db93d2a52b58b2d05093d17de387e5b0f9e6c7f410dd91a85843320d62e2e59",
+    "triangles": 24,
+    "bounds": [
+      [
+        -0.5,
+        0.7,
+        -0.5
+      ],
+      [
+        0.5,
+        8.7,
+        0.5
+      ]
+    ],
+    "XYZ": [
+      1.0,
+      8.0,
+      1.0
+    ],
+    "boxes": {
+      "UCX_QUA-10_Seat": [
+        [
+          -0.5,
+          0.7,
+          -0.5
+        ],
+        [
+          0.5,
+          2.59,
+          0.5
+        ]
+      ],
+      "UCX_QUA-10_Stave": [
+        [
+          -0.285,
+          2.59,
+          -0.4
+        ],
+        [
+          0.285,
+          8.7,
+          0.4
+        ]
+      ]
+    }
+  }
+}

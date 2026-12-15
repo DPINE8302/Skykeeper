@@ -1,0 +1,432 @@
+{
+  "id": "QUA-05",
+  "Blender": "4.3.2",
+  "units": "metre, Y up",
+  "environment": "Cloud / clean Blender import (not Unity)",
+  "LOD0": {
+    "file": "QUA-05.glb",
+    "sha256": "b4c655aff3167ea8d8301acd49eae76245cf9094fb66d832be6d153996f86457",
+    "triangles": 8030,
+    "bounds": [
+      [
+        -2.5,
+        0.7,
+        -1.4
+      ],
+      [
+        2.5,
+        7.7,
+        2.6
+      ]
+    ],
+    "XYZ": [
+      5.0,
+      7.0,
+      4.0
+    ],
+    "texels_per_m_wood_area_mean": 510.93,
+    "degenerate_faces": 0,
+    "degenerate_uv_triangles": 0,
+    "images": 4,
+    "external_files": 0,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "sockets": {
+      "SOCKET_LOAD_0": [
+        0.0,
+        3.983,
+        2.406
+      ],
+      "SOCKET_SHEAVE_0": [
+        0.0,
+        7.36,
+        2.26
+      ],
+      "SOCKET_BEARING": [
+        0.0,
+        4.015,
+        -0.0
+      ],
+      "SOCKET_DECK": [
+        0.0,
+        0.7,
+        -0.0
+      ],
+      "SOCKET_HEEL_EN": [
+        2.025,
+        0.7,
+        -1.18
+      ],
+      "SOCKET_HEEL_ES": [
+        2.025,
+        0.7,
+        1.18
+      ],
+      "SOCKET_HEEL_WN": [
+        -2.025,
+        0.7,
+        -1.18
+      ],
+      "SOCKET_HEEL_WS": [
+        -2.025,
+        0.7,
+        1.18
+      ]
+    },
+    "materials": [
+      "MAT-05.Long",
+      "MAT-05.End",
+      "MAT-04.Honey bronze",
+      "Cordage.Raw flax",
+      "Metal.Weathered collar"
+    ],
+    "bearing_samples": 1170,
+    "slew": [
+      {
+        "frame": 1,
+        "XYZ": [
+          0.0,
+          3.983,
+          2.406
+        ]
+      },
+      {
+        "frame": 49,
+        "XYZ": [
+          -1.05472,
+          3.983,
+          2.1625
+        ]
+      },
+      {
+        "frame": 97,
+        "XYZ": [
+          0.0,
+          3.983,
+          2.406
+        ]
+      },
+      {
+        "frame": 145,
+        "XYZ": [
+          1.05472,
+          3.983,
+          2.1625
+        ]
+      },
+      {
+        "frame": 193,
+        "XYZ": [
+          0.0,
+          3.983,
+          2.406
+        ]
+      }
+    ]
+  },
+  "LOD1": {
+    "file": "QUA-05_LOD1.glb",
+    "sha256": "6b55bcad5043b94303e0ac07d83738f5282eb246c8c6d01c6b1b7d825eb27663",
+    "triangles": 1712,
+    "bounds": [
+      [
+        -2.5,
+        0.7,
+        -1.4
+      ],
+      [
+        2.5,
+        7.7,
+        2.6
+      ]
+    ],
+    "XYZ": [
+      5.0,
+      7.0,
+      4.0
+    ],
+    "texels_per_m_wood_area_mean": 512.0,
+    "degenerate_faces": 0,
+    "degenerate_uv_triangles": 0,
+    "images": 4,
+    "external_files": 0,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "sockets": {
+      "SOCKET_LOAD_1": [
+        0.0,
+        3.983,
+        2.406
+      ],
+      "SOCKET_SHEAVE_1": [
+        0.0,
+        7.36,
+        2.26
+      ],
+      "SOCKET_BEARING": [
+        0.0,
+        4.015,
+        -0.0
+      ],
+      "SOCKET_DECK": [
+        0.0,
+        0.7,
+        -0.0
+      ],
+      "SOCKET_HEEL_EN": [
+        2.025,
+        0.7,
+        -1.18
+      ],
+      "SOCKET_HEEL_ES": [
+        2.025,
+        0.7,
+        1.18
+      ],
+      "SOCKET_HEEL_WN": [
+        -2.025,
+        0.7,
+        -1.18
+      ],
+      "SOCKET_HEEL_WS": [
+        -2.025,
+        0.7,
+        1.18
+      ]
+    },
+    "materials": [
+      "MAT-05.Long",
+      "MAT-05.End",
+      "MAT-04.Honey bronze",
+      "Cordage.Raw flax",
+      "Metal.Weathered collar"
+    ],
+    "bearing_samples": 1170,
+    "slew": [
+      {
+        "frame": 1,
+        "XYZ": [
+          0.0,
+          3.983,
+          2.406
+        ]
+      },
+      {
+        "frame": 49,
+        "XYZ": [
+          -1.05472,
+          3.983,
+          2.1625
+        ]
+      },
+      {
+        "frame": 97,
+        "XYZ": [
+          0.0,
+          3.983,
+          2.406
+        ]
+      },
+      {
+        "frame": 145,
+        "XYZ": [
+          1.05472,
+          3.983,
+          2.1625
+        ]
+      },
+      {
+        "frame": 193,
+        "XYZ": [
+          0.0,
+          3.983,
+          2.406
+        ]
+      }
+    ]
+  },
+  "LOD2": {
+    "file": "QUA-05_LOD2.glb",
+    "sha256": "9c50a4a6691d6a965f2e128c1151bfe6deeff5ad85ddc25429e04d0378d88c20",
+    "triangles": 944,
+    "bounds": [
+      [
+        -2.5,
+        0.7,
+        -1.4
+      ],
+      [
+        2.5,
+        7.7,
+        2.6
+      ]
+    ],
+    "XYZ": [
+      5.0,
+      7.0,
+      4.0
+    ],
+    "texels_per_m_wood_area_mean": 512.0,
+    "degenerate_faces": 0,
+    "degenerate_uv_triangles": 0,
+    "images": 4,
+    "external_files": 0,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "sockets": {
+      "SOCKET_LOAD_2": [
+        0.0,
+        3.983,
+        2.406
+      ],
+      "SOCKET_SHEAVE_2": [
+        0.0,
+        7.36,
+        2.26
+      ],
+      "SOCKET_BEARING": [
+        0.0,
+        4.015,
+        -0.0
+      ],
+      "SOCKET_DECK": [
+        0.0,
+        0.7,
+        -0.0
+      ],
+      "SOCKET_HEEL_EN": [
+        2.025,
+        0.7,
+        -1.18
+      ],
+      "SOCKET_HEEL_ES": [
+        2.025,
+        0.7,
+        1.18
+      ],
+      "SOCKET_HEEL_WN": [
+        -2.025,
+        0.7,
+        -1.18
+      ],
+      "SOCKET_HEEL_WS": [
+        -2.025,
+        0.7,
+        1.18
+      ]
+    },
+    "materials": [
+      "MAT-05.Long",
+      "MAT-05.End",
+      "MAT-04.Honey bronze",
+      "Cordage.Raw flax",
+      "Metal.Weathered collar"
+    ],
+    "bearing_samples": 1170,
+    "slew": [
+      {
+        "frame": 1,
+        "XYZ": [
+          0.0,
+          3.983,
+          2.406
+        ]
+      },
+      {
+        "frame": 49,
+        "XYZ": [
+          -1.05472,
+          3.983,
+          2.1625
+        ]
+      },
+      {
+        "frame": 97,
+        "XYZ": [
+          0.0,
+          3.983,
+          2.406
+        ]
+      },
+      {
+        "frame": 145,
+        "XYZ": [
+          1.05472,
+          3.983,
+          2.1625
+        ]
+      },
+      {
+        "frame": 193,
+        "XYZ": [
+          0.0,
+          3.983,
+          2.406
+        ]
+      }
+    ]
+  },
+  "collider": {
+    "file": "QUA-05_Collision.glb",
+    "sha256": "d15aa524398cba74d4ed0c133313a9f9682d3fead72dd1ba540eac4e15b53c71",
+    "triangles": 24,
+    "bounds": [
+      [
+        -2.5,
+        0.7,
+        -1.4
+      ],
+      [
+        2.5,
+        4.3,
+        1.4
+      ]
+    ],
+    "XYZ": [
+      5.0,
+      3.6,
+      2.8
+    ],
+    "boxes": {
+      "UCX_QUA-05_Cap": [
+        [
+          -1.17,
+          3.884,
+          -1.17
+        ],
+        [
+          1.17,
+          4.3,
+          1.17
+        ]
+      ],
+      "UCX_QUA-05_Trestle": [
+        [
+          -2.5,
+          0.7,
+          -1.4
+        ],
+        [
+          2.5,
+          3.884,
+          1.4
+        ]
+      ]
+    }
+  }
+}

@@ -11,3 +11,5 @@ SK-08 v001 prerequisite: #33, local ZIP SHA-256 3581e95084d7265b46542a5776ad884f
 |ROF-07|Verge tiles|3 × .25 × .25|MAT-06|
 
 Controlled 3 m ridge × two opposing 3 m runs; nominal eave on top of the proven 3.6 m wall, half gables at one section end. Preserve glTF Y up, X ridge, Z up the first pitch. Prove closure, human clearance and load-contact surfaces, not structural adequacy. Identify candidate TRS-01 / 02 / 03 / 04 interfaces for CORE without fabricating them. A 6 m section is not authority to alter the 18 × 15 m L-02 plan or its roof design.
+
+17:31 UTC · Four original parts authored, five packed .blend files reopened including the isolated assembly. Twelve separate GLBs passed individual Blender reimports at intended bounds. Triangles L0 / L1 / L2: ROF-01 9,664 / 3,232 / 476; ROF-02 7,068 / 2,140 / 764; ROF-06 2,500 / 964 / 348; ROF-07 6,824 / 2,200 / 624. Fixed quantized vertex tint wrapping and compensated bevel loss on caps. [Geometry](previews/Geometry.jpg) · [Orthos](previews/Orthos.jpg) · [Individual tests](Tests/reimport.json). Next: bearing/closure, player-scale section and private archive.

@@ -1,0 +1,143 @@
+{
+  "variant": "Glass",
+  "verified_sources": {
+    "SK-01_LOD0.glb": "482975515f6587c4ae4993c8646e15514a6eab62f6c558333fb1e3c70a5db629",
+    "SHP-09_LOD0.glb": "2d6aef959d867b8e89d21f0c614bf51bc72787b2f38d4426a2b92ff36272ab62",
+    "SHP-04_Motion.glb": "579228a6a19bd921b8a36569c70624cf9300841721230f7e35eba3934931018f",
+    "SHP-05_Motion.glb": "1cafd4ef4e74cff82e99755a554c66553a069822ca7a5724053c01b4f9504e6a",
+    "SHP-02_LOD0.glb": "661c61e501ca5c258b5f5863b63df1f49030b78c92fc8db829bdbe5131319e20"
+  },
+  "recipe": {
+    "textures_linear_float32_sha": {
+      "Pane": "d2187d1238412ed02e1d90aa52e4e7f481de5281d8b52e6b33af3f45f0ecf85d",
+      "Relief": "6ecc327efcb65d9d645e5b2e22108a89109c96236626bd687c33dea71b5c192f",
+      "Patina": "276967715c3c39431f96eea39b4d7a59e65d5febd966a68b13e2600a35c7ef44"
+    },
+    "palette": {
+      "glass": "376861",
+      "glow": "8fafa0",
+      "edge": "162f2f",
+      "metal": "66513b",
+      "deck": "574a3c",
+      "oxide": "547b70",
+      "rub": "c89f62",
+      "width": 0.942,
+      "rise": 0.89
+    },
+    "projection_px_per_m": 512,
+    "local_data_only": true,
+    "opacity": 1,
+    "transmission": 0
+  },
+  "object_slot_changes": [
+    [
+      "SHP-02_LOD0",
+      0,
+      [
+        "DATA",
+        "MAT-08 \u2022 Bronze.002"
+      ],
+      [
+        "OBJECT",
+        "SK37 Glass / MAT-08 \u2022 Bronze.002"
+      ]
+    ],
+    [
+      "SHP-02_LOD0",
+      2,
+      [
+        "DATA",
+        "MAT-04 \u2022 Brushed brass.002"
+      ],
+      [
+        "OBJECT",
+        "SK37 Glass / MAT-04 \u2022 Brushed brass.002"
+      ]
+    ],
+    [
+      "SHP-02_LOD0",
+      3,
+      [
+        "DATA",
+        "MAT-03 \u2022 Lapis enamel.001"
+      ],
+      [
+        "OBJECT",
+        "SK37 Glass / MAT-03 \u2022 Lapis enamel.001"
+      ]
+    ]
+  ],
+  "mesh_and_socket_hash_before": "65e40177ec7a5e2ac5b79b31a23d0064985c62539a19f6c888e21ffde29ae3fc",
+  "mesh_and_socket_hash_during": "65e40177ec7a5e2ac5b79b31a23d0064985c62539a19f6c888e21ffde29ae3fc",
+  "count_meshes": 10,
+  "objects_and_empties": 26,
+  "camera": {
+    "Whole": {
+      "camera": [
+        17.55,
+        8.03,
+        9.6
+      ],
+      "target": [
+        0,
+        4.88,
+        0.07
+      ],
+      "lens": 48,
+      "scale": 13.41,
+      "canvas": [
+        1311,
+        1152
+      ],
+      "pct": 96,
+      "exposure": -0.9300000071525574,
+      "samples": 18,
+      "seed": 0
+    },
+    "Crown": {
+      "camera": [
+        4.584,
+        6.612,
+        -3.784
+      ],
+      "target": [
+        0,
+        2.754,
+        -0.77
+      ],
+      "lens": 42,
+      "scale": 1,
+      "canvas": [
+        1456,
+        1024
+      ],
+      "pct": 96,
+      "exposure": -0.9300000071525574,
+      "samples": 18,
+      "seed": 0
+    },
+    "Deck": {
+      "camera": [
+        1.462,
+        2.34,
+        1.386
+      ],
+      "target": [
+        0.914,
+        1.922,
+        -1.08
+      ],
+      "lens": 22,
+      "scale": 1,
+      "canvas": [
+        1264,
+        761
+      ],
+      "pct": 96,
+      "exposure": -0.9300000071525574,
+      "samples": 18,
+      "seed": 0
+    }
+  },
+  "restored": true
+}

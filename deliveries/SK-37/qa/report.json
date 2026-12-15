@@ -1,0 +1,345 @@
+{
+  "method": "Pixel-center rays against original visible mesh triangles; material masks in object metres. RGB summaries are from corresponding 8-bit, lossless, pre-WebP pixels. Relative to unmodified Cobalt. Not a subjective quality score.",
+  "base_geometry_hash": "65e40177ec7a5e2ac5b79b31a23d0064985c62539a19f6c888e21ffde29ae3fc",
+  "data": {
+    "Cobalt": {
+      "Whole": {
+        "raw_RGB_SHA256": "59f358a4e052ba90bba7f942876a3188b35e9a35212e783ed34bfe1a972971a3",
+        "proof_WebP_SHA256": "76bb48df0e15d12c27fd10c01482f52f9b2d699a579ba2b239986121d95cce56",
+        "resolution": [
+          1258,
+          1105
+        ],
+        "crown_pane": {
+          "n": 1526,
+          "mean_abs_channel_8bit": 0.0,
+          "median_abs_channel_8bit": 0.0,
+          "p95_abs_channel_8bit": 0.0,
+          "mean_RGB": [
+            105.01,
+            137.83,
+            186.91
+          ],
+          "blue_minus_red_mean": 81.9
+        },
+        "aged_frame": {
+          "n": 426,
+          "mean_abs_channel_8bit": 0.0,
+          "median_abs_channel_8bit": 0.0,
+          "p95_abs_channel_8bit": 0.0,
+          "mean_RGB": [
+            165.67,
+            122.88,
+            83.9
+          ],
+          "blue_minus_red_mean": -81.76
+        },
+        "lower_cabin": {
+          "n": 4473,
+          "mean_abs_channel_8bit": 0.0,
+          "median_abs_channel_8bit": 0.0,
+          "p95_abs_channel_8bit": 0.0,
+          "mean_RGB": [
+            125.77,
+            79.73,
+            44.85
+          ],
+          "blue_minus_red_mean": -80.92
+        },
+        "thumbnail_WebP_SHA256": "0de11a5a88bec6e657ff7213e6defac1042059e9895a3b292c6070d6ebca00c0"
+      },
+      "Crown": {
+        "raw_RGB_SHA256": "365fa1ddb4c565767ea61e325c51b85e1f29a5defc076d4b8527ee54d2bf7951",
+        "proof_WebP_SHA256": "52626551cec9b58f3cd3bd884825eb4a098f99918b1b9cf27d55ea777da61577",
+        "resolution": [
+          1397,
+          983
+        ],
+        "crown_pane": {
+          "n": 2777,
+          "mean_abs_channel_8bit": 0.0,
+          "median_abs_channel_8bit": 0.0,
+          "p95_abs_channel_8bit": 0.0,
+          "mean_RGB": [
+            142.06,
+            160.73,
+            195.8
+          ],
+          "blue_minus_red_mean": 53.74
+        },
+        "aged_frame": {
+          "n": 412,
+          "mean_abs_channel_8bit": 0.0,
+          "median_abs_channel_8bit": 0.0,
+          "p95_abs_channel_8bit": 0.0,
+          "mean_RGB": [
+            174.72,
+            133.26,
+            92.73
+          ],
+          "blue_minus_red_mean": -82.0
+        },
+        "lower_cabin": {
+          "n": 933,
+          "mean_abs_channel_8bit": 0.0,
+          "median_abs_channel_8bit": 0.0,
+          "p95_abs_channel_8bit": 0.0,
+          "mean_RGB": [
+            140.84,
+            85.86,
+            47.9
+          ],
+          "blue_minus_red_mean": -92.93
+        }
+      },
+      "Deck": {
+        "raw_RGB_SHA256": "f59c708f973cc8ab0d886ac5da83ac9b8919c33c4308c89362ce6baf474ad78f",
+        "proof_WebP_SHA256": "a4a0e89ffec34288ebfb23ad58912e484aea1e0eaf9e04b3bf6c389e655c07dd",
+        "resolution": [
+          1213,
+          730
+        ],
+        "lower_cabin": {
+          "n": 6037,
+          "mean_abs_channel_8bit": 0.0,
+          "median_abs_channel_8bit": 0.0,
+          "p95_abs_channel_8bit": 0.0,
+          "mean_RGB": [
+            111.87,
+            66.8,
+            32.44
+          ],
+          "blue_minus_red_mean": -79.43
+        }
+      }
+    },
+    "Smoke": {
+      "Whole": {
+        "raw_RGB_SHA256": "cf4e69736184131adb6990d75a222c131b9cb09fcc258f2285ebe1ad5c159b20",
+        "proof_WebP_SHA256": "7d53d355c389e478bd87ae719f053d9f827f300cea55441e6ff75f7e8f70f1f9",
+        "resolution": [
+          1258,
+          1105
+        ],
+        "crown_pane": {
+          "n": 1526,
+          "mean_abs_channel_8bit": 40.3187,
+          "median_abs_channel_8bit": 33.0,
+          "p95_abs_channel_8bit": 92.0,
+          "mean_RGB": [
+            149.3,
+            143.75,
+            131.95
+          ],
+          "blue_minus_red_mean": -17.35
+        },
+        "aged_frame": {
+          "n": 426,
+          "mean_abs_channel_8bit": 28.67371,
+          "median_abs_channel_8bit": 25.0,
+          "p95_abs_channel_8bit": 70.14999999999986,
+          "mean_RGB": [
+            145.28,
+            129.58,
+            108.38
+          ],
+          "blue_minus_red_mean": -36.9
+        },
+        "lower_cabin": {
+          "n": 4473,
+          "mean_abs_channel_8bit": 0.0,
+          "median_abs_channel_8bit": 0.0,
+          "p95_abs_channel_8bit": 0.0,
+          "mean_RGB": [
+            125.77,
+            79.73,
+            44.85
+          ],
+          "blue_minus_red_mean": -80.92
+        },
+        "thumbnail_WebP_SHA256": "106c714d07f7d4e3ddda69acd6776cd2ead3b5c3f90ecb27afac0198ae6d4a43"
+      },
+      "Crown": {
+        "raw_RGB_SHA256": "be4f55030680502e0f4a66ed67a5bd1c9c4026ee77c10f14d55d74eb5a993262",
+        "proof_WebP_SHA256": "7937a1431f8d79780f54edf4e14848a5ba50857260ea19bb5cf3dc05aebccbcc",
+        "resolution": [
+          1397,
+          983
+        ],
+        "crown_pane": {
+          "n": 2777,
+          "mean_abs_channel_8bit": 34.24631,
+          "median_abs_channel_8bit": 28.0,
+          "p95_abs_channel_8bit": 93.0,
+          "mean_RGB": [
+            173.13,
+            160.94,
+            143.65
+          ],
+          "blue_minus_red_mean": -29.48
+        },
+        "aged_frame": {
+          "n": 412,
+          "mean_abs_channel_8bit": 27.7678,
+          "median_abs_channel_8bit": 24.0,
+          "p95_abs_channel_8bit": 67.0,
+          "mean_RGB": [
+            154.17,
+            139.62,
+            120.46
+          ],
+          "blue_minus_red_mean": -33.71
+        },
+        "lower_cabin": {
+          "n": 933,
+          "mean_abs_channel_8bit": 0.0,
+          "median_abs_channel_8bit": 0.0,
+          "p95_abs_channel_8bit": 0.0,
+          "mean_RGB": [
+            140.84,
+            85.86,
+            47.9
+          ],
+          "blue_minus_red_mean": -92.93
+        }
+      },
+      "Deck": {
+        "raw_RGB_SHA256": "b2adc7a2dce358d2493aa718aed19b258ab96db551c5b79b24596022bb23329c",
+        "proof_WebP_SHA256": "212be052f9fb37cb55ee3e40b63f1bfae9af2f55bfcb39cd9f9d55fec5ff2e30",
+        "resolution": [
+          1213,
+          730
+        ],
+        "lower_cabin": {
+          "n": 6037,
+          "mean_abs_channel_8bit": 0.00022,
+          "median_abs_channel_8bit": 0.0,
+          "p95_abs_channel_8bit": 0.0,
+          "mean_RGB": [
+            111.87,
+            66.8,
+            32.44
+          ],
+          "blue_minus_red_mean": -79.43
+        }
+      }
+    },
+    "Glass": {
+      "Whole": {
+        "raw_RGB_SHA256": "a72b7842a16a65ba136e8b45bde18cae65363301b06432b243d2b48efd0472ea",
+        "proof_WebP_SHA256": "4541c3aa8044b4c72bf2a2121b2c9fe798d6292f7dd3058bebb0055aa651098d",
+        "resolution": [
+          1258,
+          1105
+        ],
+        "crown_pane": {
+          "n": 1526,
+          "mean_abs_channel_8bit": 42.10922,
+          "median_abs_channel_8bit": 35.0,
+          "p95_abs_channel_8bit": 101.0,
+          "mean_RGB": [
+            144.1,
+            146.81,
+            127.04
+          ],
+          "blue_minus_red_mean": -17.05
+        },
+        "aged_frame": {
+          "n": 426,
+          "mean_abs_channel_8bit": 30.79734,
+          "median_abs_channel_8bit": 27.0,
+          "p95_abs_channel_8bit": 74.0,
+          "mean_RGB": [
+            140.61,
+            134.66,
+            106.75
+          ],
+          "blue_minus_red_mean": -33.86
+        },
+        "lower_cabin": {
+          "n": 4473,
+          "mean_abs_channel_8bit": 0.0,
+          "median_abs_channel_8bit": 0.0,
+          "p95_abs_channel_8bit": 0.0,
+          "mean_RGB": [
+            125.77,
+            79.73,
+            44.85
+          ],
+          "blue_minus_red_mean": -80.92
+        },
+        "thumbnail_WebP_SHA256": "38825f401f38fed89f5244da405bad0fd822a42e928f5acb6b33db480ce91810"
+      },
+      "Crown": {
+        "raw_RGB_SHA256": "dec2e9eb400f5133d450026c13c0f6501d783c5eca13aa08a91b1e8cc2f39348",
+        "proof_WebP_SHA256": "81664346bf6b6e0d2ff7a6e6034ef22a76f94821fdaa61df063743c1a5fcaf19",
+        "resolution": [
+          1397,
+          983
+        ],
+        "crown_pane": {
+          "n": 2777,
+          "mean_abs_channel_8bit": 36.11259,
+          "median_abs_channel_8bit": 27.0,
+          "p95_abs_channel_8bit": 100.0,
+          "mean_RGB": [
+            171.66,
+            163.23,
+            139.09
+          ],
+          "blue_minus_red_mean": -32.56
+        },
+        "aged_frame": {
+          "n": 412,
+          "mean_abs_channel_8bit": 29.56715,
+          "median_abs_channel_8bit": 26.0,
+          "p95_abs_channel_8bit": 69.0,
+          "mean_RGB": [
+            150.25,
+            144.55,
+            118.98
+          ],
+          "blue_minus_red_mean": -31.27
+        },
+        "lower_cabin": {
+          "n": 933,
+          "mean_abs_channel_8bit": 0.0,
+          "median_abs_channel_8bit": 0.0,
+          "p95_abs_channel_8bit": 0.0,
+          "mean_RGB": [
+            140.84,
+            85.86,
+            47.9
+          ],
+          "blue_minus_red_mean": -92.93
+        }
+      },
+      "Deck": {
+        "raw_RGB_SHA256": "a346810be9b5a97074abd7d67ada480beb7b1939c99edc412dfe633d0a13c50f",
+        "proof_WebP_SHA256": "8ccc8bc2abe59ba6b8d98f2835ab73c5e6e15a92371b9c1bbfae7ff6dc5b7eae",
+        "resolution": [
+          1213,
+          730
+        ],
+        "lower_cabin": {
+          "n": 6037,
+          "mean_abs_channel_8bit": 0.00022,
+          "median_abs_channel_8bit": 0.0,
+          "p95_abs_channel_8bit": 0.0,
+          "mean_RGB": [
+            111.87,
+            66.8,
+            32.44
+          ],
+          "blue_minus_red_mean": -79.43
+        }
+      }
+    }
+  },
+  "SK19_frame_1_RGB": {
+    "prior_sha256": "59f358a4e052ba90bba7f942876a3188b35e9a35212e783ed34bfe1a972971a3",
+    "current_sha256": "59f358a4e052ba90bba7f942876a3188b35e9a35212e783ed34bfe1a972971a3",
+    "differing_channels": 0,
+    "total_comparisons": 4170270
+  }
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "AST-07",
+    "eye": 1.612,
+    "mount_X": -0.539,
+    "mount_Y": 1.612,
+    "mount_Z": 0,
+    "use_at_Y": 1.436,
+    "to_touch_XZ": 0.56344,
+    "to_front_face": 0.175
+  },
+  {
+    "id": "AST-09",
+    "eye": 1.612,
+    "mount_X": 0.499,
+    "mount_Y": 1.612,
+    "mount_Z": 0.031,
+    "use_at_Y": 1.329,
+    "to_touch_XZ": 0.587,
+    "to_front_face": 0.22500000000000003
+  }
+]

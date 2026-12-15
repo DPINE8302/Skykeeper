@@ -1,0 +1,106 @@
+[
+ {
+  "file": "AST-07_LOD0.glb",
+  "pair_tests": 1080,
+  "contact_poses": 0,
+  "first_hits": [],
+  "axis_tolerance": 1e-06,
+  "points_per_turn": 53,
+  "chords": 19080,
+  "blocked": 0,
+  "first_blocks": [],
+  "roles": {}
+ },
+ {
+  "file": "AST-07_LOD1.glb",
+  "pair_tests": 1080,
+  "contact_poses": 0,
+  "first_hits": [],
+  "axis_tolerance": 1e-06,
+  "points_per_turn": 53,
+  "chords": 19080,
+  "blocked": 0,
+  "first_blocks": [],
+  "roles": {}
+ },
+ {
+  "file": "AST-07_LOD2.glb",
+  "pair_tests": 1080,
+  "contact_poses": 0,
+  "first_hits": [],
+  "axis_tolerance": 1e-06,
+  "points_per_turn": 53,
+  "chords": 19080,
+  "blocked": 0,
+  "first_blocks": [],
+  "roles": {}
+ },
+ {
+  "file": "AST-09_LOD0.glb",
+  "pair_tests": 1080,
+  "contact_poses": 0,
+  "first_hits": [],
+  "axis_tolerance": 1e-06,
+  "points_per_turn": 17,
+  "chords": 6120,
+  "blocked": 0,
+  "first_blocks": [],
+  "roles": {}
+ },
+ {
+  "file": "AST-09_LOD1.glb",
+  "pair_tests": 1080,
+  "contact_poses": 0,
+  "first_hits": [],
+  "axis_tolerance": 1e-06,
+  "points_per_turn": 17,
+  "chords": 6120,
+  "blocked": 0,
+  "first_blocks": [],
+  "roles": {}
+ },
+ {
+  "file": "AST-09_LOD2.glb",
+  "pair_tests": 1080,
+  "contact_poses": 0,
+  "first_hits": [],
+  "axis_tolerance": 1e-06,
+  "points_per_turn": 17,
+  "chords": 6120,
+  "blocked": 0,
+  "first_blocks": [],
+  "roles": {}
+ },
+ {
+  "file": "AST-07_COL.glb",
+  "pair_tests": 1080,
+  "contact_poses": 0,
+  "first_hits": [],
+  "axis_tolerance": 1e-06,
+  "points_per_turn": 53,
+  "chords": 19080,
+  "blocked": 0,
+  "first_blocks": [],
+  "roles": {
+   "Fixed": 6,
+   "Motion": 20,
+   "Trigger": 1
+  }
+ },
+ {
+  "file": "AST-09_COL.glb",
+  "pair_tests": 1080,
+  "contact_poses": 0,
+  "first_hits": [],
+  "axis_tolerance": 1e-06,
+  "points_per_turn": 17,
+  "chords": 6120,
+  "blocked": 0,
+  "first_blocks": [],
+  "roles": {
+   "Fixed": 33,
+   "Motion": 48,
+   "Trigger": 1
+  }
+ }
+]

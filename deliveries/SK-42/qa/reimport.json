@@ -1,0 +1,503 @@
+[
+  {
+    "file": "AST-07_LOD0.glb",
+    "bounds": [
+      [
+        -0.15,
+        0.15
+      ],
+      [
+        -1.5,
+        1.5
+      ],
+      [
+        -0.125,
+        0.125
+      ]
+    ],
+    "dimensions": [
+      0.3,
+      3.0,
+      0.25
+    ],
+    "triangles": 13576,
+    "meshes": [
+      "Fixed | Meridian opening",
+      "Turn | Halo_Z",
+      "Turn | Witness_Z"
+    ],
+    "nodes": {
+      "AST-07_LOD0": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Halo_Z": [
+        0.0,
+        0.0,
+        0.085
+      ],
+      "Halo_Index": [
+        0.0,
+        0.079,
+        0.096
+      ],
+      "Sight_Centre": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Socket_Back": [
+        0.0,
+        0.0,
+        -0.125
+      ],
+      "Socket_Sill": [
+        0.0,
+        -1.5,
+        -0.0
+      ],
+      "Socket_Use": [
+        0.131,
+        -0.176,
+        0.072
+      ],
+      "Witness_Z": [
+        0.0,
+        0.0,
+        0.11
+      ],
+      "Witness_Index": [
+        0.0,
+        0.07,
+        0.118
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 12,
+    "missingImages": []
+  },
+  {
+    "file": "AST-07_LOD1.glb",
+    "bounds": [
+      [
+        -0.15,
+        0.15
+      ],
+      [
+        -1.5,
+        1.5
+      ],
+      [
+        -0.125,
+        0.125
+      ]
+    ],
+    "dimensions": [
+      0.3,
+      3.0,
+      0.25
+    ],
+    "triangles": 4592,
+    "meshes": [
+      "Fixed | Meridian opening",
+      "Turn | Halo_Z",
+      "Turn | Witness_Z"
+    ],
+    "nodes": {
+      "AST-07_LOD1": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Halo_Z": [
+        0.0,
+        0.0,
+        0.085
+      ],
+      "Halo_Index": [
+        0.0,
+        0.079,
+        0.096
+      ],
+      "Sight_Centre": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Socket_Back": [
+        0.0,
+        0.0,
+        -0.125
+      ],
+      "Socket_Sill": [
+        0.0,
+        -1.5,
+        -0.0
+      ],
+      "Socket_Use": [
+        0.131,
+        -0.176,
+        0.072
+      ],
+      "Witness_Z": [
+        0.0,
+        0.0,
+        0.11
+      ],
+      "Witness_Index": [
+        0.0,
+        0.07,
+        0.118
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 12,
+    "missingImages": []
+  },
+  {
+    "file": "AST-07_LOD2.glb",
+    "bounds": [
+      [
+        -0.15,
+        0.15
+      ],
+      [
+        -1.5,
+        1.5
+      ],
+      [
+        -0.125,
+        0.125
+      ]
+    ],
+    "dimensions": [
+      0.3,
+      3.0,
+      0.25
+    ],
+    "triangles": 928,
+    "meshes": [
+      "Fixed | Meridian opening",
+      "Turn | Halo_Z",
+      "Turn | Witness_Z"
+    ],
+    "nodes": {
+      "AST-07_LOD2": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Halo_Z": [
+        0.0,
+        0.0,
+        0.085
+      ],
+      "Halo_Index": [
+        0.0,
+        0.079,
+        0.096
+      ],
+      "Sight_Centre": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Socket_Back": [
+        0.0,
+        0.0,
+        -0.125
+      ],
+      "Socket_Sill": [
+        0.0,
+        -1.5,
+        -0.0
+      ],
+      "Socket_Use": [
+        0.131,
+        -0.176,
+        0.072
+      ],
+      "Witness_Z": [
+        0.0,
+        0.0,
+        0.11
+      ],
+      "Witness_Index": [
+        0.0,
+        0.07,
+        0.118
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 12,
+    "missingImages": []
+  },
+  {
+    "file": "AST-09_LOD0.glb",
+    "bounds": [
+      [
+        -0.3,
+        0.3
+      ],
+      [
+        -0.3,
+        0.3
+      ],
+      [
+        -0.075,
+        0.075
+      ]
+    ],
+    "dimensions": [
+      0.6,
+      0.6,
+      0.15
+    ],
+    "triangles": 13428,
+    "meshes": [
+      "Turn | Fine_Z",
+      "Fixed | Wheel cage",
+      "Turn | Sector_Z"
+    ],
+    "nodes": {
+      "AST-09_LOD0": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Datum": [
+        0.0,
+        0.237,
+        0.042
+      ],
+      "Fine_Z": [
+        0.0,
+        0.0,
+        0.05
+      ],
+      "Fine_Zero": [
+        0.0,
+        0.062,
+        0.0639
+      ],
+      "Sector_Z": [
+        0.0,
+        0.0,
+        -0.005
+      ],
+      "Fine_Datum": [
+        0.0,
+        0.083,
+        0.018
+      ],
+      "Sector_Zero": [
+        0.0,
+        0.21,
+        0.015
+      ],
+      "Sight_Centre": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Socket_Back": [
+        0.0,
+        0.0,
+        -0.075
+      ],
+      "Socket_Use": [
+        0.0,
+        -0.283,
+        0.033
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 12,
+    "missingImages": []
+  },
+  {
+    "file": "AST-09_LOD1.glb",
+    "bounds": [
+      [
+        -0.3,
+        0.3
+      ],
+      [
+        -0.3,
+        0.3
+      ],
+      [
+        -0.075,
+        0.075
+      ]
+    ],
+    "dimensions": [
+      0.6,
+      0.6,
+      0.15
+    ],
+    "triangles": 5344,
+    "meshes": [
+      "Turn | Fine_Z",
+      "Fixed | Wheel cage",
+      "Turn | Sector_Z"
+    ],
+    "nodes": {
+      "AST-09_LOD1": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Datum": [
+        0.0,
+        0.237,
+        0.042
+      ],
+      "Fine_Z": [
+        0.0,
+        0.0,
+        0.05
+      ],
+      "Fine_Zero": [
+        0.0,
+        0.062,
+        0.0639
+      ],
+      "Sector_Z": [
+        0.0,
+        0.0,
+        -0.005
+      ],
+      "Fine_Datum": [
+        0.0,
+        0.083,
+        0.018
+      ],
+      "Sector_Zero": [
+        0.0,
+        0.21,
+        0.015
+      ],
+      "Sight_Centre": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Socket_Back": [
+        0.0,
+        0.0,
+        -0.075
+      ],
+      "Socket_Use": [
+        0.0,
+        -0.283,
+        0.033
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 12,
+    "missingImages": []
+  },
+  {
+    "file": "AST-09_LOD2.glb",
+    "bounds": [
+      [
+        -0.3,
+        0.3
+      ],
+      [
+        -0.3,
+        0.3
+      ],
+      [
+        -0.075,
+        0.075
+      ]
+    ],
+    "dimensions": [
+      0.6,
+      0.6,
+      0.15
+    ],
+    "triangles": 1428,
+    "meshes": [
+      "Turn | Fine_Z",
+      "Fixed | Wheel cage",
+      "Turn | Sector_Z"
+    ],
+    "nodes": {
+      "AST-09_LOD2": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Datum": [
+        0.0,
+        0.237,
+        0.042
+      ],
+      "Fine_Z": [
+        0.0,
+        0.0,
+        0.05
+      ],
+      "Fine_Zero": [
+        0.0,
+        0.062,
+        0.0639
+      ],
+      "Sector_Z": [
+        0.0,
+        0.0,
+        -0.005
+      ],
+      "Fine_Datum": [
+        0.0,
+        0.083,
+        0.018
+      ],
+      "Sector_Zero": [
+        0.0,
+        0.21,
+        0.015
+      ],
+      "Sight_Centre": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Socket_Back": [
+        0.0,
+        0.0,
+        -0.075
+      ],
+      "Socket_Use": [
+        0.0,
+        -0.283,
+        0.033
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 12,
+    "missingImages": []
+  }
+]

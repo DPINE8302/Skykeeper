@@ -1,0 +1,37 @@
+{
+  "glTF_Y_up": {
+    "+X": [
+      1,
+      0,
+      0
+    ],
+    "+Y": [
+      0,
+      2,
+      0
+    ],
+    "+Z": [
+      0,
+      0,
+      3
+    ]
+  },
+  "Blender_to_glTF_readback": {
+    "+X": [
+      1.0,
+      0.0,
+      -0.0
+    ],
+    "+Y": [
+      0.0,
+      2.0,
+      -0.0
+    ],
+    "+Z": [
+      0.0,
+      0.0,
+      3.0
+    ]
+  },
+  "note": "No Unity import. Markers exist only in a temporary fixture."
+}

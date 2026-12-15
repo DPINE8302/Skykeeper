@@ -1,0 +1,106 @@
+"""SK-05 · Lantern orchard • deterministic, original pigment & cutout maps.
+Run from pack with Python 3 + numpy, scipy, pillow. UV convention: top of PNG = v0.
+"""
+from pathlib import Path
+import math, random
+from math import sin,cos,pi,tau,sqrt
+from PIL import Image, ImageDraw
+import numpy as np
+from scipy.ndimage import distance_transform_edt
+maps=Path('Maps');maps.mkdir(exist_ok=True)
+def rgb(c,f=1):
+    return tuple(round(max(0,min(255,x*f))) for x in c)
+def mix(a,b,t):
+    return tuple(x*(1-t)+y*t for x,y in zip(a,b))
+def save_alpha(img,file,w,h):
+    im=np.array(img.resize((w,h),Image.Resampling.LANCZOS))
+    # Expand edge pigment into transparent pixels for mip filtering.
+    near=distance_transform_edt(im[:,:,3]<96,return_distances=False,return_indices=True)
+    mask=im[:,:,3]<96
+    im[mask,:3]=im[near[0],near[1]][mask,:3]
+    Image.fromarray(im).save(maps/file)
+class Painter:
+    def __init__(self,w=1024,h=1024):
+        self.im=Image.new('RGBA',(w,h))
+        self.d=ImageDraw.Draw(self.im)
+    def leaf(self,a,b,w,c,sway=.04,teeth=.03,lines=True,venation=0.3):
+        u,v=b[0]-a[0],b[1]-a[1]
+        L=math.hypot(u,v); nx,ny=-v/L,u/L
+        def pt(t,s=0):
+            p=max(0,sin(pi*t))**.75*(1.08-.16*t)*w
+            off=s*p*(1+teeth*cos(t*tau*11))+sway*L*sin(pi*t)
+            return (a[0]+t*u+nx*off,a[1]+t*v+ny*off)
+        for i in range(24):
+            t=i/24; t2=(i+1)/24
+            val=.65+.46*t+.12*sin(pi*t)
+            for j,m in ((1,.87),(-1,1.05)):
+                self.d.polygon([pt(t),pt(t,j),pt(t2,j),pt(t2)],rgb(c,m*val))
+            self.d.line([pt(t),pt(t2)],rgb(mix(c,(251,226,126),venation),val),max(1,round(.055*w)))
+        if lines:
+            for k in range(1,6):
+                for j in [-1,1]:
+                    t=k*.128
+                    self.d.line([pt(t),pt(t+.075,j*.53),pt(t+.138,j*.89)],rgb(c,(1.12 if j<0 else .97)*(.78+.42*t)),max(1,round(.032*w)))
+            self.d.line([pt(i/24,-.92) for i in range(7,24)],rgb(mix(c,(249,234,145),.26)),max(1,round(.027*w)))
+def orchard():
+    random.seed(515)
+    T=Painter()
+    p0=(512,530)
+    for layer in range(3):
+        n=(11,8,4)[layer]
+        for j in range(n):
+            angle=(j+random.uniform(-.12,.12))*tau/n+layer*1.41
+            h=random.uniform(.81,1)*(445,355,220)[layer]
+            def k(t,d=0):return (512+h*(t*cos(angle)-d*sin(angle)),527+h*(t*sin(angle)+d*cos(angle)))
+            T.d.line([k(.02),k(.46),k(.8)],(107,87,32),width=9)
+            col=random.choice([(141,164,47),(142,163,62),(183,180,61),(129,153,53),(166,183,62)])
+            for i,(t,d) in enumerate([(.27,-.26),(.36,.24),(.55,-.21),(.6,.23),(.65,0)]):
+                f=(.73+.108*i)*(.9+layer*.07)
+                T.leaf(k(t),k(1 if i==4 else t+.262,d),.102*h,rgb(col,f),random.uniform(-.082,.088),.044)
+    save_alpha(T.im,'MAT-17_canopy.png',320,320)
+    # A smaller spray lets the outer silhouette break into recognisable apples leaves.
+    T=Painter()
+    rng=random.Random(391)
+    T.d.line([(490,981),(511,615),(466,472),(549,170)],(131,105,52),20)
+    for i,(x,y) in enumerate([(68,714),(950,629),(78,329),(869,232),(599,30)]):
+        T.leaf((491,914-i*120),(x,y),120-i*8,[(142,158,49),(166,176,53),(150,172,62),(162,180,66),(189,186,69)][i],rng.uniform(-.12,.08))
+    save_alpha(T.im,'MAT-17_spray.png',144,144)
+def bark():
+    rng=np.random.default_rng(748)
+    y,x=np.mgrid[0:512,0:512]/512
+    x=x*tau;y=y*tau
+    # Periodic coordinates; forked seams vary with height and broaden along the flare.
+    u=x+.075*np.sin(y+.5*np.cos(2*x))+.044*np.sin(3*y+4*x)+.024*np.cos(y*5-5*x)
+    q=19*u+1.7*np.sin(6*u+y*2)+.6*np.sin(13*u+y*3)+.24*np.sin(80*u+2*y)
+    groove=((1+np.sin(q))*.5)**7
+    hair=((1+np.sin(64*u+np.sin(q)+3*np.sin(y*4+4*u)))*.5)**9
+    facets=.067*np.sin(5*u-2*y)+.06*np.cos(11*u+y*3)+.1*np.cos(q)+.045*np.sin(55*u+3*y)
+    val=1.06+facets-.33*groove-.15*hair+rng.normal(0,.018,u.shape)
+    col=np.array([103.,78.,52.])[None,None,:]*val[:,:,None]+np.array([7,-2,-1])
+    flecks=(np.sin(10*u+y*4)+np.sin(9*u-y*7)+np.cos(13*u+y*13)+np.sin(27*u-y*19)>2.2)
+    col[flecks,:]=.69*col[flecks,:]+np.array([48,44,18])
+    Image.fromarray(np.uint8(np.clip(col,0,255))).save(maps/'MAT-20_bark.png')
+def apple():
+    rng=np.random.default_rng(117)
+    y,x=np.mgrid[0:128,0:256]/np.array([128,256])[:,None,None]
+    a=x*tau
+    bands=np.sin(16*a+1.2*np.cos(8*y+3*a))+np.cos(29*a+y*2)+.48*np.cos(64*a+6*y)
+    t=1-y
+    mask=np.clip(np.sin(a+1.2)+.125*bands,0,1)
+    col=np.stack((155+69*t+9*bands,29+25*t+47*mask*t+3*bands,28+11*t+4*bands),axis=2)
+    col=col*(.66+.34*np.minimum(1,np.sin(pi*y)*4))[:,:,None]
+    speck=rng.random(x.shape)>.984;col[speck,:]=col[speck,:]*.67+[78,62,28]
+    Image.fromarray(np.uint8(np.clip(col,0,255))).save(maps/'MAT-37_wax.png')
+if __name__=='__main__':
+    orchard();bark();apple()
+
+def farfruit():
+    # Downsampled fruit impostor, bright shoulder and wax glint, only for LODs 1–2.
+    y,x=np.mgrid[-1:1:64j,-1:1:64j];r=np.hypot(x*(1+.095*y),y*1.12)
+    a=((r<.87)&(y>-.81+.14*np.exp(-x*x*18)))
+    light=np.exp(-((x+.38)**2+(y+.34)**2)/.22)
+    dot=np.exp(-((x+.37)**2+(y+.36)**2)/.012)
+    col=np.stack([163+67*light-32*y+96*dot,32+49*light+127*dot,28+23*light+85*dot,a*255],axis=2)
+    save_alpha(Image.fromarray(np.uint8(np.clip(col,0,255))),'MAT-37_far.png',64,64)
+if __name__=='__main__':farfruit()
+

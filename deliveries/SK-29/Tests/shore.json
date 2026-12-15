@@ -1,0 +1,92 @@
+{
+  "level_m": -0.6011014380308767,
+  "edgeX": 4.41,
+  "understorey": [
+    {
+      "model": "FLR2-05_LOD0",
+      "originSubmerged_m": 0.02859,
+      "minContactHeight_m": -0.090531,
+      "maxContactHeight_m": 0.065462,
+      "crossingTriangles": 359
+    },
+    {
+      "model": "FLR2-05_LOD0",
+      "originSubmerged_m": 0.04636,
+      "minContactHeight_m": -0.107511,
+      "maxContactHeight_m": 0.051439,
+      "crossingTriangles": 425
+    },
+    {
+      "model": "FLR2-05_LOD0",
+      "originSubmerged_m": 0.0478,
+      "minContactHeight_m": -0.116981,
+      "maxContactHeight_m": 0.050746,
+      "crossingTriangles": 456
+    },
+    {
+      "model": "FLR2-05_LOD0",
+      "originSubmerged_m": 0.03157,
+      "minContactHeight_m": -0.106613,
+      "maxContactHeight_m": 0.048339,
+      "crossingTriangles": 366
+    },
+    {
+      "model": "FLR2-05_LOD1",
+      "originSubmerged_m": 0.04956,
+      "minContactHeight_m": -0.112201,
+      "maxContactHeight_m": 0.016903,
+      "crossingTriangles": 199
+    },
+    {
+      "model": "FLR2-05_LOD1",
+      "originSubmerged_m": 0.04206,
+      "minContactHeight_m": -0.113321,
+      "maxContactHeight_m": 0.019589,
+      "crossingTriangles": 164
+    },
+    {
+      "model": "FLR2-05_LOD1",
+      "originSubmerged_m": 0.02218,
+      "minContactHeight_m": -0.095603,
+      "maxContactHeight_m": 0.060987,
+      "crossingTriangles": 151
+    },
+    {
+      "model": "FLR2-05_LOD1",
+      "originSubmerged_m": 0.0082,
+      "minContactHeight_m": -0.090081,
+      "maxContactHeight_m": 0.084706,
+      "crossingTriangles": 135
+    },
+    {
+      "model": "FLR2-05_LOD2",
+      "originSubmerged_m": 0.03365,
+      "minContactHeight_m": -0.198129,
+      "maxContactHeight_m": 0.116146,
+      "crossingTriangles": 67
+    },
+    {
+      "model": "FLR2-05_LOD2",
+      "originSubmerged_m": 0.01407,
+      "minContactHeight_m": -0.198684,
+      "maxContactHeight_m": 0.144123,
+      "crossingTriangles": 52
+    },
+    {
+      "model": "FLR2-05_LOD2",
+      "originSubmerged_m": 0.00784,
+      "minContactHeight_m": -0.174213,
+      "maxContactHeight_m": 0.138789,
+      "crossingTriangles": 55
+    },
+    {
+      "model": "FLR2-05_LOD2",
+      "originSubmerged_m": 0.0207,
+      "minContactHeight_m": -0.196941,
+      "maxContactHeight_m": 0.113187,
+      "crossingTriangles": 67
+    }
+  ],
+  "fullTrianglesIncludingCutouts": true,
+  "waterSimulation": "none"
+}

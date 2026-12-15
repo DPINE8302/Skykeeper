@@ -1,0 +1,2 @@
+# SK-21 • Batch 04 • Pippa /root/pippa
+17:38 UTC, 15 Dec 2026 • #39 • work/SK-21 from e7e2098b4c35fec88a01bbbb3818b49659bfbf70. Prerequisite SK-15 v001 archived and handed to Alise, PR #44. Read Family-06, Sheet-10 and current Atlas. FUR-01 serves L-03 and B-12. KIT-04 is registered to B-12. FUR-02 has no registered consumer yet. No fixture placement; use an isolated L-03 yardstick for table, chair pull and bowl contact only. Preserve aisle and press clearances. Alise handles OneDrive browser verification; CORE decides actual placement and integration.

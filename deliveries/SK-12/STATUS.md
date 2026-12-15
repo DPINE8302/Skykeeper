@@ -2,7 +2,7 @@
 
 Claim • /root/sol • 2026-12-15 17:05 UTC • base 41ae84cd4b199ec6bfe628617dfa96798dff52be • work/SK-12 • #11 • M4 / M-02 • v001
 
-AST-01 armillary only. SK-06 archived in a separate workspace, PR #18 handed to Alise with browser transfer pending. This candidate has no dependency on approval of S2 optics. Git branch, Blender 4.3.2 and Python 3.12.16 available; OneDrive transfer will use Alise’s authorized first-party cloud browser; no local Mac, plugin or remote transfer claim.
+AST-01 armillary only. SK-06 archived in a separate workspace, PR #18 handed to Alise; private browser readback [verified separately](https://github.com/DPINE8302/Skykeeper/issues/6#issuecomment-7743213840). This candidate has no dependency on approval of S2 optics. Git branch, Blender 4.3.2 and Python 3.12.16 available; OneDrive transfer will use Alise’s authorized first-party cloud browser; no local Mac, plugin or remote transfer claim.
 
 Read the current Hub/team rules, #9 and #11, Atlas blueprint, family 09, sheet 05, Moonreach overview and player view. Keep a readable golden ring silhouette beside, not on, the blue dome; the player view puts the instrument on its own ivory terrace facing the lake. The plate ties a quiet lapis-and-brass registration rail to an isolated central sphere. Separate each turning ring, keep its sight mark concentric, and preserve the sightline to the reflected stars. No game state or native integration.
 
@@ -17,3 +17,12 @@ The shaft hierarchy crosses Sight_Centre (0,3.40,0). Each of the three concentri
 ![Early import](preview/first.jpg)
 
 [Wireframe](preview/wire.jpg). Next: night terrace, proxy volumes and orbital clearance. No CORE sign-off, hardwired solution or OneDrive receipt.
+
+
+## 17:18 UTC • Mechanism, motion and clearance
+
+[Measured scale and plan](preview/scale.jpg) · [Four views at three LODs and material tiles](preview/views.jpg) · [Each ring moved independently](preview/articulation.jpg).
+
+- Adjacent pivots: [3,240 sampled angles](qa/arcs.json), 360 per pivot per LOD. No triangle contacts. Four unique UV1 paint atlases per level; [no overlapping UV1 triangles detected](qa/atlas.json). Runtime still uses the shared UV0 textures. The additional channel leaves expanded triangle, material, position, normal and UV0 signatures unchanged.
+- [Reimported proxy study](qa/proxies.json): 29 fixed, 64 moving, one nonblocking control. Minimum conservative concentric-layer gap 20.2 mm. [Route bound](qa/envelope.json) includes arbitrary concentric ring orientations and a turning dial: about 41 mm at the interaction stop and ≥195 mm around the perimeter including proxy volumes.
+- [Rig and test notes](README.md). The original 9 s review of the actual GLB axes is in the delivery package, not a Unity recording. CORE still owns mounting, input, collider fitting and native performance tests. Night review in progress.

@@ -54,10 +54,11 @@ else:
 cam.location=b(eye);focus(cam,t);cam.data.type='ORTHO';cam.data.ortho_scale=span
 if 'night' in mode or 'beauty' in mode:
  cam.data.type='PERSP';cam.data.lens=45
-light((-5,8,4),1250,(1,.86,.67),4,t,5)
-light((6,4,-4),750,(.65,.81,1),2.8,t,6.0)
-light((-4,2,-5),480,(1,.67,.4),1.1,t,4)
-light((4,7,4),870,(.68,.85,1),.8,t,5)
+if 'night' not in mode:
+ light((-5,8,4),1250,(1,.86,.67),4,t,5)
+ light((6,4,-4),750,(.65,.81,1),2.8,t,6.0)
+ light((-4,2,-5),480,(1,.67,.4),1.1,t,4)
+ light((4,7,4),870,(.68,.85,1),.8,t,5)
 s.render.engine='CYCLES';s.cycles.samples=samples;s.cycles.max_bounces=4;s.cycles.use_denoising=False
 s.render.resolution_x=size;s.render.resolution_y=int(size/ratio);s.render.resolution_percentage=100
 s.view_settings.view_transform='AgX';s.view_settings.look='AgX - Medium High Contrast'

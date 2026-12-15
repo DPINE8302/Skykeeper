@@ -5,6 +5,8 @@ def export_file(path,root):
  bpy.ops.export_scene.gltf(filepath=str(path),use_selection=True,export_format='GLB',export_tangents=True,export_extras=True,export_yup=True,export_animations=False,export_cameras=False,export_lights=False)
 
 def export(root,lod):
+ for o in root.children_recursive:
+  if o.type=="MESH":chart_motion(o,lod)
  if lod==0:
   bpy.ops.file.pack_all()
   bpy.ops.wm.save_as_mainfile(filepath=str(D/'source'/'AST-01.blend'),compress=True)

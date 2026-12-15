@@ -1,7 +1,7 @@
 [
   {
     "file": "AST-01_LOD0.glb",
-    "sha256": "5bcb02825e2084b91054e3199f0991bdce88f4b2be9f7157d331b995d6d2d349",
+    "sha256": "c56d5a8473ce3098618fec6339b99c917357a7841ed10b59eddbbaefa658ffbb",
     "triangles": 17764,
     "surfaces": {
       "MAT-04 | Brass": 5320,
@@ -53,7 +53,7 @@
   },
   {
     "file": "AST-01_LOD1.glb",
-    "sha256": "36586fa6524dfea05664cdbdcc738ed4de3fa59371a83e2b88a2f3172852a41b",
+    "sha256": "a2f6d60be67b46ca36f9cc15a73a2a70839574b65dfbfa005c158bef1e199fb8",
     "triangles": 6740,
     "surfaces": {
       "MAT-04 | Brass": 1712,
@@ -105,7 +105,7 @@
   },
   {
     "file": "AST-01_LOD2.glb",
-    "sha256": "c9e1728216001f9176f8fba47bbd217240c6a2bdb825509c0a02b57bbbd43f22",
+    "sha256": "db72b733b4017119d088848d4745b9a7e90d7cae5fe27186cd7077fc67398b61",
     "triangles": 1744,
     "surfaces": {
       "MAT-04 | Brass": 776,

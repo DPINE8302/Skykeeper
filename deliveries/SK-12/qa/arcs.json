@@ -1,0 +1,56 @@
+[
+ {
+  "lod": 0,
+  "angle_count": 360,
+  "pivot": "Equator_X",
+  "triangle_contact_degrees": []
+ },
+ {
+  "lod": 0,
+  "angle_count": 360,
+  "pivot": "Ecliptic_Y",
+  "triangle_contact_degrees": []
+ },
+ {
+  "lod": 0,
+  "angle_count": 360,
+  "pivot": "Alidade_X",
+  "triangle_contact_degrees": []
+ },
+ {
+  "lod": 1,
+  "angle_count": 360,
+  "pivot": "Equator_X",
+  "triangle_contact_degrees": []
+ },
+ {
+  "lod": 1,
+  "angle_count": 360,
+  "pivot": "Ecliptic_Y",
+  "triangle_contact_degrees": []
+ },
+ {
+  "lod": 1,
+  "angle_count": 360,
+  "pivot": "Alidade_X",
+  "triangle_contact_degrees": []
+ },
+ {
+  "lod": 2,
+  "angle_count": 360,
+  "pivot": "Equator_X",
+  "triangle_contact_degrees": []
+ },
+ {
+  "lod": 2,
+  "angle_count": 360,
+  "pivot": "Ecliptic_Y",
+  "triangle_contact_degrees": []
+ },
+ {
+  "lod": 2,
+  "angle_count": 360,
+  "pivot": "Alidade_X",
+  "triangle_contact_degrees": []
+ }
+]

@@ -2,6 +2,7 @@
 from pathlib import Path
 P=Path(__file__).resolve().parent
 exec((P/'foundation.py').read_text())
+exec((P/"atlas.py").read_text())
 exec((P/'export.py').read_text())
 C=V((0,3.4,0))
 def brassdial(m):

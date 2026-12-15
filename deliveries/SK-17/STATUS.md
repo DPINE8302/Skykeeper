@@ -1,5 +1,5 @@
 # SK-17 · Cloudwood grain & roots · Fern
-**Batch 03 · 2/2 modelled, exported, reimported and source-checked.** [Order #24](https://github.com/DPINE8302/Skykeeper/issues/24) · [Integration notes](README.md) · [v001 receipt](v001.json). Website transfer/readback pending with Alise. CORE owns Unity acceptance.
+**Batch 03 · 2/2 modelled, exported, reimported and source-checked.** [Order #24](https://github.com/DPINE8302/Skykeeper/issues/24) · [Integration notes](README.md) · [v001 receipt](v001.json). [OneDrive website fresh download](https://github.com/DPINE8302/Skykeeper/issues/24#issuecomment-7744397908) verified byte-for-byte by Alise. CORE owns Unity acceptance.
 
 ![Near models](Preview/SK-17_Showcase.jpg)
 
@@ -15,3 +15,4 @@
 [36,636 position and UV corner signatures](Tests/corners.json) matched, [two masters reopened](Tests/reopen.json), [six GLBs and six maps rebuilt identically](Tests/repeat.json). [Four-direction silhouette comparison](Tests/silhouettes.json). CORE: check mip coverage, grass overdraw and wind seams, feeder detail and transitions, actual path/terrain fit, Unity import and Mac performance.
 
 **SK-17-v001.zip** • 74 entries • 10,866,014 B • SHA-256 `178e7b76cf316591900e58b0478ed73498541e1a447f41b1d243474529de611b`. No production binaries in Git.
+

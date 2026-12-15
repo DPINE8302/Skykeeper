@@ -10,7 +10,7 @@ def replay(comments):
         if c['author_association'] not in ('OWNER','MEMBER','COLLABORATOR'):continue
         lines=(c['body'] or '').strip().splitlines()
         if not lines:continue
-        if lines[0].startswith('ACK · Mira · '):
+        if re.fullmatch(r'ACK · Mira · .+',lines[0]):
             ack=True
             continue
         if not ack:continue
@@ -46,6 +46,8 @@ if __name__=='__main__':
     import json,sys,time
     from pathlib import Path
     data=json.loads(Path(sys.argv[1]).read_text())
+    if any(k in world.ledger and k not in world.valid for k in ('FINALQA','RELEASE')):
+        sys.exit('Invalid or stale signoff.')
     if not 0<=time.time()-data['asOf']<=900 or not data['finalQA']['ready']:
         sys.exit('Hold release. Refresh evidence and complete the review loop.')
     print('Eligible for manual review of',world.ledger['RC']['revision'])

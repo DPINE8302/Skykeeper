@@ -57,7 +57,7 @@ ivory=material("Limestone",(.61,.57,.51))
 if key!='B5':
     master=source(key)
     mesh=next(o for o in master.children_recursive if o.type=='MESH')
-    z0={'QUA-01':.4,'QUA-02':-3.6,'QUA-03':.405}[key];z1={'QUA-01':.70,'QUA-02':.4,'QUA-03':.655}[key]
+    z0={'QUA-01':.4,'QUA-02':-3.6,'QUA-03':.45}[key];z1={'QUA-01':.70,'QUA-02':.4,'QUA-03':.70}[key]
     y={'QUA-01':0,'QUA-02':0,'QUA-03':-1.625}[key]
     c=(0,y,(z0+z1)/2)
     studio()
@@ -66,7 +66,7 @@ if key!='B5':
     if key=='QUA-02':
         light((2.6,-4,-1.7),(1.,.84,.66),530,4)
         light((4,1,-1.35),(.75,.86,1),350,3)
-    if mode in {'wire','wire2'}:wire(mesh)
+    if mode=='wire':wire(mesh)
     if mode=='snap':
         for x in [-3,3]:at(master,(x,0,0))
         view((4.8,-12,8.4),(0,0,.5),10.9)
@@ -76,5 +76,54 @@ if key!='B5':
     elif key=='QUA-01':view((4.2,-6.5,5),(0,0,.52),5.12)
     elif key=='QUA-02':view((4.2,-7,1.6),c,7.9)
     else:view((2.4,-7.2,2.6),c,3.78)
-# B5_VIEWS
+if key=='B5':
+    import os
+    from mathutils import Matrix
+    def assembly(ship=False):
+        A=source('QUA-01');P=source('QUA-02');R=source('QUA-03')
+        for x in [-3,3]:
+            at(A,(x,0,0));at(R,(x,0,0))
+        for x in [-3.75,-1.5,1.5,3.75]:
+            for y in [-.75,.75]:at(P,(x,y,0))
+        bpy.data.objects.remove(next(o for o in P.children_recursive if o.type=='MESH'),do_unlink=True)
+        if ship:
+            before={o.name for o in bpy.data.objects}
+            bpy.ops.import_scene.gltf(filepath=os.environ['FINN_GLB'])
+            for o in bpy.data.objects:
+                if o.name not in before and o.parent is None:
+                    # This is inverse(Kai→Finn) so the cutter is now at the original pier.
+                    o.matrix_world=Matrix.Translation((-.9,-3.75,0))@Matrix.Rotation(math.pi/2,4,'Z')@o.matrix_world
+    def lake():
+        m=material('STUDY_Lake',(.02,.11,.18),.19,.32)
+        n=m.node_tree.nodes;L=m.node_tree.links.new;p=n.get('Principled BSDF')
+        co=n.new('ShaderNodeTexCoord');s=n.new('ShaderNodeVectorMath');s.operation='MULTIPLY'
+        s.inputs[1].default_value=(1.32,4.78,.1);L(co.outputs['Object'],s.inputs[0])
+        g=n.new('ShaderNodeTexNoise');L(s.outputs[0],g.inputs[0])
+        g.inputs['Scale'].default_value=1.25;g.inputs['Detail'].default_value=2;g.inputs['Roughness'].default_value=.5
+        r=n.new('ShaderNodeValToRGB')
+        e=r.color_ramp.elements
+        e[0].position=.08;e[0].color=(.009,.044,.086,1);e[1].position=.90;e[1].color=(.165,.5,.51,1)
+        e.new(.45).color=(.012,.154,.225,1);e.new(.64).color=(.013,.213,.26,1)
+        L(g.outputs[0],r.inputs[0]);L(r.outputs[0],p.inputs['Base Color'])
+        b=n.new('ShaderNodeBump');b.inputs['Strength'].default_value=.37;b.inputs['Distance'].default_value=.092
+        L(g.outputs[0],b.inputs['Height']);L(b.outputs[0],p.inputs['Normal']);plane(0,m)
+        light((-6.8,5.4,5),(1,.64,.28),4.2,typ='SUN')
+        light((-2.2,5.3,4.8),(1,.78,.43),1600,5.2)
+        light((4,-5,5),(.73,.86,1),635,6.0)
+        sky.inputs[0].default_value=(.55,.76,1,1);sky.inputs[1].default_value=.66
+        sc.view_settings.exposure=-.65
+    assembly(mode in ['dock','boarding','shoulder'])
+    if mode=='dry':
+        studio();plane(-3.61,ivory)
+        light((-2,-5,-1),(1,.72,.47),580,4)
+        light((3,-3,-1),(.76,.92,1),470,5)
+        view((6,-12,4.5),(0,0,-1.43),11.65)
+    else:
+        lake()
+        if mode=='context':view((7,-10,7.2),(.2,.2,.56),None,48)
+        elif mode=='dock':view((8.,10.4,8.3),(-.3,-1.65,.55),None,47)
+        elif mode=='boarding':view((2.58,.82,2.08),(-.2,-1.69,.76),None,40)
+        elif mode=='shoulder':view((-3.7,.95,2.18),(.19,-2.34,.93),None,35)
+        else:view((4.8,-5.2,1.89),(1.2,-1.41,.63),None,48)
+
 bpy.ops.render.render(write_still=True)

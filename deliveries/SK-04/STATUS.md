@@ -14,3 +14,6 @@ Base f7062820bedb3c67f37333b9d51c5dc89fa27748; version candidate v001. Scope **Q
 
 ## 16:54 UTC • QUA-02 clean import
 Four keyed and braced posts per cluster. At 1.500 × 4.000 × 1.500 m for all LODs: 4048 / 1296 / 416 triangles. Eight clusters under the triple deck. Actual imported mesh rays confirmed 32 cap/stringer contact points and continuity across upper joinery. Profile cut generated from the imported triangle planes. [Section](proof/B5-bearing.jpg), [contacts](qa/Bearing.json), [GLB checks](qa/QUA-02.json). The bed is not mated. See #7. QUA-03 still pending. No OneDrive or Unity completion.
+
+## 16:57 UTC • QUA-03 clean import and actual cutter fit
+3 × 0.25 × 0.25 m, 2224 / 472 / 192 triangles. [Fresh import](qa/QUA-03.json) · [Mating](qa/Mating.json). Bounding proxy analytical only and removed from exported content. Five paired hull and rubbing-rail probes at +0.53 m met at X 2.00. 825 vertical collider rays traverse the centre 1 m section; zero support misses, no step above ±3 mm. Both Finn SK-01 inputs identified by hash. This is a static fit check, not a moving boat, walk controller, loading or Unity test. The kit has no building, foliage or unrelated asset. All three IDs at cloud fit stage, transfer still pending.

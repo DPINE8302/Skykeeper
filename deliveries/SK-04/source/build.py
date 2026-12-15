@@ -173,7 +173,7 @@ def piles():
             # Headed drawbores stay visible at all tiers.
             peg('Cap.Pin.'+s,(g,sign*.65,.29),(g,sign*.75,.29),.034,.39)
             peg('Binder.Pin.'+s,(side*.685,y,.08),(side*.75,y,.08),.032,.31)
-                # Horizontal rails between uprights as shear ties above and below the brace.
+        # Horizontal rails between uprights as shear ties above and below the brace.
         for n,z in enumerate((-.264,-2.785)):
             if lod==2 and n==0:continue
             timber(f'TieE.{side}.{n}',(g,-.343,z),(g,.343,z),.17,.156,.013,.83,vertical=True)
@@ -216,8 +216,44 @@ def pile_nodes():
             # Align with the long axis, maintaining the brace's exterior thickness.
             bpy.context.object.rotation_euler=V((0,0,1)).rotation_difference((b-a).normalized()).to_euler()
 
-# ADD_ASSETS
-makers={'QUA-01':(deck,deck_nodes),'QUA-02':(piles,pile_nodes)}
+def fender():
+    # Replaceable broad D-faced sacrificial rails, flat rubbing tangent at h=.53.
+    # No projecting bolt heads. Wear course responds to constant cutter contact.
+    timber('Spine',(-1.50,-1.542,.575),(1.50,-1.542,.575),.084,.248,.006,.65)
+    # Four capped countersunk locking saddles. The central cover marks the 1.4m boarding interval.
+    stops=[-1.5,-1.313,-1.197,-.816,-.700,.700,.816,1.197,1.313,1.5]
+    for i,(a,b) in enumerate(zip(stops,stops[1:])):
+        lock=i in (1,3,5,7)
+        c=.5*(a+b)
+        if lod==0:
+            # From lower bevel round the broad back, up to walk level, down the contact arc.
+            shape=[(-.047,-.125),(.072,-.125),(.083,-.114),(.083,.112),(.070,.125),(-.034,.125),(-.055,.120),(-.071,.108),(-.079,.093),(-.083,.063),(-.083,-.062),(-.080,-.082),(-.068,-.108)]
+        elif lod==1:
+            shape=[(-.047,-.125),(.083,-.125),(.083,.125),(-.043,.125),(-.077,.103),(-.083,.063),(-.083,-.06),(-.074,-.095)]
+        else:
+            shape=[(-.055,-.125),(.083,-.125),(.083,.125),(-.052,.125),(-.083,.083),(-.083,-.068)]
+        t=.27 if lock else [.77,.5,.84,.5,.91,.5,.76,.5,.82][i]
+        # Slight recession prevents top keys and pins coplanar flicker.
+        y=-1.667
+        if lock:
+            shape=[(x+(.003 if x<=-.063 else 0),z*.987) for x,z in shape]
+        edge=.005 if lock else .007
+        timber(('Saddle.' if lock else 'Wear.')+str(i),(a+.0007,y,.575),(b-.0007,y,.575),.166,.25,edge,t,shape)
+        if lock and lod<2:
+            # Oak locking pin cap sunk in the wear band. Head ends 1 mm behind rubbing face.
+            peg(f'Head.{i}',(c,-1.555,.572),(c,-1.749,.572),.036,.87,10 if lod==0 else 6)
+            peg(f'Key.{i}',(c,-1.654,.62),(c,-1.654,.6998),.024,.92)
+            if lod==0:
+                for dz in [-.069,.069]:
+                    peg(f'Retainer.{i}.{dz}',(c,-1.612,.572+dz),(c,-1.748,.572+dz),.012,.7)
+                # Tenon plug at the back block; leave the entire walk line clear.
+                peg(f'Dowel.{i}',(c,-1.542,.602),(c,-1.542,.6994),.022,.3)
+def rail_nodes():
+    socket('RUB',(0,-1.50,.53));socket('CONTACT',(0,-1.75,.53))
+    for d in (-1,1):socket(f'GATE{d}',(.70*d,-1.75,.7))
+    box('Rail',(0,-1.625,.575),(3,.25,.25))
+
+makers={'QUA-01':(deck,deck_nodes),'QUA-02':(piles,pile_nodes),'QUA-03':(fender,rail_nodes)}
 collision=newparent('COLLISION_'+KEY,root)
 tiers=[]
 for lod in range(3):

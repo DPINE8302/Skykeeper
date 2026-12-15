@@ -1,0 +1,138 @@
+{
+  "id": "QUA-03",
+  "Blender": "4.3.2",
+  "units": "metre, Y up",
+  "environment": "Cloud / clean Blender import (not Unity)",
+  "LOD0": {
+    "triangles": 2224,
+    "bounds": [
+      [
+        -1.5,
+        0.45,
+        1.5
+      ],
+      [
+        1.5,
+        0.7,
+        1.75
+      ]
+    ],
+    "XYZ": [
+      3.0,
+      0.25,
+      0.25
+    ],
+    "texels_per_m_area_mean": 509.82,
+    "degenerate_faces": 0,
+    "degenerate_uv_triangles": 0,
+    "images": 4,
+    "external_files": 0,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "sockets": {
+      "SOCKET_CONTACT": [
+        0.0,
+        0.53,
+        1.75
+      ],
+      "SOCKET_GATE-1": [
+        -0.7,
+        0.7,
+        1.75
+      ],
+      "SOCKET_GATE1": [
+        0.7,
+        0.7,
+        1.75
+      ],
+      "SOCKET_RUB": [
+        0.0,
+        0.53,
+        1.5
+      ]
+    }
+  },
+  "LOD1": {
+    "triangles": 472,
+    "bounds": [
+      [
+        -1.5,
+        0.45,
+        1.5
+      ],
+      [
+        1.5,
+        0.7,
+        1.75
+      ]
+    ],
+    "XYZ": [
+      3.0,
+      0.25,
+      0.25
+    ],
+    "texels_per_m_area_mean": 512.0,
+    "degenerate_faces": 0,
+    "degenerate_uv_triangles": 0,
+    "images": 4,
+    "external_files": 0,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ]
+  },
+  "LOD2": {
+    "triangles": 192,
+    "bounds": [
+      [
+        -1.5,
+        0.45,
+        1.5
+      ],
+      [
+        1.5,
+        0.7,
+        1.75
+      ]
+    ],
+    "XYZ": [
+      3.0,
+      0.25,
+      0.25
+    ],
+    "texels_per_m_area_mean": 512.0,
+    "degenerate_faces": 0,
+    "degenerate_uv_triangles": 0,
+    "images": 4,
+    "external_files": 0,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ]
+  },
+  "boxes": {
+    "UCX_QUA-03_Rail": [
+      [
+        -1.5,
+        0.45,
+        1.5
+      ],
+      [
+        1.5,
+        0.7,
+        1.75
+      ]
+    ]
+  }
+}

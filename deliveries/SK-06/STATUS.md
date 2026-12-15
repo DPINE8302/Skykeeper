@@ -7,3 +7,11 @@ Sol • session /root/sol • started 2026-12-15 16:42 UTC • base f7062820bedb
 Read #6–9, AGENTS, team, batch, Hub, atlas 1.2, S2 assembly, SK-06 and 04-Sunspire-Player / Family-09 / Sheet-04. The walking view shows brass segmented backs with alternating weathered sectors, layered bearings and the elevated prism against the skyline. The kit plate repeats octagonal ivory bases, deep lapis split-sun tiles, polished retaining bands and tapered crown points around the independent crystal. Keep the instrument legible in profile and the axis clear of roofs.
 
 Fit risk: 3 m fork cannot straddle a 5 m mirror at the rim. Use rear trunnions and a narrow neck behind the convex back, not a scaled-down dish. Keep the prism as a separate, elevated consumer. Numeric travel not found in the brief, so travel tests will explicitly flag proposed limits for CORE. First exit: clean OPT-01 export + reimport, fit measurements, illustrated rays and preview. No acceptance, integration edits or next batch.
+
+## 16:48 UTC · first import
+
+OPT-01 is a real authored model, tested in Blender 4.3.2, not in Unity. Fresh GLB import measured 5 × 5 × 1 m in all three levels (12,080 / 4,032 / 1,096 triangles), +Z outward, optical centre at (0,0,0), rear socket Z = −0.46. No missing embedded images, no zero-area UV triangles or zero-area surfaces in these reimports. The [ray section](preview/calibration.png) is a local fit proposal, not yet a travel test. Next: rear trunnion / fork. OneDrive and CORE review pending.
+
+![Mirror WIP](preview/01-pair.jpg)
+
+[LOD0 triangle wire](preview/01-wire.jpg) · [Readback](qa/OPT-01-reimport.json)

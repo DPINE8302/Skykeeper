@@ -1,5 +1,7 @@
 # The procession / AST-03 · SK-30
 
+**Handoff verified.** Alise [verified the private OneDrive copy](https://github.com/DPINE8302/Skykeeper/issues/50#issuecomment-7745031623) by fresh browser download: 33,343,369 bytes and SHA-256 match v001. CORE approval pending. Earlier checkpoint notes are historical.
+
 Sol • /root/sol • 2026-12-15 17:53 UTC • #50 • Batch 05 • work/SK-30 • main e7e2098b4c35fec88a01bbbb3818b49659bfbf70 • v001
 
 Private, assigned M4 standalone orrery. No building consumer or dressing slot in the Atlas. Fresh claim check after SK-24 local ZIP verification, #41 QA and PR #55 to Alise. Family-09 and Sheet-05: celestial bodies carried on individual height-stepped brass arms, lit central star, blue enamel, ivory drums and keeper index. Separate orbital bodies from the fixed sight centre and moving index. 1.4 × 1.6 × 1.4 m; 18/7/2k; 512 px/m and separate moving charts. Preserve all room and mounting choices for CORE.
@@ -25,4 +27,4 @@ LOD0 front marker: eye at 1.612 m, 52° vertical field, calculated zero-glyph he
 
 ![The procession](preview/procession.jpg)
 
-[Private delivery receipt](v001.json) • 33,343,369 bytes • SHA-256 `32637e99fd7979fdd435db64e1b733d73cc411dea793a176a92a89cc05c580c9`. ZIP members read back byte-for-byte locally; 216 motion frames decoded; packed asset and stage reopened. No browser transfer or native acceptance claimed.
+[Private delivery receipt](v001.json) • 33,343,369 bytes • SHA-256 `32637e99fd7979fdd435db64e1b733d73cc411dea793a176a92a89cc05c580c9`. ZIP members read back byte-for-byte locally; 216 motion frames decoded; packed asset and stage reopened. Alise [verified the private OneDrive copy](https://github.com/DPINE8302/Skykeeper/issues/50#issuecomment-7745031623) by fresh browser download: 33,343,369 bytes and SHA-256 match v001. CORE approval pending.

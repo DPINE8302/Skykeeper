@@ -1,8 +1,5 @@
-# SK-31 • Finn • Batch 06 • S5 bench
+# SK-31 · Finn · S5 glider bench · BUILDING
 
-#65 • /root/finn • work/SK-31 • building. Current main e7e2098b4c35fec88a01bbbb3818b49659bfbf70. Prerequisite: SK-25 #68 staged with restorable archive, QA and PR for Alise.
+Base `e7e2098b4c35fec88a01bbbb3818b49659bfbf70`, Family 13 / Sheet 09 · [order #65](https://github.com/DPINE8302/Skykeeper/issues/65). GLD-01 keel and GLD-02 rib exported; each extended and nested position measured after clean Blender imports. [Pose and clearance records](qa/fit.json). Sections, plates and sealed receipt pending.
 
-- GLD-01 pine keel spar .08 × .08 × 2 m. Neutral size and nested service state; separate keyed stages and drawing.
-- GLD-02 pine wing rib .08 × .10 × 1.5 m. Repeat one ID on two matched hinge axes; section and trial assembly with the real GLD-10 pack. Confirm or report any additional stowed volume instead of splicing the pack or implying internal fit.
-
-Sheet-09, Family-13 and measured Atlas checked. Hinge boss, straps, flight, world placement and acceptance are out of scope.
+**Direct GLD-10 pin depth blocked.** At the original pack pivots the folded keel and both folded ribs intersect the case. Bench-only alternative: shift the axes 187 mm aft. That clears the exterior in sampled poses, but needs an extra 112 mm of travel depth and an actual carrying solution. No adapter, pack edits, player/controller or native performance claim. Request CORE's decision on external reserve vs. a later case recut.

@@ -3,7 +3,7 @@ import base64, concurrent.futures, datetime, json, re, subprocess, sys, threadin
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 import world
-from progress import summarize
+from progress import summarize, header
 
 ROOT=Path(__file__).resolve().parents[1]
 HOST='127.0.0.1:8769'
@@ -27,8 +27,9 @@ def reviews():
     valid,stale=world.evaluate(ledger)
     assets=[a['id'] for a in world.p['assets'] if a['id'] in valid]
     houses=[b['id'] for b in world.p['buildings'] if b['id'] in valid]
-    return dict(assets=assets,houses=houses,stale=stale,
-                gates=[k for k in valid if k not in assets+houses])
+    rooms=[k for k in world.room_ids if k in valid]
+    return dict(assets=assets,houses=houses,rooms=rooms,stale=stale,
+                gates=[k for k in valid if k not in assets+houses+rooms])
 def snapshot():
     with concurrent.futures.ThreadPoolExecutor(4) as pool:
         issues=pool.submit(gh,'issues?state=all&per_page=100',all_pages=True)
@@ -38,12 +39,13 @@ def snapshot():
         rows={}
         for x in issues.result():
             n=x['number']
-            if n not in range(1,10) or 'pull_request' in x: continue
+            if 'pull_request' in x: continue
+            if n>9 and not header(n,dict(title=x['title'],body=x.get('body') or '',labels=[a['name'] for a in x['labels']])):continue
             body=x['body'] or ''
             rows[n]=dict(title=x['title'],body=body,updated=x['updated_at'],closed=x['state']=='closed',
                          labels=[a['name'] for a in x['labels']],events=[],
                          tasks=[dict(done=m[1]!=' ',text=m[2].strip()) for m in TASK.finditer(body)])
-        if len(rows)!=9: raise ValueError('Missing issue')
+        if not set(range(1,10))<=rows.keys(): raise ValueError('Missing issue')
         for c in comments.result():
             n=int(c['issue_url'].split('/')[-1])
             if n in rows:
@@ -55,7 +57,11 @@ def snapshot():
                     time=stamp)
 def write(data):
     n=data.get('number')
-    if type(n)!=int or not 1<=n<=9: raise ValueError('Unknown issue')
+    if type(n)!=int or n<1:raise ValueError('Unknown issue')
+    if n>9:
+        x=gh('issues/'+str(n))
+        if not isinstance(x,dict) or 'pull_request' in x or not header(n,dict(title=x['title'],body=x.get('body') or '',labels=[a['name'] for a in x['labels']])):
+            raise ValueError('Not a team issue')
     path='issues/'+str(n)
     if data.get('action')=='comment':
         text=data['text'].strip()

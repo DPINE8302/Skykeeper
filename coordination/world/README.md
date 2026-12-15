@@ -49,3 +49,7 @@ After an independent pass, copy the printed basis into accepted.json under the e
 ```
 
 Run the command again and submit by PR referencing #8. Change the revision whenever the delivered content changes. A changed prerequisite, recipe or bound material invalidates dependent receipts. Remove stale approvals from the current ledger in the same PR, retain their history in Git and reopen affected work in #8. Roll back to the last approved manifest if a regression blocks play. Only integration records renewed approval after retest.
+
+## Individual room reviews
+
+Use the frozen room IDs in docs/data/rooms.json. For example, run `python3 tools/world.py L-02-RM-01 L-02`. After the fit and required modules pass, inspect the room in Unity. Record its reachable path from the door, lighting, purpose, actual furnishings, interaction, camera and collision results and return after reload. Sign the room separately in accepted.json using the regular evidence and basis fields. Every room must pass before the building review. The building still needs an independent exterior, entrance, full circulation and streaming test.

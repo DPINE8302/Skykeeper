@@ -9,6 +9,7 @@ p = data['production']
 batch = read('docs/briefs/index.json')
 ledger = read('coordination/world/accepted.json')
 extra = read('docs/data/assembly.json')
+room_ids=read('docs/data/rooms.json')
 nodes = {}
 def add(k, label, needs=()):
     if k in nodes:
@@ -21,7 +22,12 @@ for building in p['buildings']:
     k = building['id']
     add('FIT-'+k, building['foundation']+' / '+building['roof']+' / partitions and approach',
         ['SCALE', *extra.get(k, [])])
-    add(k, building['name'], ['FIT-'+k,*building['kit'],*building['dressing']])
+    rooms={rid:label for rid,label in room_ids.items() if rid.startswith(k+'-R')}
+    if sorted(rooms.values())!=sorted(r['label'] for r in building['rooms']):
+        raise ValueError('Update stable room registry for '+k)
+    for rid,label in rooms.items():
+        add(rid,label,['FIT-'+k,*building['kit'],*building['dressing']])
+    add(k, building['name'], ['FIT-'+k,*rooms])
 for k,site in p['sites'].items():
     houses = [b['id'] for b in p['buildings'] if b['site']==k]
     if bool(houses)==(k in p['openSites']):

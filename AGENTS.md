@@ -23,3 +23,5 @@ Read coordination/world/README.md before assembling deliveries. Record the consu
 ## Team orders
 
 Read coordination/TEAM.md and pinned issue #9 before taking a team order. Match the assigned call sign to the session and issue. Review changes at each checkpoint. The director owns scope, Alise coordinates cloud sessions and CORE handles local integration.
+
+For all subsequent batches read coordination/HUB.md. Use one issue per order, include Batch NN, SK-NN and one call sign, and lead each deliverable checkbox with its exact inventory ID. Report in that order's own thread. The pinned #10 tracker is generated. Do not edit its body.

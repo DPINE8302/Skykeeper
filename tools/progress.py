@@ -1,6 +1,7 @@
 """Allowlisted production statistics. Never serialize private issue text or user fields."""
 from datetime import datetime
 import json, re
+import world
 from pathlib import Path
 
 JOBS=json.loads((Path(__file__).resolve().parents[1]/'docs/briefs/index.json').read_text())
@@ -15,12 +16,48 @@ def report(text):
     owner=next((j['agent'] for j in JOBS if re.match(j['agent']+r'\b',name,re.I)),None)
     return tag[1].upper(),owner
 
+AGENTS=[j['agent'] for j in JOBS]
+CATALOG={a['id']:('Asset',a['name'],a['site']) for a in world.p['assets']}
+for b in world.p['buildings']:
+    CATALOG[b['id']]=('Building',b['name'],b['site'])
+    for rid,label in world.room_ids.items():
+        if rid.startswith(b['id']+'-R'):
+            CATALOG[rid]=('Room',b['name']+' / '+label,b['site'])
+
+def header(n,r):
+    if 1<=n<=6:
+        j=JOBS[n-1]
+        return 1,j['agent'],j['key']
+    if n<=9 or 'pull_request' in r:return None
+    title=r.get('title','')
+    key=re.search(r'\bSK-([0-9]{2,6})\b',title,re.I)
+    batch=re.search(r'\bbatch[- #]+(\d{1,5})\b',' '.join([*r.get('labels',[]),title,r.get('body','')[:600]]),re.I)
+    agents=[a for a in AGENTS if re.search(r'\b'+a+r'\b',title,re.I)]
+    if key and batch and len(agents)==1 and int(batch[1])>0:
+        return int(batch[1]),agents[0],key[0].upper()
+
+def task_id(t):
+    m=re.match(r'[`* ]*([A-Z0-9]+-\d+(?:-RM-\d+)?)\b',t['text'],re.I)
+    return m[1].upper() if m else None
+
 def summarize(rows,reviews,time):
-    lanes=[]
-    for n,job in enumerate(JOBS,1):
-        r=rows[n]
-        checked={task['text'].split()[0] for task in r['tasks'] if task['done'] and task['text'].strip()}
-        done=[part in checked for part in job['ids']]
+    orders=[]
+    approved=set(reviews['assets']+reviews['houses']+reviews.get('rooms',[]))
+    for n,r in sorted(rows.items()):
+        info=header(n,r)
+        if not info:continue
+        batch,agent,key=info
+        flags={}
+        unknown=0
+        for task in r['tasks']:
+            item=task_id(task)
+            if item in CATALOG:flags[item]=flags.get(item,True) and task['done']
+            elif item:unknown+=1
+        for bullet in re.findall(r'(?m)^[-*] (?!\[)(.+)$',r.get('body','')):
+            item=task_id(dict(text=bullet))
+            if item in CATALOG:flags.setdefault(item,False)
+        ids=JOBS[n-1]['ids'] if n<=6 else list(flags)
+        done=[flags.get(item,False) for item in ids]
         ack=False
         last=0
         reports={'UPDATE':0,'HANDOFF':0,'BLOCKED':0}
@@ -32,7 +69,7 @@ def summarize(rows,reviews,time):
                 ack=False
                 latest=kind
                 continue
-            if owner!=job['agent']:continue
+            if owner!=agent:continue
             if kind=='ACK':ack=True
             elif kind in reports:
                 reports[kind]+=1
@@ -45,11 +82,38 @@ def summarize(rows,reviews,time):
                'Reviewed' if 'accepted' in labels else 'Awaiting ACK' if latest=='ORDER' else
                'In review' if 'review' in labels or latest=='HANDOFF' else
                'Building' if 'building' in labels or latest=='UPDATE' else
-               'Acknowledged' if ack else 'Awaiting ACK')
-        lanes.append(dict(ack=ack,state=state,parts=done,checks=sum(bool(t['done']) for t in r['tasks']),
+               'Acknowledged' if ack else 'Queued' if batch>1 else 'Awaiting ACK')
+        orders.append(dict(issue=n,agent=agent,key=key,batch=batch,ids=ids,unknown=unknown,
+                           updated=minute(r.get('updated',time)),ack=ack,state=state,parts=done,checks=sum(bool(t['done']) for t in r['tasks']),
                           tasks=len(r['tasks']),reports=reports,last=last,received=received,
-                          approved=sum(k in reviews['assets'] for k in job['ids'])))
-    return dict(asOf=minute(time),lanes=lanes,assets=len(reviews['assets']),buildings=len(reviews['houses']))
+                          approved=sum(k in approved for k in ids)))
+    orders.sort(key=lambda x:(x['batch'],x['issue']))
+    # A later batch supersedes the earlier production state for repeated work.
+    current={}
+    for order in orders:
+        for k,done in zip(order['ids'],order['parts']):
+            current[k]=(order,done)
+    items=[]
+    for k,(kind,name,site) in CATALOG.items():
+        o,done=current.get(k,({},False))
+        state='Unassigned' if not o else 'Built' if done else o['state']
+        if not done and state in ('Closed','Reviewed'):state='Incomplete'
+        items.append(dict(id=k,kind=kind,name=name,site=site,issue=o.get('issue'),batch=o.get('batch'),
+                          agent=o.get('agent'),built=done,approved=k in approved,state=state))
+    lanes=[]
+    for agent in AGENTS:
+        group=[o for o in orders if o['agent']==agent]
+        active=[o for o in group if o['state'] not in ('Closed','Reviewed')]
+        working=[o for o in active if o['state'] in ('Building','Acknowledged','Blocked','On hold')]
+        focus=(working or active or group)[-1]
+        own=[dict(id=k,built=done,approved=k in approved) for k,(o,done) in current.items() if o['agent']==agent]
+        lanes.append(dict(focus,parts=[it['built'] for it in own],ids=[it['id'] for it in own],
+                          approved=sum(it['approved'] for it in own),
+                          reports={k:sum(o['reports'][k] for o in group) for k in focus['reports']},
+                          last=max(o['last'] for o in group),
+                          **{k:sum(o[k] for o in group) for k in ('checks','tasks')}))
+    return dict(asOf=minute(time),lanes=lanes,orders=orders,items=items,assets=len(reviews['assets']),
+                buildings=len(reviews['houses']),rooms=len(reviews.get('rooms',[])))
 
 if __name__=='__main__':
     from hub import snapshot

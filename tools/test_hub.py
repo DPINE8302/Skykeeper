@@ -24,6 +24,6 @@ class Writes(unittest.TestCase):
     def test_scope(self,api):
         for key in [0,10,'1',True]:
             with self.assertRaises(ValueError):hub.write(dict(number=key,action='comment',text='Test'))
-        api.assert_not_called()
+        api.assert_called_once_with('issues/10')
 
 if __name__=='__main__':unittest.main()

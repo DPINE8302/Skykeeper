@@ -1,8 +1,10 @@
 # Skykeeper Refresh
 
+[All batches and world totals · #10](https://github.com/DPINE8302/Skykeeper/issues/10) · [Inventory and orders](https://dpine8302.github.io/Skykeeper/#alise) · [Download inventory CSV](https://dpine8302.github.io/Skykeeper/progress.csv)
+
 [![Alise batch progress, tasks and reports by agent](https://dpine8302.github.io/Skykeeper/progress.svg)](https://dpine8302.github.io/Skykeeper/#alise)
 
-[Latest GitHub work threads](https://github.com/DPINE8302/Skykeeper/issues?q=label%3Abatch-01) · [Alise dashboard](https://dpine8302.github.io/Skykeeper/#alise) · [Deployment history](https://github.com/DPINE8302/Skykeeper/actions/workflows/atlas.yml)
+[Latest GitHub work threads](https://github.com/DPINE8302/Skykeeper/issues?q=is%3Aissue+SK-+in%3Atitle) · [Alise dashboard](https://dpine8302.github.io/Skykeeper/#alise) · [Deployment history](https://github.com/DPINE8302/Skykeeper/actions/workflows/atlas.yml)
 
 The card shows the last published snapshot. GitHub may cache the image. Open the work threads for immediate updates.
 

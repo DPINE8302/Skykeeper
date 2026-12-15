@@ -1,0 +1,36 @@
+"""Build the public current inventory and the private GitHub tracking issue."""
+import csv, json, sys
+from datetime import datetime, timezone, timedelta
+from pathlib import Path
+
+def ratio(done,total):
+    return f'{done}/{total} ({done/total:.1%})' if total else '—'
+
+def tracker(d):
+    stamp=datetime.fromtimestamp(d['asOf'],timezone(timedelta(hours=7)))
+    output=[f"**{stamp:%d %b %Y · %H:%M} Bangkok** · [Dashboard](https://dpine8302.github.io/Skykeeper/#alise) · [All 916 records CSV](https://dpine8302.github.io/Skykeeper/progress.csv) · [How to add orders](https://github.com/DPINE8302/Skykeeper/blob/main/coordination/HUB.md)",
+            '', 'Scope | Assigned | Reported built | CORE approved','---|---|---|---']
+    for kind in ['Asset','Building','Room']:
+        items=[it for it in d['items'] if it['kind']==kind]
+        output.append(kind+'s | '+' | '.join(ratio(sum(bool(it[k]) for it in items),len(items)) for k in ('agent','built','approved')))
+    output.extend(['','Agent | Focus | State | Current IDs built | Tasks | Reports | Last report','---|---|---|---|---|---|---'])
+    for r in d['lanes']:
+        latest=datetime.fromtimestamp(r['last'],stamp.tzinfo).strftime('%d %b %H:%M') if r['last'] else '—'
+        output.append(f"{r['agent']} | #{r['issue']} | {r['state']} | {ratio(sum(r['parts']),len(r['parts']))} | {ratio(r['checks'],r['tasks'])} | {sum(r['reports'].values())} | {latest}")
+    output.extend(['','Batch | Work threads | Unique IDs built | Tasks | Reports | Blocked or held','---|---|---|---|---|---'])
+    for batch in sorted({r['batch'] for r in d['orders']},reverse=True):
+        rows=[r for r in d['orders'] if r['batch']==batch]
+        ids={k:v for r in rows for k,v in zip(r['ids'],r['parts'])}
+        links=' '.join('#'+str(r['issue']) for r in rows)
+        output.append(f"{batch:02} | {links} | {ratio(sum(ids.values()),len(ids))} | {ratio(sum(r['checks'] for r in rows),sum(r['tasks'] for r in rows))} | {sum(sum(r['reports'].values()) for r in rows)} | {sum(r['state'] in ('Blocked','On hold') for r in rows)}")
+    output+=['','Checked ID rows count as reported builds. Only independent ledger records count as approved. The newest batch and then highest issue number wins for a repeated ID. Each batch keeps its own history. Agent focus shows the most recent open order.','',
+             'This issue body is regenerated automatically. Put updates on the work threads. Use #9 for direction and #8 for review.']
+    return '\n'.join(output)
+
+if __name__=='__main__':
+    d=json.loads(Path(sys.argv[1]).read_text())
+    with open(sys.argv[2],'w',newline='',encoding='utf-8-sig') as f:
+        w=csv.DictWriter(f,fieldnames=list(d['items'][0]))
+        w.writeheader()
+        w.writerows(d['items'])
+    print(tracker(d))

@@ -17,4 +17,23 @@ class Counts(unittest.TestCase):
         self.assertEqual(lane['state'],'Blocked')
         self.assertNotIn('private',json.dumps(clean))
         self.assertFalse(clean['lanes'][1]['ack'])
+    def test_future_batches(self):
+        stamp='2026-12-15T16:45:00Z'
+        rows={n:dict(labels=[],closed=False,tasks=[],events=[]) for n in range(1,7)}
+        rows[1]['tasks']=[dict(text='SHP-01',done=True)]
+        rows[35]=dict(title='SK-07 · Theo · private',body='Dispatch. Batch 02 / SK-07 / Theo',labels=['building'],closed=False,
+                      tasks=[dict(text=k+' private',done=True) for k in ['L-02','L-02-RM-01','SHP-01','XYZ-02']],events=[])
+        rows[51]=dict(title='SK-08 · Sol',labels=['batch-03'],closed=False,tasks=[dict(text='SHP-01',done=False)],events=[])
+        rows[65]=dict(title='private',labels=[])
+        result=summarize(rows,dict(assets=[],houses=[],rooms=['L-02-RM-01']),stamp)
+        index={r['id']:r for r in result['items']}
+        self.assertEqual(len(index),916)
+        self.assertEqual(len(result['orders']),8)
+        self.assertEqual(result['orders'][6]['unknown'],1)
+        self.assertEqual(index['SHP-01']['agent'],'Sol')
+        self.assertFalse(index['SHP-01']['built'])
+        self.assertTrue(index['L-02-RM-01']['approved'])
+        self.assertFalse(index['L-02']['approved'])
+        self.assertFalse(index['L-02-RM-02']['built'])
+        self.assertNotIn('private',json.dumps(result))
 if __name__=='__main__':unittest.main()

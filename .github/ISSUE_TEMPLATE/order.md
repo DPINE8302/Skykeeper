@@ -1,7 +1,7 @@
 ---
 name: Studio work order
 about: Assign one scoped deliverable to a named agent
-title: "[Order ID] · [Call sign] · [Deliverable]"
+title: "Batch NN · SK-NN · Call sign · Deliverable"
 ---
 ## Direction
 Issuer and UTC time
@@ -11,7 +11,11 @@ Owner and session
 Priority, dependencies and superseded instructions
 
 ## Deliverable
-Site, asset IDs, references and dimensions
+Use the assigned batch, unique order number and exactly one of Finn, Theo, Pippa, Kai, Fern or Sol in the title. Use one task line per ID. Replace the placeholder below.
+
+- [ ] ID · Target and completion test
+
+Site, references and dimensions
 
 Consumer and interface to protect
 

@@ -4,13 +4,13 @@ on:
     branches: [main]
   workflow_dispatch:
   issues:
-    types: [edited, labeled, unlabeled, closed, reopened]
+    types: [opened, deleted, edited, labeled, unlabeled, closed, reopened]
   issue_comment:
     types: [created, edited, deleted]
 permissions:
   actions: read
   contents: read
-  issues: read
+  issues: write
   pages: write
   id-token: write
 concurrency:
@@ -18,7 +18,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
-    if: github.ref == 'refs/heads/main' && (!github.event.issue || (github.event.issue.number <= 6 && !github.event.issue.pull_request))
+    if: github.ref == 'refs/heads/main' && (!github.event.issue || (github.event.issue.number != 10 && !github.event.issue.pull_request))
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -29,12 +29,13 @@ jobs:
         with:
           ref: main
           persist-credentials: false
-      - run: python3 tools/test_progress.py
-      - name: Export only aggregate counters and fixed status values
+      - run: python3 -m unittest discover -s tools
+      - name: Export public registry and allowlisted production metrics
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 tools/progress.py > docs/progress.json
       - run: python3 tools/progress_card.py docs/progress.json > docs/progress.svg
+      - run: python3 tools/tracker.py docs/progress.json docs/progress.csv > "$RUNNER_TEMP/board.md"
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9
         with:
           path: docs
@@ -53,3 +54,7 @@ jobs:
           exit 1
       - id: deploy
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346
+      - name: Update the private GitHub tracker
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method PATCH repos/DPINE8302/Skykeeper/issues/10 -F "body=@$RUNNER_TEMP/board.md" --silent

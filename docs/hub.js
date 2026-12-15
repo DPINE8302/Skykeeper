@@ -2,21 +2,23 @@
  const $=id=>document.getElementById(id), local=location.origin==='http://127.0.0.1:8769'
  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';')
  const repo='https://github.com/DPINE8302/Skykeeper'
- const names={0:'Overview',9:'Director’s desk',7:'Discussion',8:'CORE review'}
+ const names={0:'Overview',[-1]:'Inventory',[-2]:'Batches',9:'Director’s desk',7:'Discussion',8:'CORE review'}
  const hints={ORDER:'Priority, deliverable, constraints, completion test and replaced order',ACK:'Call sign, session ID, branch, first proof and access gaps',UPDATE:'Part ID, measured result, evidence and next step',BLOCKED:'Impact, attempted fix and decision needed',HOLD:'Affected scope and conditions for resuming',HANDOFF:'Revision, PR, manifest, upload verification and defects',REVIEW:'Revision, independent test, decision and next owner'}
  const fmt=s=>new Date(s).toLocaleString([], {month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'})
  let jobs=[],data=null,selected=0,busy=false,stale=false,writing=false,tab='Tasks',pending=null
  let progress=null
  const lane=n=>progress?.lanes[n-1]
+ const order=n=>progress?.orders?.find(o=>o.issue===n)
+ const agent=n=>names[n]||order(n)?.agent||jobs[n-1]?.agent
+ const issue=i=>lane(i+1)?.issue||i+1
  const pct=(a,b)=>b?Math.round(1000*a/b)/10+'%':'—'
  const count=a=>a.filter(Boolean).length
  const reports=r=>Object.values(r.reports).reduce((a,b)=>a+b,0)
  const bar=(a,b)=>`<div class="hubMeter"><i style="width:${b?100*a/b:0}%"></i></div>`
  const reportTime=r=>r.last?fmt(r.last*1000):'No progress report'
- function breakdown(i){
-   const r=lane(i+1)
+ function breakdown(i,r=lane(i+1)){
    if(!r)return ''
-   return `<div class="hubBreakdown"><div class="hubLine"><strong>${pct(count(r.parts),r.parts.length)} built</strong><span>${count(r.parts)}/${r.parts.length} parts</span></div>
+   return `<div class="hubBreakdown"><div class="hubLine"><strong>${pct(count(r.parts),r.parts.length)} built</strong><span>${count(r.parts)}/${r.parts.length} IDs</span></div>
     ${bar(count(r.parts),r.parts.length)}
     <div class="hubLine"><span>${r.checks}/${r.tasks} tasks · ${pct(r.checks,r.tasks)}</span><span>${reports(r)} report${reports(r)===1?'':'s'}</span></div>
     <span class="hubWhen">${reportTime(r)}</span></div>`
@@ -25,7 +27,7 @@
    if(!progress)return ''
    const rows=progress.lanes
    const sum=f=>rows.reduce((a,r)=>a+f(r),0)
-   const metrics=[[sum(r=>count(r.parts)),sum(r=>r.parts.length),'Batch parts built'],[sum(r=>r.checks),sum(r=>r.tasks),'Tasks checked'],[sum(r=>+r.ack),6,'Acknowledged'],[sum(reports),0,'Progress reports'],[sum(r=>r.approved),18,'Unity approved']]
+   const metrics=[[sum(r=>count(r.parts)),sum(r=>r.parts.length),'Assigned IDs built'],[sum(r=>r.checks),sum(r=>r.tasks),'Tasks checked'],[sum(r=>+r.ack),6,'Acknowledged'],[sum(reports),0,'Progress reports'],[sum(r=>r.approved),sum(r=>r.parts.length),'Unity approved']]
    return metrics.map(([a,b,k])=>`<div><span>${k}</span><b>${a}${b?'/'+b:''}</b><span>${b?pct(a,b):sum(r=>+(reports(r)>0))+' of 6 reporting'}</span>${b?bar(a,b):''}</div>`).join('')
  }
  function reviewSummary(){
@@ -40,9 +42,70 @@
     <h3>World approvals</h3>
     <div class="hubLine"><b>Catalogue assets</b><span>${progress.assets}/504 · ${pct(progress.assets,504)}</span></div>${bar(progress.assets,504)}
     <div class="hubLine"><b>Buildings</b><span>${progress.buildings}/96 · ${pct(progress.buildings,96)}</span></div>${bar(progress.buildings,96)}
-    <p class="hubFine">316 rooms planned · Individual walkthroughs are not tracked yet.</p>
+    <p class="hubFine">Rooms approved · ${progress.rooms}/316 · ${pct(progress.rooms,316)}</p>
     <details><summary>How progress is counted</summary><p>Built parts count checked asset IDs. Tasks include setup, tests and delivery. Each part and each task has equal weight within its own measure. Reports count named UPDATE, BLOCKED and HANDOFF comments in the agent’s own issue. ACK is separate. Independent approvals come from CORE’s ledger. These percentages measure quantities, not time remaining.</p></details></div>`
  }
+ const filters={kind:'',state:'',agent:'',batch:'',search:'',page:0}
+ const kinds=['Asset','Building','Room']
+ const itemLink=id=>{
+   const item=progress.items.find(x=>x.id===id)
+   return `<a href="#${item?.kind==='Asset'?'item-'+id:'house-'+id.split('-R')[0]}">${id}</a>`
+ }
+ function worldCards(){
+   if(!progress?.items)return ''
+   return `<div class=hubLine><h2>World production</h2>${go(-1,'Browse inventory →')}</div>
+    <div class=worldTotals>${kinds.map(k=>{
+     const all=progress.items.filter(it=>it.kind===k), built=all.filter(it=>it.built).length, ok=all.filter(it=>it.approved).length
+     return `<button data-kind="${k}"><small>${k}s</small><strong>${built} / ${all.length}</strong>${bar(built,all.length)}<span>${pct(built,all.length)} built · ${ok} approved</span></button>`
+    }).join('')}</div>`
+ }
+ function register(n){
+   if(!progress?.items)return '<p>Waiting for production records…</p>'
+   const options=(field,label,choices)=>`<select aria-label="${label}" data-filter="${field}"><option value="">${label}</option>${choices.map(x=>`<option value="${x}" ${String(x)===filters[field]?'selected':''}>${field==='batch'?'Batch ':''}${x}</option>`).join('')}</select>`
+   const batches=[...new Set(progress.orders.map(o=>o.batch))].reverse()
+   return `<div class=hubLine><h2>${n===-1?'Production inventory':'Batch history'}</h2><a href="https://dpine8302.github.io/Skykeeper/progress.csv" download>Published CSV ↓</a></div>
+     <p>${n===-1?'One row per ID. The latest assignment sets its current build state. Select an ID for its original plan.':'Each batch keeps its own checklist history. Choose an order for its report and signoffs.'}</p>
+     <div class=hubFilters>${n===-1?options('kind','All types',kinds)+options('state','All states',['Unassigned','Assigned','Built','Not built','Approved','Pending approval','Blocked']):''}
+       ${options('agent','All agents',jobs.map(j=>j.agent))}${options('batch','All batches',batches)}
+       <input id=registerSearch type=search aria-label="Search records" placeholder="Search ID, name or site" value="${esc(filters.search)}"><button id=resetRegister>Reset</button></div>
+     <div id=regResults></div>`
+ }
+ function bindRegister(){
+   if(!$('regResults'))return
+   const refresh=()=>{
+     const query=filters.search.toLowerCase().trim()
+     const match=(o)=>!filters.agent||o.agent===filters.agent
+     const batches=progress.orders.filter(o=>match(o)&&(!filters.batch||String(o.batch)===filters.batch))
+     if(selected===-2){
+       const results=batches.filter(o=>[o.agent,o.key,...o.ids].join(' ').toLowerCase().includes(query))
+       $('regResults').innerHTML=results.length?[...new Set(results.map(o=>o.batch))].reverse().map(b=>{
+         const group=results.filter(o=>o.batch===b)
+         const ids=new Map(group.flatMap(o=>o.ids.map((id,i)=>[id,o.parts[i]])))
+         const done=count([...ids.values()])
+         return `<h3>Batch ${b}</h3><p>${done}/${ids.size} IDs built · ${pct(done,ids.size)} · ${group.reduce((a,o)=>a+reports(o),0)} reports</p>
+           <div class=scroll><table><thead><tr><th>Order</th><th>Agent</th><th>State</th><th>Built</th><th>Tasks</th><th>Reports</th></tr></thead><tbody>${group.map(o=>`<tr><td>${go(o.issue,o.key)}</td><td>${o.agent}</td><td>${o.state}${o.unknown?' · Check IDs':''}</td><td>${count(o.parts)}/${o.ids.length}</td><td>${o.checks}/${o.tasks}</td><td>${reports(o)}</td></tr>`).join('')}</tbody></table></div>`
+       }).join(''):'<p>No matching orders.</p>'
+       return
+     }
+     const list=progress.items.filter(it=>match(it)&&(!filters.kind||filters.kind===it.kind)&&(!filters.batch||String(it.batch)===filters.batch)&&
+       (!filters.state||({'Assigned':!!it.issue,'Unassigned':!it.issue,'Built':it.built,'Not built':!it.built,'Approved':it.approved,'Pending approval':it.built&&!it.approved,'Blocked':it.state==='Blocked'})[filters.state])&&
+       [it.id,it.name,it.site,it.agent].join(' ').toLowerCase().includes(query))
+     const pages=Math.max(1,Math.ceil(list.length/20))
+     filters.page=Math.min(filters.page,pages-1)
+     const page=filters.page
+     $('regResults').innerHTML=`<p>${list.length} records · ${list.filter(it=>it.built).length} built · ${list.filter(it=>it.approved).length} approved</p>
+       <div class=hubLine><button id=prevReg ${page?'':'disabled'}>Previous</button>Page ${page+1} / ${pages}<button id=nextReg ${page+1<pages?'':'disabled'}>Next</button></div>
+       <div class=scroll><table><thead><tr><th>ID</th><th>Name</th><th>Site</th><th>Agent / Batch</th><th>Production</th><th>Review</th></tr></thead><tbody>
+       ${list.slice(page*20,page*20+20).map(it=>`<tr><td>${itemLink(it.id)}</td><td>${esc(it.name)}</td><td>${esc(it.site)}</td><td>${it.issue?go(it.issue,it.agent+' / '+it.batch):'—'}</td><td>${it.state}</td><td>${it.approved?'Approved':'—'}</td></tr>`).join('')}</tbody></table></div>`
+     $('prevReg').onclick=()=>{filters.page--;refresh()}
+     $('nextReg').onclick=()=>{filters.page++;refresh()}
+   }
+   $('registerSearch').oninput=e=>{filters.search=e.target.value;filters.page=0;refresh()}
+   $('resetRegister').onclick=()=>{for(const k in filters)filters[k]=k==='page'?0:'';paint()}
+   for(const el of document.querySelectorAll('[data-filter]'))el.onchange=()=>{filters[el.dataset.filter]=el.value;filters.page=0;refresh()}
+   refresh()
+ }
+
  const drafts={}
  function route(){
    const active=location.hash==='#alise'
@@ -52,10 +115,10 @@
  }
  window.addEventListener('hashchange',route)
  route()
- const row=n=>data?.rows[n], who=n=>names[n]||jobs[n-1]?.agent
+ const row=n=>data?.rows[n], who=agent
  const total=r=>r?.tasks.filter(t=>t.done).length||0
  function status(n){
-   if(lane(n))return lane(n).state
+   if(order(n))return order(n).state
    const r=row(n)
    if(!r)return 'Brief'
    const latest=[...r.events].reverse().find(e=>/^(ORDER|ACK|UPDATE|HOLD|BLOCKED|HANDOFF|REVIEW)\b/i.test(e.text))
@@ -87,11 +150,12 @@
  }
  function overview(){
    const feed=data?Object.entries(data.rows).flatMap(([n,r])=>r.events.map(e=>({...e,n}))):[]
-   return `<div class=hubLine><h2>Shift overview</h2><a href="#studio">All briefs →</a></div>
+   return `${worldCards()}<div class=hubLine><h2>Shift overview</h2><a href="#studio">All briefs →</a></div>
+    <p class=hubFine>All assignments · Each card opens that agent’s active order. <a href="https://github.com/DPINE8302/Skykeeper/issues/10">GitHub tracker ↗</a></p>
     <div class=hubCards>${jobs.map((j,i)=>{
-      const n=i+1,r=row(n),s=status(n)
-      return go(n,`<img src="preview/${j.refs[0]}.jpg" alt=""><div><small>${j.key} · ${j.agent}</small><strong>${j.name}</strong>
-      <div class="hubLine"><span class="${['Blocked','On hold'].includes(s)?'caution':''}">${s}</span><span>${lane(n)?.ack?'ACK ✓':''}</span></div>${breakdown(i)}</div>`)
+      const n=issue(i),r=row(n),s=status(n)
+      return go(n,`<img src="preview/${j.refs[0]}.jpg" alt=""><div><small>${lane(i+1)?.key||j.key} · ${j.agent}</small><strong>${n<=6?j.name:'Batch '+order(n).batch+' · '+j.role}</strong>
+      <div class="hubLine"><span class="${['Blocked','On hold'].includes(s)?'caution':''}">${s}</span><span>${lane(i+1)?.ack?'ACK ✓':''}</span></div>${breakdown(i)}</div>`)
     }).join('')}</div>
     ${reviewSummary()}
     ${data?`<h3>Team activity</h3>${events(feed.slice(0,15))}
@@ -100,32 +164,34 @@
     <p>Buildings　${esc(data.reviews.houses.join(', ')||'None')}</p>
     <p>Other signoffs　${esc(data.reviews.gates.join(', ')||'None')}</p>
     <p>Recheck　${esc(data.reviews.stale.join(', ')||'None')}</p>
-    <p>Room-level approval is untracked. The 316 planned rooms require individual walkthroughs.</p></details>`:
+    <p>Rooms　${esc(data.reviews.rooms?.join(', ')||'None')}</p></details>`:
     '<h3>Working together</h3><p>Choose an agent to read their brief and inspect their parts. Open the private hub for live checklists and messages.</p>'}
     <div class=hubLinks><a href="#pipeline">World plan</a><a href="#handoff">Downloads</a><a href="${repo}/blob/main/coordination/TEAM.md">Team guide ↗</a></div>`
  }
  function detail(n){
-   const j=jobs[n-1],r=row(n)
+   if(n<0)return register(n)
+   const j=jobs[n-1],r=row(n),o=order(n)
    const buttons=['Tasks','Thread','Brief']
    const header=`<div class="hubLine"><h2>${who(n)}</h2><a href="${repo}/issues/${n}">GitHub #${n} ↗</a></div>
     ${j?`<p>${j.role}　·　${j.key}　·　${j.name}</p>`:''}
-    ${j&&lane(n)?`<b>${status(n)}</b>${breakdown(n-1)}<p>${j.ids.map((id,i)=>`<span class="hubPart">${lane(n).parts[i]?'✓':'○'} ${id}</span>`).join(' ')} · ${lane(n).approved}/3 approved</p>`:''}
-    ${r&&!j?`<div class="hubLine"><b>${j?status(n)+' · ':''}${total(r)} of ${r.tasks.length} checked</b><span>${fmt(r.updated)}</span></div>${meter(n)}`:''}
-    ${r&&j?`<p class=hubFine>${lane(n)?.ack?'ACK reported':'Awaiting explicit ACK'} · ${data.branches['work/'+j.key]?'Branch '+esc(data.branches['work/'+j.key]):'No matching remote branch'} · ${j.ids.filter(id=>data.reviews.assets.includes(id)).length}/3 approved</p>`:''}`
+    ${o?`<p>Batch ${o.batch} · ${o.key} · ${status(n)}</p>${breakdown(n-1,o)}<p>${o.ids.map((id,i)=>`<span class="hubPart">${o.parts[i]?'✓':'○'} ${itemLink(id)}</span>`).join(' ')} · ${o.approved}/${o.ids.length} approved</p>${go(-2,'All orders →')}`:''}
+    ${r&&!o?`<div class="hubLine"><b>${j?status(n)+' · ':''}${total(r)} of ${r.tasks.length} checked</b><span>${fmt(r.updated)}</span></div>${meter(n)}`:''}
+    ${r&&o?`<p class=hubFine>${o?.ack?'ACK reported':'Awaiting explicit ACK'} · ${data.branches['work/'+o.key]?'Branch '+esc(data.branches['work/'+o.key]):'No matching remote branch'}</p>`:''}`
    const brief=j?`<div class=hubLinks>${j.ids.map(id=>`<a href="#item-${id}">${id}</a>`).join('')}<a href="#${j.key}">Open studio card →</a></div>
      <p>${esc(j.task)}</p><div class="hubPics">${j.refs.map(f=>`<button data-art="${f}"><img src="preview/${f}.jpg" alt="${f}"></button>`).join('')}</div>
      <ol>${j.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol><b>${esc(j.target)}</b><p>${esc(j.peer)}</p>
      <button type="button" id="copyHubPrompt">Copy prompt</button><details><summary>Full agent prompt</summary><pre id=hubPrompt>Loading…</pre></details>`:''
-   if(!r)return header+(brief||'<p>Read private instructions and reports in the signed-in hub.</p>')
+   if(!r)return header+(brief||(o?'Open the private work thread for the full brief.':'')||'<p>Read private instructions and reports in the signed-in hub.</p>')
    const menu=`<div class=hubTabs>${buttons.map(t=>`<button data-tab="${t}" aria-pressed="${t===tab}">${t==='Thread'?t+' ('+r.events.length+')':t}</button>`).join('')}</div>`
    const tasks=r.tasks.map((t,i)=>`<button class=hubTask data-check="${i}" aria-pressed="${t.done}" ${stale?'disabled':''}><span>${t.done?'✓':' '}</span>${esc(t.text)}</button>`).join('')
    return header+menu+(tab==='Tasks'?(tasks||'<p>Use the thread for design questions.</p>'):tab==='Thread'?events(r.events.map(e=>({...e,n}))):brief+`<details ${j?'':'open'}><summary>Original GitHub order</summary><pre>${esc(r.body)}</pre></details>`)
  }
  function paint(){
    $('hubCounts').innerHTML=summary()
-   $('hubChannels').innerHTML=[0,9,7,8].map(n=>go(n,who(n))).join('')
-   $('hubCrew').innerHTML=jobs.map((j,i)=>go(i+1,`<span class=hubInitial>${j.agent[0]}</span><span><strong>${j.agent}</strong><span>${status(i+1)}</span></span>`)).join('')
+   $('hubChannels').innerHTML=[0,-1,-2,9,7,8].map(n=>go(n,who(n))).join('')
+   $('hubCrew').innerHTML=jobs.map((j,i)=>go(issue(i),`<span class=hubInitial>${j.agent[0]}</span><span><strong>${j.agent}</strong><span>${status(issue(i))}</span></span>`)).join('')
    $('hubDetail').innerHTML=selected?detail(selected):overview()
+   if(selected<0)bindRegister()
    const pre=$('hubPrompt')
    if(pre){
      const copy=$('copyHubPrompt')
@@ -138,7 +204,7 @@
        }
      }).catch(()=>pre.textContent='Unavailable')
    }
-   $('hubForm').hidden=!data||!selected
+   $('hubForm').hidden=!data||selected<=0||!row(selected)
    $('hubForm').querySelector('button').disabled=stale||writing
    $('hubRecipient').textContent=who(selected)+' · #'+selected
  }
@@ -150,7 +216,7 @@
    $('hubKind').onchange()
    $('hubFeedback').textContent=''
    paint()
-   if(innerWidth<800)document.querySelector('.hubWork').scrollIntoView()
+   document.querySelector('.hubWork').scrollIntoView({block:'nearest'})
  }
  async function sync(){
    if(busy||writing||$('hubConfirm').open)return
@@ -161,7 +227,7 @@
        const response=await fetch('progress.json?m='+Math.floor(Date.now()/60000),{cache:'no-store'})
        if(!response.ok)throw Error()
        const next=await response.json()
-       if(next.lanes?.length!==6||!next.asOf)throw Error()
+       if(next.lanes?.length!==6||!next.items||!next.asOf)throw Error()
        progress=next;stale=false
        $('syncInfo').textContent='GitHub snapshot · '+fmt(progress.asOf*1000)
        return
@@ -186,13 +252,15 @@
    e.preventDefault()
    const msg=$('hubText').value.trim()
    if(!msg||stale||writing||!selected||!data)return
-   const text=$('hubKind').value+' · '+(jobs[selected-1]&&['UPDATE','ACK','BLOCKED','HANDOFF'].includes($('hubKind').value)?who(selected)+' · ':'')+(jobs[selected-1]?.key||who(selected))+' · '+new Date().toISOString()+'\n'+msg
+   const text=$('hubKind').value+' · '+(order(selected)&&['UPDATE','ACK','BLOCKED','HANDOFF'].includes($('hubKind').value)?who(selected)+' · ':'')+(order(selected)?.key||who(selected))+' · '+new Date().toISOString()+'\n'+msg
    confirmAction('Post to '+who(selected)+' · #'+selected+'?',text,{action:'comment',number:selected,text})
  }
  $('alise').onclick=e=>{
    const b=e.target.closest('button')
    if(!b||writing)return
    const {channel,tab:t,check,art}=b.dataset
+   if(channel==='-2'||channel==='-1'){filters.search='';filters.agent=filters.batch=filters.state=filters.kind='';filters.page=0}
+   if(b.dataset.kind){filters.kind=b.dataset.kind;filters.page=0;filters.search='';filters.agent=filters.state=filters.batch='';select(-1);return}
    if(channel!==undefined)select(+channel)
    if(t){tab=t;paint()}
    if(art&&typeof enlarge==='function')enlarge(art)
@@ -222,5 +290,5 @@
  }
  try{jobs=await (await fetch('briefs/index.json')).json();paint();route()}
  catch{$('hubNote').textContent='Unable to load work orders. Reload the page.'}
- setInterval(()=>{if(!$('alise').hidden&&!document.hidden&&!$('hubText').matches(':focus')&&!$('hubDetail').querySelector('details[open]'))sync()},60000)
+ setInterval(()=>{if(!$('alise').hidden&&!document.hidden&&!$('hubText').matches(':focus')&&!$('registerSearch')?.matches(':focus')&&!$('hubDetail').querySelector('details[open]'))sync()},60000)
 })()

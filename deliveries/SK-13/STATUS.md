@@ -19,4 +19,10 @@ Existing 841-point perimeter/cabin route, 0.60 × 1.80 m proxy, 39 mm minimum vi
 
 [Usage and open decisions](README.md) • [Editable generator](source/build.py) • [Reproduction and verification](source/fit.py)
 
-Player-scale and package evidence pending.
+[Wheel to port](previews/HelmFit16.webp) • [Wheel opposite](previews/HelmFit46.webp) • [Hand reference](previews/HelmScale.webp) • [Bail lowered](previews/Lantern31.webp) • [Lamp scale](previews/LampScale.webp)
+
+[Actual UV audit](qa/uv.json): no positive-area secondary chart overlap within any tested mesh; material-specific median sampling density 512–515 px/m across the textured children.
+
+[SK-13-v001 manifest](v001.json) • 10035494 B, ZIP CRC and all internal SHA-256 checks verified.
+
+OneDrive browser verification pending. Staged original remains untouched for Alise; do not count it as uploaded.

@@ -15,3 +15,7 @@ Everything under docs/ is public. Keep secrets, personal information, private di
 ## SK-01 through SK-06
 
 For these six asset orders use coordination/batch-01/README.md and docs/briefs/SK-NN.md. The SK branch and deliveries/SK-NN/ record replace the RF branch and worklane for this batch only. Read the issue before claiming. Private GitHub issues own live status. The public site holds briefs only.
+
+## World integration
+
+Read coordination/world/README.md before assembling deliveries. Record the consumer of each asset in its handoff. Only the integration lead updates coordination/world/accepted.json after independent review. Run python3 tools/world.py and python3 tools/test_world.py after dependency or review changes. When a revision changes, report downstream retests in #8.

@@ -7,3 +7,5 @@ The public website is served from `docs/` on `main`. Keep private notes outside 
 Use `python3 -m http.server 8080 --directory docs` locally and open http://localhost:8080/. The atlas includes the proposed world, scene shots, buildings, parts, materials, story, delivery plan and downloadable technical data. The game still needs implementation and Unity validation.
 
 [Start the six 3D orders](coordination/batch-01/README.md) · [Shared discussion](https://github.com/DPINE8302/Skykeeper/issues/7)
+
+[World integration plan](coordination/world/README.md) · [Interactive assembly planner](https://dpine8302.github.io/Skykeeper/#pipeline) · [Review tracker](https://github.com/DPINE8302/Skykeeper/issues/8)

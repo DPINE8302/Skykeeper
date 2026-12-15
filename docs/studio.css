@@ -76,3 +76,16 @@ html[data-theme=dark]{color-scheme:dark;background:#101113}
 [data-theme=dark] :is(#jobs button,.action):hover{background:#0756ab}
 [data-theme=dark] .brief [role=status]{color:#83dfa6}
 [data-theme=dark] :focus-visible{outline-color:var(--g)}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:0 32px;margin:28px 0 44px}
+.steps details{border-top:1px solid var(--l)}
+.steps summary,#pipeline h3 a{font-size:18px;text-decoration:none}
+#pipeline .row{gap:18px}
+#pipeline .action{text-decoration:none}
+#assemblyPlanner label{display:grid;gap:5px;min-width:0}
+#assemblyPlanner select{width:100%;max-width:100%}
+#assemblyView{background:#f5f5f7;border-radius:20px;padding:clamp(16px,3vw,40px)}
+[data-theme=dark] #assemblyView{background:var(--panel)}
+#assemblyView li{font-size:14px;margin-bottom:5px}
+#assemblyView ul{padding-left:18px}
+#assemblyView li a+a{margin-left:6px;font-weight:600}
+@media(max-width:740px){.steps{grid-template-columns:1fr}#assemblyPlanner label{width:100%}#assemblyView .grid{grid-template-columns:minmax(0,1fr)}}

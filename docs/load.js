@@ -23,6 +23,7 @@ async function start() {
       document.body.append(script)
     })
     status.remove()
+    showWorldPlan(window.master)
     document.getElementById(location.hash.slice(1))?.scrollIntoView()
   } catch (error) {
     console.error(error)

@@ -1,14 +1,17 @@
-# SK-23 · Cloudwood C5 / standing timber
-Fern · /root/fern · private Batch 04 #40 · work/SK-23 from main e7e2098b4c35fec88a01bbbb3818b49659bfbf70 · 2026-12-15 17:41 UTC. Isolated Dot Cloud session; GitHub write access, Git 2.56.1, Blender 4.3.2. No other branch, PR or active claim found. [SK-17](https://github.com/DPINE8302/Skykeeper/pull/47) restored and handed to Alise. Transfer/readback independent through Alise's authorized website route. 
+# SK-23 · Cloudwood standing timber · Fern
+**Batch 04 · 2/2 authored, imported and restored from archive.** [Order #40](https://github.com/DPINE8302/Skykeeper/issues/40) · [Integration notes](README.md) · [v001 receipt](v001.json). Website transfer/readback pending with Alise. CORE owns Unity and site acceptance.
 
-**Claim only, not model completion.** TRE-03 Cypress (2 × 11 × 2 m, MAT-17) + TRE-12 Dead snag (2 × 8 × 2 m, MAT-20), C5. Read Atlas, Family-12 and Sheet-11, Cloudwood player and overview. The cypress will use upward folded spires and a narrow green-to-gold leader above a warm exposed root flare. The snag is original: eroded forks and broken crown following local aged bark references, not a duplicate trunk. First check: clean Cypress GLB import with trunk-only capsule, 5,000/1,000/160 tri ceilings. Both root pivots tested on neutral terrain; check travel, light and crown setback. No existing landmark, shared placement or camera edits. CORE owns native fit, performance and acceptance.
+![Near models](Preview/SK-23_Showcase.jpg)
 
-## TRE-03 · first clean import
-[Render](Cypress.jpg) · [Wire](Cypress-wire.jpg) · [Import](Tests/TRE-03_import.json) · [Capsule](Tests/capsules.json) · [Contact graph](Tests/profile.json).
+| Asset | Dimensions XYZ (m) | LOD0 / 1 / 2 triangles | Trunk-only capsule |
+| --- | --- | --- | --- |
+| [TRE-03 Cypress](Tests/TRE-03_import.json) | 2 × 11 × 2 | 4,944 / 992 / 160 | R .24 H 4.35 m |
+| [TRE-12 Dead snag](Tests/TRE-12_import.json) | 2 × 8 × 2 | 4,984 / 946 / 152 | R .36 H 4.85 m |
 
-2 × 11 × 2 m at each level. 4,944 / 992 / 160 triangles. All 245 near parts attached by triangle overlap, zero unpaired opaque welded edges. Revised a first pass with folded foot normals and an over-budget distant crown. Capsule recipe for standing traversal: radius .24 m, 4.35 m high; 36 wood sections and 64 mathematical player probes checked per level. No native test; no map changes. Next: an individually branched veteran snag, then combined bench and sky-gap studies.
+[Four views](Preview/FourViews.jpg) · [LODs](Preview/LODs.jpg) · [Materials](Preview/Pigments.jpg) · Wires [03](Preview/TRE-03_wire.jpg) / [12](Preview/TRE-12_wire.jpg) · [Player scale](Preview/C5_Transect.jpg) · [Eyes](Preview/C5_Eye.jpg) · [Walk](Preview/Walk.jpg) · [Root](Preview/C5_Root.jpg) · [Fungi](Preview/C5_Margin.jpg) · [Clearance & light](Preview/GroundWind.jpg).
 
-## TRE-12 · measured import
-[Fresh import](Tests/TRE-12_import.json) · [Wires](Preview/TRE-12_wire.jpg) · [Topology](Tests/profile.json) · [Angles](Preview/FourViews.jpg).
+**Changes:** corrected folded cypress foot normals and simplified the initial 176-triangle far crown. Split seven conflicting normals around the snag's fractured rim, reduced shelf tessellation. [245 + 79 connected near parts](Tests/profile.json) and [all cypress levels connected at 12 offline wind phases](Tests/wind.json), counting whole spray triangles. Reset the inspection camera to restore a true orthographic overview.
 
-2 × 8 × 2 m across all three levels, 4,984 / 946 / 152 triangles. All 79 near parts intersect into one connected network. Split normals at fractured rim and reduced fungal rings after first-pass issues. The independent 18° stand has 630 direct ground checks and 318/318 unblocked overhead probes in the path. Reopened both packed masters and matched all 36,534 position/UV signatures. Building the review archive.
+**Neutral stand:** [630 contacts](Tests/raycasts.json) on 18° ground, [1,272 directional rays](Tests/aperture.json) including 318/318 vertical clear. [Six swept volumes](Tests/traversal.json) clear, ≥2.480 m from route to wind-padded bounds, ≥2.035 m between crowns. [Capsules](Tests/capsules.json) are integration recipes, not live engine components. The stand demonstrates foot fitting, not world changes. [36,534 corner signatures](Tests/corners.json) and [six GLBs/five maps rebuilt identically](Tests/repeat.json). CORE reviews native terrain fit, flight and player volumes, mip coverage, motion, transitions and Mac performance.
+
+**SK-23-v001.zip** • 78 entries • 14,081,661 B • SHA-256 `e7db0a4b8e5ee41c6ad51cc3fa5c57c67fcf0a740a3b109eeaabe0486cc36de0`. All 77 hashes checked on fresh extraction; two masters reopened and bank test repeated. No production binaries in Git.

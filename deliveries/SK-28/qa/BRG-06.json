@@ -1,0 +1,170 @@
+{
+  "id": "BRG-06",
+  "editor": "4.3.2",
+  "units": "RH glTF +Y up +Z toward bank, metres",
+  "purpose": "Rigid geometry reimport, not Unity, fluid simulation or placement.",
+  "LOD0": {
+    "file": "BRG-06.glb",
+    "sha256": "a6c85e144debc5cb1d0e02497741895392736fa6263e555c3f57e3376a9ad38e",
+    "XYZ": [
+      3.0,
+      0.4,
+      3.0
+    ],
+    "limits": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.4,
+        1.5
+      ]
+    ],
+    "triangles": 6204,
+    "images": 3,
+    "materials": 1,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "uv0_texels_per_m_mean": 511.882,
+    "zero_area_faces": 0,
+    "zero_area_uv": 0,
+    "external_files": 0,
+    "sockets": {
+      "SOCKET_PATH_E": [
+        1.5,
+        0.4,
+        -0.0
+      ],
+      "SOCKET_PATH_W": [
+        -1.5,
+        0.4,
+        -0.0
+      ],
+      "SOCKET_SNAP_E": [
+        1.5,
+        0.0,
+        -0.0
+      ],
+      "SOCKET_SNAP_W": [
+        -1.5,
+        0.0,
+        -0.0
+      ]
+    },
+    "walk_surface": {
+      "probes": 6806,
+      "lowest_m": 0.392,
+      "highest_m": 0.4
+    }
+  },
+  "LOD1": {
+    "file": "BRG-06_LOD1.glb",
+    "sha256": "052b98ecd58bafc710894a04b05c8bd15da1f6ec1d5ef422bdbe8150f8497aa4",
+    "XYZ": [
+      3.0,
+      0.4,
+      3.0
+    ],
+    "limits": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.4,
+        1.5
+      ]
+    ],
+    "triangles": 1460,
+    "images": 3,
+    "materials": 1,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "uv0_texels_per_m_mean": 512.0,
+    "zero_area_faces": 0,
+    "zero_area_uv": 0,
+    "external_files": 0,
+    "walk_surface": {
+      "probes": 6806,
+      "lowest_m": 0.392,
+      "highest_m": 0.4
+    }
+  },
+  "LOD2": {
+    "file": "BRG-06_LOD2.glb",
+    "sha256": "df4c33a4a35ab6562b9d2e4ad7019ce7d0b63e42413966c0abfebebc6c695aa4",
+    "XYZ": [
+      3.0,
+      0.4,
+      3.0
+    ],
+    "limits": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.4,
+        1.5
+      ]
+    ],
+    "triangles": 168,
+    "images": 3,
+    "materials": 1,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "uv0_texels_per_m_mean": 512.0,
+    "zero_area_faces": 0,
+    "zero_area_uv": 0,
+    "external_files": 0,
+    "walk_surface": {
+      "probes": 6806,
+      "lowest_m": 0.397,
+      "highest_m": 0.4
+    }
+  },
+  "collider": {
+    "file": "BRG-06_Collision.glb",
+    "sha256": "711a44bf1f5066160cb8e9c0a76d4f6417f7e05771cc4b9779627d896d835c79",
+    "XYZ": [
+      3.0,
+      0.4,
+      3.0
+    ],
+    "limits": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.4,
+        1.5
+      ]
+    ],
+    "triangles": 12
+  }
+}

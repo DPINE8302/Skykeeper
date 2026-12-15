@@ -1,0 +1,178 @@
+{
+  "id": "BRG-02",
+  "editor": "4.3.2",
+  "units": "RH glTF +Y up +Z toward bank, metres",
+  "purpose": "Rigid geometry reimport, not Unity, fluid simulation or placement.",
+  "LOD0": {
+    "file": "BRG-02.glb",
+    "sha256": "85fdc6345e07ae0b69c0e809fa9172ca3e3c10487a71abb61f7f4eefba6b97c7",
+    "XYZ": [
+      9.0,
+      3.0,
+      3.0
+    ],
+    "limits": [
+      [
+        -4.5,
+        0.0,
+        -1.5
+      ],
+      [
+        4.5,
+        3.0,
+        1.5
+      ]
+    ],
+    "triangles": 11936,
+    "images": 3,
+    "materials": 1,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "uv0_texels_per_m_mean": 511.948,
+    "zero_area_faces": 0,
+    "zero_area_uv": 0,
+    "external_files": 0,
+    "sockets": {
+      "SOCKET_DECK_C": [
+        0.0,
+        3.0,
+        -0.0
+      ],
+      "SOCKET_DECK_E": [
+        3.0,
+        3.0,
+        -0.0
+      ],
+      "SOCKET_DECK_W": [
+        -3.0,
+        3.0,
+        -0.0
+      ],
+      "SOCKET_PLINTH_E": [
+        3.73,
+        0.0,
+        -0.0
+      ],
+      "SOCKET_PLINTH_W": [
+        -3.73,
+        0.0,
+        -0.0
+      ]
+    },
+    "intrados": {
+      "probes": 2907,
+      "minimum_under_sampled_core_m": 0.712009,
+      "maximum_m": 2.53252,
+      "max_depth_deviation_m": 1e-06
+    }
+  },
+  "LOD1": {
+    "file": "BRG-02_LOD1.glb",
+    "sha256": "33ae7aef7933cc2d810345c3ad5e2f6a019b5249642160c606e7a09800987629",
+    "XYZ": [
+      9.0,
+      3.0,
+      3.0
+    ],
+    "limits": [
+      [
+        -4.5,
+        0.0,
+        -1.5
+      ],
+      [
+        4.5,
+        3.0,
+        1.5
+      ]
+    ],
+    "triangles": 3240,
+    "images": 3,
+    "materials": 1,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "uv0_texels_per_m_mean": 512.0,
+    "zero_area_faces": 0,
+    "zero_area_uv": 0,
+    "external_files": 0,
+    "intrados": {
+      "probes": 2907,
+      "minimum_under_sampled_core_m": 0.712009,
+      "maximum_m": 2.53252,
+      "max_depth_deviation_m": 1e-06
+    }
+  },
+  "LOD2": {
+    "file": "BRG-02_LOD2.glb",
+    "sha256": "e59c038cdeab832d6e51d75f8bed7c0705c9c49c3935d018988dabad285af3d5",
+    "XYZ": [
+      9.0,
+      3.0,
+      3.0
+    ],
+    "limits": [
+      [
+        -4.5,
+        0.0,
+        -1.5
+      ],
+      [
+        4.5,
+        3.0,
+        1.5
+      ]
+    ],
+    "triangles": 732,
+    "images": 3,
+    "materials": 1,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "uv0_texels_per_m_mean": 512.0,
+    "zero_area_faces": 0,
+    "zero_area_uv": 0,
+    "external_files": 0,
+    "intrados": {
+      "probes": 2907,
+      "minimum_under_sampled_core_m": 0.712009,
+      "maximum_m": 2.53252,
+      "max_depth_deviation_m": 1e-06
+    }
+  },
+  "collider": {
+    "file": "BRG-02_Collision.glb",
+    "sha256": "69267689ab1bdcdc97d3f5fd97cd99674b2d8f65587cfe3cd22c58e3503f965b",
+    "XYZ": [
+      9.0,
+      3.0,
+      2.6
+    ],
+    "limits": [
+      [
+        -4.5,
+        0.0,
+        -1.3
+      ],
+      [
+        4.5,
+        3.0,
+        1.3
+      ]
+    ],
+    "triangles": 100
+  }
+}

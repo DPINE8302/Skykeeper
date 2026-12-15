@@ -1,0 +1,43 @@
+{
+  "id": "BRG-02",
+  "editor": "4.3.2",
+  "packed": [
+    "Span_base.png",
+    "Span_normal.png",
+    "Span_orm.png"
+  ],
+  "lod": {
+    "0": {
+      "closed_editable_members": 516,
+      "triangles": 11936,
+      "ground": [
+        "East plinth",
+        "West plinth"
+      ],
+      "reachable_by_triangle_contact": 516,
+      "detached": []
+    },
+    "1": {
+      "closed_editable_members": 246,
+      "triangles": 3240,
+      "ground": [
+        "East plinth.001",
+        "West plinth.001"
+      ],
+      "reachable_by_triangle_contact": 246,
+      "detached": []
+    },
+    "2": {
+      "closed_editable_members": 61,
+      "triangles": 732,
+      "ground": [
+        "East abutment",
+        "East shoe",
+        "West abutment",
+        "West shoe"
+      ],
+      "reachable_by_triangle_contact": 61,
+      "detached": []
+    }
+  }
+}

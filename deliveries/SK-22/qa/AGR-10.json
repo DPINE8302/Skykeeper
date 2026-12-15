@@ -1,0 +1,206 @@
+{
+  "id": "AGR-10",
+  "editor": "4.3.2",
+  "units": "RH glTF +Y up +Z toward lane, metres",
+  "purpose": "Rigid geometry reimport, not Unity, fluid simulation or placement.",
+  "LOD0": {
+    "file": "AGR-10.glb",
+    "sha256": "0905ceed963233c0665ffcea92c35225524aef980c9b680c42432fb837142f22",
+    "XYZ": [
+      2.0,
+      0.6,
+      0.7
+    ],
+    "limits": [
+      [
+        -1.0,
+        0.0,
+        -0.35
+      ],
+      [
+        1.0,
+        0.6,
+        0.35
+      ]
+    ],
+    "triangles": 2440,
+    "images": 3,
+    "materials": 1,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "uv0_texels_per_m_mean": 256.0,
+    "zero_area_faces": 0,
+    "zero_area_uv": 0,
+    "external_files": 0,
+    "sockets": {
+      "SOCKET_INVERT": [
+        -0.92,
+        0.3136,
+        -0.0
+      ],
+      "SOCKET_OUTFALL": [
+        1.0,
+        0.16,
+        -0.0
+      ],
+      "SOCKET_SILL_E": [
+        0.523,
+        0.0,
+        -0.0
+      ],
+      "SOCKET_SILL_W": [
+        -0.619,
+        0.0,
+        -0.0
+      ]
+    },
+    "grade02": {
+      "error_at_contacts_m": 2e-08,
+      "min_signed_delta": -2e-08,
+      "contact_points": 120
+    },
+    "bank_hits": 2998,
+    "drain": {
+      "axial_bed_probes": 1158,
+      "crossfall_probes": 4150,
+      "axial_max_error_m": 3e-08,
+      "axial_fall_mm_per_10mm_plus2pct": 0.6,
+      "min_crossfall_step_mm": 1.8683,
+      "open_lines": 119,
+      "slot_width": 0.128,
+      "slot_soffit": 0.273,
+      "outlet_heel_m": 0.16
+    }
+  },
+  "LOD1": {
+    "file": "AGR-10_LOD1.glb",
+    "sha256": "9618fd0fad41ddd052193c8cba599c5f5c3a1bfeecc8f0572bd936faa6fe07cd",
+    "XYZ": [
+      2.0,
+      0.6,
+      0.7
+    ],
+    "limits": [
+      [
+        -1.0,
+        0.0,
+        -0.35
+      ],
+      [
+        1.0,
+        0.6,
+        0.35
+      ]
+    ],
+    "triangles": 696,
+    "images": 3,
+    "materials": 1,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "uv0_texels_per_m_mean": 256.0,
+    "zero_area_faces": 0,
+    "zero_area_uv": 0,
+    "external_files": 0,
+    "grade02": {
+      "error_at_contacts_m": 2e-08,
+      "min_signed_delta": -2e-08,
+      "contact_points": 24
+    },
+    "bank_hits": 2998,
+    "drain": {
+      "axial_bed_probes": 1158,
+      "crossfall_probes": 4150,
+      "axial_max_error_m": 3e-08,
+      "axial_fall_mm_per_10mm_plus2pct": 0.6,
+      "min_crossfall_step_mm": 1.8683,
+      "open_lines": 119,
+      "slot_width": 0.128,
+      "slot_soffit": 0.273,
+      "outlet_heel_m": 0.16
+    }
+  },
+  "LOD2": {
+    "file": "AGR-10_LOD2.glb",
+    "sha256": "17a3ff59266b8a62cebe5b78d1784417df5414989bdfb221782ee58963de61e4",
+    "XYZ": [
+      2.0,
+      0.6,
+      0.7
+    ],
+    "limits": [
+      [
+        -1.0,
+        0.0,
+        -0.35
+      ],
+      [
+        1.0,
+        0.6,
+        0.35
+      ]
+    ],
+    "triangles": 240,
+    "images": 3,
+    "materials": 1,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "uv0_texels_per_m_mean": 256.0,
+    "zero_area_faces": 0,
+    "zero_area_uv": 0,
+    "external_files": 0,
+    "grade02": {
+      "error_at_contacts_m": 2e-08,
+      "min_signed_delta": -2e-08,
+      "contact_points": 24
+    },
+    "bank_hits": 2998,
+    "drain": {
+      "axial_bed_probes": 1158,
+      "crossfall_probes": 4150,
+      "axial_max_error_m": 3e-08,
+      "axial_fall_mm_per_10mm_plus2pct": 0.6,
+      "min_crossfall_step_mm": 1.8683,
+      "open_lines": 119,
+      "slot_width": 0.128,
+      "slot_soffit": 0.273,
+      "outlet_heel_m": 0.16
+    }
+  },
+  "collider": {
+    "file": "AGR-10_Collision.glb",
+    "sha256": "cb397fe028da7c346b3742b57af3a5fc1e7e93f9dd24bf7488d237182c695bfb",
+    "XYZ": [
+      2.0,
+      0.6,
+      0.7
+    ],
+    "limits": [
+      [
+        -1.0,
+        0.0,
+        -0.35
+      ],
+      [
+        1.0,
+        0.6,
+        0.35
+      ]
+    ],
+    "triangles": 12
+  }
+}

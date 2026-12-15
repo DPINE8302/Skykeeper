@@ -1,0 +1,176 @@
+{
+  "id": "AGR-09",
+  "editor": "4.3.2",
+  "units": "RH glTF +Y up +Z toward lane, metres",
+  "purpose": "Rigid geometry reimport, not Unity, fluid simulation or placement.",
+  "LOD0": {
+    "file": "AGR-09.glb",
+    "sha256": "e38d924ba1329a7fee7c03730ea391d4736e93d58f584243cf5bd0159f092f19",
+    "XYZ": [
+      3.0,
+      1.0,
+      0.1
+    ],
+    "limits": [
+      [
+        -1.5,
+        0.0,
+        -0.05
+      ],
+      [
+        1.5,
+        1.0,
+        0.05
+      ]
+    ],
+    "triangles": 2232,
+    "images": 3,
+    "materials": 1,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "uv0_texels_per_m_mean": 256.0,
+    "zero_area_faces": 0,
+    "zero_area_uv": 0,
+    "external_files": 0,
+    "sockets": {
+      "SOCKET_BAY_E": [
+        1.5,
+        0.0,
+        -0.0
+      ],
+      "SOCKET_BAY_W": [
+        -1.5,
+        0.0,
+        -0.0
+      ],
+      "SOCKET_FOOT_E": [
+        1.4375,
+        0.0,
+        -0.0
+      ],
+      "SOCKET_FOOT_W": [
+        -1.4375,
+        0.0,
+        -0.0
+      ]
+    },
+    "grade02": {
+      "error_at_contacts_m": 4e-08,
+      "min_signed_delta": -4e-08,
+      "contact_points": 96
+    },
+    "foot_hits": 6,
+    "rail_hits": 304
+  },
+  "LOD1": {
+    "file": "AGR-09_LOD1.glb",
+    "sha256": "5d71998eed7f975c65d778dd79d136651afcb4b8dcc028cbbb285ca3ba09163c",
+    "XYZ": [
+      3.0,
+      1.0,
+      0.1
+    ],
+    "limits": [
+      [
+        -1.5,
+        0.0,
+        -0.05
+      ],
+      [
+        1.5,
+        1.0,
+        0.05
+      ]
+    ],
+    "triangles": 600,
+    "images": 3,
+    "materials": 1,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "uv0_texels_per_m_mean": 256.0,
+    "zero_area_faces": 0,
+    "zero_area_uv": 0,
+    "external_files": 0,
+    "grade02": {
+      "error_at_contacts_m": 4e-08,
+      "min_signed_delta": -4e-08,
+      "contact_points": 48
+    },
+    "foot_hits": 6,
+    "rail_hits": 304
+  },
+  "LOD2": {
+    "file": "AGR-09_LOD2.glb",
+    "sha256": "b3b687f8efd4aa7cf9c96ff39aa6401a86453e6b33b086ce3e610f450bad372b",
+    "XYZ": [
+      3.0,
+      1.0,
+      0.1
+    ],
+    "limits": [
+      [
+        -1.5,
+        0.0,
+        -0.05
+      ],
+      [
+        1.5,
+        1.0,
+        0.05
+      ]
+    ],
+    "triangles": 176,
+    "images": 3,
+    "materials": 1,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "uv0_texels_per_m_mean": 256.0,
+    "zero_area_faces": 0,
+    "zero_area_uv": 0,
+    "external_files": 0,
+    "grade02": {
+      "error_at_contacts_m": 4e-08,
+      "min_signed_delta": -4e-08,
+      "contact_points": 48
+    },
+    "foot_hits": 6,
+    "rail_hits": 304
+  },
+  "collider": {
+    "file": "AGR-09_Collision.glb",
+    "sha256": "439876193e9e58bfb3a1fa46fad46adee32324cb34a999df2dbda0fe6dbc8271",
+    "XYZ": [
+      3.0,
+      1.0,
+      0.1
+    ],
+    "limits": [
+      [
+        -1.5,
+        0.0,
+        -0.05
+      ],
+      [
+        1.5,
+        1.0,
+        0.05
+      ]
+    ],
+    "triangles": 12
+  }
+}

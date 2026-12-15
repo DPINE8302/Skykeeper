@@ -1,0 +1,32 @@
+{
+  "TRE-03_LOD0": {
+    "comparedCornerCount": 14832,
+    "positionUV0UV1CornerSignaturesEqual": true,
+    "quantum": 1e-05
+  },
+  "TRE-03_LOD1": {
+    "comparedCornerCount": 2976,
+    "positionUV0UV1CornerSignaturesEqual": true,
+    "quantum": 1e-05
+  },
+  "TRE-03_LOD2": {
+    "comparedCornerCount": 480,
+    "positionUV0UV1CornerSignaturesEqual": true,
+    "quantum": 1e-05
+  },
+  "TRE-12_LOD0": {
+    "comparedCornerCount": 14952,
+    "positionUV0UV1CornerSignaturesEqual": true,
+    "quantum": 1e-05
+  },
+  "TRE-12_LOD1": {
+    "comparedCornerCount": 2838,
+    "positionUV0UV1CornerSignaturesEqual": true,
+    "quantum": 1e-05
+  },
+  "TRE-12_LOD2": {
+    "comparedCornerCount": 456,
+    "positionUV0UV1CornerSignaturesEqual": true,
+    "quantum": 1e-05
+  }
+}

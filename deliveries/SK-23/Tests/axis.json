@@ -1,0 +1,26 @@
+{
+  "originalBlenderXYZ": [
+    0.137,
+    -0.571,
+    0.293
+  ],
+  "exportedGLTF_XYZ": [
+    0.13699999451637268,
+    0.2930000126361847,
+    0.5709999799728394
+  ],
+  "backBlenderXYZ": [
+    0.13699999451637268,
+    -0.5709999799728394,
+    0.2930000126361847
+  ],
+  "markerAbsentIn": [
+    "TRE-03_LOD0",
+    "TRE-03_LOD1",
+    "TRE-03_LOD2",
+    "TRE-12_LOD0",
+    "TRE-12_LOD1",
+    "TRE-12_LOD2"
+  ],
+  "independentUnityTest": "pending"
+}

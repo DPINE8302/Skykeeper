@@ -1,0 +1,68 @@
+{
+  "TRE-03_LOD0": {
+    "phases": 12,
+    "amplitude_m": 0.085,
+    "triangleContactIncludingCards": true,
+    "parts": 245,
+    "disconnected": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "opaqueEdgeDefects": 0,
+    "native": "not tested"
+  },
+  "TRE-03_LOD1": {
+    "phases": 12,
+    "amplitude_m": 0.085,
+    "triangleContactIncludingCards": true,
+    "parts": 48,
+    "disconnected": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "opaqueEdgeDefects": 0,
+    "native": "not tested"
+  },
+  "TRE-03_LOD2": {
+    "phases": 12,
+    "amplitude_m": 0.085,
+    "triangleContactIncludingCards": true,
+    "parts": 13,
+    "disconnected": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "opaqueEdgeDefects": 0,
+    "native": "not tested"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "TRE-03": {
+    "TRE-03_LOD0": {
+      "triangles": 4944,
+      "packedMaps": [
+        "MAT-20_trunk",
+        "MAT-17_leaf",
+        "MAT-17_spray"
+      ],
+      "visibleOnRender": true
+    },
+    "TRE-03_LOD1": {
+      "triangles": 992,
+      "packedMaps": [
+        "MAT-20_trunk",
+        "MAT-17_leaf",
+        "MAT-17_spray"
+      ],
+      "visibleOnRender": false
+    },
+    "TRE-03_LOD2": {
+      "triangles": 160,
+      "packedMaps": [
+        "MAT-20_trunk",
+        "MAT-17_leaf",
+        "MAT-17_spray"
+      ],
+      "visibleOnRender": false
+    }
+  },
+  "TRE-12": {
+    "TRE-12_LOD0": {
+      "triangles": 4984,
+      "packedMaps": [
+        "MAT-20_worn",
+        "MAT-20_heart"
+      ],
+      "visibleOnRender": true
+    },
+    "TRE-12_LOD1": {
+      "triangles": 946,
+      "packedMaps": [
+        "MAT-20_worn",
+        "MAT-20_heart"
+      ],
+      "visibleOnRender": false
+    },
+    "TRE-12_LOD2": {
+      "triangles": 152,
+      "packedMaps": [
+        "MAT-20_worn",
+        "MAT-20_heart"
+      ],
+      "visibleOnRender": false
+    }
+  }
+}

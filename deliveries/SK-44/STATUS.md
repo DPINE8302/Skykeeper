@@ -1,0 +1,4 @@
+# SK-44 · Theo · leadlight and oculus
+Batch 08 · /root/theo · private order 87 · 2026-12-15 18:38 UTC · base 5b6e133a5a069a5510685228ec0d7f230a57bce6
+
+ACK. SK-38 handed off with immutable archive, QA and private PR 96. Checked for duplicate branch/PR/claim. Atlas 1.2, Family 03 and sheet 08, WIN-01 recess and WAL-03 datum reviewed. Both new IDs have no registered site; consumer is a single Bellwake window bench against frozen WAL-03. WIN-02 blue leadlight: a diamond lattice and shuttered lower light. WIN-04 round oculus: circular glazing within an ashlar spandrel. Keep separate pivots, common .120 m recess, mixed-LOD arch, alpha and sight checks. No live wall, Unity, publication or rollout.

@@ -29,7 +29,7 @@ Private annotated stock views, wire, scale, source, measured fresh GLB checks, v
 Next: private contact and visitor studies; active context uses Fern’s consented TRE-02 as a reference, not an assigned deliverable.
 
 ## 17:52 UTC • archive handoff
-AGR-09 and AGR-10 → modelled → exported → reimported → isolated grade check → [private evidence](README.md) → sealed. **STAGED; OneDrive upload and fresh downloaded SHA verification pending with Alise**. Two IDs only, not Unity-approved.
+AGR-09 and AGR-10 → modelled → exported → reimported → isolated grade check → [private evidence](README.md) → sealed. [Alise’s fresh browser download](https://github.com/DPINE8302/Skykeeper/issues/38#issuecomment-7745034068) of the private parent folder contained the byte-identical archive at `01 - Incoming/Batch-04/SK-22/SK-22-v001.zip`. **Verified**: 34353264 bytes, SHA-256 `fa6f097cc7dfe8c719559b1eec3a7bb2b2e645ed0c6ea1cf434b73c299e8f074`. Two IDs only, not Unity-approved.
 
 ```json
 {

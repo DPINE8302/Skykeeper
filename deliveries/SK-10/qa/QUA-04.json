@@ -1,0 +1,172 @@
+{
+  "id": "QUA-04",
+  "Blender": "4.3.2",
+  "units": "metre, Y up",
+  "environment": "Cloud / clean Blender import (not Unity)",
+  "LOD0": {
+    "triangles": 9484,
+    "bounds": [
+      [
+        -1.0,
+        0.54,
+        -4.0
+      ],
+      [
+        1.0,
+        0.94,
+        -0.0
+      ]
+    ],
+    "XYZ": [
+      2.0,
+      0.4,
+      4.0
+    ],
+    "texels_per_m_area_mean": 511.44,
+    "degenerate_faces": 0,
+    "degenerate_uv_triangles": 0,
+    "images": 4,
+    "external_files": 0,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "sockets": {
+      "SOCKET_HIGH": [
+        0.0,
+        0.9,
+        -4.0
+      ],
+      "SOCKET_HIGH_EDGE_-1": [
+        -0.85,
+        0.9,
+        -4.0
+      ],
+      "SOCKET_HIGH_EDGE_1": [
+        0.85,
+        0.9,
+        -4.0
+      ],
+      "SOCKET_LOW": [
+        0.0,
+        0.7,
+        -0.0
+      ],
+      "SOCKET_LOW_EDGE_-1": [
+        -0.85,
+        0.7,
+        -0.0
+      ],
+      "SOCKET_LOW_EDGE_1": [
+        0.85,
+        0.7,
+        -0.0
+      ]
+    }
+  },
+  "LOD1": {
+    "triangles": 1988,
+    "bounds": [
+      [
+        -1.0,
+        0.54,
+        -4.0
+      ],
+      [
+        1.0,
+        0.94,
+        -0.0
+      ]
+    ],
+    "XYZ": [
+      2.0,
+      0.4,
+      4.0
+    ],
+    "texels_per_m_area_mean": 511.79,
+    "degenerate_faces": 0,
+    "degenerate_uv_triangles": 0,
+    "images": 4,
+    "external_files": 0,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ]
+  },
+  "LOD2": {
+    "triangles": 504,
+    "bounds": [
+      [
+        -1.0,
+        0.54,
+        -4.0
+      ],
+      [
+        1.0,
+        0.94,
+        -0.0
+      ]
+    ],
+    "XYZ": [
+      2.0,
+      0.4,
+      4.0
+    ],
+    "texels_per_m_area_mean": 511.79,
+    "degenerate_faces": 0,
+    "degenerate_uv_triangles": 0,
+    "images": 4,
+    "external_files": 0,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ]
+  },
+  "boxes": {
+    "UCX_QUA-04_Edge.L": [
+      [
+        -1.0,
+        0.5405,
+        -4.00997
+      ],
+      [
+        -0.85,
+        0.94,
+        0.0
+      ]
+    ],
+    "UCX_QUA-04_Edge.R": [
+      [
+        0.85,
+        0.5405,
+        -4.00997
+      ],
+      [
+        1.0,
+        0.94,
+        0.0
+      ]
+    ],
+    "UCX_QUA-04_Walk": [
+      [
+        -0.85,
+        0.5404,
+        -4.00798
+      ],
+      [
+        0.85,
+        0.9,
+        0.0
+      ]
+    ]
+  }
+}

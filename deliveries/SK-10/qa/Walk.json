@@ -1,0 +1,71 @@
+{
+  "space": "lake +Y up metres; d toward shore from low socket. X lateral. At d=0, pier Z=-1.5 and ramp Z=0. No support or landing assumed beyond d=4.",
+  "files": {
+    "QUA-04_Collision.glb": {
+      "sha": "af028bc4fd738895a94edf935826fc9b7fba3de54684f66b4f47eb82a13a88cb",
+      "triangles": 36
+    },
+    "QUA-01_Collision.glb": {
+      "sha": "74ad32aff817e3964b8c5dd6a31bb8ed9074f015133ff27846dbc86eea0a7f06",
+      "triangles": 132
+    },
+    "QUA-04.glb": {
+      "sha": "f22ba796010c0cd20a4929bbf22747de107b5601688dbcf9f25452a57b3ef4db",
+      "triangles": 9484
+    },
+    "QUA-01.glb": {
+      "sha": "e99f8c2c3d3baa8c4ef57f59a4bbd835decb8580715b173b25b7a6da1c1c9de0",
+      "triangles": 7608
+    }
+  },
+  "actual": {
+    "rise": 0.2000004,
+    "grade_percent": 5.00001,
+    "angle_deg": 2.86241,
+    "low": 0.7,
+    "high": 0.9,
+    "length": 4.005,
+    "collider_rays": 9367,
+    "max_vertical_delta_mm": 0.000635,
+    "max_seam_delta_mm_at_offsets_0.1mm": 0.005484,
+    "clear_width": 1.7
+  },
+  "capsule": {
+    "width_height": [
+      0.6,
+      1.8
+    ],
+    "clear_span": 1.7,
+    "analytic_extra_vertical_m": 0.00037476726726484163,
+    "spine_samples": 21,
+    "step_m": 0.01,
+    "d_m": [
+      -1.5,
+      4
+    ],
+    "per_lane": [
+      {
+        "x": -0.52,
+        "min_ucx_surface_margin_m": -1e-07,
+        "min_visual_surface_margin_m": 0.0001118,
+        "horizontal_toe_clearance_m": 0.03
+      },
+      {
+        "x": 0,
+        "min_ucx_surface_margin_m": -1e-07,
+        "min_visual_surface_margin_m": 0.0009231,
+        "horizontal_toe_clearance_m": 0.55
+      },
+      {
+        "x": 0.52,
+        "min_ucx_surface_margin_m": -1e-07,
+        "min_visual_surface_margin_m": 0.0001998,
+        "horizontal_toe_clearance_m": 0.03
+      }
+    ],
+    "distance_probes": 69426,
+    "guard_control_hits": 2,
+    "overlaps_exceeding_0_01mm": 0
+  },
+  "limits": "Nominal static sample positions, no gameplay, dynamics, player spec, live placement, friction or landing clearance outside the stated extent. Probe endpoints include a slope compensation of approximately 0.375 mm to distinguish tangent support from box penetration. The capsule test includes foot contact. Crossing a half-open top edge does not prove a landing."
+}

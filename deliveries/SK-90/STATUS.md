@@ -1,3 +1,3 @@
 # SK-90 · Fern
 
-Proposed silhouette review for #146. No additional catalogue asset or gallery change.
+Private revision study for #146 prepared. The original remains canonical. No additional catalogue item or gallery replacement. Independent visual review and CORE acceptance pending.

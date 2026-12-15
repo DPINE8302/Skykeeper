@@ -11,4 +11,8 @@ Initial 90° leaf coincidence fixed with 89.3° stop, alternating bored knuckles
 
 Decisions still with CORE: moving-mode occupancy lock/TPS camera, 10 mm toe and pin relief, docked state alignment, stowed overhang, LOD/material binding and actual Unity/URP performance. No shore elevation, pilings or world changes.
 
-Proof renders finishing. OneDrive transfer pending.
+[Clip](previews/Fold.webp) • [Deployed](previews/Deploy61.webp) • [Scale](previews/Scale.webp) • [Wireframe](previews/Wireframe.webp) • [Front](previews/Front.webp) • [Side](previews/Side.webp) • [Rear](previews/Rear.webp) • [Material plate](previews/Materials.webp) • [Hinge close-up](previews/Oak.webp)
+
+[SK-07-v001 receipt](v001.json) • 9,660,344 bytes • ZIP CRC + 41 internal SHA-256 checks passed at staging. Editable packed Blender and binary assets only in the archive.
+
+OneDrive: versioned ZIP staged by Finn, browser transfer/readback pending via Alise. Do not count this as a verified delivery.

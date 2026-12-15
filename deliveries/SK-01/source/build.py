@@ -368,17 +368,156 @@ def deck():
             for z in line(-4.1,4.1,18):R((s*(dk(z)-.045),.695,z),(s*(dk(z)-.045),.700,z),.018,'g',8)
     return F.finish(root)
 
+
+CZ=-.78
+def cabin():
+    F=Build('SHP-02_LOD'+str(LOD));B=F.box; R=F.rod
+    # Lower wall 1.80 x 3.02 m, forward opening, eaves extend over the passage.
+    # Position in a wall frame: horizontal U, outward projection D, Y vertical.
+    for long in (True,False):
+        for s in (-1,1):
+            W=3.02 if long else 1.80
+            front=not long and s==1
+            def pt(u,y,d):return (s*(.9+d),y,CZ+u) if long else (u,y,CZ+s*(1.51+d))
+            def bay(x,y,p,w,h,deep,m,r=0):
+                B(pt(x,y,p),(deep,h,w) if long else (w,h,deep),m,r if LOD==0 else 0)
+            if front:
+                for j in (-1,1):bay(j*.685,1.73,-.056,.43,2.06,.112,'t',.009)
+            else:bay(0,1.73,-.056,W,2.06,.112,'t',.009)
+            base=[(-.686,.428),(.686,.428)] if front else [(0,W)]
+            for ctr,w in base:
+                bay(ctr,.796,.010,w,.166,.056,'o',.009)
+                if LOD<2:
+                    for y,h,m in [(.895,.028,'g'),(1.206,.056,'o'),(1.25,.023,'g')]:
+                        bay(ctr,y,.032,w,h,.055,m,.003)
+                    n=round(w/.146)
+                    for k in range(n):
+                        u=ctr-w/2+(k+.5)*w/n
+                        bay(u,1.046,.006,w/n-.010,.277,.041,'o' if not front else 't',.005)
+                        if LOD==0:bay(u,1.985,.001,w/n-.010,1.41,.021,'t',.004)
+                bay(ctr,2.64,.0,w,.105,.085,'o',.008)
+            bay(0,2.729,-.012,W+.13,.103,.119,'o',.017)
+            bay(0,2.668,.041,W+.13,.035,.046,'g',.004)
+            pillars=[-1.464,-.49,.49,1.464] if long else ([-.845,-.512,.512,.845] if front else [-.845,0,.845])
+            for u in pillars:
+                bay(u,1.701,.036,.117,1.998,.111,'o',.014)
+                if LOD<2:
+                    for y,h,d,m in [(.88,.141,.133,'b'),(1.,.038,.144,'g'),(2.57,.114,.139,'b'),(2.495,.036,.141,'g')]:
+                        bay(u,y,.044,d,h,.129,m,.007)
+                    if LOD==0:
+                        bay(u,1.773,.095,.018,1.40,.014,'g',.002)
+                        for y in (.873,2.564):R(pt(u,y,.104),pt(u,y,.12),.022,'g',8,.016)
+            def arch(cx,rad,sy,rise,projection,w,thick,mat):
+                ring=[]
+                for t in line(0,pi,lvl(12,8,5)):
+                    ring.append([pt(cx+(rad+d)*cos(t),sy+(rise+d)*sin(t),projection+j) for j,d in rect(0,0,thick,w,.004 if LOD==0 else 0)])
+                F.sweep(ring,mat,True)
+            if front:
+                # Genuine open entry and an inset threshold. No door leaf in this commission.
+                bay(0,2.724,-.05,.965,.073,.10,'o')
+                if LOD<2:
+                    for j in [-1,1]:
+                        R(pt(j*.685,1.836,.014),pt(j*.685,1.836,.062),.113,'g',14,.106)
+                        R(pt(j*.685,1.836,.061),pt(j*.685,1.836,.079),.085,'l',14)
+                        bay(j*.685,1.836,.082,.021,.147,.014,'g')
+                continue
+            N=3 if long else 2
+            for cx in ([-.984,0,.984] if long else [-.423,.423]):
+                a=.318 if long else .260
+                sh=2.124;rise=.279;low=1.344
+                # The smoked amber glazing is thick, with a solid recessed return.
+                fill=[(cx-a,low),(cx+a,low)]+[(cx+a*cos(t),sh+rise*sin(t)) for t in line(0,pi,lvl(12,8,5))]
+                F.sweep([[pt(u,y,d) for u,y in fill] for d in [.013,.033]],'w',True)
+                arch(cx,a+.022,sh,rise+.020,.042,.075,.097,'o')
+                for j in [-1,1]:bay(cx+j*(a+.022),(low+sh)/2,.043,.074,sh-low+.003,.094,'o',.008)
+                bay(cx,low,.045,a*2+.147,.085,.106,'o',.009)
+                if LOD<2:
+                    arch(cx,a-.013,sh,rise-.014,.058,.019,.043,'g')
+                    for j in [-1,1]:bay(cx+j*(a-.013),(low+sh)/2,.058,.019,sh-low,.045,'g')
+                    bay(cx,sh,.052,2*a,.047,.044,'o',.004)
+                    bay(cx,(sh+rise+low)/2,.053,.042,sh+rise-low,.059,'o',.005)
+                    bay(cx,.5*(sh+low),.046,2*a,.031,.045,'o',.005)
+                    bay(cx,low-.041,.074,2*a+.176,.029,.078,'g',.005)
+                    if LOD==0:
+                        for j in [-1,1]:R(pt(cx,sh,.052),pt(cx+j*a*.70,sh+rise*.72,.052),.012,'g',6)
+                        bay(cx,sh+rise+.061,.071,.082,.127,.078,'g',.012)
+                        R(pt(cx,sh+rise+.055,.103),pt(cx,sh+rise+.055,.122),.024,'b',8)
+    # Copper barrel roof and rolled brass standing seams above deep overhang.
+    def crown(x,z):
+        return 2.78+.209*(1-(abs(x)/1.50)**1.92)+.042*(1-(abs(z)/2)**2)
+    xs=line(-1.5,1.5,lvl(20,12,8)); zs=line(-2,2,lvl(12,8,4))
+    def crown_row(z):
+        return [(x,crown(x,z),CZ+z) for x in xs]+[(x,crown(x,z)-.111,CZ+z) for x in reversed(xs)]
+    F.sweep([crown_row(z) for z in zs],lambda k,j:'l' if j<len(xs)-1 else 'o',True)
+    # Wide rounded fascia follows the same crown.
+    for side in [-1,1]:
+        for depth,thick,height,m in [(-.051,.081,.141,'g'),(-.108,.047,.058,'o')]:
+            if LOD==2 and m=='o':continue
+            F.sweep([[(x,y,CZ+side*z) for z,y in rect(2-thick/2,crown(x,2)+depth,thick,height,.016 if LOD==0 else 0)] for x in xs],m,True)
+            F.sweep([[(side*x,y,CZ+z) for x,y in rect(1.5-thick/2,crown(1.5,z)+depth,thick,height,.016 if LOD==0 else 0)] for z in zs],m,True)
+        if LOD<2:
+            for z in (-1.34,-.52,.52,1.34):
+                # Underslung oak struts kept above the player head envelope.
+                R((side*.93,2.589,CZ+z),(side*1.36,2.719,CZ+z),.041,'o',8,.053)
+    if LOD<2:
+        for z in line(-1.46,1.46,lvl(6,4,2)):
+            F.sweep([[(x,y,CZ+t) for t,y in rect(z,crown(x,z)+.005,.032,.028,.005 if LOD==0 else 0)] for x in xs],'b',True)
+        for x in [-1.27,0,1.27]:
+            F.sweep([[(t,y,CZ+z) for t,y in rect(x,crown(x,z)+.014,.029,.034,.005 if LOD==0 else 0)] for z in zs],'g',True)
+    # Round ventilator, aft of centre to keep solar glare out of the helm.
+    for y0,y1,r0,r1,m in [(2.988,3.036,.241,.197,'b'),(3.036,3.073,.168,.17,'d'),(3.073,3.10,.242,.202,'g')]:
+        R((0,y0,CZ-1.075),(0,y1,CZ-1.075),r0,m,lvl(24,14,8),r1)
+    if LOD==0:
+        for t in line(0,tau*11/12,11):
+            x=.174*cos(t);z=CZ-1.075+.174*sin(t)
+            R((x,3.034,z),(x,3.077,z),.010,'g',6)
+    return F.finish(root)
+
+
+def collision():
+    hullct=[]
+    def save(b):
+        obj=b.finish(root,coll=True)
+        hullct.append(obj)
+    def box(name,c,s):
+        b=Build(name);b.box(c,s,'x');save(b)
+    B=Build('UCX_SHP-03_Deck')
+    B.sweep([[(x,y,z) for x,y in rect(0,.608,2*dk(z),.184)] for z in line(-4.50,4.50,16)],'x',True)
+    save(B)
+    box('UCX_SHP-01_Sill',(1.92,.65,.9),(.16,.1,1.40))
+    for s in [-1,1]:
+        box('UCX_SHP-02_Wall'+str(s),(s*.896,1.68,CZ),(.212,1.96,3.20))
+        box('UCX_SHP-02_Pier'+str(s),(s*.658,1.68,CZ+1.486),(.412,1.96,.23))
+        ranges=([(-4.5,.20),(1.6,4.5)] if s>0 else [(-4.5,4.5)])
+        for i,(a,b) in enumerate(ranges):
+            zz=line(a,b,ceil((b-a)/.75))
+            for k,(z1,z2) in enumerate(zip(zz,zz[1:])):
+                c=Build('UCX_SHP-01_Rail_%d_%d_%02d'%(s,i,k))
+                c.sweep([[(x,y,z) for x,y in rect(s*(beam(z)-.100),1.02,.16,.68)] for z in (z1,z2)],'x',True)
+                save(c)
+        box('UCX_SHP-01_Stop%d'%s,(0,1.05,s*4.49),(dk(s*4.5)*2,.72,.08))
+    box('UCX_SHP-02_Aft',(0,1.68,CZ-1.50),(1.80,1.96,.21))
+    box('UCX_SHP-02_Roof',(0,2.87,CZ),(3,.44,4))
+    # Simplified structural body, broad dynamic collision; top never above the walk surface.
+    for idx,(a,b) in enumerate(zip([-5.42,-3.1,1.65,3.98],[-3.1,1.65,3.98,5.42])):
+        c=Build('UCX_SHP-01_Hull_%d'%idx)
+        c.sweep([[(x,y,z) for x,y in [(-beam(z),.59),(beam(z),.59),(beam(z)*.81,0),(.075,keel(z)),(-.075,keel(z)),(-beam(z)*.81,0)]] for z in [a,b]],'x',True)
+        save(c)
+    writeglb('SK-01_Collision',[root,*hullct])
+    for o in hullct:o.hide_set(True)
+
+
 first='hull' in sys.argv
 masters=[]
 for LOD in range(3):
     obs=[hull()]
-    if not first:obs.append(deck())
+    if not first:obs.extend([deck(),cabin()])
     for obj in obs:writeglb(obj.name,[root,*[o for o in root.children if o.type=='EMPTY'],obj])
     if not first:writeglb('SK-01_LOD'+str(LOD),[root,*[o for o in root.children if o.type=='EMPTY'],*obs])
     if LOD>0:
         for o in obs:o.hide_render=True;o.hide_set(True)
     else:masters=obs
-#
+if not first:collision()
 with open('qa/generator.json','w') as f:json.dump(stats,f,indent=2)
 print('STATS',json.dumps(stats))
 bpy.ops.object.select_all(action='DESELECT')

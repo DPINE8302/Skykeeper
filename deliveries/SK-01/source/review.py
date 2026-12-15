@@ -35,3 +35,4 @@ for glb in sorted(Path('exports').glob('*.glb')):
         print('CHECK',glb.name,obj.name,rec['size'],rec['tri'],'bad',rec['zero_area'],rec['bad_normals'],[p['zero'] for p in uv],record['tangents'])
     audit[glb.name]=record
 with open('qa/reimport.json','w') as f:json.dump(audit,f,indent=2)
+

@@ -10,13 +10,13 @@ bpy.ops.import_scene.gltf(filepath=str(here/'exports'/('SHP-01_LOD0.glb' if hull
 ship=[o for o in sc.objects if o.type=='MESH']
 sc.render.engine='CYCLES'
 sc.cycles.samples=int(os.environ.get('SAMPLES','12'))
-sc.cycles.max_bounces=5
+sc.cycles.max_bounces=3
 sc.cycles.use_denoising=False
 sc.cycles.use_adaptive_sampling=True
-sc.cycles.adaptive_threshold=.08
+sc.cycles.adaptive_threshold=.04
 sc.render.resolution_percentage=int(os.environ.get('PCT','100'))
 sc.render.image_settings.file_format='PNG'
-sc.view_settings.look='AgX - Medium High Contrast'
+sc.view_settings.exposure=-.73;sc.view_settings.look='AgX - Medium High Contrast'
 world=bpy.data.worlds.new('Atrium');sc.world=world;world.use_nodes=True
 env=world.node_tree.nodes['Background'];env.inputs[0].default_value=(.51,.68,.9,1);env.inputs[1].default_value=.55
 def vec(a):return V((a[0],-a[2],a[1]))
@@ -31,7 +31,7 @@ def pr(name,col,rough,metal=0):
     m=bpy.data.materials.new(name);m.use_nodes=True;P=m.node_tree.nodes.get('Principled BSDF');P.inputs[0].default_value=(*col,1);P.inputs['Roughness'].default_value=rough;P.inputs['Metallic'].default_value=metal;return m
 def stage():
     bpy.ops.mesh.primitive_plane_add(size=200,location=(0,0,-.785))
-    g=bpy.context.object;g.data.materials.append(pr('Ground',(.118,.179,.222),.75));return g
+    g=bpy.context.object;g.data.materials.append(pr('Ground',(.068,.118,.167),.75));return g
 g=stage()
 def draw(fn,p,t,scale,width,height,tele=0):
     aim(c,p,t);cam.type='PERSP' if tele else 'ORTHO';cam.ortho_scale=scale;cam.lens=tele or 52
@@ -52,3 +52,4 @@ if 'wire' in views:
         for p in obj.data.polygons:p.material_index=0
         w=obj.modifiers.new('Edges','WIREFRAME');w.thickness=.005;w.use_replace=False;w.material_offset=1;w.use_even_offset=False;w.use_boundary=True
     draw('Wireframe',(9,6,-6),(0,.90,-.05),12.5,1600,1040)
+

@@ -1,0 +1,121 @@
+{
+  "axis_xyz": [
+    1.937999963760376,
+    0.8130000233650208,
+    4.11899995803833
+  ],
+  "routeXZ": [
+    [
+      1.99,
+      0.9
+    ],
+    [
+      1.392,
+      0.9
+    ],
+    [
+      1.392,
+      -2.36
+    ],
+    [
+      1.21,
+      -2.826
+    ],
+    [
+      -1.21,
+      -2.826
+    ],
+    [
+      -1.392,
+      -2.36
+    ],
+    [
+      -1.392,
+      1.324
+    ],
+    [
+      0,
+      1.324
+    ],
+    [
+      0,
+      -1.6
+    ],
+    [
+      0,
+      1.324
+    ],
+    [
+      1.392,
+      1.324
+    ],
+    [
+      1.392,
+      0.9
+    ],
+    [
+      1.99,
+      0.9
+    ]
+  ],
+  "samples": 841,
+  "probe": {
+    "radius_m": 0.3,
+    "height_m": 1.8,
+    "y_base": 0.7,
+    "radial_margin_tested_m": 0.3,
+    "axis_spacing_m": 0.02
+  },
+  "SK-01_Collision": {
+    "min_clearance_m": 0.056055527925491344,
+    "tightest_xz": [
+      1.3313333333333333,
+      -2.5153333333333334
+    ],
+    "obstruction_count": 0,
+    "support_issues": 0,
+    "max_floor": 0.699999988079071,
+    "min_floor": 0.699999988079071,
+    "obstruction_examples": [],
+    "support_examples": []
+  },
+  "SK-01_LOD0": {
+    "min_clearance_m": 0.07324312329292298,
+    "tightest_xz": [
+      1.3573333333333333,
+      -2.4487619047619047
+    ],
+    "obstruction_count": 0,
+    "support_issues": 0,
+    "max_floor": 0.7000499963760376,
+    "min_floor": 0.6890000104904175,
+    "obstruction_examples": [],
+    "support_examples": []
+  },
+  "SK-01_LOD1": {
+    "min_clearance_m": 0.07324312329292298,
+    "tightest_xz": [
+      1.3573333333333333,
+      -2.4487619047619047
+    ],
+    "obstruction_count": 0,
+    "support_issues": 0,
+    "max_floor": 0.7000499963760376,
+    "min_floor": 0.6890000104904175,
+    "obstruction_examples": [],
+    "support_examples": []
+  },
+  "SK-01_LOD2": {
+    "min_clearance_m": 0.07702187895774842,
+    "tightest_xz": [
+      -1.392,
+      -2.36
+    ],
+    "obstruction_count": 0,
+    "support_issues": 0,
+    "max_floor": 0.7000499963760376,
+    "min_floor": 0.6990000009536743,
+    "obstruction_examples": [],
+    "support_examples": []
+  }
+}

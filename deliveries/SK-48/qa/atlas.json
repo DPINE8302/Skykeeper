@@ -1,0 +1,122 @@
+[
+  {
+    "file": "AST-08_LOD0.glb",
+    "pages": [
+      {
+        "page": "AST-08_LOD0_Trim_Y.png",
+        "pixels": 512,
+        "triangles": 1980,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.0296
+      },
+      {
+        "page": "AST-08_LOD0_Swing_X.png",
+        "pixels": 1024,
+        "triangles": 5896,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.0198
+      }
+    ],
+    "expanded_geometry_normal_uv0_sha": "71d41d51a5eca3510adc6e5539e327fcde8686dbac5b3a621091111bcac5c0ff"
+  },
+  {
+    "file": "AST-08_LOD1.glb",
+    "pages": [
+      {
+        "page": "AST-08_LOD1_Trim_Y.png",
+        "pixels": 512,
+        "triangles": 704,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.0287
+      },
+      {
+        "page": "AST-08_LOD1_Swing_X.png",
+        "pixels": 512,
+        "triangles": 1592,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.0747
+      }
+    ],
+    "expanded_geometry_normal_uv0_sha": "4c2911e57a96b55059e232dada3b6c1dfadfb5c6ba5558fa831e024ae5e75390"
+  },
+  {
+    "file": "AST-08_LOD2.glb",
+    "pages": [
+      {
+        "page": "AST-08_LOD2_Trim_Y.png",
+        "pixels": 512,
+        "triangles": 416,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.0294
+      },
+      {
+        "page": "AST-08_LOD2_Swing_X.png",
+        "pixels": 512,
+        "triangles": 368,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.0542
+      }
+    ],
+    "expanded_geometry_normal_uv0_sha": "bef58617237b5c44108121afdae48bd208aded34e35f398ede9f03ac0ae68525"
+  },
+  {
+    "file": "AST-11_LOD0.glb",
+    "pages": [
+      {
+        "page": "AST-11_LOD0_Altitude_X.png",
+        "pixels": 2048,
+        "triangles": 5264,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.1883
+      },
+      {
+        "page": "AST-11_LOD0_Azimuth_Y.png",
+        "pixels": 4096,
+        "triangles": 7688,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.1431
+      }
+    ],
+    "expanded_geometry_normal_uv0_sha": "77c031b887585d8bf59529759993272df89eb90b3dd73e0889650a582e027822"
+  },
+  {
+    "file": "AST-11_LOD1.glb",
+    "pages": [
+      {
+        "page": "AST-11_LOD1_Altitude_X.png",
+        "pixels": 2048,
+        "triangles": 2384,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.1682
+      },
+      {
+        "page": "AST-11_LOD1_Azimuth_Y.png",
+        "pixels": 4096,
+        "triangles": 2780,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.1371
+      }
+    ],
+    "expanded_geometry_normal_uv0_sha": "1d3ef1fcbaccc3596de8b5e7b78e261ba8129c732c3d80f608e5e2f0770f8605"
+  },
+  {
+    "file": "AST-11_LOD2.glb",
+    "pages": [
+      {
+        "page": "AST-11_LOD2_Altitude_X.png",
+        "pixels": 1024,
+        "triangles": 656,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.4707
+      },
+      {
+        "page": "AST-11_LOD2_Azimuth_Y.png",
+        "pixels": 2048,
+        "triangles": 788,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.4715
+      }
+    ],
+    "expanded_geometry_normal_uv0_sha": "2d6c0b6e691747cfc72ab251edb062c15d70897d1f11fe3f8fbf8da5994454db"
+  }
+]

@@ -1,0 +1,503 @@
+[
+  {
+    "file": "AST-08_LOD0.glb",
+    "bounds": [
+      [
+        -0.06,
+        0.06
+      ],
+      [
+        -0.266,
+        0.034
+      ],
+      [
+        -0.06,
+        0.06
+      ]
+    ],
+    "dimensions": [
+      0.12,
+      0.3,
+      0.12
+    ],
+    "triangles": 10356,
+    "meshes": [
+      "Fixed | Twin cheeks",
+      "Turn | Trim_Y",
+      "Turn | Swing_X"
+    ],
+    "nodes": {
+      "AST-08_LOD0": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Sight_Centre": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Socket_Top": [
+        0.0,
+        0.034,
+        -0.0
+      ],
+      "Socket_Use": [
+        0.0,
+        0.029,
+        0.04
+      ],
+      "Swing_X": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Read_Datum": [
+        0.0,
+        -0.133,
+        0.049
+      ],
+      "Tip": [
+        0.0,
+        -0.266,
+        -0.0
+      ],
+      "Trim_Y": [
+        0.0,
+        -0.152,
+        -0.0
+      ],
+      "Trim_Zero": [
+        0.0,
+        -0.152,
+        0.06
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 12,
+    "missingImages": []
+  },
+  {
+    "file": "AST-08_LOD1.glb",
+    "bounds": [
+      [
+        -0.06,
+        0.06
+      ],
+      [
+        -0.266,
+        0.034
+      ],
+      [
+        -0.06,
+        0.06
+      ]
+    ],
+    "dimensions": [
+      0.12,
+      0.3,
+      0.12
+    ],
+    "triangles": 3168,
+    "meshes": [
+      "Fixed | Twin cheeks",
+      "Turn | Trim_Y",
+      "Turn | Swing_X"
+    ],
+    "nodes": {
+      "AST-08_LOD1": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Sight_Centre": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Socket_Top": [
+        0.0,
+        0.034,
+        -0.0
+      ],
+      "Socket_Use": [
+        0.0,
+        0.029,
+        0.04
+      ],
+      "Swing_X": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Read_Datum": [
+        0.0,
+        -0.133,
+        0.049
+      ],
+      "Tip": [
+        0.0,
+        -0.266,
+        -0.0
+      ],
+      "Trim_Y": [
+        0.0,
+        -0.152,
+        -0.0
+      ],
+      "Trim_Zero": [
+        0.0,
+        -0.152,
+        0.06
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 10,
+    "missingImages": []
+  },
+  {
+    "file": "AST-08_LOD2.glb",
+    "bounds": [
+      [
+        -0.06,
+        0.06
+      ],
+      [
+        -0.266,
+        0.034
+      ],
+      [
+        -0.06,
+        0.06
+      ]
+    ],
+    "dimensions": [
+      0.12,
+      0.3,
+      0.12
+    ],
+    "triangles": 1064,
+    "meshes": [
+      "Fixed | Twin cheeks",
+      "Turn | Trim_Y",
+      "Turn | Swing_X"
+    ],
+    "nodes": {
+      "AST-08_LOD2": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Sight_Centre": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Socket_Top": [
+        0.0,
+        0.034,
+        -0.0
+      ],
+      "Socket_Use": [
+        0.0,
+        0.029,
+        0.04
+      ],
+      "Swing_X": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Read_Datum": [
+        0.0,
+        -0.133,
+        0.049
+      ],
+      "Tip": [
+        0.0,
+        -0.266,
+        -0.0
+      ],
+      "Trim_Y": [
+        0.0,
+        -0.152,
+        -0.0
+      ],
+      "Trim_Zero": [
+        0.0,
+        -0.152,
+        0.06
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 10,
+    "missingImages": []
+  },
+  {
+    "file": "AST-11_LOD0.glb",
+    "bounds": [
+      [
+        -1.0,
+        1.0
+      ],
+      [
+        0.0,
+        1.6
+      ],
+      [
+        -1.0,
+        1.0
+      ]
+    ],
+    "dimensions": [
+      2.0,
+      1.6,
+      2.0
+    ],
+    "triangles": 17728,
+    "meshes": [
+      "Turn | Altitude_X",
+      "Turn | Azimuth_Y",
+      "Fixed | Stone register"
+    ],
+    "nodes": {
+      "AST-11_LOD0": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Azimuth_Y": [
+        0.0,
+        1.122,
+        -0.0
+      ],
+      "Altitude_X": [
+        0.0,
+        1.122,
+        -0.0
+      ],
+      "Altitude_Index": [
+        0.701,
+        1.122,
+        0.371
+      ],
+      "Sight_Far": [
+        0.0,
+        1.122,
+        -0.178
+      ],
+      "Sight_Near": [
+        0.0,
+        1.122,
+        0.178
+      ],
+      "Heading_Index": [
+        0.0,
+        0.291,
+        0.886
+      ],
+      "Socket_Use": [
+        0.648,
+        0.742,
+        0.15
+      ],
+      "Sight_Centre": [
+        0.0,
+        1.122,
+        -0.0
+      ],
+      "Socket_Floor": [
+        0.0,
+        0.0,
+        -0.0
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 12,
+    "missingImages": []
+  },
+  {
+    "file": "AST-11_LOD1.glb",
+    "bounds": [
+      [
+        -1.0,
+        1.0
+      ],
+      [
+        0.0,
+        1.6
+      ],
+      [
+        -1.0,
+        1.0
+      ]
+    ],
+    "dimensions": [
+      2.0,
+      1.6,
+      2.0
+    ],
+    "triangles": 6780,
+    "meshes": [
+      "Turn | Altitude_X",
+      "Turn | Azimuth_Y",
+      "Fixed | Stone register"
+    ],
+    "nodes": {
+      "AST-11_LOD1": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Azimuth_Y": [
+        0.0,
+        1.122,
+        -0.0
+      ],
+      "Altitude_X": [
+        0.0,
+        1.122,
+        -0.0
+      ],
+      "Altitude_Index": [
+        0.701,
+        1.122,
+        0.371
+      ],
+      "Sight_Far": [
+        0.0,
+        1.122,
+        -0.178
+      ],
+      "Sight_Near": [
+        0.0,
+        1.122,
+        0.178
+      ],
+      "Heading_Index": [
+        0.0,
+        0.291,
+        0.886
+      ],
+      "Socket_Use": [
+        0.648,
+        0.742,
+        0.15
+      ],
+      "Sight_Centre": [
+        0.0,
+        1.122,
+        -0.0
+      ],
+      "Socket_Floor": [
+        0.0,
+        0.0,
+        -0.0
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 12,
+    "missingImages": []
+  },
+  {
+    "file": "AST-11_LOD2.glb",
+    "bounds": [
+      [
+        -1.0,
+        1.0
+      ],
+      [
+        0.0,
+        1.6
+      ],
+      [
+        -1.0,
+        1.0
+      ]
+    ],
+    "dimensions": [
+      2.0,
+      1.6,
+      2.0
+    ],
+    "triangles": 1652,
+    "meshes": [
+      "Turn | Altitude_X",
+      "Turn | Azimuth_Y",
+      "Fixed | Stone register"
+    ],
+    "nodes": {
+      "AST-11_LOD2": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Azimuth_Y": [
+        0.0,
+        1.122,
+        -0.0
+      ],
+      "Altitude_X": [
+        0.0,
+        1.122,
+        -0.0
+      ],
+      "Altitude_Index": [
+        0.701,
+        1.122,
+        0.371
+      ],
+      "Sight_Far": [
+        0.0,
+        1.122,
+        -0.178
+      ],
+      "Sight_Near": [
+        0.0,
+        1.122,
+        0.178
+      ],
+      "Heading_Index": [
+        0.0,
+        0.291,
+        0.886
+      ],
+      "Socket_Use": [
+        0.648,
+        0.742,
+        0.15
+      ],
+      "Sight_Centre": [
+        0.0,
+        1.122,
+        -0.0
+      ],
+      "Socket_Floor": [
+        0.0,
+        0.0,
+        -0.0
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 12,
+    "missingImages": []
+  }
+]

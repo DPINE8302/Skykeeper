@@ -1,0 +1,222 @@
+[
+  {
+    "file": "AST-08_LOD0.glb",
+    "sha256": "b4fba03bed92eca56f5a02a9c81df66d135d91ded45e32fd0a0db206485f4cf0",
+    "triangles": 10356,
+    "surfaces": {
+      "MAT-04 | Brass": 3576,
+      "MAT-08 | Bronze": 1600,
+      "MAT-04 | Burnish": 3720,
+      "MAT-03 | Lapis": 664,
+      "MAT-01 | Ashlar": 732,
+      "MAT-27 | Opal": 64
+    },
+    "images": 12,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 512.51,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "Fixed | Twin cheeks",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | Trim_Y",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | Swing_X",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  },
+  {
+    "file": "AST-08_LOD1.glb",
+    "sha256": "a9c750a92824402aa79060b5e3160f5382d9d94a2f71f722c48e47319b1ada5a",
+    "triangles": 3168,
+    "surfaces": {
+      "MAT-04 | Brass": 912,
+      "MAT-08 | Bronze": 400,
+      "MAT-04 | Burnish": 1464,
+      "MAT-03 | Lapis": 352,
+      "MAT-27 | Opal": 40
+    },
+    "images": 10,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 512.58,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "Fixed | Twin cheeks.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | Trim_Y.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | Swing_X.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  },
+  {
+    "file": "AST-08_LOD2.glb",
+    "sha256": "0f46b9a07974c0dc8ac61067ac28f01921e26f527b85a3d2bb13fd1a8f5eb153",
+    "triangles": 1064,
+    "surfaces": {
+      "MAT-04 | Brass": 440,
+      "MAT-08 | Bronze": 188,
+      "MAT-04 | Burnish": 348,
+      "MAT-03 | Lapis": 64,
+      "MAT-27 | Opal": 24
+    },
+    "images": 10,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 511.77,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "Fixed | Twin cheeks.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | Trim_Y.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | Swing_X.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  },
+  {
+    "file": "AST-11_LOD0.glb",
+    "sha256": "019193edf861b5572819c3274cfd71f085f952dfbe39a632d36a22316c6958a3",
+    "triangles": 17728,
+    "surfaces": {
+      "MAT-04 | Brass": 6272,
+      "MAT-08 | Bronze": 2324,
+      "MAT-04 | Burnish": 4312,
+      "MAT-03 | Lapis": 2696,
+      "MAT-27 | Opal": 104,
+      "MAT-01 | Ashlar": 2020
+    },
+    "images": 12,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 512.01,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "Turn | Altitude_X",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | Azimuth_Y",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Fixed | Stone register",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  },
+  {
+    "file": "AST-11_LOD1.glb",
+    "sha256": "1e7455c0757e4b193a064922bfeba45564bfd5973d2043e176b03dd0c200ad5e",
+    "triangles": 6780,
+    "surfaces": {
+      "MAT-04 | Brass": 2464,
+      "MAT-08 | Bronze": 1348,
+      "MAT-04 | Burnish": 1496,
+      "MAT-03 | Lapis": 1184,
+      "MAT-27 | Opal": 64,
+      "MAT-01 | Ashlar": 224
+    },
+    "images": 12,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 512.04,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "Turn | Altitude_X.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | Azimuth_Y.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Fixed | Stone register.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  },
+  {
+    "file": "AST-11_LOD2.glb",
+    "sha256": "1779ac441f32774226c1164a98e6e4830f4e95ab120efc70c0323027b09339c0",
+    "triangles": 1652,
+    "surfaces": {
+      "MAT-04 | Brass": 888,
+      "MAT-08 | Bronze": 476,
+      "MAT-04 | Burnish": 56,
+      "MAT-03 | Lapis": 92,
+      "MAT-27 | Opal": 48,
+      "MAT-01 | Ashlar": 92
+    },
+    "images": 12,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 512.02,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "Turn | Altitude_X.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | Azimuth_Y.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Fixed | Stone register.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  }
+]

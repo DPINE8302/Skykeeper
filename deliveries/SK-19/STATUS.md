@@ -16,4 +16,10 @@ Repaired an LOD pivot problem: Blender suffixed alternate socket names and the f
 - In 1,891 pose/roll samples the rig swept X −2.839 to +3.039 m. This is a proposed ±15° free-sail envelope, not the pier clearance. Moor level. CORE must verify safe roll, camera, pole occlusion, draw budget, blend shapes and native Unity on Mac.
 - [Clean import](qa/reimport.json) · [Editable reopening](qa/editable.json) · [Actual density and UV1 overlap](qa/uv.json) · [Binary & key checks](qa/audit.json) · [Source](source/build.py)
 
-Final proofs and archive in preparation. Website readback pending.
+[Full assembly](previews/Bellwake1.webp) · [Reefed](previews/Bellwake61.webp) · [1.80 m scale](previews/RigScale.webp) · [Crew route drawing](previews/Route.webp) · [Retarget checks](qa/retarget.json) · [Setup and open gates](README.md)
+
+The same 61 sampled channels were applied to all three static renderer tiers. The painted cloth top lowered from Y 10.586 m to 4.583 m. The mast and upper stay are still present. Never assume a reduced overhead operating envelope from reefing.
+
+[SK-19-v001 receipt](v001.json) • 33866927 B, ZIP CRC and 57 internal SHA-256 checks verified.
+
+OneDrive browser verification pending. Staged original remains untouched for Alise; do not count it as uploaded.

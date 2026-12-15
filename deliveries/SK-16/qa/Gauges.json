@@ -1,0 +1,14 @@
+{
+  "check": "Reopened authoring mesh conservative radial and axial limits, metres. Applies to the near level, not a gear-load or fluid test. Radius is measured perpendicular to shaft, including the projecting thread. Aperture uses the minimum distance to any bore edge, not its nominal polygon radius.",
+  "lead_radius_m": 0.033,
+  "wheel_radius_m": 0.158,
+  "gap_mm": {
+    "nut_minimum_around_lead": 1.238,
+    "bearing_minimum_around_lead": 5.042,
+    "wheel_to_depth_limit": 4.0,
+    "wheel_hub_above_lintel": 81.0,
+    "travel_nut_to_stationary_bearing_open": 40.0,
+    "shutter_to_stationary_bearing_open_vertical": 30.0,
+    "drive_to_bolster_depth": 7.0
+  }
+}

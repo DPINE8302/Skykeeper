@@ -1,0 +1,43 @@
+{
+  "batch": "01",
+  "order": "SK-02",
+  "version": "v001",
+  "owner": "Theo",
+  "consumer": "L-02",
+  "source": "Atlas 1.2",
+  "assets": {
+    "WAL-02": {
+      "status": "clean GLB reimport in Blender 4.3.2",
+      "onedrive": "pending external receipt",
+      "nativeUnity": "pending CORE",
+      "sourceBlendSHA256": "17e84bf93ae354ffebc2232114ce635ded61b048697797b3e38bca41544ee91f",
+      "files": {
+        "WAL-02_LOD0.glb": "ae485a72b2c21bd2f4b16fcf34306cbac36c54db3a74b564469478439a7b7991",
+        "WAL-02_LOD1.glb": "39efb6dbf71f38b514271b34fa6c7cf715cb87a895f52ac21d48fd9ce71c17f2",
+        "WAL-02_LOD2.glb": "c5b90f27a5b8c28355748727104b3c3434510e49d42a12d40bf0481367d619cb"
+      }
+    },
+    "DOR-01": {
+      "status": "clean GLB reimport in Blender 4.3.2",
+      "onedrive": "pending external receipt",
+      "nativeUnity": "pending CORE",
+      "sourceBlendSHA256": "de03ab31feefe2b1a82d08e10523ef31d19875adef089e250d7ca9ee73d7c27d",
+      "files": {
+        "DOR-01_LOD0.glb": "764c9b442103fc8395064c0ca2eda1c981c76f396ea0ed93b56521e9efdc7ebd",
+        "DOR-01_LOD1.glb": "a4a8ebf7cd6f22099fddbbc8fa0776485785273ab1cbfb4150e43a7947dbba3f",
+        "DOR-01_LOD2.glb": "a2ec4a6bc1230fb06876d87c927581904a2fa83782026437b208cb8afa11923b"
+      }
+    },
+    "WAL-01": {
+      "status": "clean GLB reimport in Blender 4.3.2",
+      "onedrive": "pending external receipt",
+      "nativeUnity": "pending CORE",
+      "sourceBlendSHA256": "03c078b8a53cf093f2fb9fa3c781f72434121bd5dc7554e54d515529f02ca204",
+      "files": {
+        "WAL-01_LOD0.glb": "762f40fa47613f4110ac8125103350d5a0ee49b85399eb3e5f6717509fa10c2c",
+        "WAL-01_LOD1.glb": "a97ee0e875665954cdfbdd952da3317b3e461d1297e5a8e9a2b242ac400a0324",
+        "WAL-01_LOD2.glb": "91b98cdcd7925316c8dfe2f34861c774694da59afc936749d2635075bb5bf5e2"
+      }
+    }
+  }
+}

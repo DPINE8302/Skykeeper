@@ -1,0 +1,12 @@
+{
+  "file": "AGR-02_LOD0.glb",
+  "sha256": "32f48679ba59b74f611ed9fba5a3cd6bd78158196dd4f9ac58e2ad775a5f64f6",
+  "actualSizeXYZ": [
+    0.5,
+    0.4000000059604645,
+    0.4000000059604645
+  ],
+  "test": "Triangle BVH vs open WAL-02 and DOR-01 at 100 degrees. Centred x=1.5 at y=1.1 m, two directions, z=-2.5 to +2.5 m, step .05 m.",
+  "samples": 202,
+  "triangle_overlaps": 0
+}

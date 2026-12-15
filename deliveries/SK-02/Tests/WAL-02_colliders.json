@@ -1,0 +1,47 @@
+[
+  {
+    "name": "COL_Left",
+    "parent": "WAL-02",
+    "centre": [
+      0.375,
+      1.2,
+      0
+    ],
+    "size": [
+      0.75,
+      2.4,
+      0.3
+    ],
+    "role": "static"
+  },
+  {
+    "name": "COL_Right",
+    "parent": "WAL-02",
+    "centre": [
+      2.625,
+      1.2,
+      0
+    ],
+    "size": [
+      0.75,
+      2.4,
+      0.3
+    ],
+    "role": "static"
+  },
+  {
+    "name": "COL_Head",
+    "parent": "WAL-02",
+    "centre": [
+      1.5,
+      3.0,
+      0
+    ],
+    "size": [
+      3,
+      1.2000000000000002,
+      0.3
+    ],
+    "role": "static"
+  }
+]

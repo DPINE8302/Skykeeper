@@ -1,0 +1,89 @@
+[
+  {
+    "lod": 0,
+    "aperture_m": [
+      1.5,
+      2.4
+    ],
+    "swing_samples": 401,
+    "leaf_open_max_x": 0.73632,
+    "leaf_proxy_open_max_x": 0.7451,
+    "swept_z_m": [
+      0.15544,
+      1.82546
+    ],
+    "leaf_staves_xyz": [
+      1.4866,
+      2.376,
+      0.05443
+    ],
+    "proxies": {
+      "Player": {
+        "positions": 402,
+        "clearance_per_side_m": 0.4
+      },
+      "AGR-02": {
+        "positions": 402,
+        "clearance_per_side_m": 0.5
+      }
+    }
+  },
+  {
+    "lod": 1,
+    "aperture_m": [
+      1.5,
+      2.4
+    ],
+    "swing_samples": 401,
+    "leaf_open_max_x": 0.73615,
+    "leaf_proxy_open_max_x": 0.7451,
+    "swept_z_m": [
+      0.15621,
+      1.82546
+    ],
+    "leaf_staves_xyz": [
+      1.4866,
+      2.376,
+      0.05443
+    ],
+    "proxies": {
+      "Player": {
+        "positions": 402,
+        "clearance_per_side_m": 0.4
+      },
+      "AGR-02": {
+        "positions": 402,
+        "clearance_per_side_m": 0.5
+      }
+    }
+  },
+  {
+    "lod": 2,
+    "aperture_m": [
+      1.5,
+      2.4
+    ],
+    "swing_samples": 401,
+    "leaf_open_max_x": 0.72865,
+    "leaf_proxy_open_max_x": 0.7451,
+    "swept_z_m": [
+      0.15621,
+      1.82565
+    ],
+    "leaf_staves_xyz": [
+      1.4866,
+      2.376,
+      0.05443
+    ],
+    "proxies": {
+      "Player": {
+        "positions": 402,
+        "clearance_per_side_m": 0.4
+      },
+      "AGR-02": {
+        "positions": 402,
+        "clearance_per_side_m": 0.5
+      }
+    }
+  }
+]

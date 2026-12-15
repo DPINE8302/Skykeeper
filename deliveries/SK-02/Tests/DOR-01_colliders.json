@@ -1,0 +1,62 @@
+[
+  {
+    "name": "COL_Leaf",
+    "parent": "Hinge_Y",
+    "centre": [
+      0.833,
+      1.2,
+      -0.036
+    ],
+    "size": [
+      1.488,
+      2.376,
+      0.118
+    ],
+    "role": "moving"
+  },
+  {
+    "name": "COL_Pintle",
+    "parent": "DOR-01",
+    "centre": [
+      -0.006,
+      1.2,
+      -0.039
+    ],
+    "size": [
+      0.125,
+      1.96,
+      0.129
+    ],
+    "role": "static"
+  },
+  {
+    "name": "COL_Keeper",
+    "parent": "DOR-01",
+    "centre": [
+      1.633,
+      1.113,
+      -0.035
+    ],
+    "size": [
+      0.073,
+      0.115,
+      0.117
+    ],
+    "role": "static"
+  },
+  {
+    "name": "TRG_Use",
+    "parent": "Hinge_Y",
+    "centre": [
+      1.374,
+      1.1,
+      -0.04
+    ],
+    "size": [
+      0.54,
+      0.75,
+      0.69
+    ],
+    "role": "trigger"
+  }
+]

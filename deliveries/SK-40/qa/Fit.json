@@ -1,0 +1,285 @@
+{
+  "coordinates": "Metres. Right-handed glTF, vertical Y, downstream +Z. Inspection only, no water or site.",
+  "lip": [
+    0,
+    0.12,
+    0
+  ],
+  "sill": [
+    0,
+    0,
+    -0.55
+  ],
+  "lining": [
+    {
+      "side": -1,
+      "pivot": [
+        -1.65,
+        0.0,
+        -1.5
+      ],
+      "degrees_about_Y": 90
+    },
+    {
+      "side": -1,
+      "pivot": [
+        -1.65,
+        0.0,
+        1.5
+      ],
+      "degrees_about_Y": 90
+    },
+    {
+      "side": 1,
+      "pivot": [
+        1.65,
+        0.0,
+        -1.5
+      ],
+      "degrees_about_Y": -90
+    },
+    {
+      "side": 1,
+      "pivot": [
+        1.65,
+        0.0,
+        1.5
+      ],
+      "degrees_about_Y": -90
+    }
+  ],
+  "levels": {
+    "LOD0": {
+      "comparison_glb_sha256": "18794b34517ddb0094c7f30d7359764a2f05bf5a4450fdae84e8d7aaeff5d352",
+      "register": {
+        "comparisons": 178,
+        "peak_inlet_delta_m": 0.00095,
+        "rise_m": [
+          0.08,
+          0.08
+        ]
+      },
+      "crest": {
+        "above_clear": 728,
+        "below_hit": 1001,
+        "release_clear": 819,
+        "clear_width_m": 1.77
+      },
+      "cheek_to_lining": 1558,
+      "lining_joint": {
+        "comparisons": 251,
+        "face_delta_m": 0.0,
+        "recess_from_plinth_m": 0.0257
+      }
+    },
+    "LOD1": {
+      "comparison_glb_sha256": "84be587a9cd19650e88cd7426b53488dde65e0d9675ae79e4eb24cc81c8b7654",
+      "register": {
+        "comparisons": 178,
+        "peak_inlet_delta_m": 0.0,
+        "rise_m": [
+          0.08,
+          0.08
+        ]
+      },
+      "crest": {
+        "above_clear": 728,
+        "below_hit": 1001,
+        "release_clear": 819,
+        "clear_width_m": 1.77
+      },
+      "cheek_to_lining": 1558,
+      "lining_joint": {
+        "comparisons": 251,
+        "face_delta_m": 0.0,
+        "recess_from_plinth_m": 0.0257
+      }
+    },
+    "LOD2": {
+      "comparison_glb_sha256": "1bc5d798f2dfcf40c63e9687696e3141d18068fefae0f95c4495c494b0b0067f",
+      "register": {
+        "comparisons": 178,
+        "peak_inlet_delta_m": 0.0,
+        "rise_m": [
+          0.08,
+          0.08
+        ]
+      },
+      "crest": {
+        "above_clear": 728,
+        "below_hit": 1001,
+        "release_clear": 819,
+        "clear_width_m": 1.77
+      },
+      "cheek_to_lining": 1558,
+      "lining_joint": {
+        "comparisons": 251,
+        "face_delta_m": 0.0,
+        "recess_from_plinth_m": 0.024
+      }
+    },
+    "Collision": {
+      "comparison_glb_sha256": "554bccb34e50fe1ae8059c97efd0301e5fdc467c2aaf57d58662d63e1e4fa7b0",
+      "register": {
+        "comparisons": 178,
+        "peak_inlet_delta_m": 0.0,
+        "rise_m": [
+          0.08,
+          0.08
+        ]
+      },
+      "crest": {
+        "above_clear": 728,
+        "below_hit": 1001,
+        "release_clear": 819,
+        "clear_width_m": 1.77
+      },
+      "cheek_to_lining": 1558,
+      "lining_joint": {
+        "comparisons": 251,
+        "face_delta_m": 0.0,
+        "recess_from_plinth_m": 0.0
+      }
+    }
+  },
+  "joins": [
+    {
+      "type": "Sill to lip",
+      "p": [
+        0.0,
+        0.4,
+        -0.3
+      ]
+    },
+    {
+      "type": "COPING",
+      "p": [
+        -1.65,
+        1.5,
+        0.0
+      ]
+    },
+    {
+      "type": "SEAT",
+      "p": [
+        -1.65,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "type": "WET",
+      "p": [
+        -1.5,
+        0.4,
+        0.0
+      ]
+    },
+    {
+      "type": "COPING",
+      "p": [
+        1.65,
+        1.5,
+        0.0
+      ]
+    },
+    {
+      "type": "SEAT",
+      "p": [
+        1.65,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "type": "WET",
+      "p": [
+        1.5,
+        0.4,
+        0.0
+      ]
+    }
+  ],
+  "profile": {
+    "SOCKET_CREST": [
+      0.0,
+      0.48,
+      -0.047
+    ],
+    "SOCKET_DRIP": [
+      0.0,
+      0.31,
+      0.3
+    ],
+    "SOCKET_INVERT_UP": [
+      0.0,
+      0.4,
+      -0.3
+    ],
+    "SOCKET_RAIL_E": [
+      1.222,
+      0.12,
+      -0.05
+    ],
+    "SOCKET_RAIL_W": [
+      -1.222,
+      0.12,
+      -0.05
+    ],
+    "SOCKET_WALL_E": [
+      1.5,
+      0.37,
+      0.0
+    ],
+    "SOCKET_WALL_W": [
+      -1.5,
+      0.37,
+      0.0
+    ]
+  },
+  "inspection": {
+    "eye": [
+      2.335,
+      1.6,
+      1.0
+    ],
+    "target": [
+      1.799,
+      0.84,
+      1.0
+    ],
+    "first_hit": [
+      1.799,
+      0.84,
+      1.0
+    ]
+  },
+  "service": {
+    "height": 1.8,
+    "width": 0.6,
+    "strip_x": [
+      1.83,
+      4.03
+    ],
+    "z": [
+      -3.25,
+      3.25
+    ],
+    "paths": [
+      {
+        "x": 2.335,
+        "samples": 651,
+        "assembly_gap": 0.235,
+        "reader_gap": null,
+        "edge_gap": 0.205
+      },
+      {
+        "x": 3.36,
+        "samples": 651,
+        "assembly_gap": 1.26,
+        "reader_gap": 0.425,
+        "edge_gap": 0.37
+      }
+    ]
+  }
+}

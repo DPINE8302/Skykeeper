@@ -1,0 +1,105 @@
+{
+  "models_read": {
+    "WAL-02_LOD0.glb": "ae485a72b2c21bd2f4b16fcf34306cbac36c54db3a74b564469478439a7b7991",
+    "DOR-01_LOD0.glb": "764c9b442103fc8395064c0ca2eda1c981c76f396ea0ed93b56521e9efdc7ebd",
+    "WAL-03_LOD0.glb": "c974f814ef9d1d53db5295314f122eae30a2ea14ce6687bb3b24a11b0c551f2e",
+    "WIN-01_LOD0.glb": "a2db8e9c5309cb73ba30697a60b7fea2fd46fede5d77416c6b756cde06eb3df2",
+    "FLR-01_LOD0.glb": "275d39ba5adfe70d8bde1bd5a48e1dcf869d6228ed74554aaa0d619ee4cd3952",
+    "WAL-02_LOD1.glb": "39efb6dbf71f38b514271b34fa6c7cf715cb87a895f52ac21d48fd9ce71c17f2",
+    "DOR-01_LOD1.glb": "a4a8ebf7cd6f22099fddbbc8fa0776485785273ab1cbfb4150e43a7947dbba3f",
+    "WAL-03_LOD1.glb": "ab29d6bc99a30e0b5f9daa5043f92ca11776554b5a044d1d329ccb1759500764",
+    "WIN-01_LOD1.glb": "80065f5238454dae2f0cfd22dbbef115a8ac46520a950611fb30fd86a9dedca1",
+    "FLR-01_LOD1.glb": "06ce3d87cfd0e1e6a90872173b5b03be539359868146123d55c0697d63bf03a2",
+    "WAL-02_LOD2.glb": "c5b90f27a5b8c28355748727104b3c3434510e49d42a12d40bf0481367d619cb",
+    "DOR-01_LOD2.glb": "a2ec4a6bc1230fb06876d87c927581904a2fa83782026437b208cb8afa11923b",
+    "WAL-03_LOD2.glb": "6952b43b81b8a8115577d154b874b47a5e31efa7920baf49220d2c1df2f5e4fc",
+    "WIN-01_LOD2.glb": "2df673cd0bb90f43a4b5429ef4f049ed361cd45ad1265a01a3b81581de57f61d",
+    "FLR-01_LOD2.glb": "32249b33d5385956d083245e7116baeb66f889ea32b75e79751b0c964c488474"
+  },
+  "checks": [
+    {
+      "lod": 0,
+      "proxy_x_height_depth": [
+        0.7,
+        1.83,
+        0.7
+      ],
+      "door_open_deg": 100,
+      "shutter_angles_magnitude_deg": [
+        142,
+        0
+      ],
+      "lanes_x": [
+        4.25,
+        4.5,
+        4.75
+      ],
+      "Z_range_m": [
+        -2.5,
+        2.5
+      ],
+      "both_directions_step_m": 0.025,
+      "proxy_positions": 1206,
+      "obstacle_triangle_BVH_hits": 0,
+      "support_rays": 2412,
+      "support_missing": 0,
+      "max_grout_m": 0.004
+    },
+    {
+      "lod": 1,
+      "proxy_x_height_depth": [
+        0.7,
+        1.83,
+        0.7
+      ],
+      "door_open_deg": 100,
+      "shutter_angles_magnitude_deg": [
+        142,
+        0
+      ],
+      "lanes_x": [
+        4.25,
+        4.5,
+        4.75
+      ],
+      "Z_range_m": [
+        -2.5,
+        2.5
+      ],
+      "both_directions_step_m": 0.025,
+      "proxy_positions": 1206,
+      "obstacle_triangle_BVH_hits": 0,
+      "support_rays": 2412,
+      "support_missing": 0,
+      "max_grout_m": 0.004
+    },
+    {
+      "lod": 2,
+      "proxy_x_height_depth": [
+        0.7,
+        1.83,
+        0.7
+      ],
+      "door_open_deg": 100,
+      "shutter_angles_magnitude_deg": [
+        142,
+        0
+      ],
+      "lanes_x": [
+        4.25,
+        4.5,
+        4.75
+      ],
+      "Z_range_m": [
+        -2.5,
+        2.5
+      ],
+      "both_directions_step_m": 0.025,
+      "proxy_positions": 1206,
+      "obstacle_triangle_BVH_hits": 0,
+      "support_rays": 2412,
+      "support_missing": 0,
+      "max_grout_m": 0.004
+    }
+  ]
+}

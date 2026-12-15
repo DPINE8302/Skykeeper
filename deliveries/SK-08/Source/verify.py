@@ -16,14 +16,15 @@ def check(path):
         uv=a['TEXCOORD_0'][idx];ar=np.abs(np.linalg.det(uv[:,1:,:]-uv[:,:1,:]))
         assert (d>1e-10).all(),(path,m['name'],'degenerate geometry/winding')
         assert (ar>1e-11).all(),(path,m['name'],'degenerate UV')
-        if '--unused' in str(path):
-            overlap=(tri.min(1)[:,0]<2.25-1e-5)&(tri.max(1)[:,0]>.75+1e-5)&(tri.min(1)[:,1]<2.4-1e-5)
-            assert not overlap.any(),(m['name'],np.count_nonzero(overlap))
         count+=len(idx);lo.append(pos.min(0));hi.append(pos.max(0))
     if 'WAL-' in str(path):
         assert np.allclose(np.min(lo,axis=0),(0,0,-.15))
         assert np.allclose(np.max(hi,axis=0),(3,3.6,.15))
     assert all('bufferView' in i and 'uri' not in i for i in j["images"])
+    if 'WIN-' in str(path):
+        glass=next(m for m in j['materials'] if m['name'].startswith('MAT-09'))
+        assert glass.get('alphaMode')=='BLEND',glass
+        assert abs(glass['pbrMetallicRoughness']['baseColorFactor'][3]-.3)<1e-5,glass
     print(path,count,'triangles; geometry, tangent, UV, map embedding and part bounds passed')
     return count
 if __name__=='__main__':

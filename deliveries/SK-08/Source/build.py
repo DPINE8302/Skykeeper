@@ -156,7 +156,7 @@ def wall(k):
     # Opening 1.5 m wide, sill .85, spring 2.05, crown 2.65.
     for x0,x1,y0,y1,id in [(0,.75,0,2.65,'Left'),(2.25,3,0,2.65,'Right'),(0,3,2.65,3.60,'Head'),(.75,2.25,0,.85,'Low')]:
         k.col('COL_'+id,[(x0+x1)/2,(y0+y1)/2,0],[x1-x0,y1-y0,.30])
-        ash(x0,x1,y0,min(3.5999,y1),.074,0,(.46,.39,.32))
+        ash(x0,x1,y0,.841 if id=='Low' else min(3.5999,y1),.074,0,(.46,.39,.32))
     empty('SOCKET_Window',(1.5,.85,0),k.root,opening_xyz=[1.5,1.8,.30],spring_from_sill=1.2)
     empty('SOCKET_Join_R',(3,0,0),k.root)
     k.group='Courses'
@@ -216,7 +216,131 @@ def wall(k):
         pr([(1.5,2.675),(1.41,2.815),(1.5,2.896),(1.59,2.815)],s*.14,s*.146,0,3)
         if M:pr([(1.5,2.713),(1.464,2.814),(1.5,2.875),(1.536,2.814)],s*.144,s*.149,0,4)
 
+def win(k):
+    box,pr=k.box,k.prism
+    l=k.l;F=l==0;M=l<2;n=20 if M else 12
+    k.group='Pane'
+    def xy(i,r=.744,h=.594):return (r*cos(pi*i/n),1.2+h*sin(pi*i/n))
+    pane=[(-.744,.015),(.744,.015)]+[xy(i) for i in range(n+1)]
+    pr(pane,-.030,-.026,0,9)
+    empty('SOCKET_Glazing',(0,0,-.030),k.root,datum='exterior at z=-.150',recess_m=.120)
+    k.col('COL_Window_Stop',(0,.60,-.052),(1.48,1.20,.040),'glazing')
+    k.group='Muntins'
+    for side in [-1,1]:
+        box(*sorted([side*.75,side*.704]),.000,1.201,-.093,-.032,.003 if F else 0,8)
+        box(*sorted([side*.707,side*.693]),.013,1.196,-.069,-.029,.0015 if F else 0,4)
+    box(-.706,.706,0,.047,-.090,-.03,.003 if F else 0,8)
+    box(-.704,.704,1.164,1.207,-.092,-.03,.002 if F else 0,8)
+    box(-.027,.027,.024,1.166,-.084,-.03,.002 if F else 0,8)
+    box(-.009,.009,.027,1.174,-.085,-.079,0,4)
+    def strip(a,b,r=.006,z=-.054,d=.019,m=4):
+        A=I(a);D=I(b)-A;V=I((-D.y,D.x)).normalized()*r
+        pr([A+V,A-V,A+D-V,A+D+V],z,z+d,0,m)
+    for i in range(n):
+        pr([xy(i,.75,.60),xy(i+1,.75,.60),xy(i+1,.70,.55),xy(i,.70,.55)],-.093,-.030,0,8)
+        if M:pr([xy(i,.712,.562),xy(i+1,.712,.562),xy(i+1,.692,.542),xy(i,.692,.542)],-.095,-.084,0,4)
+    for i in (range(1,6) if M else [1,3,5]):
+        t=pi*i/6
+        strip((0,1.186),(.697*cos(t),1.2+.55*sin(t)),.010,-.066,.035)
+    k.disk(0,1.197,.082,-.083,-.059,20 if F else 8,0,4)
+    k.disk(0,1.197,.062,-.085,-.081,16 if M else 6,0,3)
+    if M:
+        # Copper leading in the fixed pane follows a shallow lozenge lattice.
+        for sg in [-1,1]:
+            for slope in [-1.,1.]:
+                for off in [-2,-1,0,1,2,3,4]:
+                    y=off*.36+.045
+                    a,b=sorted([(.042-y)/slope,(1.17-y)/slope])
+                    a=max(a,.02);b=min(b,.702)
+                    if b-a>.055:strip((sg*a,y+slope*a),(sg*b,y+slope*b),.008,-.049-(.002 if slope<0 else 0),.021,4)
+    # Both hinged panels cover only the lights below spring.
+    for side,name in [(-1,'L'),(1,'R')]:
+        k.p=k.root;k.group='HingesFixed'
+        d=-side;px=side*.714
+        for y in (.216,.946):
+            box(px-.032,px+.032,y-.066,y+.066,-.115,-.084,.003 if F else 0,8)
+            for h in (y-.047,y+.047):
+                box(px-.012,px+.012,h-.011,h+.011,-.147,-.110,.002 if F else 0,8)
+            k.lathe(px,-.144,[(y-.071,.008),(y-.065,.015),(y-.057,.015),(y-.056,.009),(y+.056,.009),(y+.057,.015),(y+.065,.015),(y+.071,.008)] if M else [(y-.069,.009),(y+.069,.009)],10 if F else 6,4,axis=1)
+        k.p=empty('Pivot_'+name,(px,.0,-.144),k.root,opening_deg_y=d*142,axis='Y')
+        k.group='Shutter_'+name
+        k.col('COL_'+name,(d*.364,.584,0),(.686,1.132,.044),'moving',k.p)
+        def line(a,b,y0,y1,z0,z1,be=0,m=11,col=1,grain=None):
+            box(*sorted([d*a,d*b]),y0,y1,z0,z1,be,m,col,grain)
+        # Through-tenon rail boards with a relieved, louvred field.
+        for a,b in [(.020,.102),(.623,.707)]:
+            line(a,b,.015,1.153,-.014,.017,.003 if F else 0)
+        for y in (.056,.58,1.11):
+            line(.10,.625,y-.041,y+.041,-.013,.016,.002 if F else 0,11,.97,(1,0,0))
+        if M:
+            for count in range(2):
+                for i in range(5):
+                    y=.14+.524*count+.089*i
+                    pr([(y-.047,-.013),(y-.037,-.016),(y+.046,.005),(y+.045,.013),(y-.047,-.007)],min(.099*d,.627*d),max(.099*d,.627*d),.001 if F else 0,11,.85+.11*(i%2),axis=0,grain=(1,0,0))
+        else:
+            line(.1,.625,.092,.54,-.008,.009)
+            line(.1,.625,.617,1.07,-.008,.009)
+        for y in (.216,.946):
+            k.disk(0,0,.016,y-.033,y+.033,12 if F else 6,0,4,axis=1)
+            pr([(d*u,y+v) for u,v in [(.0,-.012),(.067,-.018),(.166,-.013),(.194,0),(.166,.013),(.067,.018),(.0,.012)]],-.017,-.012,.001 if F else 0,8)
+            if M:
+                k.disk(d*.070,y,.010,-.020,-.016,8 if F else 5,0,4)
+        k.disk(d*.666,.562,.022,-.022,-.012,14 if M else 6,0,4)
+        if M:
+            for y in (.056,1.11):
+                line(.093,.630,y-.005,y+.005,-.016,-.012,.001 if F else 0,4)
+                for x in (.058,.666):k.disk(d*x,y,.012,-.019,-.012,8 if F else 5,0,4)
+    k.p=k.root
 
+def floor(k):
+    # One datum. The engraved panels use a common backing; no raised bands or open bottom.
+    F=k.l==0;M=k.l<2;box,pr=k.box,k.prism
+    k.group='Bed'
+    k.col('COL_Courtyard',(1.5,-.09,1.5),(3,.18,3))
+    for n,x,z in [('X',3,0),('Z',0,3),('XZ',3,3)]:
+        empty('SOCKET_'+n,(x,0,z),k.root)
+    box(0,3,-.18,-.004,0,3,.0,1,(.56,.48,.38))
+    k.group='Shore'
+    def slab(x0,x1,z0,z1,m=1,c=1,edge=.0035):
+        box(x0+.002,x1-.002,-.06,0,z0+.002,z1-.002,edge if F else 0,m,c,grain=(0,0,1))
+    def rot(x,z,i):
+        for _ in range(i):x,z=3-z,x
+        return x,z
+    # The concentric border terminates in lapis-and-brass corner fillets.
+    for i in range(4):
+        def face(poly,m=1,c=1,edge=.003):
+            pr([rot(x,z,i) for x,z in poly],-.045,0,edge if F else 0,m,c,axis=1,grain=(0,0,1))
+        def tile(x,y,w,h,m=1,c=1,edge=.003):
+            face([(x+.002,y+.002),(x+w-.002,y+.002),(x+w-.002,y+h-.002),(x+.002,y+h-.002)],m,c,edge)
+        for j in range(4 if M else 1):
+            u=.59 if M else 2.36
+            tile(.32+u*j,0,u,.32,1,.90+.045*(j%2))
+        tile(0,0,.32,.32,1,.96)
+        tile(.32,.32,2.324,.036,4 if M else 1,1,.001)
+        if M:
+            face([(.361,.361),(.728,.361),(.361,.728)],3,1)
+            face([(.361,.735),(.735,.361),(.918,.361),(.918,.918),(.361,.918)],1,.96)
+            tile(.92,.36,.58,.56,1,.94)
+            tile(1.50,.36,.58,.56,1,.88)
+        else:
+            tile(.36,.36,1.72,.56,1,.93)
+    k.group='OrchardKnot'
+    # Central 1.16 m square; build around an inlaid octagonal rosette with no coplanar overlay.
+    n=24 if M else 8
+    def circle(i,r):
+        a=2*pi*i/n;return (1.5+r*cos(a),1.5+r*sin(a))
+    def sq(i):
+        a=2*pi*i/n;r=.578/max(abs(cos(a)),abs(sin(a)))
+        return circle(i,r)
+    for i in range(n):
+        bands=[(.427,.463,4),(.384,.426,3),(.357,.382,4)] if M else [(.357,.463,4)]
+        pr([sq(i),sq(i+1),circle(i+1,.466),circle(i,.466)],-.038,0,.0008 if F else 0,1,.98 if i%2 else .93,axis=1,grain=(0,0,1))
+        for a,b,m in bands:
+            pr([circle(i,a),circle(i+1,a),circle(i+1,b),circle(i,b)],-.024,0,0,m,axis=1,grain=(0,0,1))
+        r=.32 if i%3==1 and M else (.12 if M else .20)
+        r2=.32 if (i+1)%3==1 and M else (.12 if M else .20)
+        pr([circle(i,r),circle(i+1,r2),circle(i+1,.355),circle(i,.355)],-.025,0,0,3,axis=1)
+        pr([(1.5,1.5),circle(i,r),circle(i+1,r2)],-.028,0,0,4,axis=1)
 
 if __name__=="__main__":
     ids=sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else []

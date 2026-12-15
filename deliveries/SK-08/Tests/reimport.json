@@ -1,0 +1,712 @@
+{
+  "app": "4.3.2",
+  "axis_witness_xyz": [
+    0.271,
+    1.129,
+    0.653
+  ],
+  "axis_witness_roundtrip": true,
+  "models": {
+    "WAL-03_LOD0.glb": {
+      "sha256": "c974f814ef9d1d53db5295314f122eae30a2ea14ce6687bb3b24a11b0c551f2e",
+      "bytes": 1957288,
+      "xyz": [
+        [
+          0.0,
+          3.0
+        ],
+        [
+          0.0,
+          3.6
+        ],
+        [
+          -0.15,
+          0.15
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 5232,
+      "budget": 12000,
+      "renderMeshes": 8,
+      "materials": [
+        "MAT-01 Ivory ashlar",
+        "MAT-03 Lapis tile",
+        "MAT-04 Brushed brass"
+      ],
+      "embedded_images": [
+        "MAT-01_BaseColor",
+        "MAT-01_Normal",
+        "MAT-03_BaseColor",
+        "MAT-03_Normal",
+        "MAT-04_BaseColor",
+        "MAT-04_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Head",
+        "COL_Left",
+        "COL_Low",
+        "COL_Right"
+      ]
+    },
+    "WAL-03_LOD1.glb": {
+      "sha256": "ab29d6bc99a30e0b5f9daa5043f92ca11776554b5a044d1d329ccb1759500764",
+      "bytes": 1482896,
+      "xyz": [
+        [
+          0.0,
+          3.0
+        ],
+        [
+          0.0,
+          3.6
+        ],
+        [
+          -0.15,
+          0.15
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 1680,
+      "budget": 5000,
+      "renderMeshes": 8,
+      "materials": [
+        "MAT-01 Ivory ashlar",
+        "MAT-03 Lapis tile",
+        "MAT-04 Brushed brass"
+      ],
+      "embedded_images": [
+        "MAT-01_BaseColor",
+        "MAT-01_Normal",
+        "MAT-03_BaseColor",
+        "MAT-03_Normal",
+        "MAT-04_BaseColor",
+        "MAT-04_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Head",
+        "COL_Left",
+        "COL_Low",
+        "COL_Right"
+      ]
+    },
+    "WAL-03_LOD2.glb": {
+      "sha256": "6952b43b81b8a8115577d154b874b47a5e31efa7920baf49220d2c1df2f5e4fc",
+      "bytes": 1286664,
+      "xyz": [
+        [
+          0.0,
+          3.0
+        ],
+        [
+          0.0,
+          3.6
+        ],
+        [
+          -0.15,
+          0.15
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 556,
+      "budget": 1000,
+      "renderMeshes": 7,
+      "materials": [
+        "MAT-01 Ivory ashlar",
+        "MAT-03 Lapis tile"
+      ],
+      "embedded_images": [
+        "MAT-01_BaseColor",
+        "MAT-01_Normal",
+        "MAT-03_BaseColor",
+        "MAT-03_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Head",
+        "COL_Left",
+        "COL_Low",
+        "COL_Right"
+      ]
+    },
+    "WIN-01_LOD0.glb": {
+      "sha256": "a2db8e9c5309cb73ba30697a60b7fea2fd46fede5d77416c6b756cde06eb3df2",
+      "bytes": 1171724,
+      "xyz": [
+        [
+          -0.75,
+          0.75
+        ],
+        [
+          0.0,
+          1.8
+        ],
+        [
+          -0.166,
+          -0.026
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 5100,
+      "budget": 12000,
+      "renderMeshes": 12,
+      "materials": [
+        "MAT-03 Lapis tile",
+        "MAT-04 Brushed brass",
+        "MAT-08 Bronze",
+        "MAT-09 Glazing",
+        "MAT-11 Teal lacquer"
+      ],
+      "embedded_images": [
+        "MAT-03_BaseColor",
+        "MAT-03_Normal",
+        "MAT-04_BaseColor",
+        "MAT-04_Normal",
+        "MAT-08_BaseColor",
+        "MAT-08_Normal",
+        "MAT-11_BaseColor",
+        "MAT-11_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Window_Stop",
+        "COL_L",
+        "COL_R"
+      ]
+    },
+    "WIN-01_LOD1.glb": {
+      "sha256": "80065f5238454dae2f0cfd22dbbef115a8ac46520a950611fb30fd86a9dedca1",
+      "bytes": 829312,
+      "xyz": [
+        [
+          -0.75,
+          0.75
+        ],
+        [
+          0.0,
+          1.8
+        ],
+        [
+          -0.166,
+          -0.026
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 2476,
+      "budget": 5000,
+      "renderMeshes": 12,
+      "materials": [
+        "MAT-03 Lapis tile",
+        "MAT-04 Brushed brass",
+        "MAT-08 Bronze",
+        "MAT-09 Glazing",
+        "MAT-11 Teal lacquer"
+      ],
+      "embedded_images": [
+        "MAT-03_BaseColor",
+        "MAT-03_Normal",
+        "MAT-04_BaseColor",
+        "MAT-04_Normal",
+        "MAT-08_BaseColor",
+        "MAT-08_Normal",
+        "MAT-11_BaseColor",
+        "MAT-11_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Window_Stop",
+        "COL_L",
+        "COL_R"
+      ]
+    },
+    "WIN-01_LOD2.glb": {
+      "sha256": "2df673cd0bb90f43a4b5429ef4f049ed361cd45ad1265a01a3b81581de57f61d",
+      "bytes": 659640,
+      "xyz": [
+        [
+          -0.75,
+          0.75
+        ],
+        [
+          0.0,
+          1.8
+        ],
+        [
+          -0.166,
+          -0.026
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 988,
+      "budget": 1000,
+      "renderMeshes": 12,
+      "materials": [
+        "MAT-03 Lapis tile",
+        "MAT-04 Brushed brass",
+        "MAT-08 Bronze",
+        "MAT-09 Glazing",
+        "MAT-11 Teal lacquer"
+      ],
+      "embedded_images": [
+        "MAT-03_BaseColor",
+        "MAT-03_Normal",
+        "MAT-04_BaseColor",
+        "MAT-04_Normal",
+        "MAT-08_BaseColor",
+        "MAT-08_Normal",
+        "MAT-11_BaseColor",
+        "MAT-11_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Window_Stop",
+        "COL_L",
+        "COL_R"
+      ]
+    },
+    "FLR-01_LOD0.glb": {
+      "sha256": "275d39ba5adfe70d8bde1bd5a48e1dcf869d6228ed74554aaa0d619ee4cd3952",
+      "bytes": 1840524,
+      "xyz": [
+        [
+          0.0,
+          3.0
+        ],
+        [
+          -0.18,
+          0.0
+        ],
+        [
+          -0.0,
+          3.0
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 4172,
+      "budget": 12000,
+      "renderMeshes": 7,
+      "materials": [
+        "MAT-01 Ivory ashlar",
+        "MAT-03 Lapis tile",
+        "MAT-04 Brushed brass"
+      ],
+      "embedded_images": [
+        "MAT-01_BaseColor",
+        "MAT-01_Normal",
+        "MAT-03_BaseColor",
+        "MAT-03_Normal",
+        "MAT-04_BaseColor",
+        "MAT-04_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Courtyard"
+      ]
+    },
+    "FLR-01_LOD1.glb": {
+      "sha256": "06ce3d87cfd0e1e6a90872173b5b03be539359868146123d55c0697d63bf03a2",
+      "bytes": 1538008,
+      "xyz": [
+        [
+          0.0,
+          3.0
+        ],
+        [
+          -0.18,
+          0.0
+        ],
+        [
+          -0.0,
+          3.0
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 2124,
+      "budget": 5000,
+      "renderMeshes": 7,
+      "materials": [
+        "MAT-01 Ivory ashlar",
+        "MAT-03 Lapis tile",
+        "MAT-04 Brushed brass"
+      ],
+      "embedded_images": [
+        "MAT-01_BaseColor",
+        "MAT-01_Normal",
+        "MAT-03_BaseColor",
+        "MAT-03_Normal",
+        "MAT-04_BaseColor",
+        "MAT-04_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Courtyard"
+      ]
+    },
+    "FLR-01_LOD2.glb": {
+      "sha256": "32249b33d5385956d083245e7116baeb66f889ea32b75e79751b0c964c488474",
+      "bytes": 1348788,
+      "xyz": [
+        [
+          0.0,
+          3.0
+        ],
+        [
+          -0.18,
+          0.0
+        ],
+        [
+          -0.0,
+          3.0
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 556,
+      "budget": 1000,
+      "renderMeshes": 5,
+      "materials": [
+        "MAT-01 Ivory ashlar",
+        "MAT-03 Lapis tile",
+        "MAT-04 Brushed brass"
+      ],
+      "embedded_images": [
+        "MAT-01_BaseColor",
+        "MAT-01_Normal",
+        "MAT-03_BaseColor",
+        "MAT-03_Normal",
+        "MAT-04_BaseColor",
+        "MAT-04_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Courtyard"
+      ]
+    }
+  },
+  "seamChecks": [
+    {
+      "lod": 0,
+      "2x2_grid_xz": [
+        [
+          [
+            0.0,
+            3.0
+          ],
+          [
+            -0.18,
+            0.0
+          ],
+          [
+            0.0,
+            3.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            3.0
+          ],
+          [
+            -0.18,
+            0.0
+          ],
+          [
+            3.0,
+            6.0
+          ]
+        ],
+        [
+          [
+            3.0,
+            6.0
+          ],
+          [
+            -0.18,
+            0.0
+          ],
+          [
+            0.0,
+            3.0
+          ]
+        ],
+        [
+          [
+            3.0,
+            6.0
+          ],
+          [
+            -0.18,
+            0.0
+          ],
+          [
+            3.0,
+            6.0
+          ]
+        ]
+      ],
+      "seam_rays_XZ": 9584,
+      "collision_gap_m": 0,
+      "collision_step_m": 0,
+      "visual_grout_depth_max_m": 0.004,
+      "missing": 0
+    },
+    {
+      "lod": 1,
+      "2x2_grid_xz": [
+        [
+          [
+            0.0,
+            3.0
+          ],
+          [
+            -0.18,
+            0.0
+          ],
+          [
+            0.0,
+            3.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            3.0
+          ],
+          [
+            -0.18,
+            0.0
+          ],
+          [
+            3.0,
+            6.0
+          ]
+        ],
+        [
+          [
+            3.0,
+            6.0
+          ],
+          [
+            -0.18,
+            0.0
+          ],
+          [
+            0.0,
+            3.0
+          ]
+        ],
+        [
+          [
+            3.0,
+            6.0
+          ],
+          [
+            -0.18,
+            0.0
+          ],
+          [
+            3.0,
+            6.0
+          ]
+        ]
+      ],
+      "seam_rays_XZ": 9584,
+      "collision_gap_m": 0,
+      "collision_step_m": 0,
+      "visual_grout_depth_max_m": 0.004,
+      "missing": 0
+    },
+    {
+      "lod": 2,
+      "2x2_grid_xz": [
+        [
+          [
+            0.0,
+            3.0
+          ],
+          [
+            -0.18,
+            0.0
+          ],
+          [
+            0.0,
+            3.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            3.0
+          ],
+          [
+            -0.18,
+            0.0
+          ],
+          [
+            3.0,
+            6.0
+          ]
+        ],
+        [
+          [
+            3.0,
+            6.0
+          ],
+          [
+            -0.18,
+            0.0
+          ],
+          [
+            0.0,
+            3.0
+          ]
+        ],
+        [
+          [
+            3.0,
+            6.0
+          ],
+          [
+            -0.18,
+            0.0
+          ],
+          [
+            3.0,
+            6.0
+          ]
+        ]
+      ],
+      "seam_rays_XZ": 9584,
+      "collision_gap_m": 0,
+      "collision_step_m": 0,
+      "visual_grout_depth_max_m": 0.004,
+      "missing": 0
+    }
+  ],
+  "shutterChecks": [
+    {
+      "lod": 0,
+      "front_pane_z": -0.03,
+      "front_stone_z": -0.15,
+      "recess_m": 0.12,
+      "pivots_xyz": [
+        [
+          0.786,
+          0.85,
+          -0.144
+        ],
+        [
+          2.214,
+          0.85,
+          -0.144
+        ]
+      ],
+      "degrees_L_R": [
+        142,
+        -142
+      ],
+      "samples_inclusive": 143,
+      "sample_spacing_deg": 1,
+      "moving_pair_vs_wall_glass_muntins_each_other_BVH_hits": 0,
+      "fixed_knuckle_contacts_tested": false,
+      "max_projection_beyond_stone_m": 0.701137,
+      "min_glass_separation_m": 0.097,
+      "dynamic_xz_x_range": [
+        0.222104,
+        2.777896
+      ]
+    },
+    {
+      "lod": 1,
+      "front_pane_z": -0.03,
+      "front_stone_z": -0.15,
+      "recess_m": 0.12,
+      "pivots_xyz": [
+        [
+          0.786,
+          0.85,
+          -0.144
+        ],
+        [
+          2.214,
+          0.85,
+          -0.144
+        ]
+      ],
+      "degrees_L_R": [
+        142,
+        -142
+      ],
+      "samples_inclusive": 143,
+      "sample_spacing_deg": 1,
+      "moving_pair_vs_wall_glass_muntins_each_other_BVH_hits": 0,
+      "fixed_knuckle_contacts_tested": false,
+      "max_projection_beyond_stone_m": 0.701189,
+      "min_glass_separation_m": 0.097,
+      "dynamic_xz_x_range": [
+        0.220257,
+        2.779743
+      ]
+    },
+    {
+      "lod": 2,
+      "front_pane_z": -0.03,
+      "front_stone_z": -0.15,
+      "recess_m": 0.12,
+      "pivots_xyz": [
+        [
+          0.786,
+          0.85,
+          -0.144
+        ],
+        [
+          2.214,
+          0.85,
+          -0.144
+        ]
+      ],
+      "degrees_L_R": [
+        142,
+        -142
+      ],
+      "samples_inclusive": 143,
+      "sample_spacing_deg": 1,
+      "moving_pair_vs_wall_glass_muntins_each_other_BVH_hits": 0,
+      "fixed_knuckle_contacts_tested": false,
+      "max_projection_beyond_stone_m": 0.701189,
+      "min_glass_separation_m": 0.097,
+      "dynamic_xz_x_range": [
+        0.220257,
+        2.779743
+      ]
+    }
+  ],
+  "editable_blends_reopened": 3
+}

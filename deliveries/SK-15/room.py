@@ -76,17 +76,17 @@ def display():
  light((14.15,.69,2.29),(12.25,2.08,.984),164,(1.,.86,.64),1.46)
  light((13.54,3.3,2.15),(12.25,2.08,.984),84,(.57,.81,1.),1.03)
  room=Part('Study walls and floor only')
- for i in range(54):
-  room.box((15.,.135+i*.28,-.037),(6.8,.278,.074),'oak' if i%3 else 'honey',.005,long=0)
+ for i in range(-18,64):
+  room.box((15.,.135+i*.28,-.037),(16.8,.278,.074),'oak' if i%3 else 'honey',.005,long=0)
  for i in range(9):
-  for j in range(14):
+  for j in range(-4,25):
    room.box((11.75+j*.558+(i%2)*.279,15.,.166+i*.332),(.556,.2,.329),'ashlar',.006,long=0)
-  for j in range(8):
+  for j in range(-7,16):
    room.box((12.,-.5+j*.558+(i%2)*.279,.166+i*.332),(.2,.556,.329),'ashlar',.006,long=1)
- for x in (12.55,14.22,15.46,17.26,18.63):
+ for x in (12.55,14.22,15.46,17.26,18.63,20.1,21.8):
   room.box((x,14.837,1.495),(.117,.136,2.99),'oak',.011)
  for z in [.144,1.95]:
-  room.box((15.,14.81,z),(7.5,.134,.112),'honey',.009,long=0)
+  room.box((15.,14.81,z),(17.5,.134,.112),'honey',.009,long=0)
  room.box((16.32,12.96,.006),(2.38,3.50,.012),'denim')
  # Cutaway floor rug shown in studio only. Shift its top to zero underneath the actual feet.
  for v in room.v[-8:]:v.z-=.012
@@ -96,9 +96,11 @@ def display():
   for v in g.data.vertices[:-8]:
    if -1e-5<v.co.z<1e-5:v.co.z-=.001
  sc.view_settings.exposure=-.45
- camera(sc,'Sleeping',(14.13,9.52,1.965),(16.34,12.98,.425),48,1060,745,20)
- camera(sc,'Pantry',(15.05,2.913,1.703),(12.40,2.07,1.003),45,807,899,17)
- camera(sc,'Glaze',(13.596,2.72,1.306),(12.457,2.38,1.143),59,805,539,16)
+ if 'onlypantry' not in sys.argv:camera(sc,'Sleeping',(14.13,9.52,1.965),(16.44,12.82,.347),42,1060,785,24)
+ sc.view_settings.exposure=-.90
+ if 'onlybed' not in sys.argv:camera(sc,'Pantry',(15.05,2.913,1.703),(12.40,2.07,1.003),39.5,807,899,17)
+ sc.view_settings.exposure=-.45
+ if 'onlybed' not in sys.argv and 'onlypantry' not in sys.argv:camera(sc,'Glaze',(13.596,2.72,1.306),(12.457,2.38,1.143),59,805,539,16)
 def scale():
  clean();import_model('FUR-04',pos=(-1.49,.51,0));import_model('FUR-06',pos=(-1.49,-1.049,0))
  import_model('HOM-03',pos=(1.21,.1,0));import_model('KIT-05',pos=(1.533,-.244,1.004))
@@ -108,4 +110,5 @@ def scale():
 if __name__=='__main__':
  test()
  if 'render' in sys.argv:display();scale()
+ elif 'onlybed' in sys.argv or 'onlypantry' in sys.argv:display()
 

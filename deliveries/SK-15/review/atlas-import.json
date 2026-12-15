@@ -1,0 +1,110 @@
+[
+  {
+    "file": "FUR-04_LOD0.glb",
+    "triangles": 2928,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK15_OrchardHouse_PBR"
+    ],
+    "sha256": "704409568f71eea55d314d58d40e5e4769ea5373a4300bc83bc2d69314a61319"
+  },
+  {
+    "file": "FUR-04_LOD1.glb",
+    "triangles": 720,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK15_OrchardHouse_PBR"
+    ],
+    "sha256": "022ca06adacbcf013f4bc94273d79dc78892c13d7674d8ed5a1a4c24f03da774"
+  },
+  {
+    "file": "FUR-04_LOD2.glb",
+    "triangles": 204,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK15_OrchardHouse_PBR"
+    ],
+    "sha256": "7355eefd950913d09fe81889efb280cc8b1c39ad0aeee55d9cf2085ef5862688"
+  },
+  {
+    "file": "FUR-06_LOD0.glb",
+    "triangles": 2984,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK15_OrchardHouse_PBR"
+    ],
+    "sha256": "63a4fb65c9612780f56be6c76bc484fff81b05a61232fe460ee0b97a69743788"
+  },
+  {
+    "file": "FUR-06_LOD1.glb",
+    "triangles": 796,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK15_OrchardHouse_PBR"
+    ],
+    "sha256": "4d2528f31e9e545f9a5d4ec7aa7b05dc10770964ed2a8e6dfe337e2c3b6a4847"
+  },
+  {
+    "file": "FUR-06_LOD2.glb",
+    "triangles": 168,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK15_OrchardHouse_PBR"
+    ],
+    "sha256": "290ddd450b086f9c125368cb0371c36162091c2e63218571e9ecf0f22c5bc7bb"
+  },
+  {
+    "file": "HOM-03_LOD0.glb",
+    "triangles": 2772,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK15_OrchardHouse_PBR"
+    ],
+    "sha256": "1610ff52a45f957199963d1f2bc184bd5087e4a783d38439c9d6337156a322ed"
+  },
+  {
+    "file": "HOM-03_LOD1.glb",
+    "triangles": 880,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK15_OrchardHouse_PBR"
+    ],
+    "sha256": "07ba1af8df678c7c3bd45dfbe0d8f13433f82ab0a9b64246af2b2ee367e0048c"
+  },
+  {
+    "file": "HOM-03_LOD2.glb",
+    "triangles": 228,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK15_OrchardHouse_PBR"
+    ],
+    "sha256": "5134907eb4188151c2f3f2277943a355afb656b1b3a230de1a40e8bc05dd2f1a"
+  },
+  {
+    "file": "KIT-05_LOD0.glb",
+    "triangles": 2236,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK15_OrchardHouse_PBR"
+    ],
+    "sha256": "e60b16747c130960eeefb131cc9de1603c8c94aee605636888120cd551ca5bc7"
+  },
+  {
+    "file": "KIT-05_LOD1.glb",
+    "triangles": 864,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK15_OrchardHouse_PBR"
+    ],
+    "sha256": "760d1f05f0311e69378a75822af7fff4fbff84551147c135005215fa7232c330"
+  },
+  {
+    "file": "KIT-05_LOD2.glb",
+    "triangles": 218,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK15_OrchardHouse_PBR"
+    ],
+    "sha256": "614333d3af7f6ec81e3abd3831a6e546aee19eb862da81f2d97722216b9e56d2"
+  }
+]

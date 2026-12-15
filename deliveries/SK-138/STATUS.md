@@ -1,3 +1,3 @@
 # SK-138 · Fern
 
-CAV-05 · CAV-06 · Authoring. Isolated bench studies; review pending.
+CAV-05 · CAV-06 · Candidate v001 built. Independent visual review and CORE acceptance pending. No site placement.

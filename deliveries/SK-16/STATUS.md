@@ -18,7 +18,7 @@ Cloud Blender 4.3.2, Python and GitHub branch connector. OneDrive website only; 
 - [Live animation evidence](proof/AGR-12-cycle.gif), simplified viewport drawn directly from the imported GLB vertices, base map and sampled motion matrices at 24 fps (private GIF reduced to 10 fps; MP4 in archive). [Aperture diagram](proof/AGR-12-flow.jpg) • [Operator aisle](proof/AGR-12-route.jpg). Channel study, guide and transfer still pending.
 
 ## 17:39 UTC • restorable package
-AGR-12 (one unique model) → modelled, exported, clean reimport, original source reopened, isolated channel/rig checks, [showcase](README.md), archive sealed. **STAGED; OneDrive upload and fresh downloaded SHA verification pending with Alise**. Local CRC and every payload hash checked, [SHA manifest](SHA256SUMS.txt) · [receipt](v001.json). Production files do not belong on GitHub.
+AGR-12 (one unique model) → modelled, exported, clean reimport, original source reopened, isolated channel/rig checks, [showcase](README.md), archive sealed. [Alise's fresh viewer download](https://github.com/DPINE8302/Skykeeper/issues/26#issuecomment-7744397480) from private OneDrive `01 - Incoming/Batch-03/SK-16/SK-16-v001.zip` matched the immutable original byte-for-byte. **Verified**: 21433630 bytes, SHA-256 55fa7456112c8b4ced0b92b5cf55aedd194eb9442b50c655fe842b4cd8dce56d. Local CRC and every payload hash checked, [SHA manifest](SHA256SUMS.txt) · [receipt](v001.json). Production files do not belong on GitHub.
 
 ```json
 {

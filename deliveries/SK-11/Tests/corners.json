@@ -1,0 +1,32 @@
+{
+  "FLR2-03_LOD0": {
+    "comparedCornerCount": 14766,
+    "positionUV0UV1CornerSignaturesEqual": true,
+    "quantum": 1e-05
+  },
+  "FLR2-03_LOD1": {
+    "comparedCornerCount": 2940,
+    "positionUV0UV1CornerSignaturesEqual": true,
+    "quantum": 1e-05
+  },
+  "FLR2-03_LOD2": {
+    "comparedCornerCount": 480,
+    "positionUV0UV1CornerSignaturesEqual": true,
+    "quantum": 1e-05
+  },
+  "FLR2-04_LOD0": {
+    "comparedCornerCount": 12396,
+    "positionUV0UV1CornerSignaturesEqual": true,
+    "quantum": 1e-05
+  },
+  "FLR2-04_LOD1": {
+    "comparedCornerCount": 2178,
+    "positionUV0UV1CornerSignaturesEqual": true,
+    "quantum": 1e-05
+  },
+  "FLR2-04_LOD2": {
+    "comparedCornerCount": 480,
+    "positionUV0UV1CornerSignaturesEqual": true,
+    "quantum": 1e-05
+  }
+}

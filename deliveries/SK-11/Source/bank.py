@@ -27,7 +27,7 @@ def audit():
         uv1=np.vstack([a['TEXCOORD_1'] for _,a in arrays])
         # Exact material base geometry must touch: a hanging leaf alone cannot satisfy the test.
         base=arrays[0]
-        assert base[0] in ['MAT-17_cane','MAT-19_mat']
+        assert base[0] in ['MAT-17_cane','MAT-17_canes','MAT-19_mat']
         bv=base[1]['POSITION'];mask=bv[:,1]<=.00001
         assert mask.sum()>=20 and np.abs(base[1]['TEXCOORD_1'][mask,0]).max()==0
         ground=v[:,2]<=.00001;assert np.abs(uv1[ground,0]).max()==0

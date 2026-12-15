@@ -50,12 +50,12 @@ for j,(key,scale) in enumerate([('FLR2-03',390),('FLR2-04',1150)]):
     text(d,990,206+j*325,'18°',ivory,30,1,anchor='rt')
     text(d,990,253+j*325,'PEAK  %.1f mm'%(1000*rec['peakLateralOffset_m']),sage,16,anchor='rt')
 # Plan map based on per-instance bounds in the independent study.
-x=1280;y=475;S=37
-rect(x-S*6,y-S*7.6,x+S*6,y+S*7.6,'#193944')
+x=1280;y=479;S=33
+rect(x-S*6,y-S*8.6,x+S*6,y+S*8.6,'#193944')
 for side in [-1,1]:
-    rect(min(x+side*S*3,x+side*S),y-S*7.6,max(x+side*S*3,x+side*S),y+S*7.6,'#274b51')
-    line([(x+side*S*3,y-S*7.6),(x+side*S*3,y+S*7.6)],gold,1)
-    line([(x+side*S,y-S*7.6),(x+side*S,y+S*7.6)],ivory,1)
+    rect(min(x+side*S*3,x+side*S),y-S*8.6,max(x+side*S*3,x+side*S),y+S*8.6,'#274b51')
+    line([(x+side*S*3,y-S*8.6),(x+side*S*3,y+S*8.6)],gold,1)
+    line([(x+side*S,y-S*8.6),(x+side*S,y+S*8.6)],ivory,1)
 for item in q['placements']:
     u,v,h=item['originXYZ'];m=item['model'];w=2 if m.startswith('FLR2-03') else .6
     dx=.45 if w==2 else .19;dy=.45*w

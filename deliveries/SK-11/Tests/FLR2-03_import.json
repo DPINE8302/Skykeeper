@@ -73,24 +73,20 @@
       ],
       "triangles": 160,
       "packedMaps": [
-        "MAT-17_cane",
-        "MAT-17_panicle",
-        "MAT-17_bloom"
+        "MAT-17_canes"
       ],
       "materials": [
-        "MAT-17_cane",
-        "MAT-17_panicle",
-        "MAT-17_bloom"
+        "MAT-17_canes"
       ],
       "uv": [
         "UVMap",
         "UVMap.001"
       ],
-      "minFaceArea": 0.0012420561397448182,
+      "minFaceArea": 0.03385382145643234,
       "identityTRS": true,
       "windRange": [
         0.0,
-        0.54786
+        0.37
       ]
     }
   }

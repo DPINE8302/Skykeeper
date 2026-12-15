@@ -31,7 +31,7 @@ def header(d,w,title,tag):
 def mat():
     W=1440;im,d=panel(W,965)
     header(d,W,'Cane, leaflet & moss pigment','BASE COLOUR   +   CUTOUT')
-    ids=['17_cane','17_leaf','17_trio','17_panicle','17_bloom','17_berry','19_mat','19_tuft','19_seta']
+    ids=['17_cane','17_leaf','17_trio','17_panicle','17_bloom','17_berry','19_mat','19_tuft','19_seta','17_canes']
     for i,j in enumerate(ids):
         x=56+227*(i%6);y=210+(i//6)*300
         src=Path('Maps')/('MAT-'+j+'.png')

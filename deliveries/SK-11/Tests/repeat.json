@@ -1,0 +1,20 @@
+{
+  "Maps/MAT-17_berry.png": "c5b3aa9aa59dcf980d7f9b1787ea28c497035b0c95850356fc10ff811420cf88",
+  "Maps/MAT-17_bloom.png": "33c87418cb4b771665489266f233c0dcc9ca9473f6b872e6ac4748daf980c400",
+  "Maps/MAT-17_cane.png": "54936c4bc0bb2794d5552259fb3b87e847d3ac44ee1deec46c7f163458829c49",
+  "Maps/MAT-17_canes.png": "0c58611eb65c23d475f3d935827a4bee3fa4cedd039e779ecd323b40f6d76c08",
+  "Maps/MAT-17_leaf.png": "74b5b0b63a08ae2b156b2c9e58970010ca9668ae6c043c8191350d5271012d0a",
+  "Maps/MAT-17_panicle.png": "dd2809cae3ce5436122ce75214287ca0a353ca330e8b2518780e68f1c00413fd",
+  "Maps/MAT-17_trio.png": "aa7d8560eb08e317b23472c3fe92d3f2dcf7e5094420122be2febd62e79bba2c",
+  "Maps/MAT-19_mat.png": "283f1cd90c8fed97ac9c99dae0726189f6f74ec7e0868c2f1af7cbfd333f11ae",
+  "Maps/MAT-19_seta.png": "60bd5bb10f9341b5b3a7fdbb91bccf82d46788d16aa3d3875b9de506ab924fe9",
+  "Maps/MAT-19_tuft.png": "ade8e22fd3ca9431ac583991bf3913a987e7e03fe188edd945571ba116524e62",
+  "Models/FLR2-03_LOD0.glb": "b5ea7e72b880e9bf8a15c60c5174373f81cb8ec98fefe06a98cf02551dc17009",
+  "Models/FLR2-03_LOD1.glb": "1f3a5f8b7ffe63d54ccd94da8613fdb86f9164db86bb55b728efb501c90cb746",
+  "Models/FLR2-03_LOD2.glb": "7b27a8c6f8bfc698118a8cfbab0b05defc3fb6b2de1be3f22e60ee619d47efc1",
+  "Models/FLR2-04_LOD0.glb": "7d96e1d978b11b16d6c55baa39b9ca12e71a0b57f0fa7aa34ba4f84d13eb9ef6",
+  "Models/FLR2-04_LOD1.glb": "046339c0cec2c47ae40b51b4c5971f9e3de727a23d5157083314ef49ec21fed0",
+  "Models/FLR2-04_LOD2.glb": "3be88896c521292acb04783d23d507d0f15583502c3f53a4eead013a3c742925",
+  "Tests/geometry.json": "0837ee742afdf92a4538e8fcc6c60ad7679aeb69310dc9f49695d5725823001b",
+  "Tests/banks.json": "cfb3b8a417f1937c0b47a1616bda5ff51386704c525dd49d97b8bad8903aabff"
+}

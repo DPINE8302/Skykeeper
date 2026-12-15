@@ -61,9 +61,9 @@
       "peakGroundMotion_m": 0
     },
     "FLR2-03_LOD2": {
-      "coreMaterial": "MAT-17_cane",
-      "corePinnedVertices": 20,
-      "allPinnedVertices": 40,
+      "coreMaterial": "MAT-17_canes",
+      "corePinnedVertices": 60,
+      "allPinnedVertices": 60,
       "bankDegrees": [
         0,
         9,
@@ -72,7 +72,7 @@
       ],
       "bankMinDistance_m": -0.0,
       "windDryRunPhases": 24,
-      "peakLateralOffset_m": 0.019152,
+      "peakLateralOffset_m": 0.01295,
       "peakGroundMotion_m": 0
     },
     "FLR2-04_LOD0": {
@@ -390,9 +390,9 @@
         0.52267
       ],
       "gaps_m": {
-        "door": 2.47081,
-        "ladder": 7.22932,
-        "route": 2.47081
+        "door": 2.33065,
+        "ladder": 7.14395,
+        "route": 2.33065
       }
     },
     {
@@ -455,9 +455,9 @@
         0.55289
       ],
       "gaps_m": {
-        "door": 2.56383,
-        "ladder": 9.21915,
-        "route": 2.56383
+        "door": 2.42367,
+        "ladder": 9.15255,
+        "route": 2.42367
       }
     },
     {
@@ -780,9 +780,9 @@
         0.59626
       ],
       "gaps_m": {
-        "door": 2.6973,
-        "ladder": 6.08652,
-        "route": 2.6973
+        "door": 2.55715,
+        "ladder": 6.0554,
+        "route": 2.55715
       }
     },
     {
@@ -845,9 +845,9 @@
         0.4783
       ],
       "gaps_m": {
-        "door": 2.33426,
-        "ladder": 8.33511,
-        "route": 2.33426
+        "door": 2.19411,
+        "ladder": 8.32031,
+        "route": 2.19411
       }
     },
     {

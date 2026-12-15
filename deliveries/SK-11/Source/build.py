@@ -262,7 +262,11 @@ def bramble(lod):
     g.fit(2,1,1)
     g.export(dict(site='C1',assetId=g.asset,source='SK-11',collision='none',ground='align local +Y to surface normal; rest root plane 0 m',wind='UV1.x response / UV1.y phase',material='MAT-17'))
 if __name__=='__main__' and 'FLR2-03' in sys.argv:
-    for i in range(3):bramble(i)
+    for i in (0,1):bramble(i)
+    # The optional hand-shaped foliage reduction is retained in bramble(2) for comparison.
+    # The release uses a higher-fidelity per-cane projection generated directly from LOD0.
+    import cane_atlas
+    cane_atlas.make()
 # Pincushion • a continuous colony over damp, deeply creased hummocks.
 # The downhill side is −Y in authoring space (+Z in the delivery).
 def bed(t,a):

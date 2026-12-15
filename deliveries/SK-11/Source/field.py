@@ -6,6 +6,7 @@ from inspect_blender import *
 from bank import placements,ANGLE,BREAK
 from math import tan,sin,cos
 sc=reset();light()
+sc.cycles.max_bounces=2;sc.cycles.diffuse_bounces=1;sc.cycles.glossy_bounces=0
 for ob in bpy.data.objects:
     if ob.type=='LIGHT' and ob.name=='Afternoon':ob.data.angle=.21
 def material(name,color):
@@ -59,14 +60,14 @@ def scale_study():
     pin(p(-.66,0,1.62),p(-.38,0,1.62),.013,metal)
 angle=radians(ANGLE)
 floor((.53,.54,.467)).location.z=-1.12
-slab((0,0,-.069),(2,15.2,.138),path)
+slab((0,0,-.069),(2,17.2,.138),path)
 for side in (-1,1):
-    slab((side*(1+BREAK)*.5,0,-.069),(BREAK-1,15.2,.138),shade)
-    slab((side*1.014,0,.002),(.032,15.2,.004),chalk)
+    slab((side*(1+BREAK)*.5,0,-.069),(BREAK-1,17.2,.138),shade)
+    slab((side*1.014,0,.002),(.032,17.2,.004),chalk)
     # Exact slope intersection at X=BREAK.
     w=3.21;h=.145
-    slab((side*(BREAK+.5*w+.5*h*sin(angle)),0,.5*w*tan(angle)-.5*h*cos(angle)),(w/cos(angle),15.2,h),bank,-side*angle)
-    for k in range(-7,8):
+    slab((side*(BREAK+.5*w+.5*h*sin(angle)),0,.5*w*tan(angle)-.5*h*cos(angle)),(w/cos(angle),17.2,h),bank,-side*angle)
+    for k in range(-8,9):
         slab((side*(1.05 if k%2 else 1.09),k,.003),(.1 if k%2 else .18,.025,.006),chalk)
         # Orange = end of 2 m critical buffer, not the lane edge.
         slab((side*3,k,(3-BREAK)*tan(angle)+.005),(.045,.61,.009),metal,-side*angle)
@@ -78,7 +79,7 @@ for name,lod,x,y in placements():
     else:
         o=cache[(name,lod)].copy();sc.collection.objects.link(o)
     o.location=(x,y,(abs(x)-BREAK)*tan(angle))
-    o.rotation_euler=(angle,0,-math.copysign(pi/2,x))
+    o.rotation_mode='XYZ';o.rotation_euler=(angle,0,-math.copysign(pi/2,x))
 bpy.context.view_layer.update()
 lens=int(os.environ.get('RES',1100))
 cam=camera(sc,(2.9,-18,7.60),(0,-1.55,.61),12.96)
@@ -91,5 +92,5 @@ for view in sys.argv[sys.argv.index('--')+1:]:
         render(sc,'C1_Eye',lens,int(lens*.567))
     if view=='margin':
         cam.data.type='PERSP';cam.data.lens=46
-        cam.location=(1.21,-6.12,1.08);point(cam,(4.13,-5.02,.86))
+        cam.location=(.935,-6.17,1.45);point(cam,(3.83,-5.05,.81))
         render(sc,'C1_Margin',lens,int(lens*.575))

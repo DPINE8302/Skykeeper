@@ -25,9 +25,7 @@
     "FLR2-03_LOD2": {
       "triangles": 160,
       "packedMaps": [
-        "MAT-17_cane",
-        "MAT-17_panicle",
-        "MAT-17_bloom"
+        "MAT-17_canes"
       ],
       "visibleOnRender": false
     }

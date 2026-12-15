@@ -23,6 +23,11 @@ def tracker(d):
         ids={k:v for r in rows for k,v in zip(r['ids'],r['parts'])}
         links=' '.join('#'+str(r['issue']) for r in rows)
         output.append(f"{batch:02} | {links} | {ratio(sum(ids.values()),len(ids))} | {ratio(sum(r['checks'] for r in rows),sum(r['tasks'] for r in rows))} | {sum(sum(r['reports'].values()) for r in rows)} | {sum(r['state'] in ('Blocked','On hold') for r in rows)}")
+    pics=[i for i in d['items'] if i.get('render')]
+    gaps=[i['id'] for i in d['items'] if i['built'] and not i.get('render')]
+    output+=['','### [Render gallery](https://dpine8302.github.io/Skykeeper/#renders) · Mira #91',
+             f"{len(pics)} images · {sum(i['visualQA']=='PASS' for i in pics)} visual passes · {sum(i['visualQA']=='FIX' for i in pics)} fixes · {len(gaps)} built without images",
+             'Backfill · '+(', '.join(gaps) or 'None')]
     queue=d['plan']
     output+=['','### Next work · proposed only','[Live queue](https://dpine8302.github.io/Skykeeper/#alise-next) · [Download briefs](https://dpine8302.github.io/Skykeeper/next-work.zip)','','Lead | Next unassigned study | IDs','---|---|---']
     for lane in d['lanes']:

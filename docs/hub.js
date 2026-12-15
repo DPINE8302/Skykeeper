@@ -2,7 +2,7 @@
  const $=id=>document.getElementById(id), local=location.origin==='http://127.0.0.1:8769'
  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';')
  const repo='https://github.com/DPINE8302/Skykeeper'
- const names={[-3]:'Next work',0:'Overview',[-1]:'Inventory',[-2]:'Batches',9:'Director’s desk',7:'Discussion',8:'CORE review'}
+ const names={[-4]:'Renders & QA',[-3]:'Next work',0:'Overview',[-1]:'Inventory',[-2]:'Batches',9:'Director’s desk',7:'Discussion',8:'CORE review'}
  const hints={ORDER:'Priority, deliverable, constraints, completion test and replaced order',ACK:'Call sign, session ID, branch, first proof and access gaps',UPDATE:'Part ID, measured result, evidence and next step',BLOCKED:'Impact, attempted fix and decision needed',HOLD:'Affected scope and conditions for resuming',HANDOFF:'Revision, PR, manifest, upload verification and defects',REVIEW:'Revision, independent test, decision and next owner'}
  const fmt=s=>new Date(s).toLocaleString([], {month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'})
  let jobs=[],data=null,selected=0,busy=false,stale=false,writing=false,tab='Tasks',pending=null
@@ -148,9 +148,59 @@
  }
 
  const drafts={}
+ const gallery={q:'',owner:'',view:'Renders',limit:18}
+ const root=local?'https://dpine8302.github.io/Skykeeper/':''
+ async function bindGallery(){
+   const box=$('renderDesk')
+   let d=progress
+   if(local)try{d=await (await fetch(root+'progress.json',{cache:'no-store'})).json()}catch{d=null}
+   if(local&&d&&$('hubCrew').lastElementChild)$('hubCrew').lastElementChild.querySelector('span span').textContent=d.miraAck?'Checked in':'Awaiting ACK'
+   if(!d?.items?.some(i=>'render' in i)){box.textContent='Render snapshot unavailable. Try Refresh.';return}
+   const all=d.items.filter(i=>i.kind==='Asset'||i.agent), pics=all.filter(i=>i.render)
+   const missing=i=>i.built&&!i.render
+   const n=state=>pics.filter(i=>i.visualQA===state).length
+   const assets=all.filter(i=>i.kind==='Asset')
+   const have=assets.filter(i=>i.render).length
+   box.innerHTML=`<div class=hubLine><h2>Render review</h2><a href="${repo}/issues/91">Mira · QA ↗</a></div>
+   <p><strong>${have} / ${assets.length} assets pictured · ${pct(have,assets.length)}</strong> · ${all.filter(missing).length} built without images</p>
+   <div class=hubMeter><i style="width:${pct(have,assets.length)}"></i></div>
+   <p>${n('Pending')} awaiting review · ${n('FIX')} need changes · ${n('PASS')} passed visual QA<br>CORE checks Unity separately. Published ${fmt(d.asOf*1000)}.</p>
+   <div class=renderTools><input id=renderSearch aria-label="Search renders" placeholder="Name or ID" value="${esc(gallery.q)}">
+   <select id=renderView aria-label="Review state">${['Renders','Pending','FIX','PASS','Built without image','All records'].map(v=>`<option ${v===gallery.view?'selected':''}>${v}</option>`).join('')}</select>
+   <select id=renderOwner aria-label="Maker"><option value="">All makers</option>${jobs.map(j=>`<option ${gallery.owner===j.agent?'selected':''}>${esc(j.agent)}</option>`).join('')}</select></div>
+   <p id=renderCount aria-live=polite></p><div id=renderGrid></div><button id=renderMore>Show more</button>
+   <dialog id=renderZoom><div class=hubLine><strong></strong><button>Close</button></div><img><p></p></dialog>`
+   const zoom=$('renderZoom')
+   zoom.querySelector('button').onclick=()=>zoom.close()
+   function draw(){
+     const items=all.filter(i=>(!gallery.owner||gallery.owner===i.agent)&&[i.id,i.name].join(' ').toLowerCase().includes(gallery.q.toLowerCase().trim())&&(gallery.view==='All records'||(gallery.view==='Renders'?i.render:gallery.view==='Built without image'?missing(i):i.visualQA===gallery.view))).sort((a,b)=>b.batch-a.batch)
+     $('renderCount').textContent=items.length?items.length+' matches · latest batches first':'No matches. Try another filter.'
+     $('renderGrid').innerHTML=items.slice(0,gallery.limit).map((i,k)=>`<article>${i.render?`<button data-pic="${k}" aria-label="Inspect ${esc(i.name)}"><img loading=lazy alt="${esc(i.name)}" src="${root}renders/${i.render}-sm.webp"></button>`:''}
+      <small>${esc(i.id)} · ${esc(i.agent||'Unassigned')}</small><strong>${esc(i.name)}</strong>
+      <div>${esc(i.visualQA||'No render')} ${i.issue?` · <a href="${repo}/issues/${i.issue}">Order #${i.issue} ↗</a>`:''}</div></article>`).join('')
+     $('renderMore').hidden=items.length<=gallery.limit
+     $('renderGrid').onclick=e=>{
+       const b=e.target.closest('[data-pic]')
+       if(!b)return
+       const i=items[b.dataset.pic],img=zoom.querySelector('img')
+       img.src=root+'renders/'+i.render+'.webp';img.alt=i.name
+       zoom.querySelector('strong').textContent=i.id+' · '+i.name
+       zoom.querySelector('p').innerHTML=`<a href="${img.src}" target="_blank" rel="noopener">Full size ↗</a> · <a href="${repo}/issues/91" target="_blank" rel="noopener">Mira’s log ↗</a><br>${['PASS','FIX'].map(v=>`<button data-verdict="${v}">Copy ${v}</button>`).join(' ')}<br>Review key · ${i.render}`
+       zoom.querySelectorAll('[data-verdict]').forEach(btn=>btn.onclick=async()=>{
+         const text='MIRA '+btn.dataset.verdict+' '+i.id+' '+i.render
+         try{await navigator.clipboard.writeText(text);btn.textContent='Copied'}catch{btn.textContent=text}
+       })
+       zoom.showModal()
+     }
+   }
+   for(const [id,key] of [['renderSearch','q'],['renderView','view'],['renderOwner','owner']])$(id).oninput=e=>{gallery[key]=e.target.value;gallery.limit=18;draw()}
+   $('renderMore').onclick=()=>{gallery.limit+=18;draw()}
+   draw()
+ }
  function route(){
-   const active=['#alise','#alise-next'].includes(location.hash)
-   if(location.hash==='#alise-next')selected=-3
+   const active=['#alise','#alise-next','#renders'].includes(location.hash)
+   if(location.hash==='#renders')selected=-4
+   else if(location.hash==='#alise-next')selected=-3
    $('alise').hidden=!active
    document.querySelector('main').hidden=active
    if(active){window.scrollTo(0,0);if(jobs.length)sync()}
@@ -211,6 +261,7 @@
     <div class=hubLinks><a href="#pipeline">World plan</a><a href="#handoff">Downloads</a><a href="${repo}/blob/main/coordination/TEAM.md">Team guide ↗</a></div>`
  }
  function detail(n){
+   if(n===-4)return '<div id=renderDesk>Reading renders…</div>'
    if(n===-3)return nextWork()
    if(n<0)return register(n)
    const j=jobs[n-1],r=row(n),o=order(n)
@@ -231,10 +282,11 @@
  }
  function paint(){
    $('hubCounts').innerHTML=summary()
-   $('hubChannels').innerHTML=[0,-3,-1,-2,9,7,8].map(n=>go(n,who(n))).join('')
+   $('hubChannels').innerHTML=[0,-4,-3,-1,-2,9,7,8].map(n=>go(n,who(n))).join('')
    $('hubCrew').innerHTML=jobs.map((j,i)=>go(issue(i),`<span class=hubInitial>${j.agent[0]}</span><span><strong>${j.agent}</strong><span>${status(issue(i))}</span></span>`)).join('')
+   $('hubCrew').innerHTML+=go(-4,`<span class=hubInitial>M</span><span><strong>Mira · QA</strong><span>${progress?.miraAck?'Checked in':local?'Review desk':'Awaiting ACK'}</span></span>`)
    $('hubDetail').innerHTML=selected?detail(selected):overview()
-   if(selected===-3)bindQueue();else if(selected<0)bindRegister()
+   if(selected===-4)bindGallery();else if(selected===-3)bindQueue();else if(selected<0)bindRegister()
    const pre=$('hubPrompt')
    if(pre){
      const copy=$('copyHubPrompt')
@@ -262,7 +314,7 @@
    document.querySelector('.hubWork').scrollIntoView({block:'nearest'})
  }
  async function sync(){
-   if(busy||writing||$('hubConfirm').open)return
+   if($('renderZoom')?.open||$('renderSearch')?.matches(':focus')||busy||writing||$('hubConfirm').open)return
    busy=true;$('syncTeam').disabled=true
    $('syncInfo').textContent='Reading GitHub…'
    try{
@@ -304,7 +356,7 @@
    const {channel,tab:t,check,art}=b.dataset
    if(channel==='-2'||channel==='-1'){filters.search='';filters.agent=filters.batch=filters.state=filters.kind='';filters.page=0}
    if(b.dataset.kind){filters.kind=b.dataset.kind;filters.page=0;filters.search='';filters.agent=filters.state=filters.batch='';select(-1);return}
-   if(channel!==undefined){history.replaceState(null,'',+channel===-3?'#alise-next':'#alise');select(+channel)}
+   if(channel!==undefined){history.replaceState(null,'',+channel===-4?'#renders':+channel===-3?'#alise-next':'#alise');select(+channel)}
    if(t){tab=t;paint()}
    if(art&&typeof enlarge==='function')enlarge(art)
    if(check!==undefined&&!stale){

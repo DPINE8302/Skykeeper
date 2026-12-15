@@ -2,6 +2,9 @@ name: Atlas and Alise progress
 on:
   push:
     branches: [main]
+  workflow_run:
+    workflows: [Render upload]
+    types: [completed]
   workflow_dispatch:
   issues:
     types: [opened, deleted, edited, labeled, unlabeled, closed, reopened]
@@ -29,11 +32,18 @@ jobs:
         with:
           ref: main
           persist-credentials: false
+      - run: python3 -m pip install --quiet Pillow
       - run: python3 -m unittest discover -s tools
       - name: Export public registry and allowlisted production metrics
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 tools/progress.py > docs/progress.json
+      - name: Collect individual stills without checking out maker code
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git -c credential.helper='!gh auth git-credential' fetch --depth=1 --no-tags origin '+refs/heads/work/SK-*:refs/remotes/origin/work/SK-*'
+          python3 tools/renders.py docs/progress.json
       - run: python3 tools/queue_plan.py docs/progress.json docs/next-work.zip
       - run: python3 tools/progress_card.py docs/progress.json > docs/progress.svg
       - run: python3 tools/tracker.py docs/progress.json docs/progress.csv > "$RUNNER_TEMP/board.md"

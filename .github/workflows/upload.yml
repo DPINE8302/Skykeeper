@@ -1,0 +1,11 @@
+name: Render upload
+on:
+  push:
+    branches: ['work/SK-*']
+    paths: ['deliveries/**/renders/**']
+permissions: {}
+jobs:
+  signal:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo 'Refresh gallery from main'

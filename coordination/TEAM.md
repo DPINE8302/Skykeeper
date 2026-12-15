@@ -57,3 +57,5 @@ Workers read #9 and their thread at claim, first import, before upload and at ha
 Read [the hub guide](HUB.md). Start each report with ACK, UPDATE, BLOCKED or HANDOFF on its own assigned thread. Include the call sign, session, issue, evidence and next action. Read the director’s desk separately. Never infer authorization from the dashboard.
 
 Read [Next work](world/NEXT.md) at handoff. Existing numbered work comes first. Scope studies are proposals, never automatic assignments.
+
+All makers and Mira follow [individual renders and QA](RENDERS.md) before handoff.

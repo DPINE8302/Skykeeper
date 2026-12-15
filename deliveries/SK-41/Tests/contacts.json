@@ -1,0 +1,106 @@
+{
+  "contact": {
+    "FLR2-07_LOD0": {
+      "padRays": 42,
+      "baseRays": 50,
+      "maxGroutError_m": 1.1548399927313602e-09,
+      "maxBedError_m": 2.3245811470173905e-08
+    },
+    "FLR2-08_LOD0": {
+      "padRays": 42,
+      "baseRays": 56,
+      "maxGroutError_m": 1.1548399927313602e-09,
+      "maxBedError_m": 2.3245811470173905e-08
+    },
+    "FLR2-07_LOD1": {
+      "padRays": 24,
+      "baseRays": 10,
+      "maxGroutError_m": 1.1548399927313602e-09,
+      "maxBedError_m": 3.635883330521672e-08
+    },
+    "FLR2-08_LOD1": {
+      "padRays": 24,
+      "baseRays": 34,
+      "maxGroutError_m": 1.1548399927313602e-09,
+      "maxBedError_m": 2.3245811470173905e-08
+    },
+    "FLR2-07_LOD2": {
+      "padRays": 24,
+      "baseRays": 8,
+      "maxGroutError_m": 1.1548399927313602e-09,
+      "maxBedError_m": 2.1457672111369064e-08
+    },
+    "FLR2-08_LOD2": {
+      "padRays": 24,
+      "baseRays": 8,
+      "maxGroutError_m": 1.1548399927313602e-09,
+      "maxBedError_m": 2.1457672111369064e-08
+    }
+  },
+  "apertures": [
+    {
+      "LOD": 0,
+      "opening": "Entry",
+      "width": 1.5,
+      "height": 2.4,
+      "clearRays": 169
+    },
+    {
+      "LOD": 0,
+      "opening": "Left",
+      "width": 1.2,
+      "height": 1.2,
+      "clearRays": 169
+    },
+    {
+      "LOD": 0,
+      "opening": "Right",
+      "width": 1.2,
+      "height": 1.2,
+      "clearRays": 169
+    },
+    {
+      "LOD": 1,
+      "opening": "Entry",
+      "width": 1.5,
+      "height": 2.4,
+      "clearRays": 169
+    },
+    {
+      "LOD": 1,
+      "opening": "Left",
+      "width": 1.2,
+      "height": 1.2,
+      "clearRays": 169
+    },
+    {
+      "LOD": 1,
+      "opening": "Right",
+      "width": 1.2,
+      "height": 1.2,
+      "clearRays": 169
+    },
+    {
+      "LOD": 2,
+      "opening": "Entry",
+      "width": 1.5,
+      "height": 2.4,
+      "clearRays": 169
+    },
+    {
+      "LOD": 2,
+      "opening": "Left",
+      "width": 1.2,
+      "height": 1.2,
+      "clearRays": 169
+    },
+    {
+      "LOD": 2,
+      "opening": "Right",
+      "width": 1.2,
+      "height": 1.2,
+      "clearRays": 169
+    }
+  ],
+  "method": "Blender world-space BVH, whole triangles, static, masks counted opaque. 13 x 13 opening rays trimmed 5 mm per side. Ground and rear contact by ray distance. Non-Unity."
+}

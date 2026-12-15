@@ -1,0 +1,488 @@
+[
+  {
+    "file": "AST-05_LOD0.glb",
+    "bounds": [
+      [
+        -0.35,
+        0.35
+      ],
+      [
+        -0.35,
+        0.35
+      ],
+      [
+        -0.05,
+        0.05
+      ]
+    ],
+    "dimensions": [
+      0.7,
+      0.7,
+      0.1
+    ],
+    "triangles": 15648,
+    "meshes": [
+      "Case | 56-cut scale",
+      "Turn | eight phase wheel",
+      "Turn | waterline hand"
+    ],
+    "nodes": {
+      "AST-05_LOD0": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Index_North": [
+        0.0,
+        0.269,
+        0.031
+      ],
+      "Moon_Z": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Phase_Full": [
+        0.0,
+        -0.183,
+        0.013
+      ],
+      "Reader_Z": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Needle_Tip": [
+        -0.101028,
+        0.243904,
+        0.039
+      ],
+      "Sight_Centre": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Socket_Use": [
+        0.0,
+        -0.224,
+        0.046
+      ],
+      "Socket_Wall": [
+        0.0,
+        0.0,
+        -0.05
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 12,
+    "missingImages": []
+  },
+  {
+    "file": "AST-05_LOD1.glb",
+    "bounds": [
+      [
+        -0.35,
+        0.35
+      ],
+      [
+        -0.35,
+        0.35
+      ],
+      [
+        -0.05,
+        0.05
+      ]
+    ],
+    "dimensions": [
+      0.7,
+      0.7,
+      0.1
+    ],
+    "triangles": 6844,
+    "meshes": [
+      "Case | 56-cut scale",
+      "Turn | eight phase wheel",
+      "Turn | waterline hand"
+    ],
+    "nodes": {
+      "AST-05_LOD1": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Index_North": [
+        0.0,
+        0.269,
+        0.031
+      ],
+      "Moon_Z": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Phase_Full": [
+        0.0,
+        -0.183,
+        0.013
+      ],
+      "Reader_Z": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Needle_Tip": [
+        -0.101028,
+        0.243904,
+        0.039
+      ],
+      "Sight_Centre": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Socket_Use": [
+        0.0,
+        -0.224,
+        0.046
+      ],
+      "Socket_Wall": [
+        0.0,
+        0.0,
+        -0.05
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 12,
+    "missingImages": []
+  },
+  {
+    "file": "AST-05_LOD2.glb",
+    "bounds": [
+      [
+        -0.35,
+        0.35
+      ],
+      [
+        -0.35,
+        0.35
+      ],
+      [
+        -0.05,
+        0.05
+      ]
+    ],
+    "dimensions": [
+      0.7,
+      0.7,
+      0.1
+    ],
+    "triangles": 1872,
+    "meshes": [
+      "Case | 56-cut scale",
+      "Turn | eight phase wheel",
+      "Turn | waterline hand"
+    ],
+    "nodes": {
+      "AST-05_LOD2": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Index_North": [
+        0.0,
+        0.269,
+        0.031
+      ],
+      "Moon_Z": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Phase_Full": [
+        0.0,
+        -0.183,
+        0.013
+      ],
+      "Reader_Z": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Needle_Tip": [
+        -0.101028,
+        0.243904,
+        0.039
+      ],
+      "Sight_Centre": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Socket_Use": [
+        0.0,
+        -0.224,
+        0.046
+      ],
+      "Socket_Wall": [
+        0.0,
+        0.0,
+        -0.05
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 10,
+    "missingImages": []
+  },
+  {
+    "file": "AST-10_LOD0.glb",
+    "bounds": [
+      [
+        -0.16,
+        0.16
+      ],
+      [
+        -0.15,
+        0.15
+      ],
+      [
+        -0.04,
+        0.04
+      ]
+    ],
+    "dimensions": [
+      0.32,
+      0.3,
+      0.08
+    ],
+    "triangles": 9988,
+    "meshes": [
+      "Frame | calibrated sweep",
+      "Turn | adjustment",
+      "Turn | index arm"
+    ],
+    "nodes": {
+      "AST-10_LOD0": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Horizon_Point": [
+        0.114,
+        0.126,
+        -0.0
+      ],
+      "Index_Z": [
+        0.0,
+        0.086,
+        -0.0
+      ],
+      "Adjust_Z": [
+        0.029347,
+        -0.080432,
+        0.026
+      ],
+      "Needle_Tip": [
+        0.039244,
+        -0.136567,
+        0.014
+      ],
+      "Reading_Zero": [
+        -0.141413,
+        -0.08253,
+        0.005
+      ],
+      "Sight_Centre": [
+        0.0,
+        0.086,
+        -0.0
+      ],
+      "Socket_Grip": [
+        -0.059,
+        -0.01,
+        -0.04
+      ],
+      "Socket_Use": [
+        0.012,
+        -0.107,
+        0.039
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 12,
+    "missingImages": []
+  },
+  {
+    "file": "AST-10_LOD1.glb",
+    "bounds": [
+      [
+        -0.16,
+        0.16
+      ],
+      [
+        -0.15,
+        0.15
+      ],
+      [
+        -0.04,
+        0.04
+      ]
+    ],
+    "dimensions": [
+      0.32,
+      0.3,
+      0.08
+    ],
+    "triangles": 4200,
+    "meshes": [
+      "Frame | calibrated sweep",
+      "Turn | adjustment",
+      "Turn | index arm"
+    ],
+    "nodes": {
+      "AST-10_LOD1": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Horizon_Point": [
+        0.114,
+        0.126,
+        -0.0
+      ],
+      "Index_Z": [
+        0.0,
+        0.086,
+        -0.0
+      ],
+      "Adjust_Z": [
+        0.029347,
+        -0.080432,
+        0.026
+      ],
+      "Needle_Tip": [
+        0.039244,
+        -0.136567,
+        0.014
+      ],
+      "Reading_Zero": [
+        -0.141413,
+        -0.08253,
+        0.005
+      ],
+      "Sight_Centre": [
+        0.0,
+        0.086,
+        -0.0
+      ],
+      "Socket_Grip": [
+        -0.059,
+        -0.01,
+        -0.04
+      ],
+      "Socket_Use": [
+        0.012,
+        -0.107,
+        0.039
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 10,
+    "missingImages": []
+  },
+  {
+    "file": "AST-10_LOD2.glb",
+    "bounds": [
+      [
+        -0.16,
+        0.16
+      ],
+      [
+        -0.15,
+        0.15
+      ],
+      [
+        -0.04,
+        0.04
+      ]
+    ],
+    "dimensions": [
+      0.32,
+      0.3,
+      0.08
+    ],
+    "triangles": 744,
+    "meshes": [
+      "Frame | calibrated sweep",
+      "Turn | adjustment",
+      "Turn | index arm"
+    ],
+    "nodes": {
+      "AST-10_LOD2": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Horizon_Point": [
+        0.114,
+        0.126,
+        -0.0
+      ],
+      "Index_Z": [
+        0.0,
+        0.086,
+        -0.0
+      ],
+      "Adjust_Z": [
+        0.029347,
+        -0.080432,
+        0.026
+      ],
+      "Needle_Tip": [
+        0.039244,
+        -0.136567,
+        0.014
+      ],
+      "Reading_Zero": [
+        -0.141413,
+        -0.08253,
+        0.005
+      ],
+      "Sight_Centre": [
+        0.0,
+        0.086,
+        -0.0
+      ],
+      "Socket_Grip": [
+        -0.059,
+        -0.01,
+        -0.04
+      ],
+      "Socket_Use": [
+        0.012,
+        -0.107,
+        0.039
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 8,
+    "missingImages": []
+  }
+]

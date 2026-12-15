@@ -1,0 +1,122 @@
+[
+  {
+    "file": "AST-05_LOD0.glb",
+    "pages": [
+      {
+        "page": "AST-05_LOD0_Moon_Z.png",
+        "pixels": 2048,
+        "triangles": 6128,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.0526
+      },
+      {
+        "page": "AST-05_LOD0_Reader_Z.png",
+        "pixels": 512,
+        "triangles": 468,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.0441
+      }
+    ],
+    "expanded_geometry_normal_uv0_sha": "579b2ffec4dc6ae4d6c67d275bd4da464119e253210994dac06ade1a2c448334"
+  },
+  {
+    "file": "AST-05_LOD1.glb",
+    "pages": [
+      {
+        "page": "AST-05_LOD1_Moon_Z.png",
+        "pixels": 1024,
+        "triangles": 2944,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.2042
+      },
+      {
+        "page": "AST-05_LOD1_Reader_Z.png",
+        "pixels": 512,
+        "triangles": 244,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.0442
+      }
+    ],
+    "expanded_geometry_normal_uv0_sha": "bf1de445b41479fab41d18a0aab2edb1d593caf2cfb4f2ae834553e4629b05bb"
+  },
+  {
+    "file": "AST-05_LOD2.glb",
+    "pages": [
+      {
+        "page": "AST-05_LOD2_Moon_Z.png",
+        "pixels": 1024,
+        "triangles": 896,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.1826
+      },
+      {
+        "page": "AST-05_LOD2_Reader_Z.png",
+        "pixels": 512,
+        "triangles": 120,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.0375
+      }
+    ],
+    "expanded_geometry_normal_uv0_sha": "acf997fd5f97c7f787d2772e29fd242820eb8363ceb52a14ceb3f9ce3ecb517f"
+  },
+  {
+    "file": "AST-10_LOD0.glb",
+    "pages": [
+      {
+        "page": "AST-10_LOD0_Adjust_Z.png",
+        "pixels": 512,
+        "triangles": 636,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.0044
+      },
+      {
+        "page": "AST-10_LOD0_Index_Z.png",
+        "pixels": 512,
+        "triangles": 436,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.0215
+      }
+    ],
+    "expanded_geometry_normal_uv0_sha": "c8a9fa42743c816f61ad6ca4a1214b17e1e062984d3f4492b280c922bcc8e4e9"
+  },
+  {
+    "file": "AST-10_LOD1.glb",
+    "pages": [
+      {
+        "page": "AST-10_LOD1_Adjust_Z.png",
+        "pixels": 512,
+        "triangles": 140,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.0033
+      },
+      {
+        "page": "AST-10_LOD1_Index_Z.png",
+        "pixels": 512,
+        "triangles": 244,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.0217
+      }
+    ],
+    "expanded_geometry_normal_uv0_sha": "6bb4e215816a52602dfa368ea438f01f975dc09888338aa5dc9762138caf1e78"
+  },
+  {
+    "file": "AST-10_LOD2.glb",
+    "pages": [
+      {
+        "page": "AST-10_LOD2_Adjust_Z.png",
+        "pixels": 512,
+        "triangles": 72,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.0031
+      },
+      {
+        "page": "AST-10_LOD2_Index_Z.png",
+        "pixels": 512,
+        "triangles": 124,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.0191
+      }
+    ],
+    "expanded_geometry_normal_uv0_sha": "1419b316e17bb2f0a29cff80a7fac43788f0bc18892ffa9bd92c4c22388089f2"
+  }
+]

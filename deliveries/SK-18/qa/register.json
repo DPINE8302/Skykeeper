@@ -1,0 +1,32 @@
+[
+  {
+    "file": "AST-05_LOD0.glb",
+    "cut_count": 56,
+    "cut_depth_mm": 2.4,
+    "max_center_error_deg": 1.04e-06,
+    "rest_register": 52.5,
+    "max_lunar_disc_center_error_m": 6.4e-09
+  },
+  {
+    "file": "AST-05_LOD1.glb",
+    "cut_count": 56,
+    "cut_depth_mm": 2.4,
+    "max_center_error_deg": 1.04e-06,
+    "rest_register": 52.5,
+    "max_lunar_disc_center_error_m": 7.4e-09
+  },
+  {
+    "file": "AST-10_LOD0.glb",
+    "cut_count": 41,
+    "cut_depth_mm": 1.45,
+    "max_center_error_deg": 1.69e-06,
+    "rest_register": 50.0
+  },
+  {
+    "file": "AST-10_LOD1.glb",
+    "cut_count": 41,
+    "cut_depth_mm": 1.45,
+    "max_center_error_deg": 1.69e-06,
+    "rest_register": 50.0
+  }
+]

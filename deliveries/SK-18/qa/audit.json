@@ -1,0 +1,220 @@
+[
+  {
+    "file": "AST-05_LOD0.glb",
+    "sha256": "5bc2d13e96cbab2c55eb4af35b3c5975b9321f515ce92a52966f0464b8c7d5b1",
+    "triangles": 15648,
+    "surfaces": {
+      "MAT-04 | Brass": 4648,
+      "MAT-08 | Bronze": 1424,
+      "MAT-04 | Burnish": 6116,
+      "MAT-03 | Lapis": 2580,
+      "MAT-01 | Ashlar": 752,
+      "MAT-04 | Bowl": 128
+    },
+    "images": 12,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 512.21,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "Case | 56-cut scale",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | eight phase wheel",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | waterline hand",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  },
+  {
+    "file": "AST-05_LOD1.glb",
+    "sha256": "5171c8767a140db6782601bfec202c97cad9837178bb930f0d88f30dffc30d5c",
+    "triangles": 6844,
+    "surfaces": {
+      "MAT-04 | Brass": 2872,
+      "MAT-08 | Bronze": 328,
+      "MAT-04 | Burnish": 1792,
+      "MAT-03 | Lapis": 1308,
+      "MAT-01 | Ashlar": 464,
+      "MAT-04 | Bowl": 80
+    },
+    "images": 12,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 511.98,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "Case | 56-cut scale.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | eight phase wheel.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | waterline hand.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  },
+  {
+    "file": "AST-05_LOD2.glb",
+    "sha256": "8d0fa8949ca61b2db717ccf831c4767680e8a3600e655df00b794948da082d94",
+    "triangles": 1872,
+    "surfaces": {
+      "MAT-04 | Brass": 728,
+      "MAT-08 | Bronze": 176,
+      "MAT-04 | Burnish": 272,
+      "MAT-03 | Lapis": 424,
+      "MAT-01 | Ashlar": 272
+    },
+    "images": 10,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 512.14,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "Case | 56-cut scale.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | eight phase wheel.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | waterline hand.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  },
+  {
+    "file": "AST-10_LOD0.glb",
+    "sha256": "5bd7c5b796e38578fe5a891bec954e98448c6125d892a378e1a50222169161fb",
+    "triangles": 9988,
+    "surfaces": {
+      "MAT-01 | Ashlar": 1192,
+      "MAT-04 | Bowl": 96,
+      "MAT-04 | Brass": 2022,
+      "MAT-08 | Bronze": 1400,
+      "MAT-04 | Burnish": 4184,
+      "MAT-03 | Lapis": 1094
+    },
+    "images": 12,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 512.31,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "Frame | calibrated sweep",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | adjustment",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | index arm",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  },
+  {
+    "file": "AST-10_LOD1.glb",
+    "sha256": "ecbfbca8e8ba35bbc4494857a0b2053816818ac4c063bf373d58fd42eafc2c9e",
+    "triangles": 4200,
+    "surfaces": {
+      "MAT-04 | Brass": 1378,
+      "MAT-08 | Bronze": 588,
+      "MAT-04 | Burnish": 1552,
+      "MAT-03 | Lapis": 654,
+      "MAT-01 | Ashlar": 28
+    },
+    "images": 10,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 512.41,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "Frame | calibrated sweep.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | adjustment.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | index arm.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  },
+  {
+    "file": "AST-10_LOD2.glb",
+    "sha256": "b1996ddba7941f81e00967afabc3d229dd68d288cf7c0464dab891e005962b35",
+    "triangles": 744,
+    "surfaces": {
+      "MAT-04 | Brass": 180,
+      "MAT-08 | Bronze": 240,
+      "MAT-04 | Burnish": 112,
+      "MAT-03 | Lapis": 212
+    },
+    "images": 8,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 513.21,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "Frame | calibrated sweep.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | adjustment.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | index arm.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  }
+]

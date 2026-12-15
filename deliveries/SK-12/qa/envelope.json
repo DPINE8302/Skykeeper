@@ -1,0 +1,52 @@
+[
+  {
+    "file": "AST-01_LOD0.glb",
+    "excluded_nonblocking_triggers": [],
+    "rotating_max_sphere_m": 2.3946174110477227,
+    "control_max_horizontal_radius_m": 2.437000031237803,
+    "other_obstacle_max_radius_m": 2.922411856734864,
+    "other_obstacle_max_depth_m": 2.4120001792907715,
+    "max_combined_approach_depth_m": 2.437000031237803,
+    "radial_margin_m": 0.20758814326513636,
+    "approach_margin_m": 0.04299996876219697,
+    "floor_margin_m": 0.0020000001788139377
+  },
+  {
+    "file": "AST-01_LOD1.glb",
+    "excluded_nonblocking_triggers": [],
+    "rotating_max_sphere_m": 2.3946174107560303,
+    "control_max_horizontal_radius_m": 2.4370000112401513,
+    "other_obstacle_max_radius_m": 2.922411856734864,
+    "other_obstacle_max_depth_m": 2.4120001792907715,
+    "max_combined_approach_depth_m": 2.4370000112401513,
+    "radial_margin_m": 0.20758814326513636,
+    "approach_margin_m": 0.042999988759848506,
+    "floor_margin_m": 0.0029999984800815616
+  },
+  {
+    "file": "AST-01_LOD2.glb",
+    "excluded_nonblocking_triggers": [],
+    "rotating_max_sphere_m": 2.3946174107560303,
+    "control_max_horizontal_radius_m": 2.436999989748001,
+    "other_obstacle_max_radius_m": 2.837362698502491,
+    "other_obstacle_max_depth_m": 2.380000114440918,
+    "max_combined_approach_depth_m": 2.436999989748001,
+    "radial_margin_m": 0.29263730149750905,
+    "approach_margin_m": 0.04300001025199879,
+    "floor_margin_m": 0.0029999984800815616
+  },
+  {
+    "file": "AST-01_COL.glb",
+    "excluded_nonblocking_triggers": [
+      "USE_Control"
+    ],
+    "rotating_max_sphere_m": 2.3536100249926584,
+    "control_max_horizontal_radius_m": 2.4390000534057616,
+    "other_obstacle_max_radius_m": 2.934392153044709,
+    "other_obstacle_max_depth_m": 2.4140000343322754,
+    "max_combined_approach_depth_m": 2.4390000534057616,
+    "radial_margin_m": 0.19560784695529138,
+    "approach_margin_m": 0.04099994659423817,
+    "floor_margin_m": 0.003999981880187992
+  }
+]

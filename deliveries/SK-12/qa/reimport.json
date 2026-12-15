@@ -1,0 +1,269 @@
+[
+  {
+    "file": "AST-01_LOD0.glb",
+    "bounds": [
+      [
+        -3.0,
+        3.0
+      ],
+      [
+        0.0,
+        6.0
+      ],
+      [
+        -3.0,
+        3.0
+      ]
+    ],
+    "dimensions": [
+      6.0,
+      6.0,
+      6.0
+    ],
+    "triangles": 17764,
+    "meshes": [
+      "Dial | input",
+      "Fixed | mosaic and stand",
+      "Ring 3 | sight and gilt core",
+      "Ring 2 | inclined ecliptic",
+      "Ring 1 | equator",
+      "Fixed | meridian"
+    ],
+    "nodes": {
+      "AST-01_LOD0": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Control_Y": [
+        0.0,
+        1.164,
+        2.17
+      ],
+      "Frame": [
+        0.0,
+        3.4,
+        -0.0
+      ],
+      "Equator_X": [
+        0.0,
+        3.4,
+        -0.0
+      ],
+      "Ecliptic_Y": [
+        0.0,
+        3.4,
+        -0.0
+      ],
+      "Alidade_X": [
+        0.0,
+        3.4,
+        -0.0
+      ],
+      "Sight_Back": [
+        -0.312841,
+        3.439093,
+        -0.388075
+      ],
+      "Sight_Front": [
+        0.312841,
+        3.360907,
+        0.388075
+      ],
+      "Sight_Centre": [
+        0.0,
+        3.4,
+        -0.0
+      ],
+      "Socket_Use": [
+        0.0,
+        1.1,
+        2.38
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 12,
+    "missingImages": []
+  },
+  {
+    "file": "AST-01_LOD1.glb",
+    "bounds": [
+      [
+        -3.0,
+        3.0
+      ],
+      [
+        0.0,
+        6.0
+      ],
+      [
+        -3.0,
+        3.0
+      ]
+    ],
+    "dimensions": [
+      6.0,
+      6.0,
+      6.0
+    ],
+    "triangles": 6740,
+    "meshes": [
+      "Dial | input",
+      "Fixed | mosaic and stand",
+      "Ring 3 | sight and gilt core",
+      "Ring 2 | inclined ecliptic",
+      "Ring 1 | equator",
+      "Fixed | meridian"
+    ],
+    "nodes": {
+      "AST-01_LOD1": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Control_Y": [
+        0.0,
+        1.164,
+        2.17
+      ],
+      "Frame": [
+        0.0,
+        3.4,
+        -0.0
+      ],
+      "Equator_X": [
+        0.0,
+        3.4,
+        -0.0
+      ],
+      "Ecliptic_Y": [
+        0.0,
+        3.4,
+        -0.0
+      ],
+      "Alidade_X": [
+        0.0,
+        3.4,
+        -0.0
+      ],
+      "Sight_Back": [
+        -0.312841,
+        3.439093,
+        -0.388075
+      ],
+      "Sight_Front": [
+        0.312841,
+        3.360907,
+        0.388075
+      ],
+      "Sight_Centre": [
+        0.0,
+        3.4,
+        -0.0
+      ],
+      "Socket_Use": [
+        0.0,
+        1.1,
+        2.38
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 12,
+    "missingImages": []
+  },
+  {
+    "file": "AST-01_LOD2.glb",
+    "bounds": [
+      [
+        -3.0,
+        3.0
+      ],
+      [
+        0.0,
+        6.0
+      ],
+      [
+        -3.0,
+        3.0
+      ]
+    ],
+    "dimensions": [
+      6.0,
+      6.0,
+      6.0
+    ],
+    "triangles": 1744,
+    "meshes": [
+      "Dial | input",
+      "Fixed | mosaic and stand",
+      "Ring 3 | sight and gilt core",
+      "Ring 2 | inclined ecliptic",
+      "Ring 1 | equator",
+      "Fixed | meridian"
+    ],
+    "nodes": {
+      "AST-01_LOD2": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Control_Y": [
+        0.0,
+        1.164,
+        2.17
+      ],
+      "Frame": [
+        0.0,
+        3.4,
+        -0.0
+      ],
+      "Equator_X": [
+        0.0,
+        3.4,
+        -0.0
+      ],
+      "Ecliptic_Y": [
+        0.0,
+        3.4,
+        -0.0
+      ],
+      "Alidade_X": [
+        0.0,
+        3.4,
+        -0.0
+      ],
+      "Sight_Back": [
+        -0.312841,
+        3.439093,
+        -0.388075
+      ],
+      "Sight_Front": [
+        0.312841,
+        3.360907,
+        0.388075
+      ],
+      "Sight_Centre": [
+        0.0,
+        3.4,
+        -0.0
+      ],
+      "Socket_Use": [
+        0.0,
+        1.1,
+        2.38
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 12,
+    "missingImages": []
+  }
+]

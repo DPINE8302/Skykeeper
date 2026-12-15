@@ -1,0 +1,74 @@
+[
+  {
+    "lod": "0",
+    "pair": 1,
+    "axis": "X",
+    "parent_triangles": 4224,
+    "unresolved": 0,
+    "min_bound_m": 0.0095351
+  },
+  {
+    "lod": "0",
+    "pair": 2,
+    "axis": "Y",
+    "parent_triangles": 3136,
+    "unresolved": 0,
+    "min_bound_m": 0.0083486
+  },
+  {
+    "lod": "0",
+    "pair": 3,
+    "axis": "X",
+    "parent_triangles": 2272,
+    "unresolved": 0,
+    "min_bound_m": 0.025401
+  },
+  {
+    "lod": "1",
+    "pair": 1,
+    "axis": "X",
+    "parent_triangles": 976,
+    "unresolved": 0,
+    "min_bound_m": 0.007663
+  },
+  {
+    "lod": "1",
+    "pair": 2,
+    "axis": "Y",
+    "parent_triangles": 1488,
+    "unresolved": 0,
+    "min_bound_m": 0.0067665
+  },
+  {
+    "lod": "1",
+    "pair": 3,
+    "axis": "X",
+    "parent_triangles": 992,
+    "unresolved": 0,
+    "min_bound_m": 0.0245057
+  },
+  {
+    "lod": "2",
+    "pair": 1,
+    "axis": "X",
+    "parent_triangles": 352,
+    "unresolved": 0,
+    "min_bound_m": 0.0030654
+  },
+  {
+    "lod": "2",
+    "pair": 2,
+    "axis": "Y",
+    "parent_triangles": 288,
+    "unresolved": 0,
+    "min_bound_m": 0.0020038
+  },
+  {
+    "lod": "2",
+    "pair": 3,
+    "axis": "X",
+    "parent_triangles": 288,
+    "unresolved": 0,
+    "min_bound_m": 0.0223312
+  }
+]

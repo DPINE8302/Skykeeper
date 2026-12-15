@@ -1,0 +1,104 @@
+[
+  {
+    "file": "AST-01_LOD0.glb",
+    "pages": [
+      {
+        "page": "LOD0_Control_Y.png",
+        "pixels": 1024,
+        "triangles": 464,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.1965
+      },
+      {
+        "page": "LOD0_Alidade_X.png",
+        "pixels": 4096,
+        "triangles": 3452,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.1573
+      },
+      {
+        "page": "LOD0_Ecliptic_Y.png",
+        "pixels": 2048,
+        "triangles": 2272,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.5948
+      },
+      {
+        "page": "LOD0_Equator_X.png",
+        "pixels": 4096,
+        "triangles": 3136,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.247
+      }
+    ],
+    "expanded_geometry_normal_uv0_sha": "51c2fe2a3b2e04085a6cbbdf3d1d9f1a44715415ba31ac56f5ccf6a973f00ab1"
+  },
+  {
+    "file": "AST-01_LOD1.glb",
+    "pages": [
+      {
+        "page": "LOD1_Control_Y.png",
+        "pixels": 1024,
+        "triangles": 224,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.2015
+      },
+      {
+        "page": "LOD1_Alidade_X.png",
+        "pixels": 4096,
+        "triangles": 1580,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.1608
+      },
+      {
+        "page": "LOD1_Ecliptic_Y.png",
+        "pixels": 2048,
+        "triangles": 992,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.6139
+      },
+      {
+        "page": "LOD1_Equator_X.png",
+        "pixels": 4096,
+        "triangles": 1488,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.2523
+      }
+    ],
+    "expanded_geometry_normal_uv0_sha": "cbaefe9c184b2b13518378031ad0415c5589ccdd831eb58b03db5d680dbc9cb9"
+  },
+  {
+    "file": "AST-01_LOD2.glb",
+    "pages": [
+      {
+        "page": "LOD2_Control_Y.png",
+        "pixels": 1024,
+        "triangles": 32,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.1451
+      },
+      {
+        "page": "LOD2_Alidade_X.png",
+        "pixels": 2048,
+        "triangles": 320,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.5042
+      },
+      {
+        "page": "LOD2_Ecliptic_Y.png",
+        "pixels": 2048,
+        "triangles": 288,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.5204
+      },
+      {
+        "page": "LOD2_Equator_X.png",
+        "pixels": 2048,
+        "triangles": 288,
+        "overlap_pairs": 0,
+        "filled_ratio": 0.7132
+      }
+    ],
+    "expanded_geometry_normal_uv0_sha": "9c84b2d5497726f2d3f65e80232a49d343bd12c239fd2fdc48259473513cece2"
+  }
+]

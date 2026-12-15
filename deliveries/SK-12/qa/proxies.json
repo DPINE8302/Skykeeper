@@ -1,0 +1,48 @@
+{
+  "filename": "AST-01_COL.glb",
+  "meshes": 94,
+  "triangles": 1376,
+  "roles": {
+    "Motion": 64,
+    "Fixed": 29,
+    "Trigger": 1
+  },
+  "per_parent": {
+    "Alidade_X": 19,
+    "Frame": 26,
+    "AST-01_COL": 4,
+    "Control_Y": 1,
+    "Ecliptic_Y": 20,
+    "Equator_X": 24
+  },
+  "layer_order": [
+    "Frame",
+    "Equator_X",
+    "Ecliptic_Y",
+    "Alidade_X"
+  ],
+  "ring_inner_face_and_group_max_radius_m": [
+    [
+      2.3859996795654297,
+      2.934392140417647
+    ],
+    [
+      2.1079999208450317,
+      2.3536101486487837
+    ],
+    [
+      1.8059994876384735,
+      2.041189374669286
+    ],
+    [
+      1.5359992012381554,
+      1.785766901113605
+    ]
+  ],
+  "min_separation_bound_between_concentric_layers_m": [
+    0.03238953091664598,
+    0.06681054617574578,
+    0.02023258652486848
+  ],
+  "limitations": "Conservative blocking surfaces, not render meshes. Overlap inside each rigid group is deliberate. Floor plate flush, no collision. Small bearings and engravings simplified. Trigger never blocks. CORE to test convex import, control, cost and native physics."
+}

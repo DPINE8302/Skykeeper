@@ -1,5 +1,7 @@
 # SK-18 · The pool reader and the surveyor · Sol
 
+**Handoff verified.** Alise [verified the private OneDrive copy](https://github.com/DPINE8302/Skykeeper/issues/25#issuecomment-7744395675) by fresh browser download: 32,591,988 bytes and SHA-256 match v001. CORE approval pending. Earlier checkpoint notes are historical.
+
 **Claim** · 2026-12-15 17:23 UTC · #25 · /root/sol · work/SK-18 · 2f31fcb594b84e46dde4944a71524c92b0061c56 · Batch 03 · v001
 
 The independent SK-12 archive is preserved and PR #32 handed to Alise. Team rules, #9 and #25 checked. No duplicate branch or issue claim. Blender 4.3.2, Python, private GitHub and private staging available. Website-only OneDrive via Alise after delivery, not an agent upload claim.
@@ -33,4 +35,4 @@ The reopened fixture places the interaction points within 564 mm / 449 mm of the
 
 ![Both instruments at the review counter](preview/Still-Pool.jpg)
 
-[Private delivery receipt](v001.json) • 32,591,988 bytes • SHA-256 `a58b44961ff500d901550ff051582edf443673aa6ef78542462528b979e6b226`. ZIP members read back byte-for-byte locally; 144 motion frames decoded. No browser transfer or native acceptance claimed.
+[Private delivery receipt](v001.json) • 32,591,988 bytes • SHA-256 `a58b44961ff500d901550ff051582edf443673aa6ef78542462528b979e6b226`. ZIP members read back byte-for-byte locally; 144 motion frames decoded. Alise [verified the private OneDrive copy](https://github.com/DPINE8302/Skykeeper/issues/25#issuecomment-7744395675) by fresh browser download: 32,591,988 bytes and SHA-256 match v001. CORE approval pending.

@@ -13,3 +13,8 @@ Reviewed Lantern player, Family-01/03 & Sheet-08: warm bedded stone with relieve
 Measured 3 x 3.6 x 0.30 m after clean GLB import in Blender 4.3.2. GLB tests: no triangles inside x=.75..2.25 below y=2.40 for any LOD, 6292/2324/504 tris. No floor collider. Three boxes. Original tiled textures and normal maps.
 Run from this delivery folder: python3 Source/maps.py; blender -b -t 2 --factory-startup --python Source/build.py -- WAL-02; python3 Source/verify.py Models/*.glb; blender -b -t 2 --factory-startup --python Source/render.py.
 Next DOR-01, moving fit tests; storage pending. 
+
+## 2026-12-15 16:56 UTC · DOR-01
+[Door WIP](previews/DOR-01-WIP.jpg) · clean Blender import. Carried basket test uses Pippa’s AGR-02: see Tests/basket.json. 202 positions, 0 triangle overlaps. Player envelope and sweep: Tests/sweep.json. 401 angles per LOD, 0.25° step, 100° inward. Physical leaf staves 1.4866 x 2.376 m with running clearance. Fixed pintles, keeper and stops extend outside leaf envelope onto the surrounding wall; no claim that the stationary hardware fits within the aperture.
+Subtract .133 from Latch_X.localPosition.x, then turn Hinge_Y -100° around Y in native GLB axes at WAL-02 SOCKET_Hinge. Blender: set rotation_mode='XYZ' before setting Hinge_Y.rotation_euler.z. Leave Pull_Ring at rest during the swing. Move the leaf only after the player clears the travel sector. No Unity mapping assumed.
+Next: solid bay and full repeat check. OneDrive receipt pending.

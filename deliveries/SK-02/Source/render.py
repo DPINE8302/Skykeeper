@@ -51,6 +51,21 @@ def studio():
     light((6.6,3.,1.3),155,3.1,(.6,.78,1.))
     light((2,5.,-3.),820,2.0,(1,.71,.43))
     ground()
+
+def entry(l=0,theta=0):
+    load('WAL-02',l);r=load('DOR-01',l);r.location=B((.667,0,.248))
+    if theta:
+        bpy.data.objects["Latch_X"].location.x-=.133
+        bpy.data.objects["Hinge_Y"].rotation_mode="XYZ"
+        bpy.data.objects["Hinge_Y"].rotation_euler.z=-math.radians(theta)
+    bpy.context.view_layer.update()
+def exterior():
+    light((4.8,5.4,-3.),950,1.,(1,.8,.57))
+    light((-.8,2.,-2.),115,2.,(.6,.76,1.))
+    light((2,5.,3.),840,2.0,(1,.71,.43))
+    ground()
 if __name__=='__main__':
-    s=reset();load('WAL-02');studio();camera((5.5,4.1,11),(1.5,1.75,0),4.5)
-    do('WAL-02-WIP',800,888,20)
+    s=reset();entry();exterior();camera((-.95,3.07,-10),(1.5,1.77,.05),4.38)
+    do('DOR-01-WIP',740,840,14)
+    s=reset();entry();studio();camera((5.,2.94,10),(1.5,1.75,.05),4.38)
+    do('DOR-01-Inside',740,840,12)

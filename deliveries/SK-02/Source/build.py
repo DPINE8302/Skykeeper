@@ -25,6 +25,7 @@ def material(m):
     mat.use_backface_culling=True;mat.use_nodes=True;mat['catalogue']=tag;mat['tile_m']=tile
     ns=mat.node_tree.nodes;lk=mat.node_tree.links.new;p=ns.get('Principled BSDF')
     p.inputs['Metallic'].default_value=met;p.inputs['Roughness'].default_value=1-smooth
+    if m==5:tag+='_Leaf'
     t=ns.new('ShaderNodeTexImage');t.image=bpy.data.images.load(str(P/'Maps'/(tag+'_BaseColor.png')),check_existing=True)
     t.location=(-820,330)
     c=ns.new('ShaderNodeVertexColor');c.layer_name='Patina';c.location=(-815,65)
@@ -102,7 +103,19 @@ class Kit:
                 seed=f.verts[0][s];tile=catalogue[m][3]
                 for loop in f.loops:
                     a=loop.vert.co;rgb=loop.vert[t].copy()
-                    loop[uv].uv=(a.dot(u)/tile+seed.x,a.dot(v)/tile+seed.y)
+                    if m==5:
+                        # The two faces of the leaf, edge cuts and long rails occupy separate bands.
+                        if label=='Staves' and abs(n.y)>.99:
+                            pair=(a.x+(2.0 if n.y<0 else 0),a.z+.025)
+                        elif label=='Staves' and abs(n.z)>.99:
+                            pair=(a.x,3.81+a.y)
+                        elif abs(up.z)>.94:
+                            pair=(1.72+seed.x*.2+a.dot(u),a.dot(v)+.025)
+                            if label!='Staves':pair=(a.dot(u)+seed.x*.17,a.dot(v)+.025)
+                        else:
+                            pair=(a.dot(v)+.40,a.dot(u)+3.10-round(f.calc_center_median().dot(u)))
+                        loop[uv].uv=(pair[0]/4,pair[1]/4)
+                    else:loop[uv].uv=(a.dot(u)/tile+seed.x,a.dot(v)/tile+seed.y)
                     if m==1:
                         damp=max(0,1-a.z/.54)*(.65+.35*sin(a.x*18+seed.x))
                         rgb.x*=1-.32*damp;rgb.y*=1-.21*damp;rgb.z*=1-.42*damp
@@ -228,6 +241,136 @@ def wall(k):
             pr([(x,2.941),(x-.095,3.056),(x,3.176),(x+.095,3.056)],s*.139,s*.146,0,3)
             pr([(x,2.971),(x-.044,3.059),(x,3.145),(x+.044,3.059)],s*.145,s*.149,0,4)
 
+def door(k):
+    l=k.l;F=l==0;M=l<2
+    box,pr,kd=k.box,k.prism,k.disk
+    x0,x1=.089,1.577
+    y0,y1=.012,2.388
+    leaf=empty('Hinge_Y',(0,0,0),k.root,action='open after unlatching',angle_deg_y=[0,-100],gltf_axis='+Y')
+    latch=empty('Latch_X',(1.36,1.113,.004),leaf,action='retract before opening',slide_x=-.133)
+    ring=empty('Pull_Ring',(1.36,1.14,-.075),leaf,action='door pull at rest when swinging',angle_deg_x=[0,20])
+    k.col('COL_Leaf',(.833,1.2,-.036),(1.488,2.376,.118),'moving',leaf)
+    k.col('COL_Pintle',(-.006,1.2,-.039),(.125,1.96,.129),'static')
+    k.col('COL_Keeper',(1.633,1.113,-.035),(.073,.115,.117),'static')
+    k.col('TRG_Use',(1.374,1.1,-.04),(.54,.75,.69),'trigger',leaf)
+    def stud(x,y,z,sg=1,r=.014,mat=4):
+        k.lathe(x,y,[(z-sg*.003,r),(z+sg*.003,r*.93),(z+sg*.007,r*.57)],8 if F else 5,mat)
+    def leaflet(x,y,w,h,s,z,b,m):
+        poly=[(x,y),(x+s*.25*w,y+.5*h),(x+s*w,y+h),(x+s*.85*w,y+.48*h),(x+s*.5*w,y+.14*h)]
+        pr(poly,z,b,0,m)
+    def torus(x,y,z,a,b,r,n,N,m):
+        vs=[];fs=[]
+        for i in range(n):
+            t=pi*2*i/n
+            for j in range(N):
+                u=pi*2*j/N
+                vs.append((x+(a+r*cos(u))*cos(t),y+(b+r*cos(u))*sin(t),z+r*sin(u)))
+                w=i*N+j;h=((i+1)%n)*N+j
+                fs.append([w,h,((i+1)%n)*N+(j+1)%N,i*N+(j+1)%N])
+        k.element(vs,fs,0,m,1)
+    # Room face hinge pins stand proud of the jamb. Axis coincides with root.
+    k.group='Stops'
+    for x in [.059,1.605]:
+        box(x-.022,x+.022,.003,2.402,-.136,-.073,.003 if M else 0,5,.67)
+    box(.039,1.627,2.402,2.456,-.137,-.073,.003 if M else 0,5,.7,(1,0,0))
+    k.group='Pintles'
+    for y in (.419,1.979):
+        k.p=k.root
+        pr([(-.057,y-.108),(.001,y-.145),(.054,y-.099),(.054,y+.099),(.001,y+.145),(-.057,y+.108)],-.127,-.088,.004 if F else 0,8)
+        for s in [-1,1]:
+            t=y+s*.073
+            box(-.026,.026,t-.021,t+.021,-.092,.002,.003 if F else 0,8)
+            kd(0,0,.025,t-.021,t+.021,12 if M else 6,0,4,axis=1)
+        k.lathe(0,0,[(y-.109,.015),(y-.106,.024),(y-.093,.024),(y-.092,.012),
+                        (y+.092,.012),(y+.093,.024),(y+.106,.024),(y+.109,.015)] if M else [(y-.106,.018),(y+.106,.018)],12 if F else 7,4,axis=1)
+        k.p=leaf
+        kd(0,0,.023,y-.05,y+.05,16 if F else 8,.002 if F else 0,8,axis=1)
+        box(.008,.17,y-.032,y+.032,-.0105,.007,.003 if F else 0,8)
+        if M:
+            k.p=k.root
+            for s in [-1,1]:stud(0,y+s*.116,-.088,+1,.009)
+    # Fixed keeper has a channel through which the bolt translates.
+    k.group='Keep'
+    k.p=k.root
+    box(1.595,1.685,1.052,1.174,-.118,-.081,.004 if F else 0,8)
+    for y in [1.081,1.145]:box(1.600,1.672,y-.014,y+.014,-.089,.020,.003 if F else 0,8)
+    box(1.600,1.672,1.071,1.155,.016,.024,.002 if F else 0,4)
+    k.p=leaf;k.group='Staves'
+    # Staggered tight staves over a small half-lap; no light leaks.
+    box(x0+.005,x1-.005,y0+.007,y1-.007,-.044,-.031,0,5,.40)
+    for j in range(8):
+        a=x0+.186*j
+        d=k.rng.uniform(-.001,.001)
+        colour=k.rng.uniform(.76,1.)
+        box(a+.0007,a+.1853,y0,y1,-.065+d,-.012+d,.0048 if M else 0,5,(colour,colour*k.rng.uniform(.88,1),colour*.93))
+    k.group='Ledgers'
+    for y in [.132,2.268]:
+        box(x0+.004,x1-.004,y-.09,y+.09,-.079,-.062,.004 if M else 0,5,.86,(1,0,0))
+        box(x0+.004,x1-.004,y-.09,y+.09,-.015,.006,.004 if M else 0,5,.88,(1,0,0))
+        if M:
+            for s in [-1,1]:
+                yb=y+s*.067
+                box(x0+.01,x1-.01,yb-.006,yb+.006,-.081,-.078,.0008 if F else 0,4)
+            for a in [.16,.833,1.508]:
+                stud(a,y,-.079,-1,.013,4);stud(a,y,.006,1,.012,4)
+    # Back brace goes from low hinge to high latch side in compression.
+    a,b=I((.172,.475)),I((1.492,1.92))
+    D=b-a;V=I((-D.y,D.x)).normalized()*.056
+    pr([a+V,a-V,b-V,b+V],-.015,.0035,.003 if M else 0,5,.73,grain=(D.x,D.y,0))
+    for y in [.419,1.979]:
+        box(.092,1.574,y-.074,y+.074,-.014,.002,.004 if M else 0,5,.84,(1,0,0))
+        # Forged straps, echoed with a relieved brass spine on the outer face.
+        k.group='Straps'
+        for sg in [-1,1]:
+            z0,z1=(-.062,-.074) if sg<0 else (.000,.009)
+            outline=[(.024,y-.044),(.233,y-.044),(.268,y-.031),(.602,y-.025),(.643,y-.045),(.725,y),(.643,y+.045),(.602,y+.025),(.268,y+.031),(.233,y+.044),(.024,y+.044)]
+            if sg<0:outline=[(max(.094,x),yy) for x,yy in outline]
+            pr(outline,z0,z1,.0024 if F else 0,8)
+            if M:
+                pr([(.129,y-.016),(.583,y-.010),(.642,y),(.583,y+.010),(.129,y+.016)],z1-sg*.001,z1+sg*.002,0,4)
+                for a in (.166,.36,.545):stud(a,y,z1,sg,.013)
+                pr([(.61,y),(.643,y+.021),(.676,y),(.643,y-.021)],z1,z1+sg*.003,0,4)
+                for x in (1.09,1.49):stud(x,y,.002,1,.012,8)
+            if F:
+                for s in [-1,1]:
+                    leaflet(.363,y+s*.02,.102,s*.078,1,z1-sg*.004,z1,4)
+                    leaflet(.363,y+s*.02,.087,s*.061,-1,z1-sg*.004,z1,4)
+    k.group='KickPlates'
+    if M:
+        for a,s in [(.10,1),(1.566,-1)]:
+            for h,d in [(.026,1),(2.374,-1)]:
+                poly=[(a+s*u,h+d*v) for u,v in [(0,0),(.153,0),(.153,.035),(.08,.056),(.046,.11),(.046,.171),(0,.171)]]
+                pr(poly,-.078,-.084,.0015 if F else 0,8)
+                stud(a+s*.022,h+d*.029,-.084,-1,.009)
+    k.group='Scion'
+    # Orchard nursery sign: hand-inlaid sapling, not the civic solar seal.
+    if M:
+        x=.833;y=1.51
+        for s,m,z,sc in [(1,8,-.069,1.),(1,4,-.072,.96),(1,3,-.075,.88)]:
+            outline=[(x+u*sc,y+v*sc) for u,v in [(0,.259),(.087,.208),(.174,.066),(.174,-.081),(.123,-.144),(0,-.243),(-.123,-.144),(-.174,-.081),(-.174,.066),(-.087,.208)]]
+            pr(outline,z+.006,z,.001 if F else 0,m)
+        pr([(x-.008,y-.161),(x-.004,y+.122),(x+.004,y+.122),(x+.008,y-.161)],-.074,-.079,0,4)
+        for s in [-1,1]:
+            leaflet(x,y-.086,.10,.102,s,-.073,-.079,4)
+            leaflet(x,y+.002,.074,.109,s,-.073,-.079,4)
+        pr([(x,y+.087),(x-.021,y+.139),(x,y+.17),(x+.021,y+.139)],-.074,-.079,0,4)
+    else:pr([(.833,1.767),(1.002,1.51),(.833,1.282),(.664,1.51)],-.060,-.073,0,3)
+    # Two guides bridge above the separately movable rectangular bolt.
+    k.group='Guides'
+    for x in (1.112,1.510):
+        for y in (1.085,1.141):box(x-.023,x+.023,y-.010,y+.010,.0-.016,.024,.002 if F else 0,8)
+        box(x-.023,x+.023,1.083,1.143,.016,.024,.001 if F else 0,4)
+    k.p=latch;k.group='SlidingBolt'
+    box(-.325,.315,-.012,.012,-.011,.011,.002 if M else 0,8)
+    kd(0,0,.020,.010,.017,14 if F else 7,.001 if F else 0,4)
+    if M:box(-.049,.049,-.010,.010,.013,.020,.002 if F else 0,4)
+    k.p=leaf;k.group='Escutcheon'
+    outline=[(1.36+u,1.14+v) for u,v in [(0,.111),(.068,.037),(.058,-.093),(0,-.138),(-.058,-.093),(-.068,.037)]]
+    pr(outline,-.062,-.071,.002 if F else 0,8)
+    kd(1.36,1.14,.047,-.070,-.076,16 if F else 8,.001 if F else 0,4)
+    kd(1.36,1.14,.024,-.075,-.09,12 if F else 8,.001 if F else 0,8)
+    k.p=ring;k.group='Pull'
+    torus(0,-.069,-.009,.06,.073,.009,28 if F else (16 if M else 10),10 if F else 6,4)
 
 if __name__=="__main__":
     ids=sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else []

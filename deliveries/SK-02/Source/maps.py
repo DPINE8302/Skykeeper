@@ -43,3 +43,23 @@ for n,s in [('MAT-01',768),('MAT-05',1024),('MAT-03',256),('MAT-04',205),('MAT-0
         p=field(5,5)+field(19,19,.45)+field(68,74,.24)
         hair=field(170,5) if metal else field(144,137)
         save(n,{'MAT-03':(36,71,136),'MAT-04':(206,151,63),'MAT-08':(136,97,54)}[n],1.+.038*p+.025*hair,p+.6*hair,.055)
+
+# A separate moving-leaf atlas. Regions at 512 px/m: face A+B, axial end cuts, shared trim rails.
+for chan in ['BaseColor','Normal']:
+    base=np.asarray(Image.open(P/f'MAT-05_{chan}.png'))
+    atlas=np.concatenate((np.concatenate((base,np.roll(base,317,axis=1)),axis=1),
+        np.concatenate((base,np.roll(base,317,axis=1)),axis=1)),axis=0)
+    # Local end-grain ribbons in the unused band near the top of the map.
+    yy,xx=np.mgrid[:170,:2048]
+    ring=np.hypot((xx%98)-43.,yy*1.4-83)
+    if chan=='BaseColor':
+        grain=np.sin(.70*ring+np.cos(xx*.16))*.067+np.sin(ring*1.97)*.03
+        atlas[:170]=np.clip(np.array((159,100,62))*(1.+grain[...,None]),0,255)
+        # Tend understated edge highlights around the boards' reserved faces.
+        for j in (0,1024):
+            for i in range(9):
+                pos=round((.089+.186*i)*512)+j
+                atlas[795:2048,pos-3:pos+3]=np.minimum(255,1.12*atlas[795:2048,pos-3:pos+3]).astype(np.uint8)
+    else:
+        atlas[:170]=np.array((128,128,255))
+    Image.fromarray(atlas).save(P/f'MAT-05_Leaf_{chan}.png',compress_level=6)

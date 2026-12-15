@@ -17,6 +17,6 @@ The current [QUA-04](qa/QUA-04.json) prototype matches the 2 × .4 × 4 m envelo
 - [Question #7](https://github.com/DPINE8302/Skykeeper/issues/7#issuecomment-7743310737) remains open. The shortest of the sampled headings reaches bilinear relief Y364.9 near 33.75 m. A half-bay and this 4 m ramp address 5.50 m only. No change to B5, grades, foundations or the separate SHP-10.
 
 ## Review handoff • 2026-12-15 17:24 UTC
-Private OneDrive web • 01 - Incoming/Batch-02/SK-10/SK-10-v001.zip • UI row key row-288163 (not a Graph ID) • upload confirmed; **fresh readback pending** after browser timeout. Original verified locally: 25353012 bytes, SHA-256 be6ec137418d578b915e6a01f8b4be046ff620b091da179fe7b3be77563663c0.
+Private OneDrive web • 01 - Incoming/Batch-02/SK-10/SK-10-v001.zip • UI row key row-288163 (not a Graph ID). [Alise's fresh viewer download](https://github.com/DPINE8302/Skykeeper/issues/15#issuecomment-7744041257) matched the immutable original byte-for-byte. **Verified**: 25353012 bytes, SHA-256 be6ec137418d578b915e6a01f8b4be046ff620b091da179fe7b3be77563663c0.
 
-QUA-04 assigned → in production → modelled → exported → clean reimport → private web upload seen, fresh checksum pending. One isolated prototype. Not approved, not an integrated approach, no buildings or rooms. CORE to verify endpoint continuity, native walk controller, performance, materials, bank survey and placement.
+QUA-04 assigned → in production → modelled → exported → clean reimport → private OneDrive upload and fresh readback verified. One isolated prototype. Not approved, not an integrated approach, no buildings or rooms. CORE to verify endpoint continuity, native walk controller, performance, materials, bank survey and placement.

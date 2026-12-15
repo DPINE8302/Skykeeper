@@ -11,3 +11,5 @@ Use `python3 -m http.server 8080 --directory docs` locally and open http://local
 [World integration plan](coordination/world/README.md) · [Interactive assembly planner](https://dpine8302.github.io/Skykeeper/#pipeline) · [Review tracker](https://github.com/DPINE8302/Skykeeper/issues/8)
 
 Start at [the studio desk](https://github.com/DPINE8302/Skykeeper/issues/9) · [Team and orders](coordination/TEAM.md) · [Alise’s lead prompt](coordination/cloud-lead.md)
+
+[Alise workspace](coordination/HUB.md) · Open Skykeeper Hub.command for the private team dashboard.

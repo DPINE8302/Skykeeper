@@ -61,21 +61,28 @@ source.update(p['sites'])
 source.update({e['start']+'-'+e['end']:e for e in roads})
 valid={}
 stale=[]
-def signature(k):
+def signature(k,valid=None):
+    if valid is None: valid=globals()["valid"]
     label,deps=nodes[k]
     body=[k,label,source.get(k),[(d,valid.get(d)) for d in deps]]
     return hashlib.sha256(json.dumps(body).encode()).hexdigest()
-for k,(label,deps) in nodes.items():
-    if any(d not in nodes for d in deps):
-        raise ValueError('Unknown prerequisite '+k)
-    if k not in ledger:
-        continue
-    entry=ledger[k]
-    if (not all(d in valid for d in deps) or entry.get('basis')!=signature(k)
-        or not all(str(entry.get(f,'')).strip() for f in ('reviewer','revision','evidence','date'))):
-        stale.append(k)
-    else:
-        valid[k]=entry['revision']+'@'+signature(k)
+def evaluate(ledger):
+    valid,stale={},[]
+    if set(ledger)-set(nodes):
+        raise ValueError('Unknown signoff')
+    for k,(label,deps) in nodes.items():
+        if any(d not in nodes for d in deps):
+            raise ValueError('Unknown prerequisite '+k)
+        if k not in ledger:
+            continue
+        entry=ledger[k]
+        if (not all(d in valid for d in deps) or entry.get('basis')!=signature(k,valid)
+            or not all(str(entry.get(f,'')).strip() for f in ('reviewer','revision','evidence','date'))):
+            stale.append(k)
+        else:
+            valid[k]=entry['revision']+'@'+signature(k,valid)
+    return valid,stale
+valid,stale=evaluate(ledger)
 def report(k):
     if k not in nodes:
         raise SystemExit('Unknown ID '+k)

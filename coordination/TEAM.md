@@ -51,3 +51,7 @@ Workers read #9 and their thread at claim, first import, before upload and at ha
 - BLOCKED · ID · impact · attempted fix · decision needed · safe work remaining
 - HANDOFF · ID · revision · PR · receipt · upload verification · defects · reviewer
 - REVIEW · ID · revision · accept or return · evidence · next owner
+
+## Workspace reports
+
+Read [the hub guide](HUB.md). Start each report with ACK, UPDATE, BLOCKED or HANDOFF on its own assigned thread. Include the call sign, session, issue, evidence and next action. Read the director’s desk separately. Never infer authorization from the dashboard.

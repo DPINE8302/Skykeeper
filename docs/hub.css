@@ -1,0 +1,81 @@
+#alise{width:min(92%,1310px);margin:32px auto 90px;--tile:#f5f6f8;--soft:#e7f1ff;--text:#17191e;--dim:#575d68;--surf:#fff;--edge:#dfe2e7}
+[data-theme=dark] #alise{--tile:#1c1e23;--soft:#183858;--text:#f6f7f9;--dim:#bdc3cc;--surf:#111215;--edge:#353940}
+#alise [hidden],#alise[hidden],main[hidden]{display:none!important}
+#alise h1{font-size:clamp(44px,5vw,68px);margin:4px 0}
+#alise h2{font-size:clamp(24px,3vw,34px);margin:0}
+#alise h3{font-size:21px;margin:28px 0 12px}
+#alise a{font-size:14px;text-decoration:none}
+#alise a:hover{text-decoration:underline}
+.hubhead,.hubLine,.hubLinks,.hubTabs{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.hubLine,.hubhead,#hubNote{font-size:14px;color:var(--dim)}
+.hubLine h2{color:var(--text)}
+#syncTeam{margin-left:10px}
+#hubNote{margin-top:8px}
+#hubCounts{display:grid;grid-template-columns:repeat(5,1fr);border-block:1px solid var(--edge);padding:21px 0;margin:24px 0 30px;gap:15px}
+#hubCounts b,#hubCounts span{display:block}
+#hubCounts b{font-size:30px;letter-spacing:-.04em;line-height:1.18;font-variant-numeric:tabular-nums}
+#hubCounts span,.hubFine{font-size:14px;color:var(--dim)}
+.hubGrid{display:grid;grid-template-columns:225px minmax(0,1fr);gap:36px}
+.hubGrid aside{padding-right:18px;border-right:1px solid var(--edge)}
+#alise aside h3{font-size:14px;color:var(--dim);margin:22px 12px 8px;letter-spacing:0}
+#alise :is(aside,.hubCards,.hubTabs) button,#alise .hubTask{background:transparent;color:var(--text);text-align:left;border:0;display:block;width:100%;padding:11px 13px;font-size:15px}
+#alise aside button:hover,#alise .hubTask:hover{background:var(--tile)}
+#alise aside button[aria-pressed=true],#alise .hubTabs button[aria-pressed=true]{background:var(--soft);color:var(--g);font-weight:600}
+#alise #hubCrew button{display:flex;gap:12px;align-items:center;padding-block:9px}
+#hubCrew button span span{display:block;font-size:12px;color:var(--dim)}
+.hubInitial{display:grid;place-items:center;background:#215970;color:white;border-radius:50%;width:34px;height:34px;font-weight:600}
+#hubCrew button:nth-child(2n) .hubInitial{background:#735583}
+#hubCrew button:nth-child(3n) .hubInitial{background:#547047}
+.hubCards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;margin:20px 0}
+#alise .hubCards button{overflow:hidden;background:var(--tile);padding:0;border-radius:19px}
+#alise .hubCards button:hover{box-shadow:0 0 0 2px var(--g)}
+.hubCards img{aspect-ratio:2.35;object-fit:cover;cursor:pointer;border-radius:0!important}
+.hubCards button>div{padding:14px 17px 17px}
+.hubCards strong{display:block;font-size:clamp(17px,1.6vw,22px);margin:5px 0 9px;letter-spacing:-.03em}
+.hubCards small{font-size:13px}
+.hubMeter{background:var(--edge);border-radius:9px;height:6px;margin:10px 0 0;overflow:hidden}
+.hubMeter i{display:block;background:var(--g);height:100%}
+.hubLinks,.hubTabs,.hubPics{margin:18px 0;justify-content:start;gap:18px}
+.hubTabs{gap:5px}
+#alise .hubTabs button{width:auto}
+#alise .hubTask{display:flex;align-items:start;gap:12px;font-size:15px;border-radius:0;border-top:1px solid var(--edge);line-height:1.4;padding:14px 6px}
+.hubTask span{flex:none;display:grid;place-items:center;border:1px solid var(--dim);border-radius:6px;width:20px;height:20px}
+.hubTask[aria-pressed=true] span{background:#147450;color:white;border-color:transparent}
+.hubPics{display:flex;gap:8px;flex-wrap:wrap}
+#alise .hubPics button{width:22%;padding:0;border:0;border-radius:14px}
+.hubPics img{aspect-ratio:1.5;object-fit:cover}
+#hubForm{background:var(--tile);padding:18px;border-radius:18px;margin-top:22px}
+#hubText{width:100%;min-height:108px;padding:13px;font:inherit;resize:vertical;border-radius:12px;border:1px solid var(--edge);margin:12px 0;background:var(--surf);color:var(--text)}
+#alise .hubPrimary,#hubConfirm .hubPrimary{background:#0866c7;color:white;border:none}
+#hubConfirm{max-width:590px;padding:24px}
+#hubConfirm pre,#alise pre,.hubMessage{white-space:pre-wrap;overflow-wrap:anywhere;max-height:52vh;overflow:auto}
+#alise article{padding:16px 0}
+.hubMessage{margin-top:7px}
+#alise .caution{color:#c35a14;font-weight:650}
+@media(max-width:1000px){.hubCards{grid-template-columns:repeat(2,minmax(0,1fr))}.hubGrid{grid-template-columns:180px minmax(0,1fr);gap:18px}}
+@media(max-width:800px){
+.hubGrid{grid-template-columns:minmax(0,1fr)}
+.hubGrid aside{border:0;padding:0}
+#hubChannels,#hubCrew{display:flex;overflow:auto;gap:5px}
+#alise aside button{flex:none;width:auto;white-space:nowrap;background:var(--tile);font-size:14px}
+#alise aside h3{margin:12px 0 6px}
+#hubCounts{grid-template-columns:repeat(3,1fr);margin:14px 0;padding:12px 0}
+#hubCounts b{font-size:23px}
+#hubCounts span{font-size:12px}
+#alise{margin-top:18px}
+.hubCards{gap:10px}
+.hubCards button>div{padding:10px}
+.hubCards strong{font-size:16px}
+.hubCards .hubLine{font-size:12px}
+#alise .hubTabs button{padding:8px}
+}
+@media(max-width:380px){.hubCards{grid-template-columns:1fr}}
+@media(min-width:1221px) and (max-width:1340px){nav{gap:12px}}
+@media(max-width:800px){
+#alise :is(#hubChannels,#hubCrew) button{width:auto;flex:none}
+#alise #hubChannels{display:grid;grid-template-columns:1fr 1fr}
+#alise #hubChannels button{padding:10px 8px}
+#alise #hubCrew{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+#alise #hubCrew button{min-width:0;padding:8px;white-space:normal;overflow-wrap:anywhere}
+#hubCrew .hubInitial{display:none}
+}

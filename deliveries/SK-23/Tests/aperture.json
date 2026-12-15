@@ -1,0 +1,102 @@
+{
+  "frame": "Blender XYZ",
+  "scope": "rest geometry; all triangles opaque including cutouts, no indirect lighting; not engine shadows or daylight simulation",
+  "rows": [
+    {
+      "label": "vertical",
+      "dir": [
+        0,
+        0,
+        1
+      ],
+      "height_m": 0.05,
+      "tests": 159,
+      "occluded": 0,
+      "clear": 159
+    },
+    {
+      "label": "vertical",
+      "dir": [
+        0,
+        0,
+        1
+      ],
+      "height_m": 1.62,
+      "tests": 159,
+      "occluded": 0,
+      "clear": 159
+    },
+    {
+      "label": "warm key",
+      "dir": [
+        -3,
+        -4,
+        5
+      ],
+      "height_m": 0.05,
+      "tests": 159,
+      "occluded": 53,
+      "clear": 106
+    },
+    {
+      "label": "warm key",
+      "dir": [
+        -3,
+        -4,
+        5
+      ],
+      "height_m": 1.62,
+      "tests": 159,
+      "occluded": 35,
+      "clear": 124
+    },
+    {
+      "label": "rim",
+      "dir": [
+        2,
+        3,
+        3
+      ],
+      "height_m": 0.05,
+      "tests": 159,
+      "occluded": 53,
+      "clear": 106
+    },
+    {
+      "label": "rim",
+      "dir": [
+        2,
+        3,
+        3
+      ],
+      "height_m": 1.62,
+      "tests": 159,
+      "occluded": 41,
+      "clear": 118
+    },
+    {
+      "label": "grazing",
+      "dir": [
+        4,
+        0.6,
+        2
+      ],
+      "height_m": 0.05,
+      "tests": 159,
+      "occluded": 33,
+      "clear": 126
+    },
+    {
+      "label": "grazing",
+      "dir": [
+        4,
+        0.6,
+        2
+      ],
+      "height_m": 1.62,
+      "tests": 159,
+      "occluded": 41,
+      "clear": 118
+    }
+  ]
+}

@@ -52,5 +52,59 @@
     "radialPlayerTests": 64,
     "playerRadius_m": 0.32,
     "native": "pending"
+  },
+  "TRE-12_LOD0": {
+    "recipe": {
+      "radius": 0.36,
+      "height": 4.85,
+      "axis": "+Y",
+      "center": [
+        0,
+        2.425,
+        0
+      ]
+    },
+    "standingWoodSectionSamples": 36,
+    "minimumIntersectionDepth_m": 0.068619,
+    "ground_m": 0.0,
+    "radialPlayerTests": 64,
+    "playerRadius_m": 0.32,
+    "native": "pending"
+  },
+  "TRE-12_LOD1": {
+    "recipe": {
+      "radius": 0.36,
+      "height": 4.85,
+      "axis": "+Y",
+      "center": [
+        0,
+        2.425,
+        0
+      ]
+    },
+    "standingWoodSectionSamples": 36,
+    "minimumIntersectionDepth_m": 0.036342,
+    "ground_m": 0.0,
+    "radialPlayerTests": 64,
+    "playerRadius_m": 0.32,
+    "native": "pending"
+  },
+  "TRE-12_LOD2": {
+    "recipe": {
+      "radius": 0.36,
+      "height": 4.85,
+      "axis": "+Y",
+      "center": [
+        0,
+        2.425,
+        0
+      ]
+    },
+    "standingWoodSectionSamples": 36,
+    "minimumIntersectionDepth_m": 0.01856,
+    "ground_m": 0.0,
+    "radialPlayerTests": 64,
+    "playerRadius_m": 0.32,
+    "native": "pending"
   }
 }

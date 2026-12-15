@@ -225,3 +225,175 @@ def finish(g):
     g.export(dict(site='C5',assetId=g.asset,source='SK-23',collision='trunk capsule',capsule=cap,ground='root at origin; keep upright; only adapt the foot to terrain',wind='UV1.x weight, UV1.y phase',material='MAT-17' if cyp else 'MAT-20'))
 if __name__=='__main__' and 'TRE-03' in sys.argv:
     for lod in (0,1,2):cypress(lod)
+
+# Interrupted windward stem: furrowed bole, lightning hollow and a torn open rim.
+SPINE=[
+(0.,0.,0.,.501),(.004,.013,.18,.449),(-.026,.015,.425,.372),
+(-.048,.038,.747,.314),(-.053,.042,.999,.303),(-.016,.056,1.22,.287),
+(.022,.053,1.44,.285),(.063,.018,1.69,.279),(.062,.013,1.96,.26),
+(.029,.013,2.22,.253),(-.046,.016,2.47,.242),(-.151,-.023,2.87,.235),
+(-.226,-.037,3.26,.222),(-.179,-.065,3.77,.207),(-.085,-.024,4.12,.224),
+(.143,.034,4.54,.194),(.165,.061,5.05,.171),(.107,.088,5.48,.151),
+(.014,.167,5.94,.137),(-.021,.214,6.41,.128),(-.086,.202,6.7,.118)]
+def snag_bole(g):
+    ids=[list(range(21)),[0,2,4,6,9,12,14,15,17,18,20],[0,3,6,12,14,15,17,20]][g.lod]
+    k=[20,9,5][g.lod]
+    rows=[];cs=[];u=[];f=[]
+    # Slight spiral, counter-curved at the split. Individual teeth keep a saw-cut out of silhouette.
+    teeth=[.041,.202,.073,.387,.173,.234,.054,.09,.42,.197,.062,.355,.182,.07,.205,.092,.031,.344,.115,.285]
+    for j in ids:
+        x,y,z,rad=SPINE[j];pts=[];tints=[]
+        for i in range(k+1):
+            a=(i%k)*2*pi/k;phi=a-pi/2+.16*sin(z*2.4)+.075*z
+            rr=rad*(1+.095*sin(a*3+.61*z)+.07*cos(a*5+z*.71)+.115*(1-z/7)**6*cos(7*a+.44))
+            raised=.88+.15*cos(5*a+z*.71)+.09*sin(a*7-.83*z)
+            tone=V(.89,.85,.78)*raised*(.60+.42*min(1,z*1.59))
+            if g.lod<2 and 3<=j<=10:
+                d=min(i,k-i)
+                width=[0,0,0,.48,1.29,2.08,2.45,2.07,1.37,.78,.33][j]*(1 if not g.lod else .64)
+                if d<width:
+                    step=min(1,(width-d)*1.23)
+                    rr*=1-(.82 if g.lod==0 else .35)*step
+                    tone*=np.array([.185,.123,.112])**step
+                elif d-width<.8:
+                    rr*=1.08;tone=V(1,.92,.66)
+            if j>15 and a>2.8 and a<5.6:tone*=V(1.19,1.26,1.28)
+            e=teeth[(i%k)*20//k] if j==20 else 0
+            pts.append(V(x+cos(phi)*rr,y+sin(phi)*rr,z+e))
+            tints.append(tone)
+        rows.append(pts);cs.extend(tints);u.extend([(i/k*(1.26 if j<5 else .95),-z*.31) for i in range(k+1)])
+    for j in range(len(rows)-1):
+        for i in range(k):
+            a=j*(k+1)+i;f.extend([(a,a+1,a+k+1),(a+1,a+k+2,a+k+1)])
+    v=np.vstack(rows);ff=np.array(f);N=np.zeros_like(v)
+    cross=np.cross(v[ff[:,1]]-v[ff[:,0]],v[ff[:,2]]-v[ff[:,0]])
+    for j in range(3):np.add.at(N,ff[:,j],cross/np.linalg.norm(cross,axis=1)[:,None])
+    for row in range(len(rows)):
+        i=row*(k+1);N[i]=N[i+k]=N[i]+N[i+k]
+    # Fractured end facets have their own normals, not smoothly averaged across a saw edge.
+    g.block('worn',v[:-(k+1)],u[:-(k+1)],f[:-2*k],cs[:-(k+1)],normal=N[:-(k+1)])
+    for ix in ff[-2*k:]:g.block('worn',v[ix],np.array(u)[ix],[(0,1,2)],np.array(cs)[ix])
+    def cap(key,pts,fc,rgb):
+        uv=[(.5+.466*cos(i*2*pi/k),.5+.466*sin(i*2*pi/k)) for i in range(k)]+[(.5,.5)]
+        g.block(key,pts[:k]+[np.mean(pts[:k],axis=0)],uv,fc,rgb)
+    cap('worn',rows[0],[(k,(i+1)%k,i) for i in range(k)],(.54,.50,.43))
+    if g.lod==2:
+        cap('heart',rows[-1],[(k,i,(i+1)%k) for i in range(k)],(.72,.65,.55));return
+    middle=V(*SPINE[-1][:3]);rim=rows[-1][:-1];inner=[middle+(r-middle)*V(.64,.64,.93) for r in rim]
+    foot=[middle+(r-middle)*V(.17,.17,.02)-Z*.47 for r in rim]
+    # Closed annulus folds inside the trunk into dark exposed wood.
+    for n,(high,low) in enumerate([(rim,inner),(inner,foot)]):
+        uv=[];v=[];t=[];fc=[]
+        for j,row in enumerate([high,low]):
+            for i in range(k+1):
+                v.append(row[i%k]);uv.append((.04+.91*i/k,.02+.96*j))
+                t.append((1.,.94,.84) if not n else (.57,.46,.39) if not j else (.06,.04,.03))
+        for i in range(k):fc.extend([(i,i+1,i+k+1),(i+1,i+k+2,i+k+1)])
+        for idx in np.array(fc):g.block('heart' if not n else 'worn',np.array(v)[idx],np.array(uv)[idx],[(0,1,2)],np.array(t)[idx])
+    cap('worn',foot,[(k,i,(i+1)%k) for i in range(k)],(.05,.03,.02))
+# Primary forks and the site of each independent break, in authoring XYZ.
+FORKS=[
+ [(-.155,-.042,3.65,.136),(-.451,-.096,3.91,.133),(-.628,-.064,4.34,.092),(-.625,-.121,4.81,.078),(-.765,-.214,5.18,.052),(-.957,-.264,5.34,.023)],
+ [(.118,.049,4.64,.15),(.405,.034,4.91,.128),(.565,-.043,5.38,.103),(.522,-.097,6.05,.074),(.68,-.217,6.38,.063),(.884,-.31,6.64,.037)],
+ [(.099,.088,5.49,.118),(.012,.028,5.91,.125),(-.196,-.054,6.26,.095),(-.314,-.104,6.94,.072),(-.281,-.21,7.56,.043),(-.412,-.34,8.,.022)],
+ [(-.144,-.018,2.89,.116),(-.032,-.292,3.21,.101),(.295,-.557,3.32,.087),(.419,-.767,3.57,.061),(.36,-.91,3.96,.04)],
+ [(.141,.022,4.63,.107),(.316,.263,4.88,.092),(.315,.556,5.49,.077),(.503,.721,5.85,.047),(.525,.858,6.11,.026)],
+ [(.056,.019,1.87,.096),(-.155,.303,2.08,.079),(-.243,.563,2.31,.069),(-.477,.793,2.355,.053)],
+ [(-.028,.206,6.389,.084),(-.226,.398,6.63,.073),(-.361,.58,6.799,.054),(-.596,.756,7.056,.041),(-.578,.837,7.326,.021)],
+ [(.062,.015,1.70,.096),(.285,.044,1.81,.092),(.41,-.003,1.88,.075),(.47,-.042,2.025,.064)],
+ [(-.207,-.023,3.172,.143),(-.404,.261,3.353,.11),(-.516,.525,3.733,.086),(-.783,.722,3.907,.066),(-.865,.703,4.116,.037)],
+ [(-.042,.013,.865,.112),(-.257,-.162,1.086,.099),(-.37,-.181,1.173,.089)]
+]
+SPLITS=[
+ [(-.63,-.10,4.654),(-.812,-.033,4.84),(-.816,.249,5.10),(-.799,.318,5.26)],
+ [(-.61,-.05,4.31),(-.718,-.319,4.529),(-.733,-.495,4.73)],
+ [(-.46,-.09,3.95),(-.686,-.146,4.075),(-.887,-.366,4.284),(-.987,-.46,4.59)],
+ [(.567,-.06,5.371),(.756,-.128,5.517),(.865,-.13,5.86),(.996,-.19,5.974)],
+ [(.537,-.093,5.948),(.392,-.309,6.362),(.43,-.495,6.767),(.355,-.62,7.125)],
+ [(.694,-.21,6.358),(.727,-.195,6.8),(.789,-.282,7.017)],
+ [(-.306,-.12,6.978),(-.542,-.129,7.164),(-.684,-.222,7.464),(-.791,-.25,7.553)],
+ [(-.27,-.20,7.50),(-.208,-.16,7.75),(-.11,-.17,7.83)],
+ [(.306,-.562,3.36),(.428,-.746,3.48),(.682,-.891,3.675),(.808,-.926,3.94)],
+ [(.31,.534,5.449),(.241,.701,5.76),(.035,.79,5.93),(-.055,.824,6.21)],
+ [(-.382,.588,6.807),(-.279,.679,7.127),(-.363,.796,7.36)],
+ [(-.521,.521,3.736),(-.526,.716,4.07),(-.578,.866,4.288)],
+ [(.018,.028,5.954),(-.157,-.156,6.295),(-.171,-.31,6.508),(-.35,-.41,6.77)],
+ [(-.56,.74,7.025),(-.777,.82,7.23),(-.812,.796,7.446)],
+ [(.43,-.495,6.767),(.359,-.702,6.835),(.257,-.777,6.968)],
+ [(-.639,-.201,7.35),(-.648,-.104,7.524),(-.691,-.086,7.634)]
+]
+def shelf(g,at,rad,ang,k):
+    # A dark ochre upper cuticle, layered lip and pale pore surface.
+    a=UP(ang);b=UP(ang+.5*pi)
+    rows=[(.29,-.165,(.48,.26,.16)),(.84,-.089,(.89,.69,.5)),(1.,-.01,(1.,.99,.78)),(.897,.102,(1.,.58,.24)),(.45,.21,(.62,.334,.19))]
+    if g.lod:rows=rows[::2]
+    pts=[];uv=[];faces=[];tint=[]
+    for j,(s,z,c) in enumerate(rows):
+        for i in range(k+1):
+            t=2*pi*(i%k)/k;u=cos(t);v=sin(t)
+            r=rad*s*(.94+.043*sin(5*t)+.021*sin(7*t))
+            pts.append(at+a*(u*r*.74)+b*v*r+Z*rad*(z-.083*u+.045*sin(3*t)))
+            uv.append((i/k,.14+j/(len(rows)-1)*.72));tint.append(c)
+            q=j*(k+1)+i
+            if i<k and j<len(rows)-1:faces.extend([(q,q+1,q+k+1),(q+1,q+k+2,q+k+1)])
+    g.block("heart",pts,uv,faces,tint)
+    for j in [0,len(rows)-1]:
+        first=j*(k+1);fc=[(k,i,(i+1)%k) if j else (k,(i+1)%k,i) for i in range(k)]
+        u=[(.5+.478*cos(2*pi*i/k),.5+.478*sin(2*pi*i/k)) for i in range(k)]+[(.5,.5)]
+        g.block("heart",pts[first:first+k]+[np.mean(pts[first:first+k],axis=0)],u,fc,tint[first])
+def cavity(g,centre,rad,ang,lift,k):
+    # Subtly raised collar surrounding a woodpecker excavation.
+    outward=UP(ang);side=UP(ang+pi*.5)
+    pts=[];col=[];uv=[];faces=[]
+    profile=[(.84,-1.22,(.51,.48,.43)),(1.18,.20,(.70,.64,.50)),(.92,.53,(1.,.95,.80)),(.65,.52,(.41,.30,.19)),(.52,.11,(.06,.04,.025))]
+    for j,(r,depth,c) in enumerate(profile):
+        for i in range(k+1):
+            phi=2*pi*(i%k)/k
+            shape=sin(3*phi+ang)*.084+1
+            pts.append(centre+outward*rad*depth+side*rad*r*cos(phi)*shape+Z*rad*r*sin(phi)*lift)
+            uv.append((i/k,.064+.214*j));col.append(c)
+            x=j*(k+1)+i
+            if j<len(profile)-1 and i<k:
+                faces.extend([(x,x+1,x+k+1),(x+1,x+k+2,x+k+1)])
+    g.block('worn',pts,uv,faces,col)
+    for j in [0,len(profile)-1]:
+        first=j*(k+1);f=[(k,i,(i+1)%k) if j else (k,(i+1)%k,i) for i in range(k)]
+        u=[(.5+.45*cos(2*pi*i/k),.5+.45*sin(2*pi*i/k)) for i in range(k)]+[(.5,.5)]
+        g.block('worn',pts[first:first+k]+[np.mean(pts[first:first+k],axis=0)],u,f,col[first])
+def fracture(g,stick,i):
+    r=random.Random(963+i)
+    end=V(*stick[-1][:3]);base=V(*stick[-2][:3]);R=stick[-1][-1]
+    d=unit(end-base);x=unit(np.cross(d,Y));y=np.cross(d,x)
+    for j in range(3):
+        a=j*pi*.668+r.uniform(-.35,.35);side=x*cos(a)+y*sin(a)
+        root=end+R*(side*.52-d*.84)
+        tip=end+R*(side*.98+d*r.uniform(.71,2.89))
+        pipe(g,'heart',[root,mix(root,tip,.43),tip],[.46*R,.27*R,.045*R],3,82+i*19+j,(.91,.84,.78),style='twig')
+
+
+def snag(lod):
+    g=Build('TRE-12',lod)
+    snag_bole(g);roots(g,'worn',.331,1.14,(10,5,0)[lod],872)
+    for j,row in enumerate(FORKS):
+        if lod==2 and j not in [0,1,2,3,4,6]:continue
+        take=([*range(len(row))],sorted(set([0,len(row)//2,len(row)-1]+([1,len(row)-2] if j<3 else []))),[0,len(row)-1])[lod]
+        verts=[V(*row[k][:3]) for k in take];rs=[row[k][-1] for k in take]
+        if lod==2:rs[-1]=.053
+        pipe(g,'worn',verts,rs,(8,5,3)[lod],104+j,(.98,.93,.89),style="twig",dead=True)
+    if not lod:
+        for j in [0,1,2,3,4,5,6,7,8,9]:fracture(g,FORKS[j],j)
+    for j,row in enumerate(SPLITS):
+        if lod==2 or (lod==1 and j not in [0,4,6,8,9]):continue
+        take=[*range(len(row))] if not lod else [0,1,len(row)-1]
+        pipe(g,'worn',[V(*row[i]) for i in take],np.linspace(.057 if j<11 else .038,.012,len(take)),(5,3)[lod],720+j,(.88,.90,.79),style="twig",dead=True)
+    shelves=[((-.22,-.212,.72),.199,-2.16),((-.249,-.187,.562),.139,-2.48),((-.20,-.308,.441),.117,-1.85),((.279,-.115,1.356),.159,-.649),((.279,-.176,1.495),.094,-.75),((-.367,.061,2.969),.112,2.91),((.091,.34,1.33),.146,1.57)]
+    for j,(at,r,a) in enumerate(shelves):
+        if lod==2 or (lod and j not in [0,3]):continue
+        shelf(g,V(*at),r,a,(14,6)[lod])
+    pits=[((-.096,-.213,2.49),.096,-1.79,1.52),((-.146,-.23,2.731),.044,-1.70,1.39),((-.413,.024,3.465),.102,2.97,1.76),((.182,.304,1.779),.081,1.12,1.42),((.298,-.035,4.858),.076,-.65,1.69)]
+    for j,(pos,rad,angle,lift) in enumerate(pits):
+        if lod==2 or (lod and j not in [0,2]):continue
+        cavity(g,V(*pos),rad,angle,lift,10 if lod==0 else 5)
+    g.fit(2,2,8);finish(g)
+if __name__=='__main__' and 'TRE-12' in sys.argv:
+    for lod in (0,1,2):snag(lod)

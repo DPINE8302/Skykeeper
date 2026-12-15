@@ -11,7 +11,7 @@ def measure(p):
     m,tex,v,f=next(read(p))
     assert m['name'] in ('MAT-20_worn','MAT-20_trunk')
     w=v['POSITION'][f]
-    # For every standing slice, closed sections must wrap the local axis; test an asymmetric ray.
+    # For every standing slice, at least one wood edge must penetrate the trunk tube.
     margins=[]
     for row in np.arange(.38,1.82,.04):
         pts=[]

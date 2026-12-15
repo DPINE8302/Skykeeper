@@ -1,5 +1,5 @@
 # SK-35 • Two layers of Cloudwood
-**Fern · Batch 06 · #63 · v001**. Two C5 source candidates ready for CORE review. Website transfer/readback pending with Alise.
+**Fern · Batch 06 · #63 · v001**. Two C5 source candidates ready for CORE review. [OneDrive website fresh download](https://github.com/DPINE8302/Skykeeper/issues/63#issuecomment-7745413050) verified byte-for-byte by Alise.
 
 ![Two layers of Cloudwood](Preview/SK-35_Showcase.jpg)
 
@@ -19,3 +19,4 @@
 - [Manifest](v001.json) · 26,631,957 bytes · SHA-256 `ae2c722b839351647cb993146a6abea91b619c3864b3a5fe34dd1da2891f4395`. Fresh extraction checked 83 hashes and repeated master reopen and bank tests.
 
 **CORE**: native capsule, terrain and branch clearance, alpha mips, crossfades, wind, URP and Mac pending. No actual site placement, Heart Tree change or self-approval.
+

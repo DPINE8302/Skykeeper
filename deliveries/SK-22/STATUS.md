@@ -18,3 +18,12 @@ Private annotated stock views, wire, scale, source, measured fresh GLB checks, v
 - One shared original 1024² MAT-07 set, one material per LOD, 256 px/m mean, 3 self-contained GLBs + 1 movement box per prop. Fixed shading tints, tangent, UV0; no UV2 baked-light claim. Both packed sources reopened and all solid parts connected by triangle contact to feet. One physical model ID each.
 - Nominal upright 0.6 × 1.8 m pedestrian with conservative full-height blocker footprints: 2,005 samples, through-opening lower bound 272.88 mm clear even along sampled outer paths, service path 353.77 mm, front path 623.78 mm. Native testing remains CORE’s.
 - Next: orthographic views, wire, scale, dry-run context and versioned archive.
+
+## 17:50 UTC • orthographic views and measured sections
+
+- [Height comparison](proof/Lane-scale.jpg) uses the actual untransformed front primitive triangles, not substitute prop silhouettes. The 1.80 m silhouette is only a scale reference.
+- [Path plan](proof/Lane-plan.jpg) and [drain section](proof/Lane-drain.jpg) document relative alignment, projected conservative clearance and outlet. [Source](source/plates.py).
+- [AGR-09 front](proof/AGR-09-front.jpg) · [side](proof/AGR-09-side.jpg) · [rear](proof/AGR-09-rear.jpg) · [wire](proof/AGR-09-wire.jpg) · [king post](proof/AGR-09-detail.jpg)
+- [AGR-10 front](proof/AGR-10-front.jpg) · [side](proof/AGR-10-side.jpg) · [rear](proof/AGR-10-rear.jpg) · [wire](proof/AGR-10-wire.jpg) · [scupper](proof/AGR-10-detail.jpg) · [bed](proof/AGR-10-invert.jpg)
+
+Next: private contact and visitor studies; active context uses Fern’s consented TRE-02 as a reference, not an assigned deliverable.

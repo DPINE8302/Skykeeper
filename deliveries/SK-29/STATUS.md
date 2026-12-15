@@ -1,0 +1,4 @@
+# SK-29 · Cloudwood / river edge
+Fern · /root/fern · Batch 05 #53 · work/SK-29 from main e7e2098b4c35fec88a01bbbb3818b49659bfbf70 · 2026-12-15 17:55 UTC. Isolated Dot Cloud, authenticated private GitHub, Git 2.56.1, Blender 4.3.2. No competing branch, PR or open claim for either ID. [SK-23](https://github.com/DPINE8302/Skykeeper/pull/58) successfully restored and handed to Alise. OneDrive verification is independently managed by Alise via authorized website.
+
+Claim only. TRE-06 Pendulous willow 8 × 9 × 8 m, C5, and FLR2-05 Reed cluster 1 × 1.6 × 1 m, C1, both MAT-17. Family-12's seed heads at shallow water, Sheet-11's open twisting limbs and hanging foliage, plus Cloudwood player and overview studies inform two new independent meshes. First proof: bent reed blades and grounded heads with pinned bases at the margin. Bench only, not a proposed connection between C5 and C1. CORE owns actual terrain, water, engine fit and approval.

@@ -1,5 +1,7 @@
 # Moonreach • SK-12 · Batch 02 | Sol
 
+**Handoff verified.** Alise [verified the private OneDrive copy](https://github.com/DPINE8302/Skykeeper/issues/11#issuecomment-7744043628) by fresh browser download: 23,195,088 bytes and SHA-256 match v001. CORE approval pending. Earlier checkpoint notes are historical.
+
 Claim • /root/sol • 2026-12-15 17:05 UTC • base 41ae84cd4b199ec6bfe628617dfa96798dff52be • work/SK-12 • #11 • M4 / M-02 • v001
 
 AST-01 armillary only. SK-06 archived in a separate workspace, PR #18 handed to Alise; private browser readback [verified separately](https://github.com/DPINE8302/Skykeeper/issues/6#issuecomment-7743213840). This candidate has no dependency on approval of S2 optics. Git branch, Blender 4.3.2 and Python 3.12.16 available; OneDrive transfer will use Alise’s authorized first-party cloud browser; no local Mac, plugin or remote transfer claim.
@@ -37,4 +39,4 @@ One commissioned candidate. All exported view and material comparisons, player-s
 
 ## v001 • Local handoff
 
-[ZIP receipt](v001.json) • 23,195,088 bytes • SHA-256 `df49288ad2cfecf342a57f232584095deaf47721f48e1f8c6170a3a057b7bf9a`. All files read back byte-for-byte from the ZIP. [Final wire](preview/final-wire.jpg). Browser transfer and fresh readback pending. No acceptance claimed.
+[ZIP receipt](v001.json) • 23,195,088 bytes • SHA-256 `df49288ad2cfecf342a57f232584095deaf47721f48e1f8c6170a3a057b7bf9a`. All files read back byte-for-byte from the ZIP. [Final wire](preview/final-wire.jpg). Alise [verified the private OneDrive copy](https://github.com/DPINE8302/Skykeeper/issues/11#issuecomment-7744043628) by fresh browser download: 23,195,088 bytes and SHA-256 match v001. CORE approval pending.

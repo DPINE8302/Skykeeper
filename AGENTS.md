@@ -11,3 +11,7 @@ Read README.md, coordination/work-orders.md and the relevant worklane before sta
 Use isolated checkouts. Keep Unity changes with matching metadata. Record test commands, evidence, unresolved risks and the next step in the same branch. Submit a pull request. One integrator reviews cross-lane changes. Work is only shared once pushed. A cloud test cannot establish native Mac performance.
 
 Everything under docs/ is public. Keep secrets, personal information, private discussions, proprietary third-party files, production libraries and builds out of the site. Only put approved public references in docs/art. Keep private status notes in worklanes. Use the same RF and site IDs in code and on the site.
+
+## SK-01 through SK-06
+
+For these six asset orders use coordination/batch-01/README.md and docs/briefs/SK-NN.md. The SK branch and deliveries/SK-NN/ record replace the RF branch and worklane for this batch only. Read the issue before claiming. Private GitHub issues own live status. The public site holds briefs only.

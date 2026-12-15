@@ -5,3 +5,5 @@
 The public website is served from `docs/` on `main`. Keep private notes outside that directory. Use one branch per work order. Local and cloud agents follow [AGENTS.md](AGENTS.md). A merge into main can publish changes. Check the public diff before merging.
 
 Use `python3 -m http.server 8080 --directory docs` locally and open http://localhost:8080/. The atlas includes the proposed world, scene shots, buildings, parts, materials, story, delivery plan and downloadable technical data. The game still needs implementation and Unity validation.
+
+[Start the six 3D orders](coordination/batch-01/README.md) · [Shared discussion](https://github.com/DPINE8302/Skykeeper/issues/7)

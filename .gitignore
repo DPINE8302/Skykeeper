@@ -10,3 +10,7 @@ Logs/
 Builds/
 node_modules/
 __pycache__/
+
+/deliveries/**/*.blend*
+/deliveries/**/*.glb
+/deliveries/**/*.fbx

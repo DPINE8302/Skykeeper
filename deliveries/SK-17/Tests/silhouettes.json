@@ -1,0 +1,72 @@
+{
+  "FLR2-09": {
+    "0": {
+      "LOD0": {
+        "pixels": 30459,
+        "IoUvsNear": 1.0,
+        "areaRatioVsNear": 1.0
+      },
+      "LOD1": {
+        "pixels": 26859,
+        "IoUvsNear": 0.6862,
+        "areaRatioVsNear": 0.8818
+      },
+      "LOD2": {
+        "pixels": 32132,
+        "IoUvsNear": 0.6876,
+        "areaRatioVsNear": 1.0549
+      }
+    },
+    "45": {
+      "LOD0": {
+        "pixels": 30095,
+        "IoUvsNear": 1.0,
+        "areaRatioVsNear": 1.0
+      },
+      "LOD1": {
+        "pixels": 26785,
+        "IoUvsNear": 0.7146,
+        "areaRatioVsNear": 0.89
+      },
+      "LOD2": {
+        "pixels": 32171,
+        "IoUvsNear": 0.703,
+        "areaRatioVsNear": 1.069
+      }
+    },
+    "90": {
+      "LOD0": {
+        "pixels": 29338,
+        "IoUvsNear": 1.0,
+        "areaRatioVsNear": 1.0
+      },
+      "LOD1": {
+        "pixels": 25673,
+        "IoUvsNear": 0.7348,
+        "areaRatioVsNear": 0.8751
+      },
+      "LOD2": {
+        "pixels": 31898,
+        "IoUvsNear": 0.6478,
+        "areaRatioVsNear": 1.0873
+      }
+    },
+    "145": {
+      "LOD0": {
+        "pixels": 29319,
+        "IoUvsNear": 1.0,
+        "areaRatioVsNear": 1.0
+      },
+      "LOD1": {
+        "pixels": 25797,
+        "IoUvsNear": 0.6821,
+        "areaRatioVsNear": 0.8799
+      },
+      "LOD2": {
+        "pixels": 31938,
+        "IoUvsNear": 0.6332,
+        "areaRatioVsNear": 1.0893
+      }
+    }
+  }
+}

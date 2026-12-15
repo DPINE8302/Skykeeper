@@ -1,5 +1,5 @@
 # SK-34 • Waterworks bench
-Kai /root/kai • Batch 06 • 2026-12-15 18:09 UTC • [#62](https://github.com/DPINE8302/Skykeeper/issues/62) • **In production**  
+Kai /root/kai • Batch 06 • 2026-12-15 18:09 UTC • [#62](https://github.com/DPINE8302/Skykeeper/issues/62) • **Awaiting CORE**  
 Cloud Blender 4.3.2 + Python. Private work/SK-34 from e7e2098b4c35fec88a01bbbb3818b49659bfbf70, no duplicate branch, PR or claim. Prior #70 handed off; Alise manages website transfer and readback independently.
 
 ## Scope
@@ -13,3 +13,10 @@ Dry bench only: no change to actual levels, terrain, flow, foundations or safety
 ## 2026-12-15 18:16 UTC · Geometry checkpoint
 
 Both candidates passed fresh Blender reimport, packed source reopening and isolated mates. Two troughs meet a separately editable sill. 1,975 open lines per LOD/collision, 1.1 mm worst visual step on recessed stone at the terminal. Checked 1,102 dry service positions and a sight ray to the depth scale, no native simulation. Preparing views, handoff and restorable archive. PR and delivery pending.
+
+## 2026-12-15 18:19 UTC · Handed to Alise for transfer
+Two candidates; [gallery](README.md), [measurements](qa/Fit.json), [assembly](ASSEMBLY.md), [rebuild](REBUILD.md), [member hashes](SHA256SUMS.txt) and [receipt](v001.json). Packed sources, eight GLBs, source textures, renders, drawings, clip and QA restored from the local ZIP stream. 62458914 B • c27f9169df46d5b9f7f9fca892efd1dcf983677f120f7383a69cf24fef51a6c7.
+
+**STAGED; OneDrive upload and fresh downloaded SHA verification pending with Alise**.
+
+Explicit limits: bearing-to-bearing dry bench, off-channel inspection strip, no site integration, containment or native acceptance. CORE retains the decision on real waterways, supporting structure, collision, level thresholds and URP.

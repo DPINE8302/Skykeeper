@@ -1,0 +1,183 @@
+{
+  "id": "BRG-07",
+  "editor": "4.3.2",
+  "units": "RH glTF +Y up +Z toward terminal, metres",
+  "purpose": "Rigid geometry reimport, not Unity, fluid simulation or placement.",
+  "LOD0": {
+    "file": "BRG-07.glb",
+    "sha256": "18794b34517ddb0094c7f30d7359764a2f05bf5a4450fdae84e8d7aaeff5d352",
+    "XYZ": [
+      3.0,
+      0.4,
+      0.5
+    ],
+    "limits": [
+      [
+        -1.5,
+        0.0,
+        -0.25
+      ],
+      [
+        1.5,
+        0.4,
+        0.25
+      ]
+    ],
+    "triangles": 1220,
+    "images": 3,
+    "materials": 1,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "uv0_texels_per_m_mean": 512.0,
+    "zero_area_faces": 0,
+    "zero_area_uv": 0,
+    "external_files": 0,
+    "sockets": {
+      "SOCKET_INVERT_DOWN": [
+        0.0,
+        0.4,
+        0.25
+      ],
+      "SOCKET_INVERT_UP": [
+        0.0,
+        0.4,
+        -0.25
+      ],
+      "SOCKET_RAIL_E_DOWN": [
+        1.222,
+        0.0,
+        0.25
+      ],
+      "SOCKET_RAIL_E_UP": [
+        1.222,
+        0.0,
+        -0.25
+      ],
+      "SOCKET_RAIL_W_DOWN": [
+        -1.222,
+        0.0,
+        0.25
+      ],
+      "SOCKET_RAIL_W_UP": [
+        -1.222,
+        0.0,
+        -0.25
+      ]
+    },
+    "invert": {
+      "vertical_rays": 3721,
+      "min_y": 0.3991,
+      "max_y": 0.4
+    },
+    "bearing_contacts": 798
+  },
+  "LOD1": {
+    "file": "BRG-07_LOD1.glb",
+    "sha256": "84be587a9cd19650e88cd7426b53488dde65e0d9675ae79e4eb24cc81c8b7654",
+    "XYZ": [
+      3.0,
+      0.4,
+      0.5
+    ],
+    "limits": [
+      [
+        -1.5,
+        0.0,
+        -0.25
+      ],
+      [
+        1.5,
+        0.4,
+        0.25
+      ]
+    ],
+    "triangles": 388,
+    "images": 3,
+    "materials": 1,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "uv0_texels_per_m_mean": 512.0,
+    "zero_area_faces": 0,
+    "zero_area_uv": 0,
+    "external_files": 0,
+    "invert": {
+      "vertical_rays": 3721,
+      "min_y": 0.4,
+      "max_y": 0.4
+    },
+    "bearing_contacts": 798
+  },
+  "LOD2": {
+    "file": "BRG-07_LOD2.glb",
+    "sha256": "1bc5d798f2dfcf40c63e9687696e3141d18068fefae0f95c4495c494b0b0067f",
+    "XYZ": [
+      3.0,
+      0.4,
+      0.5
+    ],
+    "limits": [
+      [
+        -1.5,
+        0.0,
+        -0.25
+      ],
+      [
+        1.5,
+        0.4,
+        0.25
+      ]
+    ],
+    "triangles": 72,
+    "images": 3,
+    "materials": 1,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "uv0_texels_per_m_mean": 512.0,
+    "zero_area_faces": 0,
+    "zero_area_uv": 0,
+    "external_files": 0,
+    "invert": {
+      "vertical_rays": 3721,
+      "min_y": 0.4,
+      "max_y": 0.4
+    },
+    "bearing_contacts": 798
+  },
+  "collider": {
+    "file": "BRG-07_Collision.glb",
+    "sha256": "554bccb34e50fe1ae8059c97efd0301e5fdc467c2aaf57d58662d63e1e4fa7b0",
+    "XYZ": [
+      3.0,
+      0.4,
+      0.5
+    ],
+    "limits": [
+      [
+        -1.5,
+        0.0,
+        -0.25
+      ],
+      [
+        1.5,
+        0.4,
+        0.25
+      ]
+    ],
+    "triangles": 12
+  }
+}

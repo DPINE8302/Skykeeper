@@ -1,0 +1,134 @@
+{
+  "room": "M-09",
+  "order": "Receiving > Repair > Felt table",
+  "body_radius": 0.32,
+  "wall_half": 0.1,
+  "schematic_centres": {
+    "FUR-01": [
+      3,
+      12.66
+    ],
+    "FUR-07": [
+      1.46,
+      12.66
+    ],
+    "FUR-09": [
+      0.42,
+      13.24
+    ],
+    "LMP-03": [
+      1.46,
+      12.66
+    ]
+  },
+  "table_scope_centre": [
+    3,
+    12.72
+  ],
+  "station": [
+    3,
+    13.495
+  ],
+  "axis_on_bare_table": 1.057,
+  "standing_riser": 0.5549999999999999,
+  "final_axis": 1.612,
+  "reach_to_rim": 0.4749999999999986,
+  "clear_to_edge": 0.08700000000000002,
+  "wall_clearance": 0.33,
+  "fixture_clearance": 0.06499999999999978,
+  "object_to_object": 0.41500000000000004,
+  "object_to_wall": 0.11999999999999997,
+  "room_path_length": 29.994999999999997,
+  "segments": [
+    {
+      "start": [
+        19.5,
+        0
+      ],
+      "end": [
+        19.5,
+        9
+      ],
+      "wallAndObjectBodyMargin": [
+        0.33,
+        15.606835843945902
+      ],
+      "length": 9.0
+    },
+    {
+      "start": [
+        19.5,
+        9
+      ],
+      "end": [
+        19.5,
+        10.5
+      ],
+      "wallAndObjectBodyMargin": [
+        0.33,
+        15.373441305207725
+      ],
+      "length": 1.5
+    },
+    {
+      "start": [
+        19.5,
+        10.5
+      ],
+      "end": [
+        6,
+        10.5
+      ],
+      "wallAndObjectBodyMargin": [
+        0.33,
+        2.388154353060402
+      ],
+      "length": 13.5
+    },
+    {
+      "start": [
+        6,
+        10.5
+      ],
+      "end": [
+        4.76,
+        10.5
+      ],
+      "wallAndObjectBodyMargin": [
+        0.33,
+        1.594079413190582
+      ],
+      "length": 1.2400000000000002
+    },
+    {
+      "start": [
+        4.76,
+        10.5
+      ],
+      "end": [
+        4.76,
+        13.495
+      ],
+      "wallAndObjectBodyMargin": [
+        0.8200000000000001,
+        0.5399999999999998
+      ],
+      "length": 2.994999999999999
+    },
+    {
+      "start": [
+        4.76,
+        13.495
+      ],
+      "end": [
+        3,
+        13.495
+      ],
+      "wallAndObjectBodyMargin": [
+        0.8200000000000001,
+        0.06499999999999978
+      ],
+      "length": 1.7599999999999998
+    }
+  ]
+}

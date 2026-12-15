@@ -1,0 +1,182 @@
+{
+  "AST04": {
+    "mount": 1.606,
+    "front_observer_Z": 0.565,
+    "touch_height": 0.9120000000000001,
+    "reach_Z": 0.5179999999999999,
+    "body_to_face": 0.14499999999999993,
+    "full_read_observer_Z": 2.1,
+    "full_read_required_vertical_degrees": 41.41318427401888
+  },
+  "AST06": {
+    "table": 0.8,
+    "axis_on_table": 1.057,
+    "standing_floor": 1.355,
+    "standing_lift": 0.5549999999999999,
+    "standing_eye": 1.612,
+    "seated_floor": 0.963,
+    "seated_lift": 0.16299999999999992,
+    "seated_eye": 1.22,
+    "stool": 0.46,
+    "removed_top": 0.392,
+    "stool_table_gap": 0.15999999999999942,
+    "posture_eye_delta": 0.76
+  },
+  "reading": [
+    "mark",
+    "visibleStrokeCentres",
+    "totalStrokeCentres"
+  ],
+  "AST04_front": [
+    [
+      12,
+      7,
+      7
+    ],
+    [
+      1,
+      2,
+      2
+    ],
+    [
+      2,
+      5,
+      5
+    ],
+    [
+      3,
+      5,
+      5
+    ],
+    [
+      4,
+      4,
+      4
+    ],
+    [
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6
+    ],
+    [
+      7,
+      3,
+      3
+    ],
+    [
+      8,
+      7,
+      7
+    ],
+    [
+      9,
+      6,
+      6
+    ],
+    [
+      10,
+      8,
+      8
+    ],
+    [
+      11,
+      4,
+      4
+    ]
+  ],
+  "AST06_eye": [
+    [
+      24,
+      9,
+      9
+    ],
+    [
+      3,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6
+    ],
+    [
+      9,
+      6,
+      6
+    ],
+    [
+      12,
+      7,
+      7
+    ],
+    [
+      15,
+      7,
+      7
+    ],
+    [
+      18,
+      9,
+      9
+    ],
+    [
+      21,
+      7,
+      7
+    ]
+  ],
+  "AST06_detail": [
+    [
+      24,
+      9,
+      9
+    ],
+    [
+      3,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6
+    ],
+    [
+      9,
+      6,
+      6
+    ],
+    [
+      12,
+      7,
+      7
+    ],
+    [
+      15,
+      7,
+      7
+    ],
+    [
+      18,
+      9,
+      9
+    ],
+    [
+      21,
+      7,
+      7
+    ]
+  ],
+  "detail_from_root": [
+    0,
+    0.68,
+    0.348
+  ],
+  "limits": "Numbers on LOD0. Static tabletop bridge on zero, scale to chosen major mark. Disc cursor to each point, sky parked. Visibility samples, not readability guarantee."
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "file": "AST-04.blend",
+    "mesh_nodes": 3,
+    "packed_bitmaps": 12,
+    "missing": []
+  },
+  {
+    "file": "AST-06.blend",
+    "mesh_nodes": 3,
+    "packed_bitmaps": 12,
+    "missing": []
+  },
+  {
+    "file": "Meridian-Review.blend",
+    "mesh_nodes": 274,
+    "packed_bitmaps": 22,
+    "missing": []
+  }
+]

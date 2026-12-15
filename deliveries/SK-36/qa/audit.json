@@ -1,0 +1,220 @@
+[
+  {
+    "file": "AST-04_LOD0.glb",
+    "sha256": "9f64f6ab8ffba7bddd374489e3fde8ca44414bb952173e27bcccb08c66c764ef",
+    "triangles": 13952,
+    "surfaces": {
+      "MAT-04 | Brass": 5088,
+      "MAT-04 | Burnish": 3908,
+      "MAT-03 | Lapis": 1000,
+      "MAT-01 | Ashlar": 128,
+      "MAT-08 | Bronze": 1748,
+      "MAT-27 | Opal": 2080
+    },
+    "images": 12,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 511.66,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "Turn | Cursor_Z",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Fixed | Crown register",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | Sky_Z",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  },
+  {
+    "file": "AST-04_LOD1.glb",
+    "sha256": "0a8c0ff4335654612bd7c65818cb4dca7b497dc8dd28282b1fa363479bddd707",
+    "triangles": 4636,
+    "surfaces": {
+      "MAT-04 | Brass": 1688,
+      "MAT-04 | Burnish": 1480,
+      "MAT-03 | Lapis": 104,
+      "MAT-01 | Ashlar": 80,
+      "MAT-08 | Bronze": 636,
+      "MAT-27 | Opal": 648
+    },
+    "images": 12,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 511.87,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "Turn | Cursor_Z.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Fixed | Crown register.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | Sky_Z.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  },
+  {
+    "file": "AST-04_LOD2.glb",
+    "sha256": "7ff7882c9721c369b780a2e0146605f33eaa72422c9a03207129d82f704a2200",
+    "triangles": 1088,
+    "surfaces": {
+      "MAT-04 | Brass": 240,
+      "MAT-04 | Burnish": 672,
+      "MAT-01 | Ashlar": 48,
+      "MAT-08 | Bronze": 112,
+      "MAT-03 | Lapis": 16
+    },
+    "images": 10,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 512.31,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "Turn | Cursor_Z.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Fixed | Crown register.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | Sky_Z.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  },
+  {
+    "file": "AST-06_LOD0.glb",
+    "sha256": "c8553b7352a04587395e14c36b73cfb14a341f1c80416a77c035ffe0855a44a5",
+    "triangles": 12748,
+    "surfaces": {
+      "MAT-04 | Brass": 3996,
+      "MAT-08 | Bronze": 2848,
+      "MAT-04 | Burnish": 3456,
+      "MAT-03 | Lapis": 1536,
+      "MAT-01 | Ashlar": 912
+    },
+    "images": 10,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 511.92,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "Turn | Bridge_Y",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Fixed | Felt foot",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | Scale_Y",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  },
+  {
+    "file": "AST-06_LOD1.glb",
+    "sha256": "66928193a925043c5c383ea6b7be82f1f0c40e90519409f1fd3012c5926e6c6a",
+    "triangles": 3344,
+    "surfaces": {
+      "MAT-04 | Brass": 1040,
+      "MAT-08 | Bronze": 408,
+      "MAT-04 | Burnish": 1008,
+      "MAT-03 | Lapis": 760,
+      "MAT-01 | Ashlar": 128
+    },
+    "images": 10,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 511.34,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "Turn | Bridge_Y.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Fixed | Felt foot.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | Scale_Y.001",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  },
+  {
+    "file": "AST-06_LOD2.glb",
+    "sha256": "c520c27a8e256db86bb9d4632962cf83be066c9d68819c2c3105f3750717a461",
+    "triangles": 1020,
+    "surfaces": {
+      "MAT-04 | Brass": 424,
+      "MAT-08 | Bronze": 172,
+      "MAT-04 | Burnish": 272,
+      "MAT-03 | Lapis": 104,
+      "MAT-01 | Ashlar": 48
+    },
+    "images": 10,
+    "externalRefs": 0,
+    "texelsPerM_weighted": 512.34,
+    "degenerate": 0,
+    "badNormals": 0,
+    "badTangents": 0,
+    "backwardsNormals": 0,
+    "shells": [
+      {
+        "name": "Turn | Bridge_Y.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Fixed | Felt foot.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      },
+      {
+        "name": "Turn | Scale_Y.002",
+        "boundaryEdgesAt1um": 0,
+        "coincidentEdgesAt1um": 0
+      }
+    ]
+  }
+]

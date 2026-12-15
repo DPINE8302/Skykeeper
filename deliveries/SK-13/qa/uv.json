@@ -1,0 +1,100 @@
+{
+  "SHP-09_Wheel_LOD0": {
+    "triangles": 10352,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.5,
+      "slate": 512.0,
+      "oak": 512.11
+    }
+  },
+  "SHP-09_Seat_LOD0": {
+    "triangles": 1604,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.5,
+      "slate": 512.17,
+      "oak": 514.52,
+      "teal": 512.0
+    }
+  },
+  "SHP-09_Wheel_LOD1": {
+    "triangles": 4248,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.5,
+      "slate": 512.0,
+      "oak": 512.12
+    }
+  },
+  "SHP-09_Seat_LOD1": {
+    "triangles": 756,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.5,
+      "slate": 512.67,
+      "oak": 514.73,
+      "teal": 512.0
+    }
+  },
+  "SHP-09_Wheel_LOD2": {
+    "triangles": 1224,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.5,
+      "slate": 512.0,
+      "oak": 512.11
+    }
+  },
+  "SHP-09_Seat_LOD2": {
+    "triangles": 176,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.5,
+      "oak": 514.73,
+      "teal": 512.0
+    }
+  },
+  "SHP-12_Loop_LOD0": {
+    "triangles": 1364,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.6
+    }
+  },
+  "SHP-12_Cage_LOD0": {
+    "triangles": 8968,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.52
+    }
+  },
+  "SHP-12_Loop_LOD1": {
+    "triangles": 560,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.87
+    }
+  },
+  "SHP-12_Cage_LOD1": {
+    "triangles": 4452,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.57
+    }
+  },
+  "SHP-12_Loop_LOD2": {
+    "triangles": 168,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 513.29
+    }
+  },
+  "SHP-12_Cage_LOD2": {
+    "triangles": 1756,
+    "UV1_positive_area_overlap_pairs": 0,
+    "UV0_median_area_equivalent_px_per_m": {
+      "brass": 512.69
+    }
+  }
+}

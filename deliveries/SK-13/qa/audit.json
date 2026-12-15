@@ -1,0 +1,84 @@
+{
+  "SHP-09_Collision.glb": {
+    "triangles": 100,
+    "primitives": 3,
+    "material_count": 1,
+    "embedded_images": 0
+  },
+  "SHP-09_LOD0.glb": {
+    "triangles": 11956,
+    "primitives": 12,
+    "material_count": 7,
+    "embedded_images": 4
+  },
+  "SHP-09_LOD1.glb": {
+    "triangles": 5004,
+    "primitives": 12,
+    "material_count": 7,
+    "embedded_images": 4
+  },
+  "SHP-09_LOD2.glb": {
+    "triangles": 1400,
+    "primitives": 10,
+    "material_count": 7,
+    "embedded_images": 4
+  },
+  "SHP-09_Motion.glb": {
+    "triangles": 11956,
+    "primitives": 12,
+    "material_count": 7,
+    "embedded_images": 4,
+    "clip": {
+      "name": "Scene",
+      "start_s": 0.03333333507180214,
+      "end_s": 2.0333333015441895,
+      "tracks": {
+        "Helm_Bearing": {
+          "keys": 61,
+          "max_angle_error_deg": 2.0178609394216203e-05
+        }
+      }
+    }
+  },
+  "SHP-12_Collision.glb": {
+    "triangles": 88,
+    "primitives": 2,
+    "material_count": 1,
+    "embedded_images": 0
+  },
+  "SHP-12_LOD0.glb": {
+    "triangles": 10332,
+    "primitives": 8,
+    "material_count": 6,
+    "embedded_images": 1
+  },
+  "SHP-12_LOD1.glb": {
+    "triangles": 5012,
+    "primitives": 8,
+    "material_count": 6,
+    "embedded_images": 1
+  },
+  "SHP-12_LOD2.glb": {
+    "triangles": 1924,
+    "primitives": 4,
+    "material_count": 3,
+    "embedded_images": 1
+  },
+  "SHP-12_Motion.glb": {
+    "triangles": 10332,
+    "primitives": 8,
+    "material_count": 6,
+    "embedded_images": 1,
+    "clip": {
+      "name": "Scene",
+      "start_s": 0.03333333507180214,
+      "end_s": 2.0333333015441895,
+      "tracks": {
+        "Lamp_Bail": {
+          "keys": 61,
+          "max_angle_error_deg": 1.1977278489220243e-05
+        }
+      }
+    }
+  }
+}

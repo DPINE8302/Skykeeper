@@ -1,0 +1,9 @@
+# Moonreach / The morning transit · SK-24 · AST-02
+
+Sol • /root/sol • 2026-12-15 17:38 UTC • #41 • work/SK-24 • e7e2098b4c35fec88a01bbbb3818b49659bfbf70 • Batch 04 • v001
+
+After PR #43 and restorable SK-18 handoff. Read #9 and #41; issue had no previous claim, branch did not exist. Private Git, Blender 4.3.2 and Python available. Browser transfer by Alise; no website, shared component or game logic changes here.
+
+Atlas M4 · 1.8 × 2.2 × 3.0 m parked · MAT-04 · 18k/7k/2k. Family-09 and Sheet-05: deep blue observatory barrel, polished registrations, ivory footing, open altitude arcs. For the Crown reprise, preserve Sheet-06’s split sun; use independent measured positions rather than changing the model. Flight, lunar and terrace interfaces are out of scope.
+
+**Independent consumers.** M-08 Transit observatory has a 15 × 9 m meridian room. K-15 Departure observatory has a 6 × 18 m horizon room. Both show a 3.6 m wall and clerestory, with 7.2 m as overall height. Keep all fixtures schematic. First proof: clean reimports at every level, named through-axis, swept cowl, standing contact and room boundaries. CORE owns optical gameplay, world placement, final range and native performance.

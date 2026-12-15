@@ -1,0 +1,52 @@
+{
+  "SHA_TRE02": "22c8c306ed6715af321e07dad524a660b8c211338f717b4e8255c30a1bb5d1c7",
+  "SHA_AGR03": "558cbc03ae560cc597e00cf1b6e915bd3c032a9141db5136e4a14c8d7700dfa7",
+  "checked_tree_objects": [
+    "TRE-02_LOD0"
+  ],
+  "triangleHits": [],
+  "feetXYZ_Zup": [
+    [
+      -0.244,
+      -1.99,
+      0.0
+    ],
+    [
+      -0.244,
+      -1.41,
+      0.0
+    ],
+    [
+      0.244,
+      -1.99,
+      0.0
+    ],
+    [
+      0.244,
+      -1.41,
+      0.0
+    ]
+  ],
+  "rungHeights_m": [
+    0.3,
+    0.6,
+    0.9,
+    1.2,
+    1.5,
+    1.8,
+    2.1
+  ],
+  "standingRung": 4,
+  "shoulder_Zup": [
+    0.0,
+    -1.818453,
+    2.575
+  ],
+  "target_Yup": [
+    0,
+    2.65,
+    1.3
+  ],
+  "straightReach_m": 0.52385,
+  "notes": "Level test ground, upright A-frame. Shoulder model 1.375 m above rung, 52 mm forward. Not human animation, native physics, sloped grounding or safety certification."
+}

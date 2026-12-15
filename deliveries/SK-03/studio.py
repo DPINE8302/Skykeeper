@@ -10,7 +10,7 @@ def import_model(asset,L=0,pos=(0,0,0),angle=0):
  fn=f'AGR-{asset:02d}_LOD{L}'
  bpy.ops.import_scene.gltf(filepath=str(ROOT/f'out/{fn}.glb'),import_pack_images=True)
  o=next(o for o in bpy.context.selected_objects if o.parent is None)
- o.location=pos;o.rotation_euler.z=radians(angle);return o
+ o.rotation_mode='XYZ';o.location=pos;o.rotation_euler.z=radians(angle);return o
 def light(p,t,w,c,size):
  data=bpy.data.lights.new('Softbox','AREA');data.energy=w;data.color=c;data.shape='DISK';data.size=size
  o=bpy.data.objects.new('Softbox',data);bpy.context.collection.objects.link(o);o.location=p;o.rotation_euler=(V(t)-V(p)).to_track_quat('-Z','Y').to_euler()

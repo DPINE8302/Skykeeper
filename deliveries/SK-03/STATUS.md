@@ -12,3 +12,6 @@ Hold for independent review after issue evidence, ZIP verification and PR. No Un
 ## First fit · 16:50 UTC
 [Fresh GLB render and wireframe](review/First-fit.jpg) · [readback](review/AGR-01-readback.json).
 AGR-01 at 2 × 2.4 × 2 m. 2954, 818, 248 triangles; 289 positions, four turns, 356 mm travel; 15 mm minimum vertical gap between handle and frame. Separate screw/platen. Integration requires a reachable operator position, e.g. 550 mm step or pull aid at the side; not included in this order. OneDrive via coordinated browser slot pending. Next: load and tip AGR-02.
+
+## Cross-kit tests · 16:59 UTC
+AGR-02 [readback](review/AGR-02-readback.json) [door](review/Door.jpg) [apple transfer](review/Transfer.jpg): real WAL-02 and DOR-01, 201 poses, 100° open; 111 keyed poses with fold-away bail and lead apple, no intersections against AGR-01; procedural demonstration not physics. AGR-03 [readback](review/AGR-03-readback.json) [orchard check](review/orchard-proof.json): 0.6 × 2.5 × 0.7 m all LODs. 0.30 m rung intervals, four shoes at ground, no tree contact at TRE-02 offset. No gameplay, unreviewed. Gallery rendering. Upload pending.

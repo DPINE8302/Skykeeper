@@ -94,7 +94,7 @@ class Part:
    b=tangent.cross(V(w)).normalized();a=b.cross(tangent)
    self.verts([p+r*(a*cos(tau*i/n)+b*sin(tau*i/n)) for i in range(n)])
   if not closed:
-   self.face(list(reversed(range(n))),m);self.face(list(range((N-1)*n,N*n)),m)
+   self.face(list(reversed(range(n))),m if isinstance(m,str) else m[0]);self.face(list(range((N-1)*n,N*n)),m if isinstance(m,str) else m[-1])
   for j in range(N-1+int(closed)):
    l=j*n;h=((j+1)%N)*n;dd=(pts[(j+1)%N]-pts[j]).length
    for i in range(n):

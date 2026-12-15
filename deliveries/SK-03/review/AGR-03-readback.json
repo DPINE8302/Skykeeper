@@ -1,0 +1,411 @@
+[
+  {
+    "sha256": "558cbc03ae560cc597e00cf1b6e915bd3c032a9141db5136e4a14c8d7700dfa7",
+    "bytes": 663440,
+    "mapCount": 6,
+    "materialIDs": [
+      "MAT-04_Brass",
+      "MAT-08_Bronze",
+      "MAT-03_Lapis",
+      "MAT-07_Pine",
+      "MAT-07_Heartwood",
+      "MAT-07_Cut"
+    ],
+    "primitives": 9,
+    "nodes": {
+      "COL_Box": [
+        0,
+        1.25,
+        0
+      ],
+      "Pinwork": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Rung01": [
+        0,
+        0.30000001192092896,
+        0.2636871039867401
+      ],
+      "SOCKET_Rung02": [
+        0,
+        0.6000000238418579,
+        0.2326088845729828
+      ],
+      "SOCKET_Rung03": [
+        0,
+        0.8999999761581421,
+        0.20153065025806427
+      ],
+      "SOCKET_Rung04": [
+        0,
+        1.2000000476837158,
+        0.17045243084430695
+      ],
+      "SOCKET_Rung05": [
+        0,
+        1.5,
+        0.13937421143054962
+      ],
+      "SOCKET_Rung06": [
+        0,
+        1.7999999523162842,
+        0.1082959845662117
+      ],
+      "SOCKET_Rung07": [
+        0,
+        2.0999999046325684,
+        0.07721775770187378
+      ],
+      "Stiles": [
+        0,
+        0,
+        0
+      ],
+      "Treads": [
+        0,
+        0,
+        0
+      ],
+      "AGR-03_LOD0": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "Pinwork": {
+        "triangles": 2148,
+        "boundsMin": [
+          -0.3,
+          -0.35,
+          0.0
+        ],
+        "boundsMax": [
+          0.3,
+          0.35,
+          2.498
+        ]
+      },
+      "Stiles": {
+        "triangles": 280,
+        "boundsMin": [
+          -0.286989,
+          -0.333342,
+          0.040808
+        ],
+        "boundsMax": [
+          0.286989,
+          0.333342,
+          2.5
+        ]
+      },
+      "Treads": {
+        "triangles": 364,
+        "boundsMin": [
+          -0.238308,
+          -0.317687,
+          0.248
+        ],
+        "boundsMax": [
+          0.238308,
+          -0.023218,
+          2.1004
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 2792,
+    "minimumXYZ": [
+      -0.3,
+      -0.35,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.3,
+      0.35,
+      2.5
+    ],
+    "boundsXYZ_glTF": [
+      0.6,
+      2.5,
+      0.7
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "cbfe1c98fe15c624a0977ec7e6f2a02fd2d086f4ca83bf065dda8010ef352251",
+    "bytes": 452808,
+    "mapCount": 4,
+    "materialIDs": [
+      "MAT-04_Brass",
+      "MAT-08_Bronze",
+      "MAT-07_Pine",
+      "MAT-07_Heartwood"
+    ],
+    "primitives": 6,
+    "nodes": {
+      "COL_Box": [
+        0,
+        1.25,
+        0
+      ],
+      "Pinwork": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Rung01": [
+        0,
+        0.30000001192092896,
+        0.2636871039867401
+      ],
+      "SOCKET_Rung02": [
+        0,
+        0.6000000238418579,
+        0.2326088845729828
+      ],
+      "SOCKET_Rung03": [
+        0,
+        0.8999999761581421,
+        0.20153065025806427
+      ],
+      "SOCKET_Rung04": [
+        0,
+        1.2000000476837158,
+        0.17045243084430695
+      ],
+      "SOCKET_Rung05": [
+        0,
+        1.5,
+        0.13937421143054962
+      ],
+      "SOCKET_Rung06": [
+        0,
+        1.7999999523162842,
+        0.1082959845662117
+      ],
+      "SOCKET_Rung07": [
+        0,
+        2.0999999046325684,
+        0.07721775770187378
+      ],
+      "Stiles": [
+        0,
+        0,
+        0
+      ],
+      "Treads": [
+        0,
+        0,
+        0
+      ],
+      "AGR-03_LOD1": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "Pinwork": {
+        "triangles": 400,
+        "boundsMin": [
+          -0.3,
+          -0.35,
+          0.0
+        ],
+        "boundsMax": [
+          0.3,
+          0.35,
+          2.498
+        ]
+      },
+      "Stiles": {
+        "triangles": 184,
+        "boundsMin": [
+          -0.286989,
+          -0.333342,
+          0.040808
+        ],
+        "boundsMax": [
+          0.286989,
+          0.333342,
+          2.5
+        ]
+      },
+      "Treads": {
+        "triangles": 84,
+        "boundsMin": [
+          -0.238308,
+          -0.317687,
+          0.248
+        ],
+        "boundsMax": [
+          0.238308,
+          -0.023218,
+          2.1
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 668,
+    "minimumXYZ": [
+      -0.3,
+      -0.35,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.3,
+      0.35,
+      2.5
+    ],
+    "boundsXYZ_glTF": [
+      0.6,
+      2.5,
+      0.7
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true
+  },
+  {
+    "sha256": "795a1a674e5b5639cb6d63bd71797115eced5129aa24a9bacebc3d0497e73a48",
+    "bytes": 371056,
+    "mapCount": 2,
+    "materialIDs": [
+      "MAT-07_Heartwood",
+      "MAT-07_Pine"
+    ],
+    "primitives": 4,
+    "nodes": {
+      "COL_Box": [
+        0,
+        1.25,
+        0
+      ],
+      "Pinwork": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Rung01": [
+        0,
+        0.30000001192092896,
+        0.2636871039867401
+      ],
+      "SOCKET_Rung02": [
+        0,
+        0.6000000238418579,
+        0.2326088845729828
+      ],
+      "SOCKET_Rung03": [
+        0,
+        0.8999999761581421,
+        0.20153065025806427
+      ],
+      "SOCKET_Rung04": [
+        0,
+        1.2000000476837158,
+        0.17045243084430695
+      ],
+      "SOCKET_Rung05": [
+        0,
+        1.5,
+        0.13937421143054962
+      ],
+      "SOCKET_Rung06": [
+        0,
+        1.7999999523162842,
+        0.1082959845662117
+      ],
+      "SOCKET_Rung07": [
+        0,
+        2.0999999046325684,
+        0.07721775770187378
+      ],
+      "Stiles": [
+        0,
+        0,
+        0
+      ],
+      "Treads": [
+        0,
+        0,
+        0
+      ],
+      "AGR-03_LOD2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "Pinwork": {
+        "triangles": 48,
+        "boundsMin": [
+          -0.3,
+          -0.35,
+          0.0
+        ],
+        "boundsMax": [
+          0.3,
+          0.35,
+          0.12
+        ]
+      },
+      "Stiles": {
+        "triangles": 60,
+        "boundsMin": [
+          -0.286989,
+          -0.333367,
+          0.040564
+        ],
+        "boundsMax": [
+          0.286989,
+          0.333367,
+          2.5
+        ]
+      },
+      "Treads": {
+        "triangles": 84,
+        "boundsMin": [
+          -0.238308,
+          -0.317687,
+          0.248
+        ],
+        "boundsMax": [
+          0.238308,
+          -0.023218,
+          2.1
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 192,
+    "minimumXYZ": [
+      -0.3,
+      -0.35,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.3,
+      0.35,
+      2.5
+    ],
+    "boundsXYZ_glTF": [
+      0.6,
+      2.5,
+      0.7
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true
+  }
+]

@@ -1,0 +1,458 @@
+[
+  {
+    "sha256": "64efb61b3a596f14dbd0b18b479f39e7cb72c2f94323c1ef1d964bcf60c832c2",
+    "bytes": 877972,
+    "mapCount": 13,
+    "materialIDs": [
+      "MAT-07_EndGrey",
+      "MAT-07_Pine",
+      "MAT-07_Waterline",
+      "MAT-04_Brass",
+      "MAT-07_Oiled",
+      "MAT-07_SunPine",
+      "MAT-03_Lapis",
+      "MAT-22_AppleLot",
+      "MAT-37_Rind",
+      "MAT-37_DriedApple",
+      "MAT-07_DriedStrips",
+      "MAT-07_Rubbed",
+      "MAT-08_Bronze"
+    ],
+    "primitives": 28,
+    "nodes": {
+      "COL_Box": [
+        0,
+        0.550000011920929,
+        0
+      ],
+      "OrchardRack": [
+        0,
+        0,
+        0
+      ],
+      "Harvest_High": [
+        0,
+        0,
+        0
+      ],
+      "Slats_High": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_High_pull": [
+        0,
+        0.041999995708465576,
+        0.30000001192092896
+      ],
+      "Slide_High": [
+        0,
+        0.8500000238418579,
+        0
+      ],
+      "Harvest_Low": [
+        0,
+        0,
+        0
+      ],
+      "Slats_Low": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Low_pull": [
+        0,
+        0.041999995708465576,
+        0.30000001192092896
+      ],
+      "Slide_Low": [
+        0,
+        0.4059999883174896,
+        0
+      ],
+      "AGR-06_LOD0": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "OrchardRack": {
+        "triangles": 950,
+        "boundsMin": [
+          -0.75,
+          -0.296,
+          0.0
+        ],
+        "boundsMax": [
+          0.75,
+          0.3,
+          1.1
+        ]
+      },
+      "Harvest_High": {
+        "triangles": 560,
+        "boundsMin": [
+          -0.527301,
+          -0.190735,
+          0.882
+        ],
+        "boundsMax": [
+          0.529296,
+          0.193242,
+          0.911433
+        ]
+      },
+      "Slats_High": {
+        "triangles": 392,
+        "boundsMin": [
+          -0.632,
+          -0.3,
+          0.85
+        ],
+        "boundsMax": [
+          0.632,
+          0.262,
+          0.922
+        ]
+      },
+      "Harvest_Low": {
+        "triangles": 560,
+        "boundsMin": [
+          -0.517058,
+          -0.193168,
+          0.438
+        ],
+        "boundsMax": [
+          0.524936,
+          0.184319,
+          0.467353
+        ]
+      },
+      "Slats_Low": {
+        "triangles": 392,
+        "boundsMin": [
+          -0.632,
+          -0.3,
+          0.406
+        ],
+        "boundsMax": [
+          0.632,
+          0.262,
+          0.478
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 2854,
+    "minimumXYZ": [
+      -0.75,
+      -0.3,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.75,
+      0.3,
+      1.1
+    ],
+    "boundsXYZ_glTF": [
+      1.5,
+      1.1,
+      0.6
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "56ba675ad5cae5559249b4f68ccc4634878a37840a774da64b4fe0d079eb037a",
+    "bytes": 644960,
+    "mapCount": 11,
+    "materialIDs": [
+      "MAT-07_EndGrey",
+      "MAT-07_Pine",
+      "MAT-07_Oiled",
+      "MAT-07_SunPine",
+      "MAT-03_Lapis",
+      "MAT-04_Brass",
+      "MAT-22_AppleLot",
+      "MAT-37_Rind",
+      "MAT-37_DriedApple",
+      "MAT-07_DriedStrips",
+      "MAT-07_Rubbed"
+    ],
+    "primitives": 23,
+    "nodes": {
+      "COL_Box": [
+        0,
+        0.550000011920929,
+        0
+      ],
+      "OrchardRack": [
+        0,
+        0,
+        0
+      ],
+      "Harvest_High": [
+        0,
+        0,
+        0
+      ],
+      "Slats_High": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_High_pull": [
+        0,
+        0.041999995708465576,
+        0.30000001192092896
+      ],
+      "Slide_High": [
+        0,
+        0.8500000238418579,
+        0
+      ],
+      "Harvest_Low": [
+        0,
+        0,
+        0
+      ],
+      "Slats_Low": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Low_pull": [
+        0,
+        0.041999995708465576,
+        0.30000001192092896
+      ],
+      "Slide_Low": [
+        0,
+        0.4059999883174896,
+        0
+      ],
+      "AGR-06_LOD1": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "OrchardRack": {
+        "triangles": 302,
+        "boundsMin": [
+          -0.75,
+          -0.292,
+          0.0
+        ],
+        "boundsMax": [
+          0.75,
+          0.3,
+          1.1
+        ]
+      },
+      "Harvest_High": {
+        "triangles": 128,
+        "boundsMin": [
+          -0.514821,
+          -0.189051,
+          0.882
+        ],
+        "boundsMax": [
+          0.53606,
+          0.186388,
+          0.91163
+        ]
+      },
+      "Slats_High": {
+        "triangles": 156,
+        "boundsMin": [
+          -0.632,
+          -0.3,
+          0.85
+        ],
+        "boundsMax": [
+          0.632,
+          0.262,
+          0.922
+        ]
+      },
+      "Harvest_Low": {
+        "triangles": 128,
+        "boundsMin": [
+          -0.522432,
+          -0.19173,
+          0.438
+        ],
+        "boundsMax": [
+          0.525276,
+          0.191402,
+          0.4667
+        ]
+      },
+      "Slats_Low": {
+        "triangles": 156,
+        "boundsMin": [
+          -0.632,
+          -0.3,
+          0.406
+        ],
+        "boundsMax": [
+          0.632,
+          0.262,
+          0.478
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 870,
+    "minimumXYZ": [
+      -0.75,
+      -0.3,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.75,
+      0.3,
+      1.1
+    ],
+    "boundsXYZ_glTF": [
+      1.5,
+      1.1,
+      0.6
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "015bd66ee78a2b0a121dcfd0b084decfb8e8918368e4c1a00a48f94d5270b476",
+    "bytes": 488664,
+    "mapCount": 6,
+    "materialIDs": [
+      "MAT-07_EndGrey",
+      "MAT-07_Pine",
+      "MAT-07_Oiled",
+      "MAT-07_SunPine",
+      "MAT-07_DriedStrips",
+      "MAT-07_Rubbed"
+    ],
+    "primitives": 8,
+    "nodes": {
+      "COL_Box": [
+        0,
+        0.550000011920929,
+        0
+      ],
+      "OrchardRack": [
+        0,
+        0,
+        0
+      ],
+      "Slats_High": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_High_pull": [
+        0,
+        0.041999995708465576,
+        0.30000001192092896
+      ],
+      "Slide_High": [
+        0,
+        0.8500000238418579,
+        0
+      ],
+      "Slats_Low": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Low_pull": [
+        0,
+        0.041999995708465576,
+        0.30000001192092896
+      ],
+      "Slide_Low": [
+        0,
+        0.4059999883174896,
+        0
+      ],
+      "AGR-06_LOD2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "OrchardRack": {
+        "triangles": 180,
+        "boundsMin": [
+          -0.75,
+          -0.286,
+          0.0
+        ],
+        "boundsMax": [
+          0.75,
+          0.3,
+          1.1
+        ]
+      },
+      "Slats_High": {
+        "triangles": 24,
+        "boundsMin": [
+          -0.632,
+          -0.3,
+          0.85
+        ],
+        "boundsMax": [
+          0.632,
+          0.262,
+          0.9035
+        ]
+      },
+      "Slats_Low": {
+        "triangles": 24,
+        "boundsMin": [
+          -0.632,
+          -0.3,
+          0.406
+        ],
+        "boundsMax": [
+          0.632,
+          0.262,
+          0.4595
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 228,
+    "minimumXYZ": [
+      -0.75,
+      -0.3,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.75,
+      0.3,
+      1.1
+    ],
+    "boundsXYZ_glTF": [
+      1.5,
+      1.1,
+      0.6
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  }
+]

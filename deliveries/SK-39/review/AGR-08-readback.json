@@ -1,0 +1,847 @@
+[
+  {
+    "sha256": "bd3de0d5569b08e150f4cc8fc29476ab899d3a22f5812b533b1122e960e11519",
+    "bytes": 908308,
+    "mapCount": 15,
+    "materialIDs": [
+      "MAT-07_EndGrey",
+      "MAT-07_Waterline",
+      "MAT-04_Brass",
+      "MAT-07_Oiled",
+      "MAT-07_Pine",
+      "MAT-03_Lapis",
+      "MAT-22_LotCard",
+      "MAT-22_Cloudwood",
+      "MAT-07_SunPine",
+      "MAT-07_Rubbed",
+      "MAT-08_Bronze",
+      "MAT-22_AppleLot",
+      "MAT-37_Grain",
+      "MAT-37_DriedApple",
+      "MAT-17_Sprout"
+    ],
+    "primitives": 65,
+    "nodes": {
+      "Cabinet": [
+        0,
+        0,
+        0
+      ],
+      "COL_Box": [
+        0,
+        0.6000000238418579,
+        0
+      ],
+      "Bin_East1": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_East1_pull": [
+        0,
+        0.07799999415874481,
+        0.30000001192092896
+      ],
+      "Slide_East1": [
+        0.2475000023841858,
+        0.15199999511241913,
+        0
+      ],
+      "Bin_East2": [
+        0,
+        0,
+        0
+      ],
+      "Seed_East2": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_East2_pull": [
+        0,
+        0.07799997925758362,
+        0.30000001192092896
+      ],
+      "Slide_East2": [
+        0.2475000023841858,
+        0.4650000035762787,
+        0
+      ],
+      "Bin_East3": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_East3_pull": [
+        0,
+        0.078000009059906,
+        0.30000001192092896
+      ],
+      "Slide_East3": [
+        0.2475000023841858,
+        0.777999997138977,
+        0
+      ],
+      "Bin_West1": [
+        0,
+        0,
+        0
+      ],
+      "Seed_West1": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_West1_pull": [
+        0,
+        0.07799999415874481,
+        0.30000001192092896
+      ],
+      "Slide_West1": [
+        -0.2475000023841858,
+        0.15199999511241913,
+        0
+      ],
+      "Bin_West2": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_West2_pull": [
+        0,
+        0.07799997925758362,
+        0.30000001192092896
+      ],
+      "Slide_West2": [
+        -0.2475000023841858,
+        0.4650000035762787,
+        0
+      ],
+      "Bin_West3": [
+        0,
+        0,
+        0
+      ],
+      "Seed_West3": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_West3_pull": [
+        0,
+        0.078000009059906,
+        0.30000001192092896
+      ],
+      "Slide_West3": [
+        -0.2475000023841858,
+        0.777999997138977,
+        0
+      ],
+      "TAG_Cloudwood": [
+        0.24799999594688416,
+        1.1119999885559082,
+        0.2759999930858612
+      ],
+      "AGR-08_LOD0": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "Cabinet": {
+        "triangles": 840,
+        "boundsMin": [
+          -0.55,
+          -0.279,
+          0.0
+        ],
+        "boundsMax": [
+          0.55,
+          0.3,
+          1.2
+        ]
+      },
+      "Bin_East1": {
+        "triangles": 294,
+        "boundsMin": [
+          0.0255,
+          -0.3,
+          0.152
+        ],
+        "boundsMax": [
+          0.4695,
+          0.245,
+          0.416
+        ]
+      },
+      "Bin_East2": {
+        "triangles": 294,
+        "boundsMin": [
+          0.0255,
+          -0.3,
+          0.465
+        ],
+        "boundsMax": [
+          0.4695,
+          0.245,
+          0.729
+        ]
+      },
+      "Seed_East2": {
+        "triangles": 108,
+        "boundsMin": [
+          0.0505,
+          -0.2035,
+          0.487
+        ],
+        "boundsMax": [
+          0.4445,
+          0.2195,
+          0.629
+        ]
+      },
+      "Bin_East3": {
+        "triangles": 294,
+        "boundsMin": [
+          0.0255,
+          -0.3,
+          0.778
+        ],
+        "boundsMax": [
+          0.4695,
+          0.245,
+          1.042
+        ]
+      },
+      "Bin_West1": {
+        "triangles": 294,
+        "boundsMin": [
+          -0.4695,
+          -0.3,
+          0.152
+        ],
+        "boundsMax": [
+          -0.0255,
+          0.245,
+          0.416
+        ]
+      },
+      "Seed_West1": {
+        "triangles": 108,
+        "boundsMin": [
+          -0.4445,
+          -0.2035,
+          0.174
+        ],
+        "boundsMax": [
+          -0.0505,
+          0.2195,
+          0.316
+        ]
+      },
+      "Bin_West2": {
+        "triangles": 294,
+        "boundsMin": [
+          -0.4695,
+          -0.3,
+          0.465
+        ],
+        "boundsMax": [
+          -0.0255,
+          0.245,
+          0.729
+        ]
+      },
+      "Bin_West3": {
+        "triangles": 294,
+        "boundsMin": [
+          -0.4695,
+          -0.3,
+          0.778
+        ],
+        "boundsMax": [
+          -0.0255,
+          0.245,
+          1.042
+        ]
+      },
+      "Seed_West3": {
+        "triangles": 108,
+        "boundsMin": [
+          -0.4445,
+          -0.2035,
+          0.8
+        ],
+        "boundsMax": [
+          -0.0505,
+          0.2195,
+          0.942
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 2928,
+    "minimumXYZ": [
+      -0.55,
+      -0.3,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.55,
+      0.3,
+      1.2
+    ],
+    "boundsXYZ_glTF": [
+      1.1,
+      1.2,
+      0.6
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "495146c151f837b360e5d7d1c1e84fb552d7f51a9ecd45e374e19394e5cf0893",
+    "bytes": 694120,
+    "mapCount": 13,
+    "materialIDs": [
+      "MAT-07_EndGrey",
+      "MAT-07_Waterline",
+      "MAT-07_Oiled",
+      "MAT-07_Pine",
+      "MAT-03_Lapis",
+      "MAT-04_Brass",
+      "MAT-22_LotCard",
+      "MAT-22_Cloudwood",
+      "MAT-07_SunPine",
+      "MAT-07_Rubbed",
+      "MAT-08_Bronze",
+      "MAT-22_AppleLot",
+      "MAT-37_Grain"
+    ],
+    "primitives": 53,
+    "nodes": {
+      "Cabinet": [
+        0,
+        0,
+        0
+      ],
+      "COL_Box": [
+        0,
+        0.6000000238418579,
+        0
+      ],
+      "Bin_East1": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_East1_pull": [
+        0,
+        0.07799999415874481,
+        0.30000001192092896
+      ],
+      "Slide_East1": [
+        0.2475000023841858,
+        0.15199999511241913,
+        0
+      ],
+      "Bin_East2": [
+        0,
+        0,
+        0
+      ],
+      "Seed_East2": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_East2_pull": [
+        0,
+        0.07799997925758362,
+        0.30000001192092896
+      ],
+      "Slide_East2": [
+        0.2475000023841858,
+        0.4650000035762787,
+        0
+      ],
+      "Bin_East3": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_East3_pull": [
+        0,
+        0.078000009059906,
+        0.30000001192092896
+      ],
+      "Slide_East3": [
+        0.2475000023841858,
+        0.777999997138977,
+        0
+      ],
+      "Bin_West1": [
+        0,
+        0,
+        0
+      ],
+      "Seed_West1": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_West1_pull": [
+        0,
+        0.07799999415874481,
+        0.30000001192092896
+      ],
+      "Slide_West1": [
+        -0.2475000023841858,
+        0.15199999511241913,
+        0
+      ],
+      "Bin_West2": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_West2_pull": [
+        0,
+        0.07799997925758362,
+        0.30000001192092896
+      ],
+      "Slide_West2": [
+        -0.2475000023841858,
+        0.4650000035762787,
+        0
+      ],
+      "Bin_West3": [
+        0,
+        0,
+        0
+      ],
+      "Seed_West3": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_West3_pull": [
+        0,
+        0.078000009059906,
+        0.30000001192092896
+      ],
+      "Slide_West3": [
+        -0.2475000023841858,
+        0.777999997138977,
+        0
+      ],
+      "TAG_Cloudwood": [
+        0.24799999594688416,
+        1.1119999885559082,
+        0.2759999930858612
+      ],
+      "AGR-08_LOD1": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "Cabinet": {
+        "triangles": 304,
+        "boundsMin": [
+          -0.55,
+          -0.277,
+          0.0
+        ],
+        "boundsMax": [
+          0.55,
+          0.3,
+          1.2
+        ]
+      },
+      "Bin_East1": {
+        "triangles": 86,
+        "boundsMin": [
+          0.0255,
+          -0.3,
+          0.152
+        ],
+        "boundsMax": [
+          0.4695,
+          0.245,
+          0.416
+        ]
+      },
+      "Bin_East2": {
+        "triangles": 86,
+        "boundsMin": [
+          0.0255,
+          -0.3,
+          0.465
+        ],
+        "boundsMax": [
+          0.4695,
+          0.245,
+          0.729
+        ]
+      },
+      "Seed_East2": {
+        "triangles": 12,
+        "boundsMin": [
+          0.0505,
+          -0.2035,
+          0.487
+        ],
+        "boundsMax": [
+          0.4445,
+          0.2195,
+          0.617
+        ]
+      },
+      "Bin_East3": {
+        "triangles": 86,
+        "boundsMin": [
+          0.0255,
+          -0.3,
+          0.778
+        ],
+        "boundsMax": [
+          0.4695,
+          0.245,
+          1.042
+        ]
+      },
+      "Bin_West1": {
+        "triangles": 86,
+        "boundsMin": [
+          -0.4695,
+          -0.3,
+          0.152
+        ],
+        "boundsMax": [
+          -0.0255,
+          0.245,
+          0.416
+        ]
+      },
+      "Seed_West1": {
+        "triangles": 12,
+        "boundsMin": [
+          -0.4445,
+          -0.2035,
+          0.174
+        ],
+        "boundsMax": [
+          -0.0505,
+          0.2195,
+          0.304
+        ]
+      },
+      "Bin_West2": {
+        "triangles": 86,
+        "boundsMin": [
+          -0.4695,
+          -0.3,
+          0.465
+        ],
+        "boundsMax": [
+          -0.0255,
+          0.245,
+          0.729
+        ]
+      },
+      "Bin_West3": {
+        "triangles": 86,
+        "boundsMin": [
+          -0.4695,
+          -0.3,
+          0.778
+        ],
+        "boundsMax": [
+          -0.0255,
+          0.245,
+          1.042
+        ]
+      },
+      "Seed_West3": {
+        "triangles": 12,
+        "boundsMin": [
+          -0.4445,
+          -0.2035,
+          0.8
+        ],
+        "boundsMax": [
+          -0.0505,
+          0.2195,
+          0.93
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 856,
+    "minimumXYZ": [
+      -0.55,
+      -0.3,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.55,
+      0.3,
+      1.2
+    ],
+    "boundsXYZ_glTF": [
+      1.1,
+      1.2,
+      0.6
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "217eff474e3261348d8389be988e787bbdf4f75d0bf8b7b4b3715358722b3c18",
+    "bytes": 353600,
+    "mapCount": 4,
+    "materialIDs": [
+      "MAT-07_EndGrey",
+      "MAT-07_Oiled",
+      "MAT-07_Pine",
+      "MAT-07_Rubbed"
+    ],
+    "primitives": 15,
+    "nodes": {
+      "Cabinet": [
+        0,
+        0,
+        0
+      ],
+      "COL_Box": [
+        0,
+        0.6000000238418579,
+        0
+      ],
+      "Bin_East1": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_East1_pull": [
+        0,
+        0.07799999415874481,
+        0.30000001192092896
+      ],
+      "Slide_East1": [
+        0.2475000023841858,
+        0.15199999511241913,
+        0
+      ],
+      "Bin_East2": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_East2_pull": [
+        0,
+        0.07799997925758362,
+        0.30000001192092896
+      ],
+      "Slide_East2": [
+        0.2475000023841858,
+        0.4650000035762787,
+        0
+      ],
+      "Bin_East3": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_East3_pull": [
+        0,
+        0.078000009059906,
+        0.30000001192092896
+      ],
+      "Slide_East3": [
+        0.2475000023841858,
+        0.777999997138977,
+        0
+      ],
+      "Bin_West1": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_West1_pull": [
+        0,
+        0.07799999415874481,
+        0.30000001192092896
+      ],
+      "Slide_West1": [
+        -0.2475000023841858,
+        0.15199999511241913,
+        0
+      ],
+      "Bin_West2": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_West2_pull": [
+        0,
+        0.07799997925758362,
+        0.30000001192092896
+      ],
+      "Slide_West2": [
+        -0.2475000023841858,
+        0.4650000035762787,
+        0
+      ],
+      "Bin_West3": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_West3_pull": [
+        0,
+        0.078000009059906,
+        0.30000001192092896
+      ],
+      "Slide_West3": [
+        -0.2475000023841858,
+        0.777999997138977,
+        0
+      ],
+      "TAG_Cloudwood": [
+        0.24799999594688416,
+        1.1119999885559082,
+        0.2759999930858612
+      ],
+      "AGR-08_LOD2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "Cabinet": {
+        "triangles": 96,
+        "boundsMin": [
+          -0.55,
+          -0.277,
+          0.0
+        ],
+        "boundsMax": [
+          0.55,
+          0.3,
+          1.2
+        ]
+      },
+      "Bin_East1": {
+        "triangles": 22,
+        "boundsMin": [
+          0.0255,
+          -0.3,
+          0.152
+        ],
+        "boundsMax": [
+          0.4695,
+          0.245,
+          0.408
+        ]
+      },
+      "Bin_East2": {
+        "triangles": 22,
+        "boundsMin": [
+          0.0255,
+          -0.3,
+          0.465
+        ],
+        "boundsMax": [
+          0.4695,
+          0.245,
+          0.721
+        ]
+      },
+      "Bin_East3": {
+        "triangles": 22,
+        "boundsMin": [
+          0.0255,
+          -0.3,
+          0.778
+        ],
+        "boundsMax": [
+          0.4695,
+          0.245,
+          1.034
+        ]
+      },
+      "Bin_West1": {
+        "triangles": 22,
+        "boundsMin": [
+          -0.4695,
+          -0.3,
+          0.152
+        ],
+        "boundsMax": [
+          -0.0255,
+          0.245,
+          0.408
+        ]
+      },
+      "Bin_West2": {
+        "triangles": 22,
+        "boundsMin": [
+          -0.4695,
+          -0.3,
+          0.465
+        ],
+        "boundsMax": [
+          -0.0255,
+          0.245,
+          0.721
+        ]
+      },
+      "Bin_West3": {
+        "triangles": 22,
+        "boundsMin": [
+          -0.4695,
+          -0.3,
+          0.778
+        ],
+        "boundsMax": [
+          -0.0255,
+          0.245,
+          1.034
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 228,
+    "minimumXYZ": [
+      -0.55,
+      -0.3,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.55,
+      0.3,
+      1.2
+    ],
+    "boundsXYZ_glTF": [
+      1.1,
+      1.2,
+      0.6
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  }
+]

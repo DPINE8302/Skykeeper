@@ -1,0 +1,77 @@
+{
+  "method": "Alternate moving shoulder stance on LOD0, one slide at a time, worker backs away with grip, straight radial probes 30 mm from axis excluding final 50 mm at grip. No hand IK or full human collision claim.",
+  "rows": [
+    {
+      "slide": "High",
+      "shoulderZ": 1.285,
+      "startBodyY": -0.629,
+      "endBodyY": -0.919,
+      "reach": 0.5125,
+      "rays": 708,
+      "airHits": 0
+    },
+    {
+      "slide": "Low",
+      "shoulderZ": 0.892,
+      "startBodyY": -0.629,
+      "endBodyY": -0.919,
+      "reach": 0.5526,
+      "rays": 708,
+      "airHits": 0
+    },
+    {
+      "slide": "East1",
+      "shoulderZ": 0.75,
+      "startBodyY": -0.629,
+      "endBodyY": -1.174,
+      "reach": 0.6153,
+      "rays": 1320,
+      "airHits": 0
+    },
+    {
+      "slide": "East2",
+      "shoulderZ": 0.892,
+      "startBodyY": -0.629,
+      "endBodyY": -1.174,
+      "reach": 0.4796,
+      "rays": 1320,
+      "airHits": 0
+    },
+    {
+      "slide": "East3",
+      "shoulderZ": 1.285,
+      "startBodyY": -0.629,
+      "endBodyY": -1.174,
+      "reach": 0.5406,
+      "rays": 1320,
+      "airHits": 0
+    },
+    {
+      "slide": "West1",
+      "shoulderZ": 0.75,
+      "startBodyY": -0.629,
+      "endBodyY": -1.174,
+      "reach": 0.6153,
+      "rays": 1320,
+      "airHits": 0
+    },
+    {
+      "slide": "West2",
+      "shoulderZ": 0.892,
+      "startBodyY": -0.629,
+      "endBodyY": -1.174,
+      "reach": 0.4796,
+      "rays": 1320,
+      "airHits": 0
+    },
+    {
+      "slide": "West3",
+      "shoulderZ": 1.285,
+      "startBodyY": -0.629,
+      "endBodyY": -1.174,
+      "reach": 0.5406,
+      "rays": 1320,
+      "airHits": 0
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "rings": [
+    {
+      "level": "Low",
+      "index": 0,
+      "base": [
+        -0.514042,
+        -0.48032,
+        0.438
+      ],
+      "width": 0.1539,
+      "translationY": 0.00532,
+      "clearPoses": 78
+    },
+    {
+      "level": "Low",
+      "index": 1,
+      "base": [
+        -0.30049,
+        -0.468282,
+        0.438
+      ],
+      "width": 0.1623,
+      "translationY": -0.01081,
+      "clearPoses": 79
+    },
+    {
+      "level": "Low",
+      "index": 2,
+      "base": [
+        -0.079295,
+        -0.464232,
+        0.438
+      ],
+      "width": 0.1535,
+      "translationY": -0.00619,
+      "clearPoses": 78
+    },
+    {
+      "level": "Low",
+      "index": 3,
+      "base": [
+        0.129674,
+        -0.483168,
+        0.438
+      ],
+      "width": 0.1695,
+      "translationY": 0.00057,
+      "clearPoses": 77
+    },
+    {
+      "level": "Low",
+      "index": 4,
+      "base": [
+        0.370001,
+        -0.470021,
+        0.438
+      ],
+      "width": 0.1549,
+      "translationY": 0.00015,
+      "clearPoses": 77
+    },
+    {
+      "level": "Low",
+      "index": 5,
+      "base": [
+        -0.517058,
+        -0.247925,
+        0.438
+      ],
+      "width": 0.1404,
+      "translationY": -0.22049,
+      "clearPoses": 121
+    },
+    {
+      "level": "Low",
+      "index": 6,
+      "base": [
+        -0.32057,
+        -0.264306,
+        0.438
+      ],
+      "width": 0.163,
+      "translationY": -0.21511,
+      "clearPoses": 120
+    },
+    {
+      "level": "Low",
+      "index": 7,
+      "base": [
+        -0.076982,
+        -0.269635,
+        0.438
+      ],
+      "width": 0.1681,
+      "translationY": -0.21226,
+      "clearPoses": 119
+    },
+    {
+      "level": "Low",
+      "index": 8,
+      "base": [
+        0.165875,
+        -0.263173,
+        0.438
+      ],
+      "width": 0.1495,
+      "translationY": -0.20968,
+      "clearPoses": 118
+    },
+    {
+      "level": "Low",
+      "index": 9,
+      "base": [
+        0.355796,
+        -0.260295,
+        0.438
+      ],
+      "width": 0.1643,
+      "translationY": -0.21976,
+      "clearPoses": 120
+    },
+    {
+      "level": "High",
+      "index": 0,
+      "base": [
+        -0.527301,
+        -0.469461,
+        0.882
+      ],
+      "width": 0.1447,
+      "translationY": -0.00104,
+      "clearPoses": 77
+    },
+    {
+      "level": "High",
+      "index": 1,
+      "base": [
+        -0.303762,
+        -0.480735,
+        0.882
+      ],
+      "width": 0.1611,
+      "translationY": 0.00436,
+      "clearPoses": 77
+    },
+    {
+      "level": "High",
+      "index": 2,
+      "base": [
+        -0.08042,
+        -0.467783,
+        0.882
+      ],
+      "width": 0.1409,
+      "translationY": -0.00087,
+      "clearPoses": 77
+    },
+    {
+      "level": "High",
+      "index": 3,
+      "base": [
+        0.169711,
+        -0.46931,
+        0.882
+      ],
+      "width": 0.1489,
+      "translationY": -0.00321,
+      "clearPoses": 77
+    },
+    {
+      "level": "High",
+      "index": 4,
+      "base": [
+        0.386531,
+        -0.460486,
+        0.882
+      ],
+      "width": 0.1428,
+      "translationY": -0.00907,
+      "clearPoses": 78
+    },
+    {
+      "level": "High",
+      "index": 5,
+      "base": [
+        -0.510174,
+        -0.258957,
+        0.882
+      ],
+      "width": 0.1432,
+      "translationY": -0.2108,
+      "clearPoses": 119
+    },
+    {
+      "level": "High",
+      "index": 6,
+      "base": [
+        -0.29385,
+        -0.246958,
+        0.882
+      ],
+      "width": 0.1511,
+      "translationY": -0.22639,
+      "clearPoses": 122
+    },
+    {
+      "level": "High",
+      "index": 7,
+      "base": [
+        -0.082742,
+        -0.266536,
+        0.882
+      ],
+      "width": 0.1576,
+      "translationY": -0.21027,
+      "clearPoses": 119
+    },
+    {
+      "level": "High",
+      "index": 8,
+      "base": [
+        0.152892,
+        -0.263531,
+        0.882
+      ],
+      "width": 0.1655,
+      "translationY": -0.20945,
+      "clearPoses": 118
+    },
+    {
+      "level": "High",
+      "index": 9,
+      "base": [
+        0.360667,
+        -0.251308,
+        0.882
+      ],
+      "width": 0.1619,
+      "translationY": -0.22434,
+      "clearPoses": 121
+    }
+  ],
+  "positions": 1972,
+  "loads": [
+    {
+      "name": "West1",
+      "seatZ": 0.174,
+      "highestKernel": 0.316,
+      "sideClearancesM": [
+        0.0015,
+        0.0035,
+        0.0015,
+        0.0035
+      ]
+    },
+    {
+      "name": "East2",
+      "seatZ": 0.487,
+      "highestKernel": 0.629,
+      "sideClearancesM": [
+        0.0015,
+        0.0035,
+        0.0015,
+        0.0035
+      ]
+    },
+    {
+      "name": "West3",
+      "seatZ": 0.8,
+      "highestKernel": 0.942,
+      "sideClearancesM": [
+        0.0015,
+        0.0035,
+        0.0015,
+        0.0035
+      ]
+    }
+  ],
+  "slidePairs": [
+    {
+      "pair": [
+        "Slide_Low",
+        "Slide_High"
+      ],
+      "greaterSeparationXZ": 0.372
+    },
+    {
+      "pair": [
+        "Slide_East2",
+        "Slide_East1"
+      ],
+      "greaterSeparationXZ": 0.049
+    },
+    {
+      "pair": [
+        "Slide_East3",
+        "Slide_East1"
+      ],
+      "greaterSeparationXZ": 0.362
+    },
+    {
+      "pair": [
+        "Slide_East3",
+        "Slide_East2"
+      ],
+      "greaterSeparationXZ": 0.049
+    },
+    {
+      "pair": [
+        "Slide_West1",
+        "Slide_East1"
+      ],
+      "greaterSeparationXZ": 0.051
+    },
+    {
+      "pair": [
+        "Slide_West1",
+        "Slide_East2"
+      ],
+      "greaterSeparationXZ": 0.051
+    },
+    {
+      "pair": [
+        "Slide_West1",
+        "Slide_East3"
+      ],
+      "greaterSeparationXZ": 0.362
+    },
+    {
+      "pair": [
+        "Slide_West2",
+        "Slide_East1"
+      ],
+      "greaterSeparationXZ": 0.051
+    },
+    {
+      "pair": [
+        "Slide_West2",
+        "Slide_East2"
+      ],
+      "greaterSeparationXZ": 0.051
+    },
+    {
+      "pair": [
+        "Slide_West2",
+        "Slide_East3"
+      ],
+      "greaterSeparationXZ": 0.051
+    },
+    {
+      "pair": [
+        "Slide_West2",
+        "Slide_West1"
+      ],
+      "greaterSeparationXZ": 0.049
+    },
+    {
+      "pair": [
+        "Slide_West3",
+        "Slide_East1"
+      ],
+      "greaterSeparationXZ": 0.362
+    },
+    {
+      "pair": [
+        "Slide_West3",
+        "Slide_East2"
+      ],
+      "greaterSeparationXZ": 0.051
+    },
+    {
+      "pair": [
+        "Slide_West3",
+        "Slide_East3"
+      ],
+      "greaterSeparationXZ": 0.051
+    },
+    {
+      "pair": [
+        "Slide_West3",
+        "Slide_West1"
+      ],
+      "greaterSeparationXZ": 0.362
+    },
+    {
+      "pair": [
+        "Slide_West3",
+        "Slide_West2"
+      ],
+      "greaterSeparationXZ": 0.049
+    }
+  ],
+  "method": "LOD0 clean GLB. Split actual fruit ring triangle islands, move through the front with the tray extended, clear of all other rings, tray and rack (reversible). Not rigged per ring. Seed fill meshes are static toggleable loads; direct inner-face ray measurements. Positive X/Z separation between independent slides is invariant under local Y travel."
+}

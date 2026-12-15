@@ -1,0 +1,84 @@
+{
+  "reopened": [
+    {
+      "file": "AGR-06_LOD0.blend",
+      "imagesPacked": 13,
+      "meshes": 5
+    },
+    {
+      "file": "AGR-06_LOD1.blend",
+      "imagesPacked": 11,
+      "meshes": 5
+    },
+    {
+      "file": "AGR-06_LOD2.blend",
+      "imagesPacked": 6,
+      "meshes": 3
+    },
+    {
+      "file": "AGR-08_LOD0.blend",
+      "imagesPacked": 15,
+      "meshes": 10
+    },
+    {
+      "file": "AGR-08_LOD1.blend",
+      "imagesPacked": 13,
+      "meshes": 10
+    },
+    {
+      "file": "AGR-08_LOD2.blend",
+      "imagesPacked": 4,
+      "meshes": 7
+    },
+    {
+      "file": "Proof-Orchard.blend",
+      "imagesPacked": 43,
+      "meshes": 54
+    }
+  ],
+  "results": {
+    "frames": 2444,
+    "walkFrames": 2264,
+    "operationFrames": 180,
+    "atFullStroke": {
+      "East3": 14,
+      "West3": 14,
+      "High": 14
+    },
+    "walks": {
+      "L-10": {
+        "start": 181,
+        "end": 1521,
+        "frames": 1341,
+        "waypoints": {
+          "1": 437,
+          "2": 468,
+          "3": 497,
+          "4": 555,
+          "5": 597,
+          "6": 758,
+          "7": 943,
+          "8": 1086,
+          "9": 1243,
+          "10": 1428,
+          "11": 1521
+        }
+      },
+      "K-06": {
+        "start": 1522,
+        "end": 2444,
+        "frames": 923,
+        "waypoints": {
+          "1": 1558,
+          "2": 1701,
+          "3": 1966,
+          "4": 1971,
+          "5": 2024,
+          "6": 2250,
+          "7": 2393,
+          "8": 2444
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "file": "out/AGR-06_LOD0.glb",
+    "sampledVertices": 5322,
+    "maxUnitOrOrthogonalityError": 8.785724639892578e-05,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 2854
+  },
+  {
+    "file": "out/AGR-06_LOD1.glb",
+    "sampledVertices": 1708,
+    "maxUnitOrOrthogonalityError": 3.719329833984375e-05,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 870
+  },
+  {
+    "file": "out/AGR-06_LOD2.glb",
+    "sampledVertices": 456,
+    "maxUnitOrOrthogonalityError": 0.0,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 228
+  },
+  {
+    "file": "out/AGR-08_LOD0.glb",
+    "sampledVertices": 5238,
+    "maxUnitOrOrthogonalityError": 8.699297904968262e-05,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 2920
+  },
+  {
+    "file": "out/AGR-08_LOD1.glb",
+    "sampledVertices": 1712,
+    "maxUnitOrOrthogonalityError": 5.960464477539063e-08,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 856
+  },
+  {
+    "file": "out/AGR-08_LOD2.glb",
+    "sampledVertices": 456,
+    "maxUnitOrOrthogonalityError": 0.0,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 228
+  },
+  {
+    "file": "out/atlas/AGR-06_LOD0.glb",
+    "sampledVertices": 5352,
+    "maxUnitOrOrthogonalityError": 8.785724639892578e-05,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 2854
+  },
+  {
+    "file": "out/atlas/AGR-06_LOD1.glb",
+    "sampledVertices": 1724,
+    "maxUnitOrOrthogonalityError": 3.719329833984375e-05,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 870
+  },
+  {
+    "file": "out/atlas/AGR-06_LOD2.glb",
+    "sampledVertices": 456,
+    "maxUnitOrOrthogonalityError": 0.0,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 228
+  },
+  {
+    "file": "out/atlas/AGR-08_LOD0.glb",
+    "sampledVertices": 5296,
+    "maxUnitOrOrthogonalityError": 8.699297904968262e-05,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 2920
+  },
+  {
+    "file": "out/atlas/AGR-08_LOD1.glb",
+    "sampledVertices": 1720,
+    "maxUnitOrOrthogonalityError": 5.960464477539063e-08,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 856
+  },
+  {
+    "file": "out/atlas/AGR-08_LOD2.glb",
+    "sampledVertices": 456,
+    "maxUnitOrOrthogonalityError": 0.0,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 228
+  }
+]

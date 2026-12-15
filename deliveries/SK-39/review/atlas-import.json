@@ -1,0 +1,56 @@
+[
+  {
+    "file": "AGR-06_LOD0.glb",
+    "triangles": 2854,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK39_Orchard_PBR"
+    ],
+    "sha256": "1ab0fd5567f95a54935498d66ac0df045531aa01e3fcc2f59587326629e144fe"
+  },
+  {
+    "file": "AGR-06_LOD1.glb",
+    "triangles": 870,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK39_Orchard_PBR"
+    ],
+    "sha256": "c9f0f355b2ab4f33d5463f24de0feeff2336108745eac7ba874893cb22e2b094"
+  },
+  {
+    "file": "AGR-06_LOD2.glb",
+    "triangles": 228,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK39_Orchard_PBR"
+    ],
+    "sha256": "de9e7b4c245f18c56d98067c62c6d295aea5454334989e428f52a8a4ab8a0421"
+  },
+  {
+    "file": "AGR-08_LOD0.glb",
+    "triangles": 2928,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK39_Orchard_PBR"
+    ],
+    "sha256": "d3baffeee9102b95d7d7be99d853e3d0cf7938713bd4a0dfe7d0e062fe936784"
+  },
+  {
+    "file": "AGR-08_LOD1.glb",
+    "triangles": 856,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK39_Orchard_PBR"
+    ],
+    "sha256": "3e018c32d8040778569cd20dca45911b065a7cbfde05834a9cd6d4cd1f1e2b1a"
+  },
+  {
+    "file": "AGR-08_LOD2.glb",
+    "triangles": 228,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK39_Orchard_PBR"
+    ],
+    "sha256": "20c4cbbb798880eb255161cf79e3adbbb7a29b15efd782bea8f56ecdac5068b7"
+  }
+]

@@ -1,0 +1,173 @@
+{
+  "size": [
+    2048,
+    2048
+  ],
+  "pad": 10,
+  "region_xywh": {
+    "pine": [
+      0,
+      0,
+      514,
+      671
+    ],
+    "oil": [
+      516,
+      0,
+      367,
+      609
+    ],
+    "light": [
+      884,
+      0,
+      230,
+      532
+    ],
+    "air": [
+      1116,
+      0,
+      213,
+      491
+    ],
+    "blue": [
+      1332,
+      0,
+      146,
+      450
+    ],
+    "gold": [
+      1480,
+      0,
+      139,
+      402
+    ],
+    "grey": [
+      1620,
+      0,
+      272,
+      395
+    ],
+    "rub": [
+      1892,
+      0,
+      153,
+      219
+    ],
+    "feet": [
+      1620,
+      395,
+      175,
+      148
+    ],
+    "seed": [
+      1892,
+      219,
+      129,
+      148
+    ],
+    "stamp": [
+      1892,
+      367,
+      147,
+      147
+    ],
+    "label": [
+      1332,
+      450,
+      147,
+      147
+    ],
+    "cloud": [
+      1116,
+      491,
+      147,
+      147
+    ],
+    "rind": [
+      1796,
+      514,
+      148,
+      146
+    ],
+    "pulp": [
+      884,
+      532,
+      208,
+      146
+    ],
+    "sprout": [
+      1480,
+      402,
+      116,
+      116
+    ],
+    "bronze": [
+      1480,
+      518,
+      120,
+      109
+    ]
+  },
+  "results": [
+    {
+      "file": "AGR-06_LOD0.glb",
+      "sha256": "1ab0fd5567f95a54935498d66ac0df045531aa01e3fcc2f59587326629e144fe",
+      "bytes": 1757152,
+      "triangles": 2854,
+      "sourcePrimitives": 28,
+      "runtimePrimitives": 5,
+      "uvSamples": 5352,
+      "maxTexelDrift": 6.103515625710543e-05
+    },
+    {
+      "file": "AGR-06_LOD1.glb",
+      "sha256": "c9f0f355b2ab4f33d5463f24de0feeff2336108745eac7ba874893cb22e2b094",
+      "bytes": 1570984,
+      "triangles": 870,
+      "sourcePrimitives": 23,
+      "runtimePrimitives": 5,
+      "uvSamples": 1724,
+      "maxTexelDrift": 6.103515625710543e-05
+    },
+    {
+      "file": "AGR-06_LOD2.glb",
+      "sha256": "de9e7b4c245f18c56d98067c62c6d295aea5454334989e428f52a8a4ab8a0421",
+      "bytes": 1504024,
+      "triangles": 228,
+      "sourcePrimitives": 8,
+      "runtimePrimitives": 3,
+      "uvSamples": 456,
+      "maxTexelDrift": 6.103515625e-05
+    },
+    {
+      "file": "AGR-08_LOD0.glb",
+      "sha256": "d3baffeee9102b95d7d7be99d853e3d0cf7938713bd4a0dfe7d0e062fe936784",
+      "bytes": 1761496,
+      "triangles": 2928,
+      "sourcePrimitives": 65,
+      "runtimePrimitives": 10,
+      "uvSamples": 5296,
+      "maxTexelDrift": 6.103515625e-05
+    },
+    {
+      "file": "AGR-08_LOD1.glb",
+      "sha256": "3e018c32d8040778569cd20dca45911b065a7cbfde05834a9cd6d4cd1f1e2b1a",
+      "bytes": 1577180,
+      "triangles": 856,
+      "sourcePrimitives": 53,
+      "runtimePrimitives": 10,
+      "uvSamples": 1720,
+      "maxTexelDrift": 6.103515625177636e-05
+    },
+    {
+      "file": "AGR-08_LOD2.glb",
+      "sha256": "20c4cbbb798880eb255161cf79e3adbbb7a29b15efd782bea8f56ecdac5068b7",
+      "bytes": 1509108,
+      "triangles": 228,
+      "sourcePrimitives": 15,
+      "runtimePrimitives": 7,
+      "uvSamples": 456,
+      "maxTexelDrift": 6.103515625e-05
+    }
+  ]
+}

@@ -348,13 +348,20 @@ def caddy():
             strap=[(.078*s,-.342,-.039),(.112*s,-.129,-.029),(.118*s,.086,-.029),(.128*s,.253,-.029),(.097*s,.334,-.039)]
             S.sweep([[(x+dx,y,z+dz) for dx,dz in rect(0,0,.063,.045,.008)] for x,y,z in strap],'h',True)
             for y in [.258,-.204]:
-                S.box((.105*s,y,-.008),(.062,.057,.016),'s',.004)
+                S.box((.105*s,y,-.010),(.062,.057,.016),'s',.004)
                 S.box((.106*s,y,-.004),(.041,.040,.008),'h',.002)
             # Hinged brass D-tabs for optional straps; stay inside opaque backing silhouette.
             for y in [.303,-.283]:
-                c=(.128*s,y,-.048)
+                c=(.128*s,y,-.012)
                 annulus(S,2,c,[(-.009,.017),(-.009,.024),(.009,.024),(.009,.017)],'g',lvl(14,8,6))
-                S.rod((.117*s,y,-.071),(.117*s,y,-.043),.008,'b',8)
+                S.rod((.117*s,y,-.071),(.117*s,y,-.011),.008,'b',8)
+            if LOD==0:
+                for start,end in zip(strap,strap[1:]):
+                    # Outer stitch line on the raised roll pad.
+                    a=V(start)+V((s*.017,0,.0225));b=V(end)+V((s*.017,0,.0225))
+                    count=ceil((b-a).length/.033)
+                    for j in range(count):
+                        S.rod(a.lerp(b,(j+.23)/count),a.lerp(b,(j+.70)/count),.0015,'s',5)
         else:S.box((.093*s,.111,-.015),(.092,.282,.030),'h')
         # Standoff centers end just short of the moving sleeves, leaving a machined bearing gap.
         S.rod((s*HX,HY,-.037),(s*HX,HY,-.077),.043,'b',lvl(24,14,8))
@@ -362,8 +369,8 @@ def caddy():
     S.box((0,.068,-.022),(.065,.455,.041),'h',.008)
     if LOD<2:
         for y in [-.120,.25]:
-            S.box((0,y,-.007),(.068,.042,.011),'s',.003)
-            S.rod((0,y,-.012),(0,y,-.001),.011,'b',10)
+            S.box((0,y,-.00625),(.068,.042,.011),'s',.003)
+            S.rod((0,y,-.012),(0,y,0),.011,'b',10)
         S.box((0,-.364,-.066),(.156,.036,.018),'g',.004)
         for s in [-1,1]:
             S.rod((s*.052,-.364,-.063),(s*.052,-.364,-.081),.010,'b',8)

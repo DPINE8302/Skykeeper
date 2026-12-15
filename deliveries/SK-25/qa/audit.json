@@ -6,7 +6,7 @@
     "embedded_images": 0
   },
   "GLD-10_LOD0.glb": {
-    "triangles": 10032,
+    "triangles": 10768,
     "primitives": 18,
     "material_count": 7,
     "embedded_images": 4
@@ -24,7 +24,7 @@
     "embedded_images": 4
   },
   "GLD-10_Motion.glb": {
-    "triangles": 10032,
+    "triangles": 10768,
     "primitives": 18,
     "material_count": 7,
     "embedded_images": 4,

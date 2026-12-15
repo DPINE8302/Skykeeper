@@ -18,13 +18,13 @@
     "uv1_metres_per_tile": 3.6687
   },
   "GLD-10_Saddle_L0": {
-    "triangles": 2152,
+    "triangles": 2888,
     "sizeXYZ": [
       0.348,
       0.826,
       0.1
     ],
-    "uv1_metres_per_tile": 1.6708
+    "uv1_metres_per_tile": 1.6909
   },
   "GLD-10_Port_L0": {
     "triangles": 3940,
@@ -69,7 +69,7 @@
       0.826,
       0.1
     ],
-    "uv1_metres_per_tile": 1.631
+    "uv1_metres_per_tile": 1.6324
   },
   "GLD-10_Port_L1": {
     "triangles": 2260,

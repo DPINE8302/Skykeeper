@@ -134,9 +134,15 @@ if 'wear' in views or 'scale' in views:
         root(bag).location=vec((0,1.902,-.145))
         gauge(0,0)
         shim=pr('Scale gauge / contact',(.24,.292,.312),.71)
-        for y in [1.686,2.123]:
-            bpy.ops.mesh.primitive_cube_add(size=1,location=vec((0,y,-.103)))
-            o=bpy.context.object;o.dimensions=(.269,.084,.128);o.data.materials.append(shim)
+        # Soft reference garment contacts and loops (illustrative only, not exported).
+        for sign in [-1,1]:
+            for y in [1.691,2.123]:
+                joint((sign*.112,y,-.099),(.042,.047,.046),shim)
+            rope=[(sign*.106,1.697,-.119),(sign*.134,1.775,-.019),(sign*.115,1.838,.104),(sign*.095,2.028,.102),(sign*.108,2.150,.065),(sign*.105,2.172,-.037),(sign*.109,2.123,-.126)]
+            for p,q in zip(rope,rope[1:]):
+                tube(p,q,.018,shim);joint(p,(.018,.018,.018),shim)
+        tube((-.105,1.955,.133),(.105,1.955,.133),.013,shim)
+        joint((0,1.955,.143),(.025,.019,.012),pr('Test clasp',(.77,.38,.09),.35,.7))
         for f in [1,16,31]:
             sc.frame_set(f)
             draw('Harness'+str(f),(1.34,2.03,-3.27),(0,1.613,-.141),2.0,823,1062,56)

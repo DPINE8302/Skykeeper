@@ -6,7 +6,7 @@
 | ID | Design size (m) | LOD0 / 1 / 2 | Evidence |
 |---|---|---|---|
 | SHP-08 oak rudder | .20 × 2 × 1 | 8,976 / 4,276 / 1,052 | [Study](previews/RudderPerspective.webp) / [Front](previews/RudderFront.webp) / [Side](previews/RudderSide.webp) / [Rear](previews/RudderRear.webp) / [Wire](previews/RudderWire.webp) / [Materials](previews/RudderMaterials.webp) / [Strakes](previews/RudderDetail.webp) |
-| GLD-10 folded glider pack | .40 × .85 × .30 | 10,032 / 6,208 / 1,432 | [Study](previews/PackPerspective.webp) / [Front](previews/PackFront.webp) / [Side](previews/PackSide.webp) / [Materials](previews/PackMaterials.webp) |
+| GLD-10 folded glider pack | .40 × .85 × .30 | 10,768 / 6,208 / 1,432 | [Study](previews/PackPerspective.webp) / [Front](previews/PackFront.webp) / [Side](previews/PackSide.webp) / [Materials](previews/PackMaterials.webp) |
 
 [Actual stern](previews/Stern1.webp) • [Harness / 1.80 m](previews/Harness1.webp) • [Swept outlines](previews/Sweep.webp) • [Contact tests](qa/fit.json)
 
@@ -14,4 +14,8 @@
 - Portable pack: 61 poses per visible tier, independent 1.80 m reference. Two 24° service hinges. No sampled wearer, left/right or backing contacts. Center gap 5 mm minimum. A 1.019 m sweep is wider than the folded travel guard; do not use it as a deployed collider.
 - [Clean import](qa/reimport.json) · [Editable reopening](qa/editable.json) · [UV checks](qa/uv.json) · [Binary & key audit](qa/audit.json) · [Generator](source/build.py)
 
-Final proofs and archive in preparation. Website readback pending.
+[Carrier](previews/Carrier.webp) • [Neutral seat audit](qa/seat.json) • [Limit A](previews/Stern16.webp) • [Limit B](previews/Stern46.webp) • [Afterdeck gauge](previews/Afterdeck.webp) • [Rear of saddle](previews/PackRear.webp) • [Setup](README.md)
+
+The first close-up caught coplanar pad faces behind the pack. Offset their edges, added stitch runs and raised the D-tabs, then repeated clean imports, checks and rear view. On the rudder, the dry contact becomes clearance when tested 0.1 mm aft and overlap when moved 0.1 mm forward. No original vessel or lamp bytes changed.
+
+Final poses and archive in preparation. Website readback pending.

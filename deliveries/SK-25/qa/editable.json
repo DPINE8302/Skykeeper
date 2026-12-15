@@ -54,11 +54,11 @@
       "zero_volume_components": 0
     },
     "GLD-10_Saddle_L0": {
-      "triangles": 2152,
+      "triangles": 2888,
       "boundary_or_nonmanifold": 0,
       "inconsistent_edges": 0,
       "unreferenced": 0,
-      "connected_components": 42,
+      "connected_components": 88,
       "inverted_components": 0,
       "zero_volume_components": 0
     },
@@ -200,10 +200,10 @@
   },
   "geometry_hashes": {
     "GLD-10_Collision.glb": "679bb5b4def3c3dc19b493de178800065f9919c8c28f3d34c0e1499021c1562f",
-    "GLD-10_LOD0.glb": "c1557ae994bd91a40401c06105d8e5d98850eb247d04657afdc826ed3a26da50",
-    "GLD-10_LOD1.glb": "f8fe359493f3978f0f930629027fb77af1adfb419cb96827bff337a2c45c0018",
+    "GLD-10_LOD0.glb": "a6500e544443bafb0e540482d813a7b5efdc572a93e24b4e423de8ad43c6f5a8",
+    "GLD-10_LOD1.glb": "4aba96ddce2f1a7d077bb9f4c0849fa5581efc4e7ee50cf676c970e925c60888",
     "GLD-10_LOD2.glb": "c06d0bd395bfbb8c89be61f8b8a1a2929f4354d72b8cde521c30645047b2ec18",
-    "GLD-10_Motion.glb": "85c1dd4bde6c9630c0c87e390f71efa32d0ce5d0bcbf7c88da66607f22449b39",
+    "GLD-10_Motion.glb": "69a171b8e4682a2145549a2ea1ebb1be01657312be2423d577f7aa6b7aca435f",
     "SHP-08_Collision.glb": "99676d3f0a23040371ca7c433b4867cd655245883027dbf96ebb7be6748089c1",
     "SHP-08_LOD0.glb": "c8ca27db3a3f3242fccd477447131e31b65d790c2bb5715db3d427a3387712e1",
     "SHP-08_LOD1.glb": "fa624125a54495419ca4df5c7e896c9ba7ec3339863cf2b408f975e0c2859181",

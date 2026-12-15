@@ -1,0 +1,34 @@
+{
+  "note": "Touching faces may report triangle pairs. Move the carrier 0.1 mm aft and forwards in fresh source trials. Hull and lantern remain unchanged.",
+  "fit": {
+    "LOD0": {
+      "carrier_vs_light_pairs": 0,
+      "carrier_vs_hull_touch_or_cross": 38,
+      "carrier_vs_hull_after_0_1mm_aft": 0,
+      "carrier_vs_hull_after_0_1mm_forward": 42
+    },
+    "LOD1": {
+      "carrier_vs_light_pairs": 0,
+      "carrier_vs_hull_touch_or_cross": 39,
+      "carrier_vs_hull_after_0_1mm_aft": 0,
+      "carrier_vs_hull_after_0_1mm_forward": 42
+    },
+    "LOD2": {
+      "carrier_vs_light_pairs": 0,
+      "carrier_vs_hull_touch_or_cross": 9,
+      "carrier_vs_hull_after_0_1mm_aft": 0,
+      "carrier_vs_hull_after_0_1mm_forward": 10
+    }
+  },
+  "dependencies": {
+    "SK-01_LOD0.glb": "482975515f6587c4ae4993c8646e15514a6eab62f6c558333fb1e3c70a5db629",
+    "SHP-12_LOD0.glb": "4f40237a350032b1219fcccfa1882c0b124c21e49c3610bd5c01ca6940f2c6ab",
+    "SHP-08_LOD0.glb": "c8ca27db3a3f3242fccd477447131e31b65d790c2bb5715db3d427a3387712e1",
+    "SK-01_LOD1.glb": "d5d558b9e5416fc12b62229c62c9947db04fb91923e7a44f5595bcbda80a6da8",
+    "SHP-12_LOD1.glb": "34ffd764fdc57e700cc149be4b0886bf1b384ee40a6226f37588f541c7053357",
+    "SHP-08_LOD1.glb": "fa624125a54495419ca4df5c7e896c9ba7ec3339863cf2b408f975e0c2859181",
+    "SK-01_LOD2.glb": "9e541a1e6e9244215ffc3b73ad34624a841f20b3227f51c3caa1f3c09cb166e7",
+    "SHP-12_LOD2.glb": "a9240efa6c46a0db82722ac8e4c38de16e5dacdaf89edb02bc71a61a8fb49529",
+    "SHP-08_LOD2.glb": "7313e6a3b2a543d7773f765c8e48d0aeab8dbe471d63dab90991a4c58d56e941"
+  }
+}

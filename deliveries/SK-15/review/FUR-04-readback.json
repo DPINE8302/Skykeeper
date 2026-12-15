@@ -1,0 +1,387 @@
+[
+  {
+    "sha256": "3bd114d38f7a4a06f6e3c7ac94c9619e4358d5203840da7433b849e1c676007b",
+    "bytes": 1013008,
+    "mapCount": 9,
+    "materialIDs": [
+      "MAT-10_Oatmeal",
+      "MAT-10_Indigo",
+      "MAT-10_GoldThread",
+      "MAT-05_EndGrain",
+      "MAT-05_Oak",
+      "MAT-05_HandWornOak",
+      "MAT-04_Brass",
+      "MAT-03_Lapis",
+      "MAT-10_ScionStitch"
+    ],
+    "primitives": 11,
+    "nodes": {
+      "Bedding": [
+        0,
+        0,
+        0
+      ],
+      "CarvedFrame": [
+        0,
+        0,
+        0
+      ],
+      "COL_Box": [
+        0,
+        0.25999999046325684,
+        0
+      ],
+      "HeadCrest": [
+        0,
+        0,
+        0
+      ],
+      "ScionRunner": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Sit": [
+        0.6029999852180481,
+        0.503000020980835,
+        -0.09099999815225601
+      ],
+      "FUR-04_LOD0": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "Bedding": {
+        "triangles": 400,
+        "boundsMin": [
+          -0.6625,
+          -0.9535,
+          0.307
+        ],
+        "boundsMax": [
+          0.6625,
+          0.9535,
+          0.644248
+        ]
+      },
+      "CarvedFrame": {
+        "triangles": 1368,
+        "boundsMin": [
+          -0.7,
+          -1.05,
+          0.0
+        ],
+        "boundsMax": [
+          0.7,
+          1.05,
+          0.85
+        ]
+      },
+      "HeadCrest": {
+        "triangles": 800,
+        "boundsMin": [
+          -0.476039,
+          -1.04572,
+          0.194
+        ],
+        "boundsMax": [
+          0.476039,
+          0.961,
+          0.805
+        ]
+      },
+      "ScionRunner": {
+        "triangles": 360,
+        "boundsMin": [
+          -0.692981,
+          -0.652,
+          0.231456
+        ],
+        "boundsMax": [
+          0.695982,
+          -0.202,
+          0.51607
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 2928,
+    "minimumXYZ": [
+      -0.7,
+      -1.05,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.7,
+      1.05,
+      0.85
+    ],
+    "boundsXYZ_glTF": [
+      1.4,
+      0.85,
+      2.1
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "919fe27f030740431cdbd5021e35b57c4145de874b85adfb075c253779e19361",
+    "bytes": 775084,
+    "mapCount": 7,
+    "materialIDs": [
+      "MAT-10_Oatmeal",
+      "MAT-05_EndGrain",
+      "MAT-05_Oak",
+      "MAT-05_HandWornOak",
+      "MAT-04_Brass",
+      "MAT-03_Lapis",
+      "MAT-10_ScionStitch"
+    ],
+    "primitives": 8,
+    "nodes": {
+      "Bedding": [
+        0,
+        0,
+        0
+      ],
+      "CarvedFrame": [
+        0,
+        0,
+        0
+      ],
+      "COL_Box": [
+        0,
+        0.25999999046325684,
+        0
+      ],
+      "HeadCrest": [
+        0,
+        0,
+        0
+      ],
+      "ScionRunner": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Sit": [
+        0.6029999852180481,
+        0.503000020980835,
+        -0.09099999815225601
+      ],
+      "FUR-04_LOD1": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "Bedding": {
+        "triangles": 144,
+        "boundsMin": [
+          -0.6585,
+          -0.9535,
+          0.307
+        ],
+        "boundsMax": [
+          0.6585,
+          0.9535,
+          0.601908
+        ]
+      },
+      "CarvedFrame": {
+        "triangles": 416,
+        "boundsMin": [
+          -0.7,
+          -1.05,
+          0.0
+        ],
+        "boundsMax": [
+          0.7,
+          1.05,
+          0.85
+        ]
+      },
+      "HeadCrest": {
+        "triangles": 136,
+        "boundsMin": [
+          -0.117,
+          -1.038,
+          0.198013
+        ],
+        "boundsMax": [
+          0.117,
+          0.961,
+          0.799274
+        ]
+      },
+      "ScionRunner": {
+        "triangles": 24,
+        "boundsMin": [
+          -0.682,
+          -0.652,
+          0.272345
+        ],
+        "boundsMax": [
+          0.685,
+          -0.202,
+          0.512579
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 720,
+    "minimumXYZ": [
+      -0.7,
+      -1.05,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.7,
+      1.05,
+      0.85
+    ],
+    "boundsXYZ_glTF": [
+      1.4,
+      0.85,
+      2.1
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "b3909942d798630a4fa7fb518665ac5d66f8e5d97675a86cd3ea61e5b704f7a9",
+    "bytes": 674332,
+    "mapCount": 6,
+    "materialIDs": [
+      "MAT-10_Oatmeal",
+      "MAT-05_EndGrain",
+      "MAT-05_Oak",
+      "MAT-05_HandWornOak",
+      "MAT-03_Lapis",
+      "MAT-10_Indigo"
+    ],
+    "primitives": 6,
+    "nodes": {
+      "Bedding": [
+        0,
+        0,
+        0
+      ],
+      "CarvedFrame": [
+        0,
+        0,
+        0
+      ],
+      "COL_Box": [
+        0,
+        0.25999999046325684,
+        0
+      ],
+      "HeadCrest": [
+        0,
+        0,
+        0
+      ],
+      "ScionRunner": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Sit": [
+        0.6029999852180481,
+        0.503000020980835,
+        -0.09099999815225601
+      ],
+      "FUR-04_LOD2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "Bedding": {
+        "triangles": 24,
+        "boundsMin": [
+          -0.656,
+          -0.964,
+          0.312
+        ],
+        "boundsMax": [
+          0.656,
+          0.964,
+          0.611
+        ]
+      },
+      "CarvedFrame": {
+        "triangles": 132,
+        "boundsMin": [
+          -0.7,
+          -1.05,
+          0.0
+        ],
+        "boundsMax": [
+          0.7,
+          1.05,
+          0.85
+        ]
+      },
+      "HeadCrest": {
+        "triangles": 36,
+        "boundsMin": [
+          -0.103,
+          0.952,
+          0.590041
+        ],
+        "boundsMax": [
+          0.103,
+          0.961,
+          0.785959
+        ]
+      },
+      "ScionRunner": {
+        "triangles": 12,
+        "boundsMin": [
+          -0.663,
+          -0.6555,
+          0.4885
+        ],
+        "boundsMax": [
+          0.663,
+          -0.2065,
+          0.5055
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 204,
+    "minimumXYZ": [
+      -0.7,
+      -1.05,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.7,
+      1.05,
+      0.85
+    ],
+    "boundsXYZ_glTF": [
+      1.4,
+      0.85,
+      2.1
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  }
+]

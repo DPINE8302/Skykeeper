@@ -1,0 +1,170 @@
+[
+  {
+    "file": "out/FUR-04_LOD0.glb",
+    "sampledVertices": 4731,
+    "maxUnitOrOrthogonalityError": 0.000112178735435009,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 2726
+  },
+  {
+    "file": "out/FUR-04_LOD1.glb",
+    "sampledVertices": 1199,
+    "maxUnitOrOrthogonalityError": 0.00011837482452392578,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 670
+  },
+  {
+    "file": "out/FUR-04_LOD2.glb",
+    "sampledVertices": 384,
+    "maxUnitOrOrthogonalityError": 3.612041473388672e-05,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 194
+  },
+  {
+    "file": "out/FUR-06_LOD0.glb",
+    "sampledVertices": 4855,
+    "maxUnitOrOrthogonalityError": 0.00011621415615081787,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 2970
+  },
+  {
+    "file": "out/FUR-06_LOD1.glb",
+    "sampledVertices": 1400,
+    "maxUnitOrOrthogonalityError": 0.00011354684829711914,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 790
+  },
+  {
+    "file": "out/FUR-06_LOD2.glb",
+    "sampledVertices": 336,
+    "maxUnitOrOrthogonalityError": 0.0,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 168
+  },
+  {
+    "file": "out/HOM-03_LOD0.glb",
+    "sampledVertices": 4425,
+    "maxUnitOrOrthogonalityError": 0.00010627508163452148,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 2772
+  },
+  {
+    "file": "out/HOM-03_LOD1.glb",
+    "sampledVertices": 1627,
+    "maxUnitOrOrthogonalityError": 0.00010910630226135254,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 880
+  },
+  {
+    "file": "out/HOM-03_LOD2.glb",
+    "sampledVertices": 456,
+    "maxUnitOrOrthogonalityError": 0.0,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 228
+  },
+  {
+    "file": "out/KIT-05_LOD0.glb",
+    "sampledVertices": 3322,
+    "maxUnitOrOrthogonalityError": 0.00010861456394195557,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 2236
+  },
+  {
+    "file": "out/KIT-05_LOD1.glb",
+    "sampledVertices": 1253,
+    "maxUnitOrOrthogonalityError": 0.00011688470840454102,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 864
+  },
+  {
+    "file": "out/KIT-05_LOD2.glb",
+    "sampledVertices": 306,
+    "maxUnitOrOrthogonalityError": 8.934503421187401e-05,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 218
+  },
+  {
+    "file": "out/atlas/FUR-04_LOD0.glb",
+    "sampledVertices": 4841,
+    "maxUnitOrOrthogonalityError": 0.000112178735435009,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 2726
+  },
+  {
+    "file": "out/atlas/FUR-04_LOD1.glb",
+    "sampledVertices": 1240,
+    "maxUnitOrOrthogonalityError": 0.00011837482452392578,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 670
+  },
+  {
+    "file": "out/atlas/FUR-04_LOD2.glb",
+    "sampledVertices": 389,
+    "maxUnitOrOrthogonalityError": 3.612041473388672e-05,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 194
+  },
+  {
+    "file": "out/atlas/FUR-06_LOD0.glb",
+    "sampledVertices": 4933,
+    "maxUnitOrOrthogonalityError": 0.00011621415615081787,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 2970
+  },
+  {
+    "file": "out/atlas/FUR-06_LOD1.glb",
+    "sampledVertices": 1426,
+    "maxUnitOrOrthogonalityError": 0.00011354684829711914,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 790
+  },
+  {
+    "file": "out/atlas/FUR-06_LOD2.glb",
+    "sampledVertices": 336,
+    "maxUnitOrOrthogonalityError": 0.0,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 168
+  },
+  {
+    "file": "out/atlas/HOM-03_LOD0.glb",
+    "sampledVertices": 4542,
+    "maxUnitOrOrthogonalityError": 0.00010627508163452148,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 2772
+  },
+  {
+    "file": "out/atlas/HOM-03_LOD1.glb",
+    "sampledVertices": 1656,
+    "maxUnitOrOrthogonalityError": 0.00010910630226135254,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 880
+  },
+  {
+    "file": "out/atlas/HOM-03_LOD2.glb",
+    "sampledVertices": 456,
+    "maxUnitOrOrthogonalityError": 0.0,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 228
+  },
+  {
+    "file": "out/atlas/KIT-05_LOD0.glb",
+    "sampledVertices": 3863,
+    "maxUnitOrOrthogonalityError": 0.00010861456394195557,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 2236
+  },
+  {
+    "file": "out/atlas/KIT-05_LOD1.glb",
+    "sampledVertices": 1458,
+    "maxUnitOrOrthogonalityError": 0.00011688470840454102,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 864
+  },
+  {
+    "file": "out/atlas/KIT-05_LOD2.glb",
+    "sampledVertices": 382,
+    "maxUnitOrOrthogonalityError": 8.934503421187401e-05,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 218
+  }
+]

@@ -1,0 +1,160 @@
+{
+  "reopened": [
+    {
+      "file": "FUR-04_LOD0.blend",
+      "imagesPacked": 9,
+      "meshes": 4
+    },
+    {
+      "file": "FUR-04_LOD1.blend",
+      "imagesPacked": 7,
+      "meshes": 4
+    },
+    {
+      "file": "FUR-04_LOD2.blend",
+      "imagesPacked": 6,
+      "meshes": 4
+    },
+    {
+      "file": "FUR-06_LOD0.blend",
+      "imagesPacked": 9,
+      "meshes": 4
+    },
+    {
+      "file": "FUR-06_LOD1.blend",
+      "imagesPacked": 9,
+      "meshes": 4
+    },
+    {
+      "file": "FUR-06_LOD2.blend",
+      "imagesPacked": 5,
+      "meshes": 3
+    },
+    {
+      "file": "HOM-03_LOD0.blend",
+      "imagesPacked": 12,
+      "meshes": 6
+    },
+    {
+      "file": "HOM-03_LOD1.blend",
+      "imagesPacked": 10,
+      "meshes": 6
+    },
+    {
+      "file": "HOM-03_LOD2.blend",
+      "imagesPacked": 5,
+      "meshes": 4
+    },
+    {
+      "file": "KIT-05_LOD0.blend",
+      "imagesPacked": 6,
+      "meshes": 3
+    },
+    {
+      "file": "KIT-05_LOD1.blend",
+      "imagesPacked": 6,
+      "meshes": 3
+    },
+    {
+      "file": "KIT-05_LOD2.blend",
+      "imagesPacked": 4,
+      "meshes": 3
+    },
+    {
+      "file": "Proof-Cottage.blend",
+      "imagesPacked": 36,
+      "meshes": 18
+    }
+  ],
+  "frames": 180,
+  "timing": [
+    {
+      "frame": 1,
+      "angle": 0.0,
+      "withdraw": 0.0,
+      "heightChange": 0.0,
+      "stopperLift": 0.0,
+      "camera": "Chest"
+    },
+    {
+      "frame": 38,
+      "angle": -104.0,
+      "withdraw": 0.0,
+      "heightChange": 0.0,
+      "stopperLift": 0.0,
+      "camera": "Chest"
+    },
+    {
+      "frame": 83,
+      "angle": 0.0,
+      "withdraw": 0.0,
+      "heightChange": 0.0,
+      "stopperLift": 0.0,
+      "camera": "Chest"
+    },
+    {
+      "frame": 85,
+      "angle": 0.0,
+      "withdraw": 0.0,
+      "heightChange": 0.0,
+      "stopperLift": 0.0,
+      "camera": "Cupboard"
+    },
+    {
+      "frame": 96,
+      "angle": 0.0,
+      "withdraw": 0.0,
+      "heightChange": 0.009,
+      "stopperLift": 0.0,
+      "camera": "Cupboard"
+    },
+    {
+      "frame": 112,
+      "angle": 0.0,
+      "withdraw": 0.5,
+      "heightChange": 0.009,
+      "stopperLift": 0.0,
+      "camera": "Cupboard"
+    },
+    {
+      "frame": 118,
+      "angle": 0.0,
+      "withdraw": 0.5,
+      "heightChange": 0.141,
+      "stopperLift": 0.0,
+      "camera": "Cupboard"
+    },
+    {
+      "frame": 132,
+      "angle": 0.0,
+      "withdraw": 0.5,
+      "heightChange": 0.141,
+      "stopperLift": 0.09,
+      "camera": "Cupboard"
+    },
+    {
+      "frame": 151,
+      "angle": 0.0,
+      "withdraw": 0.5,
+      "heightChange": 0.141,
+      "stopperLift": 0.0,
+      "camera": "Cupboard"
+    },
+    {
+      "frame": 173,
+      "angle": 0.0,
+      "withdraw": 0.0,
+      "heightChange": 0.009,
+      "stopperLift": 0.0,
+      "camera": "Cupboard"
+    },
+    {
+      "frame": 180,
+      "angle": 0.0,
+      "withdraw": 0.0,
+      "heightChange": 0.0,
+      "stopperLift": 0.0,
+      "camera": "Cupboard"
+    }
+  ]
+}

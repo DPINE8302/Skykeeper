@@ -1,0 +1,385 @@
+[
+  {
+    "sha256": "ceb2579927195b1ad6b49eff8d16636e45d16dd1396011e0a3f3a386d9cc57b9",
+    "bytes": 976216,
+    "mapCount": 9,
+    "materialIDs": [
+      "MAT-05_Oak",
+      "MAT-05_EndGrain",
+      "MAT-05_HandWornOak",
+      "MAT-30_Iron",
+      "MAT-04_Brass",
+      "MAT-08_Bronze",
+      "MAT-10_Oatmeal",
+      "MAT-10_GoldThread",
+      "MAT-10_Indigo"
+    ],
+    "primitives": 16,
+    "nodes": {
+      "COL_Box": [
+        0,
+        0.2750000059604645,
+        0
+      ],
+      "DovetailBody": [
+        0,
+        0,
+        0
+      ],
+      "HingedLid": [
+        0,
+        0.42100000381469727,
+        -0.2370000034570694
+      ],
+      "PullRing": [
+        0,
+        0.33500000834465027,
+        0.23899999260902405
+      ],
+      "ReserveLinens": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Lift": [
+        0,
+        0.48100000619888306,
+        0.21299999952316284
+      ],
+      "SOCKET_Linen": [
+        -0.20100000500679016,
+        0.36000001430511475,
+        0.0689999982714653
+      ],
+      "FUR-06_LOD0": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "DovetailBody": {
+        "triangles": 1736,
+        "boundsMin": [
+          -0.5,
+          -0.25,
+          0.0
+        ],
+        "boundsMax": [
+          0.5,
+          0.25,
+          0.434
+        ]
+      },
+      "HingedLid": {
+        "triangles": 624,
+        "boundsMin": [
+          -0.5,
+          -0.243,
+          0.409
+        ],
+        "boundsMax": [
+          0.5,
+          0.249,
+          0.55
+        ]
+      },
+      "PullRing": {
+        "triangles": 144,
+        "boundsMin": [
+          -0.055526,
+          -0.25,
+          0.228474
+        ],
+        "boundsMax": [
+          0.055526,
+          -0.228,
+          0.343526
+        ]
+      },
+      "ReserveLinens": {
+        "triangles": 480,
+        "boundsMin": [
+          -0.383256,
+          -0.158,
+          0.089002
+        ],
+        "boundsMax": [
+          0.361825,
+          0.154538,
+          0.3575
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 2984,
+    "minimumXYZ": [
+      -0.5,
+      -0.25,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.5,
+      0.25,
+      0.55
+    ],
+    "boundsXYZ_glTF": [
+      1.0,
+      0.55,
+      0.5
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "eb7d57ac3be56afa3c4bc54199b8bea8f6005d2c8350fe903712bf3f1f6f7128",
+    "bytes": 794576,
+    "mapCount": 9,
+    "materialIDs": [
+      "MAT-05_Oak",
+      "MAT-05_EndGrain",
+      "MAT-05_HandWornOak",
+      "MAT-30_Iron",
+      "MAT-04_Brass",
+      "MAT-08_Bronze",
+      "MAT-10_Oatmeal",
+      "MAT-10_Indigo",
+      "MAT-10_GoldThread"
+    ],
+    "primitives": 13,
+    "nodes": {
+      "COL_Box": [
+        0,
+        0.2750000059604645,
+        0
+      ],
+      "DovetailBody": [
+        0,
+        0,
+        0
+      ],
+      "HingedLid": [
+        0,
+        0.42100000381469727,
+        -0.2370000034570694
+      ],
+      "PullRing": [
+        0,
+        0.33500000834465027,
+        0.23899999260902405
+      ],
+      "ReserveLinens": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Lift": [
+        0,
+        0.48100000619888306,
+        0.21299999952316284
+      ],
+      "SOCKET_Linen": [
+        -0.20100000500679016,
+        0.36000001430511475,
+        0.0689999982714653
+      ],
+      "FUR-06_LOD1": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "DovetailBody": {
+        "triangles": 452,
+        "boundsMin": [
+          -0.5,
+          -0.25,
+          0.0
+        ],
+        "boundsMax": [
+          0.5,
+          0.25,
+          0.434
+        ]
+      },
+      "HingedLid": {
+        "triangles": 88,
+        "boundsMin": [
+          -0.4935,
+          -0.219,
+          0.4225
+        ],
+        "boundsMax": [
+          0.4935,
+          0.249,
+          0.55
+        ]
+      },
+      "PullRing": {
+        "triangles": 56,
+        "boundsMin": [
+          -0.055593,
+          -0.25,
+          0.232925
+        ],
+        "boundsMax": [
+          0.055593,
+          -0.228,
+          0.345
+        ]
+      },
+      "ReserveLinens": {
+        "triangles": 200,
+        "boundsMin": [
+          -0.385086,
+          -0.158,
+          0.087271
+        ],
+        "boundsMax": [
+          0.362507,
+          0.155279,
+          0.3575
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 796,
+    "minimumXYZ": [
+      -0.5,
+      -0.25,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.5,
+      0.25,
+      0.55
+    ],
+    "boundsXYZ_glTF": [
+      1.0,
+      0.55,
+      0.5
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "9833d1636c74516dd40b0f44e256469de592379d9caae19a7a830213912c08f1",
+    "bytes": 639004,
+    "mapCount": 5,
+    "materialIDs": [
+      "MAT-05_Oak",
+      "MAT-05_EndGrain",
+      "MAT-05_HandWornOak",
+      "MAT-30_Iron",
+      "MAT-10_Oatmeal"
+    ],
+    "primitives": 7,
+    "nodes": {
+      "COL_Box": [
+        0,
+        0.2750000059604645,
+        0
+      ],
+      "DovetailBody": [
+        0,
+        0,
+        0
+      ],
+      "HingedLid": [
+        0,
+        0.42100000381469727,
+        -0.2370000034570694
+      ],
+      "ReserveLinens": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Lift": [
+        0,
+        0.48100000619888306,
+        0.21299999952316284
+      ],
+      "SOCKET_Linen": [
+        -0.20100000500679016,
+        0.36000001430511475,
+        0.0689999982714653
+      ],
+      "FUR-06_LOD2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "DovetailBody": {
+        "triangles": 132,
+        "boundsMin": [
+          -0.5,
+          -0.25,
+          0.0
+        ],
+        "boundsMax": [
+          0.5,
+          0.25,
+          0.416
+        ]
+      },
+      "HingedLid": {
+        "triangles": 24,
+        "boundsMin": [
+          -0.4935,
+          -0.219,
+          0.4235
+        ],
+        "boundsMax": [
+          0.4935,
+          0.219,
+          0.55
+        ]
+      },
+      "ReserveLinens": {
+        "triangles": 12,
+        "boundsMin": [
+          -0.37,
+          -0.1415,
+          0.1075
+        ],
+        "boundsMax": [
+          0.37,
+          0.1415,
+          0.3285
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 168,
+    "minimumXYZ": [
+      -0.5,
+      -0.25,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.5,
+      0.25,
+      0.55
+    ],
+    "boundsXYZ_glTF": [
+      1.0,
+      0.55,
+      0.5
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  }
+]

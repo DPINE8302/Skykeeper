@@ -1,0 +1,50 @@
+{
+  "tests": [
+    {
+      "LOD": 0,
+      "seatedRays": 72,
+      "seatHeight": 1.004,
+      "stopperLiftSampleCount": 61,
+      "stopperHits": [],
+      "pitcherTravelSamples": 113,
+      "pitcherHits": [],
+      "liftOutSamples": 120,
+      "restingBearingZ": [
+        1.369,
+        1.369
+      ],
+      "liftShelfHits": []
+    },
+    {
+      "LOD": 1,
+      "seatedRays": 48,
+      "seatHeight": 1.004,
+      "stopperLiftSampleCount": 61,
+      "stopperHits": [],
+      "pitcherTravelSamples": 113,
+      "pitcherHits": [],
+      "liftOutSamples": 120,
+      "restingBearingZ": [
+        1.369,
+        1.369
+      ],
+      "liftShelfHits": []
+    },
+    {
+      "LOD": 2,
+      "seatedRays": 24,
+      "seatHeight": 1.004,
+      "stopperLiftSampleCount": 61,
+      "stopperHits": [],
+      "pitcherTravelSamples": 113,
+      "pitcherHits": [],
+      "liftOutSamples": 120,
+      "restingBearingZ": [
+        1.369,
+        1.369
+      ],
+      "liftShelfHits": []
+    }
+  ],
+  "scope": "Motion order: withdraw pitcher closed; lift stopper only once free. For service remove top jars and pitcher before lifting removable shelf."
+}

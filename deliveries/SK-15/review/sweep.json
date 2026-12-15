@@ -1,0 +1,83 @@
+{
+  "basis": "Blender Z up, metres",
+  "stats": [
+    {
+      "LOD": 0,
+      "samples": 209,
+      "closedToOpen_degrees": -104,
+      "pivot": [
+        0.0,
+        0.237,
+        0.421
+      ],
+      "sweepMin": [
+        -0.5,
+        -0.243,
+        0.395204
+      ],
+      "sweepMax": [
+        0.5,
+        0.463143,
+        0.906152
+      ],
+      "openMax": [
+        0.5,
+        0.463143,
+        0.874289
+      ],
+      "triangleHits": []
+    },
+    {
+      "LOD": 1,
+      "samples": 209,
+      "closedToOpen_degrees": -104,
+      "pivot": [
+        0.0,
+        0.237,
+        0.421
+      ],
+      "sweepMin": [
+        -0.4935,
+        -0.219,
+        0.395204
+      ],
+      "sweepMax": [
+        0.4935,
+        0.469581,
+        0.890913
+      ],
+      "openMax": [
+        0.4935,
+        0.469581,
+        0.860431
+      ],
+      "triangleHits": []
+    },
+    {
+      "LOD": 2,
+      "samples": 209,
+      "closedToOpen_degrees": -104,
+      "pivot": [
+        0.0,
+        0.237,
+        0.421
+      ],
+      "sweepMin": [
+        -0.4935,
+        -0.219,
+        0.408588
+      ],
+      "sweepMax": [
+        0.4935,
+        0.469581,
+        0.893426
+      ],
+      "openMax": [
+        0.4935,
+        0.469581,
+        0.86285
+      ],
+      "triangleHits": []
+    }
+  ]
+}

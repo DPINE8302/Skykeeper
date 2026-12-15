@@ -1,0 +1,479 @@
+[
+  {
+    "sha256": "d8c17c5dd34a5ada22b51489cb147b06bd679625309a210dccb2b88335fcd372",
+    "bytes": 1018072,
+    "mapCount": 12,
+    "materialIDs": [
+      "MAT-08_Bronze",
+      "MAT-05_HandWornOak",
+      "MAT-05_EndGrain",
+      "MAT-05_Oak",
+      "MAT-04_Brass",
+      "MAT-30_Iron",
+      "MAT-35_Beeswax",
+      "MAT-10_Oatmeal",
+      "MAT-12_Hemp",
+      "MAT-31_Cobalt",
+      "MAT-10_Indigo",
+      "MAT-37_Autumn"
+    ],
+    "primitives": 26,
+    "nodes": {
+      "COL_Box": [
+        0,
+        1,
+        0.2750000059604645
+      ],
+      "CupHooks": [
+        0,
+        0,
+        0
+      ],
+      "FixedShelves": [
+        0,
+        0,
+        0
+      ],
+      "LiftShelf": [
+        0,
+        1.3949999809265137,
+        0.2709999978542328
+      ],
+      "OakUprights": [
+        0,
+        0,
+        0
+      ],
+      "Preserves": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Pitcher": [
+        0.3230000138282776,
+        1.003999948501587,
+        0.3440000116825104
+      ],
+      "SOCKET_Shelf": [
+        0,
+        1.3990000486373901,
+        0.5
+      ],
+      "TopJars": [
+        0,
+        0,
+        0
+      ],
+      "HOM-03_LOD0": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "CupHooks": {
+        "triangles": 176,
+        "boundsMin": [
+          -0.4805,
+          -0.543507,
+          1.78271
+        ],
+        "boundsMax": [
+          0.504,
+          -0.412,
+          1.898559
+        ]
+      },
+      "FixedShelves": {
+        "triangles": 432,
+        "boundsMin": [
+          -0.641,
+          -0.514,
+          0.1015
+        ],
+        "boundsMax": [
+          0.641,
+          -0.066,
+          1.956
+        ]
+      },
+      "LiftShelf": {
+        "triangles": 68,
+        "boundsMin": [
+          -0.603,
+          -0.507,
+          1.3445
+        ],
+        "boundsMax": [
+          0.603,
+          -0.066,
+          1.431
+        ]
+      },
+      "OakUprights": {
+        "triangles": 1256,
+        "boundsMin": [
+          -0.75,
+          -0.55,
+          0.0
+        ],
+        "boundsMax": [
+          0.75,
+          0.0,
+          2.0
+        ]
+      },
+      "Preserves": {
+        "triangles": 432,
+        "boundsMin": [
+          -0.533776,
+          -0.4125,
+          0.188
+        ],
+        "boundsMax": [
+          0.573,
+          -0.110588,
+          0.75
+        ]
+      },
+      "TopJars": {
+        "triangles": 408,
+        "boundsMin": [
+          -0.58,
+          -0.375,
+          1.431
+        ],
+        "boundsMax": [
+          0.127,
+          -0.116,
+          1.771
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 2772,
+    "minimumXYZ": [
+      -0.75,
+      -0.55,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.75,
+      0.0,
+      2.0
+    ],
+    "boundsXYZ_glTF": [
+      1.5,
+      2.0,
+      0.55
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "e919a88ba77110b0f2de5fc26d27a810e9520b2417678ca54364b5f381a4f389",
+    "bytes": 819796,
+    "mapCount": 10,
+    "materialIDs": [
+      "MAT-08_Bronze",
+      "MAT-05_EndGrain",
+      "MAT-05_HandWornOak",
+      "MAT-05_Oak",
+      "MAT-30_Iron",
+      "MAT-35_Beeswax",
+      "MAT-10_Oatmeal",
+      "MAT-31_Cobalt",
+      "MAT-10_Indigo",
+      "MAT-37_Autumn"
+    ],
+    "primitives": 18,
+    "nodes": {
+      "COL_Box": [
+        0,
+        1,
+        0.2750000059604645
+      ],
+      "CupHooks": [
+        0,
+        0,
+        0
+      ],
+      "FixedShelves": [
+        0,
+        0,
+        0
+      ],
+      "LiftShelf": [
+        0,
+        1.3949999809265137,
+        0.2709999978542328
+      ],
+      "OakUprights": [
+        0,
+        0,
+        0
+      ],
+      "Preserves": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Pitcher": [
+        0.3230000138282776,
+        1.003999948501587,
+        0.3440000116825104
+      ],
+      "SOCKET_Shelf": [
+        0,
+        1.3990000486373901,
+        0.5
+      ],
+      "TopJars": [
+        0,
+        0,
+        0
+      ],
+      "HOM-03_LOD1": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "CupHooks": {
+        "triangles": 24,
+        "boundsMin": [
+          0.3375,
+          -0.5335,
+          1.8045
+        ],
+        "boundsMax": [
+          0.5025,
+          -0.5185,
+          1.9055
+        ]
+      },
+      "FixedShelves": {
+        "triangles": 96,
+        "boundsMin": [
+          -0.641,
+          -0.506,
+          0.1015
+        ],
+        "boundsMax": [
+          0.641,
+          -0.066,
+          1.956
+        ]
+      },
+      "LiftShelf": {
+        "triangles": 24,
+        "boundsMin": [
+          -0.603,
+          -0.506,
+          1.3445
+        ],
+        "boundsMax": [
+          0.603,
+          -0.066,
+          1.431
+        ]
+      },
+      "OakUprights": {
+        "triangles": 396,
+        "boundsMin": [
+          -0.75,
+          -0.55,
+          0.0
+        ],
+        "boundsMax": [
+          0.75,
+          0.0,
+          2.0
+        ]
+      },
+      "Preserves": {
+        "triangles": 184,
+        "boundsMin": [
+          -0.501274,
+          -0.4125,
+          0.188
+        ],
+        "boundsMax": [
+          0.57078,
+          -0.1175,
+          0.75
+        ]
+      },
+      "TopJars": {
+        "triangles": 156,
+        "boundsMin": [
+          -0.557626,
+          -0.36766,
+          1.431
+        ],
+        "boundsMax": [
+          0.1248,
+          -0.123476,
+          1.771
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 880,
+    "minimumXYZ": [
+      -0.75,
+      -0.55,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.75,
+      0.0,
+      2.0
+    ],
+    "boundsXYZ_glTF": [
+      1.5,
+      2.0,
+      0.55
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "9bd55d83528dcd1e9ba34177a9929dbe85d5411e47b433b998e8c0f9deeb08b7",
+    "bytes": 553876,
+    "mapCount": 5,
+    "materialIDs": [
+      "MAT-05_EndGrain",
+      "MAT-05_HandWornOak",
+      "MAT-05_Oak",
+      "MAT-37_Autumn",
+      "MAT-35_Beeswax"
+    ],
+    "primitives": 8,
+    "nodes": {
+      "COL_Box": [
+        0,
+        1,
+        0.2750000059604645
+      ],
+      "FixedShelves": [
+        0,
+        0,
+        0
+      ],
+      "LiftShelf": [
+        0,
+        1.3949999809265137,
+        0.2709999978542328
+      ],
+      "OakUprights": [
+        0,
+        0,
+        0
+      ],
+      "SOCKET_Pitcher": [
+        0.3230000138282776,
+        1.003999948501587,
+        0.3440000116825104
+      ],
+      "SOCKET_Shelf": [
+        0,
+        1.3990000486373901,
+        0.5
+      ],
+      "TopJars": [
+        0,
+        0,
+        0
+      ],
+      "HOM-03_LOD2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "FixedShelves": {
+        "triangles": 48,
+        "boundsMin": [
+          -0.637,
+          -0.488,
+          0.126
+        ],
+        "boundsMax": [
+          0.637,
+          -0.066,
+          1.956
+        ]
+      },
+      "LiftShelf": {
+        "triangles": 12,
+        "boundsMin": [
+          -0.603,
+          -0.488,
+          1.369
+        ],
+        "boundsMax": [
+          0.603,
+          -0.066,
+          1.431
+        ]
+      },
+      "OakUprights": {
+        "triangles": 132,
+        "boundsMin": [
+          -0.75,
+          -0.55,
+          0.0
+        ],
+        "boundsMax": [
+          0.75,
+          0.0,
+          2.0
+        ]
+      },
+      "TopJars": {
+        "triangles": 36,
+        "boundsMin": [
+          -0.58,
+          -0.375,
+          1.431
+        ],
+        "boundsMax": [
+          0.127,
+          -0.116,
+          1.771
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 228,
+    "minimumXYZ": [
+      -0.75,
+      -0.55,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.75,
+      0.0,
+      2.0
+    ],
+    "boundsXYZ_glTF": [
+      1.5,
+      2.0,
+      0.55
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  }
+]

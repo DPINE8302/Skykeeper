@@ -1,0 +1,50 @@
+{
+  "TRE-04_LOD0": {
+    "surfaceParts": 288,
+    "directlyGrounded": 8,
+    "connectedByIntersection": 288,
+    "unconnectedParts": [],
+    "unpairedOrReversedOpaqueWeldedEdges": 0,
+    "excludedCutoutEdges": 4807
+  },
+  "TRE-04_LOD1": {
+    "surfaceParts": 152,
+    "directlyGrounded": 5,
+    "connectedByIntersection": 152,
+    "unconnectedParts": [],
+    "unpairedOrReversedOpaqueWeldedEdges": 0,
+    "excludedCutoutEdges": 1637
+  },
+  "TRE-04_LOD2": {
+    "surfaceParts": 61,
+    "directlyGrounded": 1,
+    "connectedByIntersection": 61,
+    "unconnectedParts": [],
+    "unpairedOrReversedOpaqueWeldedEdges": 0,
+    "excludedCutoutEdges": 300
+  },
+  "TRE-08_LOD0": {
+    "surfaceParts": 242,
+    "directlyGrounded": 7,
+    "connectedByIntersection": 242,
+    "unconnectedParts": [],
+    "unpairedOrReversedOpaqueWeldedEdges": 0,
+    "excludedCutoutEdges": 4416
+  },
+  "TRE-08_LOD1": {
+    "surfaceParts": 231,
+    "directlyGrounded": 4,
+    "connectedByIntersection": 231,
+    "unconnectedParts": [],
+    "unpairedOrReversedOpaqueWeldedEdges": 0,
+    "excludedCutoutEdges": 960
+  },
+  "TRE-08_LOD2": {
+    "surfaceParts": 41,
+    "directlyGrounded": 1,
+    "connectedByIntersection": 41,
+    "unconnectedParts": [],
+    "unpairedOrReversedOpaqueWeldedEdges": 0,
+    "excludedCutoutEdges": 160
+  }
+}

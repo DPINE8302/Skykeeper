@@ -1,0 +1,677 @@
+{
+  "note": "Conservative player centre distances to avoid touching any triangle, including full leaf cards. Flat planted base. Includes full wind. No slope or native physics. Direction begins +X, increments of 22.5 degrees toward +Z in glTF frame. These are visual distances only, NOT collider dimensions.",
+  "bounds": {
+    "TRE-04_LOD0": {
+      "MAT-20_trunk": {
+        "body": {
+          "intersectsSlab": true,
+          "omnidirectionalVisualSetback_m": 1.358,
+          "directionalUpperBounds_m": [
+            1.271,
+            1.24,
+            1.126,
+            1.134,
+            1.171,
+            1.141,
+            1.033,
+            1.16,
+            1.271,
+            1.354,
+            1.286,
+            1.145,
+            1.178,
+            1.28,
+            1.358,
+            1.284
+          ]
+        },
+        "eye": {
+          "intersectsSlab": true,
+          "omnidirectionalVisualSetback_m": 0.471,
+          "directionalUpperBounds_m": [
+            0.434,
+            0.438,
+            0.407,
+            0.342,
+            0.34,
+            0.298,
+            0.27,
+            0.298,
+            0.332,
+            0.327,
+            0.333,
+            0.356,
+            0.409,
+            0.457,
+            0.468,
+            0.419
+          ]
+        }
+      },
+      "MAT-17_herring": {
+        "body": {
+          "intersectsSlab": true,
+          "omnidirectionalVisualSetback_m": 3.015,
+          "directionalUpperBounds_m": [
+            2.943,
+            2.783,
+            2.821,
+            2.83,
+            2.819,
+            2.603,
+            2.732,
+            2.56,
+            2.803,
+            2.792,
+            2.774,
+            2.704,
+            2.472,
+            2.764,
+            2.843,
+            3.002
+          ]
+        },
+        "eye": {
+          "intersectsSlab": true,
+          "omnidirectionalVisualSetback_m": 2.671,
+          "directionalUpperBounds_m": [
+            2.492,
+            2.39,
+            2.498,
+            2.509,
+            2.356,
+            2.323,
+            2.487,
+            2.315,
+            2.508,
+            2.531,
+            2.51,
+            2.459,
+            2.227,
+            2.419,
+            2.505,
+            2.671
+          ]
+        }
+      },
+      "MAT-20_cone": {
+        "body": {
+          "intersectsSlab": false
+        },
+        "eye": {
+          "intersectsSlab": false
+        }
+      }
+    },
+    "TRE-04_LOD1": {
+      "MAT-20_trunk": {
+        "body": {
+          "intersectsSlab": true,
+          "omnidirectionalVisualSetback_m": 1.329,
+          "directionalUpperBounds_m": [
+            1.214,
+            1.245,
+            1.139,
+            1.243,
+            1.314,
+            1.239,
+            1.024,
+            0.973,
+            1.138,
+            1.18,
+            1.095,
+            1.103,
+            1.286,
+            1.325,
+            1.214,
+            1.049
+          ]
+        },
+        "eye": {
+          "intersectsSlab": true,
+          "omnidirectionalVisualSetback_m": 0.458,
+          "directionalUpperBounds_m": [
+            0.4,
+            0.426,
+            0.399,
+            0.343,
+            0.314,
+            0.29,
+            0.274,
+            0.305,
+            0.307,
+            0.317,
+            0.331,
+            0.325,
+            0.382,
+            0.446,
+            0.454,
+            0.404
+          ]
+        }
+      },
+      "MAT-17_herring": {
+        "body": {
+          "intersectsSlab": true,
+          "omnidirectionalVisualSetback_m": 2.894,
+          "directionalUpperBounds_m": [
+            2.707,
+            2.774,
+            2.828,
+            2.853,
+            2.838,
+            2.624,
+            2.739,
+            2.52,
+            2.579,
+            2.636,
+            2.828,
+            2.764,
+            2.455,
+            2.648,
+            2.755,
+            2.776
+          ]
+        },
+        "eye": {
+          "intersectsSlab": true,
+          "omnidirectionalVisualSetback_m": 2.549,
+          "directionalUpperBounds_m": [
+            2.462,
+            2.509,
+            2.419,
+            2.462,
+            2.155,
+            2.232,
+            2.416,
+            2.273,
+            2.252,
+            2.39,
+            2.396,
+            2.146,
+            2.196,
+            2.298,
+            2.507,
+            2.531
+          ]
+        }
+      },
+      "MAT-20_cone": {
+        "body": {
+          "intersectsSlab": false
+        },
+        "eye": {
+          "intersectsSlab": false
+        }
+      }
+    },
+    "TRE-04_LOD2": {
+      "MAT-20_trunk": {
+        "body": {
+          "intersectsSlab": true,
+          "omnidirectionalVisualSetback_m": 1.016,
+          "directionalUpperBounds_m": [
+            0.991,
+            1.01,
+            0.924,
+            0.918,
+            0.956,
+            0.897,
+            0.799,
+            0.848,
+            0.817,
+            0.71,
+            0.722,
+            0.708,
+            0.827,
+            0.92,
+            0.922,
+            0.87
+          ]
+        },
+        "eye": {
+          "intersectsSlab": true,
+          "omnidirectionalVisualSetback_m": 0.454,
+          "directionalUpperBounds_m": [
+            0.441,
+            0.44,
+            0.383,
+            0.374,
+            0.376,
+            0.332,
+            0.33,
+            0.35,
+            0.327,
+            0.295,
+            0.329,
+            0.326,
+            0.387,
+            0.446,
+            0.448,
+            0.394
+          ]
+        }
+      },
+      "MAT-17_herring": {
+        "body": {
+          "intersectsSlab": true,
+          "omnidirectionalVisualSetback_m": 3.009,
+          "directionalUpperBounds_m": [
+            2.941,
+            2.773,
+            2.694,
+            2.874,
+            2.821,
+            2.395,
+            2.586,
+            2.556,
+            2.793,
+            2.966,
+            2.949,
+            2.561,
+            2.482,
+            2.772,
+            2.809,
+            2.883
+          ]
+        },
+        "eye": {
+          "intersectsSlab": true,
+          "omnidirectionalVisualSetback_m": 2.721,
+          "directionalUpperBounds_m": [
+            2.696,
+            2.376,
+            2.43,
+            2.526,
+            2.284,
+            2.062,
+            2.305,
+            2.299,
+            2.455,
+            2.548,
+            2.301,
+            2.074,
+            2.189,
+            2.382,
+            2.552,
+            2.638
+          ]
+        }
+      }
+    },
+    "TRE-08_LOD0": {
+      "MAT-20_coppice": {
+        "body": {
+          "intersectsSlab": true,
+          "omnidirectionalVisualSetback_m": 1.568,
+          "directionalUpperBounds_m": [
+            1.085,
+            1.115,
+            1.383,
+            1.552,
+            1.534,
+            1.331,
+            0.974,
+            1.074,
+            1.348,
+            1.465,
+            1.563,
+            1.508,
+            1.272,
+            1.087,
+            1.224,
+            1.223
+          ]
+        },
+        "eye": {
+          "intersectsSlab": true,
+          "omnidirectionalVisualSetback_m": 1.259,
+          "directionalUpperBounds_m": [
+            0.796,
+            0.788,
+            1.062,
+            1.211,
+            1.188,
+            0.995,
+            0.662,
+            0.69,
+            0.97,
+            1.137,
+            1.256,
+            1.195,
+            0.964,
+            0.806,
+            0.933,
+            0.929
+          ]
+        }
+      },
+      "MAT-17_fan": {
+        "body": {
+          "intersectsSlab": true,
+          "omnidirectionalVisualSetback_m": 2.52,
+          "directionalUpperBounds_m": [
+            0.909,
+            1.658,
+            2.215,
+            2.497,
+            2.456,
+            2.098,
+            1.587,
+            1.869,
+            2.187,
+            2.23,
+            2.063,
+            2.034,
+            1.867,
+            1.523,
+            1.149,
+            0.69
+          ]
+        },
+        "eye": {
+          "intersectsSlab": true,
+          "omnidirectionalVisualSetback_m": 1.819,
+          "directionalUpperBounds_m": [
+            -0.061,
+            -0.538,
+            -0.565,
+            -0.122,
+            0.434,
+            0.95,
+            1.342,
+            1.549,
+            1.75,
+            1.759,
+            1.818,
+            1.668,
+            1.421,
+            1.247,
+            0.904,
+            0.445
+          ]
+        }
+      },
+      "MAT-20_nut": {
+        "body": {
+          "intersectsSlab": true,
+          "omnidirectionalVisualSetback_m": 1.7,
+          "directionalUpperBounds_m": [
+            0.909,
+            1.258,
+            1.501,
+            1.684,
+            1.66,
+            1.443,
+            1.065,
+            0.594,
+            0.114,
+            -0.328,
+            -0.635,
+            -0.66,
+            -0.536,
+            -0.271,
+            0.095,
+            0.494
+          ]
+        },
+        "eye": {
+          "intersectsSlab": true,
+          "omnidirectionalVisualSetback_m": 1.447,
+          "directionalUpperBounds_m": [
+            0.65,
+            0.998,
+            1.249,
+            1.432,
+            1.408,
+            1.192,
+            0.814,
+            0.345,
+            -0.137,
+            -0.579,
+            -0.891,
+            -0.918,
+            -0.793,
+            -0.53,
+            -0.165,
+            0.237
+          ]
+        }
+      }
+    },
+    "TRE-08_LOD1": {
+      "MAT-20_coppice": {
+        "body": {
+          "intersectsSlab": true,
+          "omnidirectionalVisualSetback_m": 1.486,
+          "directionalUpperBounds_m": [
+            0.985,
+            1.214,
+            1.368,
+            1.427,
+            1.365,
+            1.145,
+            0.945,
+            1.121,
+            1.379,
+            1.485,
+            1.449,
+            1.39,
+            1.175,
+            1.068,
+            1.168,
+            1.139
+          ]
+        },
+        "eye": {
+          "intersectsSlab": true,
+          "omnidirectionalVisualSetback_m": 1.146,
+          "directionalUpperBounds_m": [
+            0.719,
+            0.893,
+            1.048,
+            1.1,
+            1.011,
+            0.778,
+            0.625,
+            0.74,
+            1.0,
+            1.136,
+            1.132,
+            1.059,
+            0.845,
+            0.788,
+            0.887,
+            0.863
+          ]
+        }
+      },
+      "MAT-17_fan": {
+        "body": {
+          "intersectsSlab": true,
+          "omnidirectionalVisualSetback_m": 2.507,
+          "directionalUpperBounds_m": [
+            1.583,
+            1.927,
+            2.21,
+            2.486,
+            2.441,
+            2.081,
+            1.61,
+            1.814,
+            2.095,
+            2.114,
+            2.067,
+            2.04,
+            1.824,
+            1.569,
+            1.187,
+            1.109
+          ]
+        },
+        "eye": {
+          "intersectsSlab": true,
+          "omnidirectionalVisualSetback_m": 1.843,
+          "directionalUpperBounds_m": [
+            0.023,
+            -0.447,
+            -0.441,
+            -0.009,
+            0.51,
+            1.0,
+            1.358,
+            1.531,
+            1.734,
+            1.773,
+            1.822,
+            1.795,
+            1.579,
+            1.268,
+            0.939,
+            0.509
+          ]
+        }
+      },
+      "MAT-20_nut": {
+        "body": {
+          "intersectsSlab": true,
+          "omnidirectionalVisualSetback_m": 1.456,
+          "directionalUpperBounds_m": [
+            0.717,
+            1.094,
+            1.354,
+            1.456,
+            1.385,
+            1.155,
+            0.857,
+            0.478,
+            0.074,
+            -0.292,
+            -0.565,
+            -0.649,
+            -0.577,
+            -0.368,
+            -0.054,
+            0.316
+          ]
+        },
+        "eye": {
+          "intersectsSlab": true,
+          "omnidirectionalVisualSetback_m": 1.211,
+          "directionalUpperBounds_m": [
+            0.472,
+            0.849,
+            1.109,
+            1.211,
+            1.14,
+            0.91,
+            0.611,
+            0.231,
+            -0.173,
+            -0.539,
+            -0.811,
+            -0.897,
+            -0.825,
+            -0.617,
+            -0.303,
+            0.069
+          ]
+        }
+      }
+    },
+    "TRE-08_LOD2": {
+      "MAT-20_coppice": {
+        "body": {
+          "intersectsSlab": true,
+          "omnidirectionalVisualSetback_m": 1.318,
+          "directionalUpperBounds_m": [
+            0.842,
+            1.038,
+            1.244,
+            1.309,
+            1.224,
+            1.001,
+            0.773,
+            0.852,
+            1.135,
+            1.294,
+            1.304,
+            1.165,
+            0.925,
+            0.997,
+            1.055,
+            1.0
+          ]
+        },
+        "eye": {
+          "intersectsSlab": true,
+          "omnidirectionalVisualSetback_m": 1.014,
+          "directionalUpperBounds_m": [
+            0.56,
+            0.748,
+            0.942,
+            1.003,
+            0.923,
+            0.715,
+            0.471,
+            0.578,
+            0.843,
+            0.991,
+            1.0,
+            0.868,
+            0.645,
+            0.707,
+            0.759,
+            0.707
+          ]
+        }
+      },
+      "MAT-17_farleaf": {
+        "body": {
+          "intersectsSlab": true,
+          "omnidirectionalVisualSetback_m": 2.241,
+          "directionalUpperBounds_m": [
+            1.462,
+            1.85,
+            2.158,
+            2.239,
+            2.128,
+            1.815,
+            1.338,
+            1.56,
+            1.981,
+            2.212,
+            2.172,
+            1.947,
+            1.596,
+            1.158,
+            0.862,
+            0.938
+          ]
+        },
+        "eye": {
+          "intersectsSlab": true,
+          "omnidirectionalVisualSetback_m": 1.942,
+          "directionalUpperBounds_m": [
+            1.195,
+            1.594,
+            1.84,
+            1.933,
+            1.863,
+            1.561,
+            1.067,
+            1.29,
+            1.686,
+            1.882,
+            1.9,
+            1.671,
+            1.243,
+            0.75,
+            0.519,
+            0.649
+          ]
+        }
+      }
+    }
+  }
+}

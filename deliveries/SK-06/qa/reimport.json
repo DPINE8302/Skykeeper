@@ -1,0 +1,578 @@
+[
+  {
+    "file": "OPT-01_LOD0.glb",
+    "bounds": [
+      [
+        -2.5,
+        2.5
+      ],
+      [
+        -2.5,
+        2.5
+      ],
+      [
+        -0.46,
+        0.54
+      ]
+    ],
+    "dimensions": [
+      5.0,
+      5.0,
+      1.0
+    ],
+    "triangles": 12080,
+    "meshes": [
+      "OPT-01 | Solar bowl"
+    ],
+    "nodes": {
+      "OPT-01_LOD0": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Dish": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Aim_OpticalCentre": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Face_Normal": [
+        0.0,
+        0.0,
+        0.2
+      ],
+      "Socket_Coupler": [
+        0.0,
+        0.0,
+        -0.46
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 10,
+    "missingImages": []
+  },
+  {
+    "file": "OPT-01_LOD1.glb",
+    "bounds": [
+      [
+        -2.5,
+        2.5
+      ],
+      [
+        -2.5,
+        2.5
+      ],
+      [
+        -0.46,
+        0.54
+      ]
+    ],
+    "dimensions": [
+      5.0,
+      5.0,
+      1.0
+    ],
+    "triangles": 4032,
+    "meshes": [
+      "OPT-01 | Solar bowl"
+    ],
+    "nodes": {
+      "OPT-01_LOD1": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Dish": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Aim_OpticalCentre": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Face_Normal": [
+        0.0,
+        0.0,
+        0.2
+      ],
+      "Socket_Coupler": [
+        0.0,
+        0.0,
+        -0.46
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 8,
+    "missingImages": []
+  },
+  {
+    "file": "OPT-01_LOD2.glb",
+    "bounds": [
+      [
+        -2.5,
+        2.5
+      ],
+      [
+        -2.5,
+        2.5
+      ],
+      [
+        -0.46,
+        0.54
+      ]
+    ],
+    "dimensions": [
+      5.0,
+      5.0,
+      1.0
+    ],
+    "triangles": 1096,
+    "meshes": [
+      "OPT-01 | Solar bowl"
+    ],
+    "nodes": {
+      "OPT-01_LOD2": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Dish": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Aim_OpticalCentre": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Face_Normal": [
+        0.0,
+        0.0,
+        0.2
+      ],
+      "Socket_Coupler": [
+        0.0,
+        0.0,
+        -0.46
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 8,
+    "missingImages": []
+  },
+  {
+    "file": "OPT-02_LOD0.glb",
+    "bounds": [
+      [
+        -1.5,
+        1.5
+      ],
+      [
+        0.0,
+        4.0
+      ],
+      [
+        -0.75,
+        0.75
+      ]
+    ],
+    "dimensions": [
+      3.0,
+      4.0,
+      1.5
+    ],
+    "triangles": 12684,
+    "meshes": [
+      "OPT-02 | Fixed footing",
+      "OPT-02 | Tuning wheel",
+      "OPT-02 | Arch and belt",
+      "OPT-02 | Index and spindle"
+    ],
+    "nodes": {
+      "OPT-02_LOD0": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Yaw_Y": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Handwheel_X": [
+        0.0,
+        1.27,
+        -0.0
+      ],
+      "Socket_Use": [
+        1.5,
+        1.27,
+        -0.0
+      ],
+      "Tilt_X": [
+        0.0,
+        3.42,
+        -0.0
+      ],
+      "Aim_Fork": [
+        0.0,
+        3.42,
+        0.99
+      ],
+      "Socket_Dish": [
+        0.0,
+        3.42,
+        0.53
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 10,
+    "missingImages": []
+  },
+  {
+    "file": "OPT-02_LOD1.glb",
+    "bounds": [
+      [
+        -1.5,
+        1.5
+      ],
+      [
+        0.0,
+        4.0
+      ],
+      [
+        -0.75,
+        0.75
+      ]
+    ],
+    "dimensions": [
+      3.0,
+      4.0,
+      1.5
+    ],
+    "triangles": 4828,
+    "meshes": [
+      "OPT-02 | Fixed footing",
+      "OPT-02 | Tuning wheel",
+      "OPT-02 | Arch and belt",
+      "OPT-02 | Index and spindle"
+    ],
+    "nodes": {
+      "OPT-02_LOD1": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Yaw_Y": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Handwheel_X": [
+        0.0,
+        1.27,
+        -0.0
+      ],
+      "Socket_Use": [
+        1.5,
+        1.27,
+        -0.0
+      ],
+      "Tilt_X": [
+        0.0,
+        3.42,
+        -0.0
+      ],
+      "Aim_Fork": [
+        0.0,
+        3.42,
+        0.99
+      ],
+      "Socket_Dish": [
+        0.0,
+        3.42,
+        0.53
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 10,
+    "missingImages": []
+  },
+  {
+    "file": "OPT-02_LOD2.glb",
+    "bounds": [
+      [
+        -1.5,
+        1.5
+      ],
+      [
+        0.0,
+        4.0
+      ],
+      [
+        -0.75,
+        0.75
+      ]
+    ],
+    "dimensions": [
+      3.0,
+      4.0,
+      1.5
+    ],
+    "triangles": 1536,
+    "meshes": [
+      "OPT-02 | Fixed footing",
+      "OPT-02 | Tuning wheel",
+      "OPT-02 | Arch and belt",
+      "OPT-02 | Index and spindle"
+    ],
+    "nodes": {
+      "OPT-02_LOD2": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Yaw_Y": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Handwheel_X": [
+        0.0,
+        1.27,
+        -0.0
+      ],
+      "Socket_Use": [
+        1.5,
+        1.27,
+        -0.0
+      ],
+      "Tilt_X": [
+        0.0,
+        3.42,
+        -0.0
+      ],
+      "Aim_Fork": [
+        0.0,
+        3.42,
+        0.99
+      ],
+      "Socket_Dish": [
+        0.0,
+        3.42,
+        0.53
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 10,
+    "missingImages": []
+  },
+  {
+    "file": "OPT-04_LOD0.glb",
+    "bounds": [
+      [
+        -1.0,
+        1.0
+      ],
+      [
+        0.0,
+        2.0
+      ],
+      [
+        -1.0,
+        1.0
+      ]
+    ],
+    "dimensions": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "triangles": 8416,
+    "meshes": [
+      "OPT-04 | Fixed ashlar and cup",
+      "OPT-04 | Guard and register",
+      "OPT-04 | Removable crystal"
+    ],
+    "nodes": {
+      "OPT-04_LOD0": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Receiver_Y": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Aim_Prism": [
+        0.0,
+        1.4,
+        -0.0
+      ],
+      "Socket_Crystal": [
+        0.0,
+        0.743,
+        -0.0
+      ],
+      "Socket_Interaction": [
+        0.0,
+        0.863,
+        -0.83
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 11,
+    "missingImages": []
+  },
+  {
+    "file": "OPT-04_LOD1.glb",
+    "bounds": [
+      [
+        -1.0,
+        1.0
+      ],
+      [
+        0.0,
+        2.0
+      ],
+      [
+        -1.0,
+        1.0
+      ]
+    ],
+    "dimensions": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "triangles": 2496,
+    "meshes": [
+      "OPT-04 | Fixed ashlar and cup",
+      "OPT-04 | Guard and register",
+      "OPT-04 | Removable crystal"
+    ],
+    "nodes": {
+      "OPT-04_LOD1": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Receiver_Y": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Aim_Prism": [
+        0.0,
+        1.4,
+        -0.0
+      ],
+      "Socket_Crystal": [
+        0.0,
+        0.743,
+        -0.0
+      ],
+      "Socket_Interaction": [
+        0.0,
+        0.863,
+        -0.83
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 11,
+    "missingImages": []
+  },
+  {
+    "file": "OPT-04_LOD2.glb",
+    "bounds": [
+      [
+        -1.0,
+        1.0
+      ],
+      [
+        0.0,
+        2.0
+      ],
+      [
+        -1.0,
+        1.0
+      ]
+    ],
+    "dimensions": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "triangles": 1184,
+    "meshes": [
+      "OPT-04 | Fixed ashlar and cup",
+      "OPT-04 | Guard and register",
+      "OPT-04 | Removable crystal"
+    ],
+    "nodes": {
+      "OPT-04_LOD2": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Receiver_Y": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "Aim_Prism": [
+        0.0,
+        1.4,
+        -0.0
+      ],
+      "Socket_Crystal": [
+        0.0,
+        0.743,
+        -0.0
+      ],
+      "Socket_Interaction": [
+        0.0,
+        0.863,
+        -0.83
+      ]
+    },
+    "missingUV": 0,
+    "degenerateFaces": 0,
+    "zeroAreaUV": 0,
+    "badNormals": 0,
+    "images": 11,
+    "missingImages": []
+  }
+]

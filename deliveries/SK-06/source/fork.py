@@ -40,7 +40,7 @@ def fork(parent):
   for x in (-1.21,1.21):
    for z in (-.49,.49):
     f.cyl((x,.347,z),'y',.069,.04,6,G,smooth=False)
- f.cyl((0,.37,0),'y',.643,.08,level(36,24,12),B,level(.015,0,0))
+ f.cyl((0,.37,0),'y',.643,.076,level(36,24,12),B,level(.015,0,0))
  f.solid('OPT-02 | Fixed footing',parent)
  yaw=empty('Yaw_Y',par=parent);yaw['proposed_deg']='-30:30'
  tilt=empty('Tilt_X',(0,3.42,0),yaw);tilt['elevation_degrees']='5:42';tilt['sign']='elevation = -local X Euler (glTF)'

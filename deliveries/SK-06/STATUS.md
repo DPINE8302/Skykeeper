@@ -21,3 +21,11 @@ OPT-01 is a real authored model, tested in Blender 4.3.2, not in Unity. Fresh GL
 OPT-02 fresh import: 3 × 4 × 1.5 m; 12,684 / 4,828 / 1,536 triangles. The first sweep exposed a narrow overlap of the tuning wheel against its bracket at LOD1. Cleared the bearing housing and verified the revised part across the proposed +5° to +42° elevation range. All 38 samples per LOD show no triangle overlap between the imported mirror and frame, deck or tuning wheel; neither the spindle nor the tuning wheel overlaps the fixed arch. Lowest clearance over the test floor: 1.050 m. This is a discrete offline fit test, not Unity continuous collision. Rear coupler at +0.53 m from the trunnion mates with −0.46 m at the mirror for 0.99 m total. The installed unit exceeds 3.6 m eaves; keep S-05 as an independent fork/service fit and leave the installed unit outside the workshop. Next: verify the receiver's clear line of sight separately, package collision proxies and route CORE evidence. Upload and Unity checks remain pending.
 
 ![Trunnion study](preview/02-beauty.jpg)
+
+## 16:56 UTC · receiver and local line of sight
+
+OPT-04 2 × 2 × 2 m, 8,416 / 2,496 / 1,184 triangles. The removable lens and guard use separate pivots. A second test caught coincident turning plates on OPT-02: the fixed bearing cap now leaves a 2 mm running gap; the sampled yaw pass is clear. At +26° elevation the incoming centre ray intersects the bowl at 4.8 m and the reflected ray reaches the crystal without an obstruction, across all three LODs. The receiving point is 7 m from the optical centre. This is a local geometry check, not a claim about the actual S2–S4 world route, light transport, or Unity. Next: collision, high quality contextual render, archive and handoff.
+
+![Receiver](preview/04-beauty.jpg)
+
+[OPT-02 wire](preview/02-wire.jpg) · [OPT-04 wire](preview/04-wire.jpg) · [Readback](qa/reimport.json) · [Sightlines](qa/path.json)

@@ -70,4 +70,10 @@ s.render.engine='CYCLES';s.cycles.samples=samples;s.cycles.max_bounces=4;s.cycle
 s.render.resolution_x=size;s.render.resolution_y=int(size/ratio);s.render.resolution_percentage=100
 s.view_settings.view_transform='AgX';s.view_settings.look='AgX - Medium High Contrast'
 s.render.image_settings.file_format='PNG';s.render.image_settings.color_mode='RGB';s.render.filepath=str(D/'render'/(mode+'.png'))
+s.cycles.sample_clamp_indirect=2.
+if 'hero' in mode or 'walk' in mode:
+ s.view_settings.exposure=-.42
+ if size>1200:
+  bpy.ops.file.pack_all()
+  bpy.ops.wm.save_as_mainfile(filepath=str(D/'source'/'Sunspire-Review.blend'),compress=True)
 bpy.ops.render.render(write_still=True)

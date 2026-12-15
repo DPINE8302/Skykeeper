@@ -22,7 +22,7 @@ for p in models:
     assert g['minSlopeSignedDistance_m']==0 and g['pathMinGapFromEdge_m']>=2
 assert len(list(Path('Source').glob('*.blend')))==2
 assert all(Path('Review',name+'.jpg').exists() for name in ['SK-35_Showcase','FourViews','LODs','Pigments','GroundWind','Walk'])
-assert all(Path('Review',name+'.png').exists() for name in ['C5_Eye','C5_Transect','C5_Margin','C5_Root','C5_Walk1','C5_Walk2','C5_Walk3'])
+assert all(Path('Review',name+'.png').exists() for name in ['C5_Eye','C5_Transect','C5_Margin','C5_Root','C5_Walk1','C5_Walk2','C5_Walk3','C5_Feet','C5_Cones'])
 staged={}
 for d,ext in [('Models',['glb']),('Source',['py','blend']),('Tests',['json']),('Maps',['png']),('Review',['jpg','png'])]:
     for e in ext:

@@ -66,7 +66,7 @@ def hero():
         text(d,x,959,k,gold,16);text(d,x+w,959,dim,grey,14,anchor='rt')
         text(d,x,987,name,ink,26,1)
         text(d,x,1032,'  /  '.join('{:,}'.format(geom[k+'_LOD'+str(i)]['triangles']) for i in range(3))+'  TRI',grey,15)
-    for i,(k,label) in enumerate([('Root','04    /    SILVER FIR    •    LOWER BOUGHS'),('Margin','08    /    HAZEL     •    LOW LEADERS')]):
+    for i,(k,label) in enumerate([('Cones','04    /    SILVER FIR    •    HANGING CONES'),('Margin','08    /    HAZEL     •    LOW LEADERS')]):
         y=193+437*i
         photo(im,'C5_'+k+'.png',995,y,477,372)
         text(d,996,y+390,label,grey,15)

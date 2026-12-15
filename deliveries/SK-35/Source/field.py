@@ -106,6 +106,14 @@ for view in sys.argv[sys.argv.index('--')+1:]:
         cam.data.type='PERSP';cam.data.lens=46
         cam.location=(-3.1,-18.01,1.62);point(cam,(-6.51,-15.76,3.23))
         render(sc,'C5_Root',lens,int(lens*.78))
+    if view=='cones':
+        cam.data.type='PERSP';cam.data.lens=68
+        cam.location=(-6.24,-22.2,2.4);point(cam,(-6.78,-17.5,3.32))
+        render(sc,'C5_Cones',lens,int(lens*.78))
+    if view=='feet':
+        cam.data.type='PERSP';cam.data.lens=44
+        cam.location=(-4.74,-18.47,1.56);point(cam,(-6.52,-15.76,1.84))
+        render(sc,'C5_Feet',lens,int(lens*.78))
     if view=='walk':
         cam.data.type='PERSP';cam.data.lens=21
         for i,d in enumerate([-9.21,-3.11,5.82]):

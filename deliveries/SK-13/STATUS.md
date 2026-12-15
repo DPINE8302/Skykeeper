@@ -1,9 +1,15 @@
-# SK-13 • Finn • Batch 03 • B5/RF-02
+# SK-13 • Finn • Batch 03 • two fitting candidates for B5/RF-02
+#28 • /root/finn • claim bb67d207 • source 2f31fcb594b84e46dde4944a71524c92b0061c56 • **CORE review, not Unity approval.**
 
-ACK /root/finn 2026-12-15 17:23 UTC • private work/SK-13 for #28 from 2f31fcb594b84e46dde4944a71524c92b0061c56.
+| ID | State | Size X × Y × Z m | Triangles LOD0 / 1 / 2 | Moving part |
+|---|---|---|---|---|
+| SHP-09 | Authored, imported + sampled against unchanged cutter | .90 × .90 × .25 | 11,956 / 5,004 / 1,400 | Bearing ±70° about +Z |
+| SHP-12 | Authored, imported + sampled against unchanged cutter | .30 × .50 × .30 | 10,332 / 5,012 / 1,924 | Bail 0–55° about +X |
 
-One existing Cutter_WL, bow +Z, attached children only. Prerequisite SK-07 #31 v001 archive sealed and passed 41 content hashes. Actual consumer #17 SK-01 cutter 48297551… read-only; SKT_Helm (+.41,+.70,+1.61) under test only. Stern mount remains provisional, no final attachment choice or world edits. Parent Alise handles authorized first-party website transfer.
+[Helm](previews/HelmPerspective.webp) • [Stern lamp](previews/LampPerspective.webp) • [Rig sweep + route](qa/fit.json) • [Clean imports](qa/reimport.json) • [Binary + key verification](qa/audit.json)
 
-- SHP-09: oak, 0.90 × 0.90 × 0.25 m. Check wheel sweep, stance, touch and continuous perimeter.
-- SHP-12: brushed brass, 0.30 × 0.50 × 0.30 m. Check stern sight lines, bail and fit. No gameplay lighting.
-- Both: Atlas Blueprint 1.2, Family-13 and Sheet-09 visually inspected. 24k / 10k / 3k ceilings; nominal 512 px/m grain and separate UV. Blender 4.3.2. CORE review required.
+Corrections: initial axle mapped to up instead of forward; corrected after raw quaternion review. Initial lamp bearing overlapped the bail collar; made room at the end stops and set a narrow spindle shoulder. Every sampled pose now passed the contact checks. No cutter, scene or world changes.
+
+Existing 841-point perimeter/cabin route, 0.60 × 1.80 m proxy, 39 mm minimum visual clearance / 40 mm collision. Standing test: nearest grip at most .710 m away from an assumed shoulder point, not proof of an IK reach. Lamp trial only at (+.160,+1.433,−5.359), 15/15 sampled rear rays reached the lamp before the vessel. No active game light. Final socket, camera, moving controller, IK, materials, LOD switching and engine acceptance remain with CORE.
+
+Handoff views and browser receipt pending.

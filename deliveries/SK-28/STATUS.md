@@ -18,3 +18,8 @@ From the verified Atlas blueprint and Family-05 single span plus Sheet-07 Rift m
 - [Fit](qa/Fit.json) • 1,449 real rib/crown contacts on nine bearing strips, 18 plinth contacts. 5,980 through-opening rays and 540 positive stops through both piers over visual + collider. Three modules at X −3, 0, +3. No path socket offset measured. 12 m neutral approach, 3.6 m/s reference, 3 paths × 401 stations × 9 sole positions, 10,827 contacts including ideal bank sections. 0.34 m minimum edge reserve on the two outer paths. No side guards commissioned: any exposed edges need a CORE safety decision before use.
 - Single 2048² trim set at nominal 512 px/m. [Base](proof/Span_base.jpg) · [tangent](proof/Span_normal.jpg) · [packed roughness + metal](proof/Span_orm.jpg). Raw GLBs, no compressed mesh dependency. No UV2 assertion.
 - Next: local assembled bank views, private route and load section, immutable ZIP.
+
+## 18:06 UTC • cross-tier and scale screens
+[Section and scale](proof/Span-load.jpg) · [Plan and route](proof/Span-walk.jpg) · [Multi-LOD contacts](qa/Tiers.json). Per tier: 301 intrados height comparisons against the rounded collider data, 1,449 contacts, 53 sampled seam pairs. Maximum sampled underside discrepancy <0.005 mm; maximum sampled seam mismatch <0.001 mm. These tolerances describe an isolated, origin-centred dry model only, not world positioning.
+- BRG-02 [front](proof/BRG-02-front.jpg) · [rear](proof/BRG-02-rear.jpg) · [side](proof/BRG-02-side.jpg) · [soffit](proof/BRG-02-soffit.jpg) · [wire](proof/BRG-02-wire.jpg) · [return](proof/BRG-02-detail.jpg).
+- BRG-06 and assembled footage being reviewed. The opening collision is a static concave mesh; converting to a convex hull would seal the passage. No moving or dynamic-body use proposed.

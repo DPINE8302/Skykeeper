@@ -1,0 +1,323 @@
+{
+  "instances": 15,
+  "models": {
+    "FLR2-05_LOD0": {
+      "pinnedAtBase": 443,
+      "peakGroundMotion_m": 0,
+      "offlinePhases": 24,
+      "peakDryRunSway_m": 0.057175,
+      "fullSwayPad_m": 0.0572,
+      "slopeDegrees": [
+        -18,
+        -9,
+        0,
+        9,
+        18
+      ],
+      "minimumFaceDotPostFit": 0.951057,
+      "minimumGroundGap_m": -0.0
+    },
+    "FLR2-05_LOD1": {
+      "pinnedAtBase": 190,
+      "peakGroundMotion_m": 0,
+      "offlinePhases": 24,
+      "peakDryRunSway_m": 0.057168,
+      "fullSwayPad_m": 0.0572,
+      "slopeDegrees": [
+        -18,
+        -9,
+        0,
+        9,
+        18
+      ],
+      "minimumFaceDotPostFit": 0.951057,
+      "minimumGroundGap_m": -0.0
+    },
+    "FLR2-05_LOD2": {
+      "pinnedAtBase": 60,
+      "peakGroundMotion_m": 0,
+      "offlinePhases": 24,
+      "peakDryRunSway_m": 0.04678,
+      "fullSwayPad_m": 0.0468,
+      "slopeDegrees": [
+        -18,
+        -9,
+        0,
+        9,
+        18
+      ],
+      "minimumFaceDotPostFit": 0.951077,
+      "minimumGroundGap_m": -0.0
+    },
+    "TRE-06_LOD0": {
+      "pinnedAtBase": 82,
+      "peakGroundMotion_m": 0,
+      "offlinePhases": 24,
+      "peakDryRunSway_m": 0.070468,
+      "fullSwayPad_m": 0.07055,
+      "slopeDegrees": [
+        -18,
+        -9,
+        0,
+        9,
+        18
+      ],
+      "minimumFaceDotPostFit": 0.948037,
+      "minimumGroundGap_m": 0.0
+    },
+    "TRE-06_LOD1": {
+      "pinnedAtBase": 36,
+      "peakGroundMotion_m": 0,
+      "offlinePhases": 24,
+      "peakDryRunSway_m": 0.070468,
+      "fullSwayPad_m": 0.07055,
+      "slopeDegrees": [
+        -18,
+        -9,
+        0,
+        9,
+        18
+      ],
+      "minimumFaceDotPostFit": 0.949822,
+      "minimumGroundGap_m": 0.0
+    },
+    "TRE-06_LOD2": {
+      "pinnedAtBase": 18,
+      "peakGroundMotion_m": 0,
+      "offlinePhases": 24,
+      "peakDryRunSway_m": 0.0238,
+      "fullSwayPad_m": 0.0238,
+      "slopeDegrees": [
+        -18,
+        -9,
+        0,
+        9,
+        18
+      ],
+      "minimumFaceDotPostFit": 0.951057,
+      "minimumGroundGap_m": 0.0
+    }
+  },
+  "stand": "neutral Z-up authoring; upright tree foot fit, reed tilt on slope",
+  "slope": 18,
+  "length_m": 36,
+  "pathWidth_m": 2,
+  "minimumWindPaddedGap_m": {
+    "route": 2.91963,
+    "door": 3.04734,
+    "ladder": 2.56493
+  },
+  "minimumWindPaddedCrownGap_m": 2.86116,
+  "placements": [
+    {
+      "asset": "TRE-06_LOD0",
+      "root": [
+        -8.52,
+        -11.24,
+        1.93652
+      ],
+      "yaw_rad": -0.18,
+      "gaps_m": {
+        "route": 3.27407,
+        "door": 6.50693,
+        "ladder": 6.0882
+      }
+    },
+    {
+      "asset": "FLR2-05_LOD0",
+      "root": [
+        4.498,
+        -12.54,
+        -0.62969
+      ],
+      "yaw_rad": 0.14,
+      "gaps_m": {
+        "route": 2.9918,
+        "door": 11.0071,
+        "ladder": 7.84456
+      }
+    },
+    {
+      "asset": "FLR2-05_LOD0",
+      "root": [
+        4.5527,
+        -11.29,
+        -0.64747
+      ],
+      "yaw_rad": 0.6,
+      "gaps_m": {
+        "route": 3.08904,
+        "door": 9.81065,
+        "ladder": 6.64212
+      }
+    },
+    {
+      "asset": "FLR2-05_LOD0",
+      "root": [
+        4.5571,
+        -10.04,
+        -0.6489
+      ],
+      "yaw_rad": 1.06,
+      "gaps_m": {
+        "route": 3.13681,
+        "door": 8.70892,
+        "ladder": 5.54439
+      }
+    },
+    {
+      "asset": "FLR2-05_LOD0",
+      "root": [
+        4.50717,
+        -8.79,
+        -0.63267
+      ],
+      "yaw_rad": 1.52,
+      "gaps_m": {
+        "route": 3.11498,
+        "door": 7.56873,
+        "ladder": 4.42532
+      }
+    },
+    {
+      "asset": "TRE-06_LOD1",
+      "root": [
+        -8.38536,
+        0.03,
+        1.89278
+      ],
+      "yaw_rad": 0.23,
+      "gaps_m": {
+        "route": 3.27181,
+        "door": 3.27181,
+        "ladder": 5.49181
+      }
+    },
+    {
+      "asset": "FLR2-05_LOD1",
+      "root": [
+        4.56253,
+        -1.29,
+        -0.65066
+      ],
+      "yaw_rad": 0.89,
+      "gaps_m": {
+        "route": 3.09467,
+        "door": 3.09467,
+        "ladder": 2.56493
+      }
+    },
+    {
+      "asset": "FLR2-05_LOD1",
+      "root": [
+        4.53945,
+        -0.04,
+        -0.64316
+      ],
+      "yaw_rad": 1.35,
+      "gaps_m": {
+        "route": 3.12695,
+        "door": 3.12695,
+        "ladder": 3.45671
+      }
+    },
+    {
+      "asset": "FLR2-05_LOD1",
+      "root": [
+        4.47827,
+        1.21,
+        -0.62328
+      ],
+      "yaw_rad": 1.81,
+      "gaps_m": {
+        "route": 3.04734,
+        "door": 3.04734,
+        "ladder": 4.49146
+      }
+    },
+    {
+      "asset": "FLR2-05_LOD1",
+      "root": [
+        4.43522,
+        2.46,
+        -0.6093
+      ],
+      "yaw_rad": 2.27,
+      "gaps_m": {
+        "route": 3.02598,
+        "door": 3.07068,
+        "ladder": 5.6875
+      }
+    },
+    {
+      "asset": "TRE-06_LOD2",
+      "root": [
+        -8.37451,
+        11.3,
+        1.88925
+      ],
+      "yaw_rad": -0.118,
+      "gaps_m": {
+        "route": 3.26864,
+        "door": 6.80381,
+        "ladder": 12.08547
+      }
+    },
+    {
+      "asset": "FLR2-05_LOD2",
+      "root": [
+        4.51355,
+        9.96,
+        -0.63475
+      ],
+      "yaw_rad": 1.64,
+      "gaps_m": {
+        "route": 3.00574,
+        "door": 8.49675,
+        "ladder": 12.90108
+      }
+    },
+    {
+      "asset": "FLR2-05_LOD2",
+      "root": [
+        4.4533,
+        11.21,
+        -0.61517
+      ],
+      "yaw_rad": 2.1,
+      "gaps_m": {
+        "route": 2.91963,
+        "door": 9.67417,
+        "ladder": 14.15116
+      }
+    },
+    {
+      "asset": "FLR2-05_LOD2",
+      "root": [
+        4.43414,
+        12.46,
+        -0.60895
+      ],
+      "yaw_rad": 2.56,
+      "gaps_m": {
+        "route": 2.93605,
+        "door": 10.88488,
+        "ladder": 15.40107
+      }
+    },
+    {
+      "asset": "FLR2-05_LOD2",
+      "root": [
+        4.4737,
+        13.71,
+        -0.6218
+      ],
+      "yaw_rad": 3.02,
+      "gaps_m": {
+        "route": 3.01485,
+        "door": 12.15559,
+        "ladder": 16.69539
+      }
+    }
+  ]
+}

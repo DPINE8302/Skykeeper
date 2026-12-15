@@ -1,0 +1,19 @@
+{
+  "Maps/MAT-17_bundle.png": "6c9cff0a5872f1609569399862c317252b566fd02f411e1a1309e9386d3d6cbb",
+  "Maps/MAT-17_drape.png": "13e258b683bbc31545d027a7fe01e80336f4acaa96d138165671af28be6b7b72",
+  "Maps/MAT-17_far.png": "a2ae9670057906b1e18dbc8543a8b786cc719d2fa82f186456f7c63367924ede",
+  "Maps/MAT-17_flag.png": "54c549f477b2fbd9671dddc452b5fab485419108a9d4772b81c78cf93dc85b88",
+  "Maps/MAT-17_frill.png": "e008f7864ca9feb987a8dd781ed758b3a4651e85f40b8a199289f94a53be9d33",
+  "Maps/MAT-17_iris.png": "6d8f9b8ec3d3554a2ff1dd4f6937b237c62d662bcfe1f53495a490ebc4b0b432",
+  "Maps/MAT-17_seed.png": "8e46aec6fd1120386f207bf3f89cc49a46824c79216c6b4d9effd0b814f0261b",
+  "Maps/MAT-17_stem.png": "c78cb65c5a6617cbcba414295e2827bff140156bcac7e25d8aa4c2121e86a536",
+  "Maps/MAT-20_trunk.png": "9bf6abbd5d43a3cfe1dcda43be3ce849e489c446be5e475e4a68c747d1afb983",
+  "Models/FLR2-05_LOD0.glb": "7333aa302a1989fdb78918cf0684abbf0c6eccfcc69f5f98a029de5fbd646852",
+  "Models/FLR2-05_LOD1.glb": "0e58aa02d2e5af06344a1a20206be3db1ab73a3f2d36d9803c78a0b385073e0c",
+  "Models/FLR2-05_LOD2.glb": "35552483e52b9579a75aa1c6bb60bde59186031629789716a674e2779ea7c289",
+  "Models/TRE-06_LOD0.glb": "95124241354288dec4a18adb3ef4bfb7dd64ae29da305fcd21e4fca787d68dfe",
+  "Models/TRE-06_LOD1.glb": "b51d273e2a2e8df674aada4a2fcded7676bd99dd5c22994db1309e859e924def",
+  "Models/TRE-06_LOD2.glb": "59de911b6675798c59dd17673ce1fdc69fa76452f41dc719b212b473770ec618",
+  "Tests/geometry.json": "dcefe23a52bbd0c2154f9c93e61d41e05c5c8f830dc6649c456825a23b3cc2fe",
+  "Tests/banks.json": "1078f547de953ab2714e7469e156ab7d57515ad5b3440932bfbd10d9796eb5dc"
+}

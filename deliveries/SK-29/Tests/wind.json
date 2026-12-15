@@ -64,5 +64,71 @@
     ],
     "opaqueEdgeDefects": 0,
     "native": "not tested"
+  },
+  "TRE-06_LOD0": {
+    "phases": 12,
+    "amplitude_m": 0.085,
+    "triangleContactIncludingCards": true,
+    "parts": 324,
+    "disconnected": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "opaqueEdgeDefects": 0,
+    "native": "not tested"
+  },
+  "TRE-06_LOD1": {
+    "phases": 12,
+    "amplitude_m": 0.085,
+    "triangleContactIncludingCards": true,
+    "parts": 104,
+    "disconnected": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "opaqueEdgeDefects": 0,
+    "native": "not tested"
+  },
+  "TRE-06_LOD2": {
+    "phases": 12,
+    "amplitude_m": 0.085,
+    "triangleContactIncludingCards": true,
+    "parts": 5,
+    "disconnected": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "opaqueEdgeDefects": 0,
+    "native": "not tested"
   }
 }

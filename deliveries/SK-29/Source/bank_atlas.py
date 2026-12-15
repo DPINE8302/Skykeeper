@@ -8,14 +8,14 @@ from PIL import Image
 from pathlib import Path
 from math import atan2,cos,sin,pi
 import numpy as np
-def project(pieces,origin,k,axis):
+def project(pieces,origin,k,axis,size=(300,512),low=0):
     t=axis
     right=UP(t);face=UP(t-pi*.5)
     def uvmap(q):return np.column_stack([q@right,q[:,2]])
     bbox=np.vstack([uvmap(a[0]-origin) for a in pieces])
     lo=bbox.min(0);hi=bbox.max(0)
-    W=300;H=512;sz=np.array([W,H]);area=hi-lo
-    lo=lo-area*.009;hi=hi+area*.009;lo[1]=0
+    W,H=size;sz=np.array([W,H]);area=hi-lo
+    lo=lo-area*.009;hi=hi+area*.009;lo[1]=low
     scale=(sz-[8,8])/(hi-lo)
     Zb=np.full((H,W),-1000.)
     rgba=np.zeros((H,W,4),dtype='uint8')
@@ -35,6 +35,10 @@ def project(pieces,origin,k,axis):
             s=(x*c[1]-y*c[0])/det;t0=(b[0]*y-b[1]*x)/det
             Y,X=np.where((s>=0)&(t0>=0)&(s+t0<=1))
             if not len(Y):continue
+            if low and tex.shape[2]==3 and th==1024 and hi[1]>.1:
+                mask=Y+y0<((hi[1]-2.61)*scale[1]+4)
+                Y=Y[mask];X=X[mask]
+                if not len(Y):continue
             weight=np.column_stack([1-s[Y,X]-t0[Y,X],s[Y,X],t0[Y,X]])
             z=weight@depth[j];px,py=X+x0,Y+y0
             u=(weight@uv[j])%1

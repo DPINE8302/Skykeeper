@@ -12,7 +12,7 @@ def unit(v):return v/max(1e-10,np.linalg.norm(v))
 def UP(a):return V(cos(a),sin(a),0)
 def axis(a):return a[:,[0,2,1]]*[1.,1.,-1.]
 def mix(a,b,t):return a*(1-t)+b*t
-palette={k:('MAT-17',.81,k in ['drape','flag','iris','bundle']) for k in ('drape','frill','flag','iris','bundle','seed','stem')}
+palette={k:('MAT-17',.81,k in ['drape','flag','iris','bundle','far']) for k in ('drape','frill','flag','iris','bundle','seed','stem','far')}
 palette.update({k:('MAT-20',.82,0) for k in ('trunk','heart','worn','slot')})
 class Build:
     def __init__(self,asset,lod):
@@ -267,3 +267,101 @@ def reed(lod):
     g.export(dict(site='C1',assetId=g.asset,source='SK-29',collision='none',ground='root at origin; bank fit to local normal',wind='TEXCOORD_1 weight and phase; rigid terminal zone',material='MAT-17'))
 if __name__=='__main__' and 'FLR2-05' in sys.argv:
     for lod in (0,1,2):reed(lod)
+
+def lock(g,top,d,yaw,width,length,color,slot,phase,seed):
+    # Blade chains bend independently on the hanging end, but share a fixed crown.
+    k=(5,2)[g.lod];rot=.41*sin(seed);side=UP(yaw)
+    pos=[];uv=[];faces=[];clr=[];w=[]
+    for j in range(k+1):
+        t=j/k
+        center=top+d*(.33*sin(pi*t*.67)+.15*t)+X*(.29*t**1.7)+side*.108*sin(4.3*t+seed)*t-Z*length*t
+        half=UP(yaw+rot*t)*width*.50*(1+.08*sin(t*pi))
+        for i in (0,1):
+            pos.append(center+(2*i-1)*half);uv.append(((slot+.013+i*.974)*.25,.002+t*.996))
+            clr.append(np.array(color)*[.51+.47*t,.67+.34*t,.68+.23*t])
+            w.append(.83*t**1.74)
+        if j<k:
+            a=2*j;faces.extend([(a,a+1,a+2),(a+1,a+3,a+2)])
+    g.block('drape',pos,uv,faces,clr,w,phase)
+def knot(g,center,size,rise,seed,tone):
+    # Irregular crown support volumes. Distinct silhouettes, not camera cards.
+    sides=(6,3)[g.lod];levels=([(-.80,.22),(-.32,1.),(.39,.88),(.81,.39)],[(-.865,.21),(.03,1.23),(.87,.29)])[g.lod]
+    v=[];u=[];f=[];color=[];P=[]
+    for j,(height,radius) in enumerate(levels):
+        for i in range(sides+1):
+            a=seed+.203*height+2*pi*(i%sides)/sides
+            q=center+Z*rise*(height+.073*sin(2*a))+(UP(a)*V(1.,.93,1.))*size*radius*(1+.10*cos(3*a+.3))
+            v.append(q);P.append(q);u.append((3*i/sides,.54-height*.59))
+            color.append(tone*V(.65+.45*height,.72+.36*height,.79-.03*height))
+            if j<len(levels)-1 and i<sides:
+                idx=j*(sides+1)+i;f.extend([(idx,idx+1,idx+sides+1),(idx+1,idx+sides+2,idx+sides+1)])
+    g.block("frill",v,u,f,color)
+    for j in (0,len(levels)-1):
+        idx=j*(sides+1);p=P[idx:idx+sides]
+        uv=[(.5+.47*cos(2*pi*i/sides),.5+.47*sin(2*pi*i/sides)) for i in range(sides)]+[(.5,.5)]
+        f=[(sides,i,(i+1)%sides) if j else (sides,(i+1)%sides,i) for i in range(sides)]
+        g.block('frill',p+[np.mean(p,0)],uv,f,color[idx])
+def willow(lod):
+    g=Build('TRE-06',lod);r=random.Random(6209)
+    axis=[(0,0,0,.762),(.003,-.011,.32,.672),(-.081,-.024,.78,.526),(-.137,.00,1.43,.431),(-.09,.117,2.12,.39),(.194,.14,2.86,.36),(.412,.064,3.61,.311),(.399,-.126,4.358,.274),(.166,-.24,5.21,.213),(.11,-.274,6.12,.116)]
+    take=[range(10),[0,2,4,6,8,9]][lod]
+    pipe(g,'trunk',[V(*axis[i][:3]) for i in take],[axis[i][3] for i in take],[12,7][lod],749,(.91,.91,.87))
+    for j in range((8,4)[lod]):
+        a=j*pi*.5+.42 if lod else j*pi*.25+r.uniform(-.23,.2)
+        d=UP(a);t=UP(a+pi*.5);reach=1.49+.32*cos(a*3)
+        row=[d*.18+Z*.245,d*.58+Z*.22,d*.91+Z*.212+t*.22,d*reach*.86+Z*.092+t*.31,d*reach+Z*.048+t*.115]
+        choose=([0,1,2,3,4],[0,2,4])[lod]
+        pipe(g,'trunk',[row[i] for i in choose],np.array([.38,.328,.21,.114,.026])[choose],(6,3)[lod],320+j,(.92,.95,.85),style='root')
+    # Asymmetric crown: windward gap left of the base and two high returning leaders.
+    branches=[(12,2.68,6.08,5),(59,2.79,5.83,5),(103,2.51,6.34,6),(146,2.84,6.09,5),(194,2.72,5.64,4),(233,2.38,6.63,6),(282,2.74,6.12,5),(323,2.48,6.34,6),(91,.54,7.67,8)]
+    for j,(deg,radius,z,m) in enumerate(branches):
+        a=radians(deg);d=UP(a);side=UP(a+pi*.5);s=(1 if j%2 else -1)
+        heel=V(*axis[m][:3])
+        tip=d*radius+Z*z+side*.12*s
+        row=[heel,mix(heel,tip,.235)+side*.127*s-Z*.123,mix(heel,tip,.46)+side*.24*s+Z*.14,mix(heel,tip,.74)-side*.07*s+Z*.031,tip+side*.03]
+        choose=([0,1,2,3,4],[0,1,3,4])[lod]
+        pipe(g,'trunk',[row[i] for i in choose],np.array([.234,.201,.135,.095,.05])[choose]*(1 if not lod else 1.19),(6,3)[lod],3+j,(.96,.99,.94),style='twig')
+        for n in range(2):
+            q=j*2+n;phase=.07+.042*q;out=1-2*n
+            center=tip+side*(.478*out)+d*(.122 if n==0 else -.65)+Z*(.127 if n==0 else .66)
+            if j==8:center=V(-.79,.57,7.41) if n else V(.54,-.38,7.74)
+            size=(.976+.156*sin(q*5.1))*(1.37 if j==8 else 1.)
+            rise=.986+.128*cos(q*2.4)
+            if not lod:
+                pipe(g,'trunk',[row[3],mix(row[3],center,.61)-Z*.036,center],[.105,.079,.042],4,95+q,style='twig')
+            tint=V(.70+.25*cos(q*3),.88+.11*sin(q*1.9),.78+.16*sin(q*.79))
+            knot(g,center,size,rise,q*2.43,tint)
+            for i in range((11,4)[lod]):
+                ang=a+i*2.4+.41*q;rad=UP(ang)
+                top=center+rad*size*(.436+.11*sin(2*i))+Z*(.29+.149*cos(i*2.3))
+                # Outside chains hang long. Inner chains leave open windows to the trunk.
+                low=(1.68+.68*cos(ang*3)+.79*sin(q*1.56)) if n==0 else (3.17+.76*sin(q*2.2))
+                if j==8:low=4.58+.62*sin(i)
+                if j in (4,5) and i%3:low+=1.37
+                length=(top[2]-low)*(.797+.208*sin(i*12.1+q))
+                length=max(.87,length)
+                width=(.73+.162*cos(.8*q+i*1.14))*(1 if not lod else 1.48)
+                hue=tint*V(1+.23*sin(ang),.99+.11*cos(i),.96)
+                lock(g,top,rad,ang+1.38+.58*sin(i),width,length,hue,(i+q)%4,phase,i+q*4)
+            if not lod:
+                # Sloped clusters break the solid outline where new stems turn over the crest.
+                for i in range(4):
+                    ang=a+1.558*i+.27*q+.3;nrm=UP(ang);across=UP(ang+1.571)
+                    pts=[];uv=[];colors=[];wind=[];faces=[];slot=(q+i)%4
+                    for k,(u,v,h) in enumerate([(.0,.27,.386),(.32,.83,.68),(.65,1.1,.18),(1.,1.18,-.63)]):
+                        base=center+nrm*size*v+Z*rise*(h+.145*sin(i*2.394+q))
+                        for sideIdx in range(2):
+                            pts.append(base+across*(sideIdx-.5)*.963)
+                            uv.append(((slot+.008+.984*sideIdx)*.25,.003+u*.994))
+                            colors.append(tint*V(1.21,1.07,.81));wind.append(.315*u*u)
+                        if k<3:
+                            b=k*2;faces.extend([(b,b+1,b+2),(b+1,b+3,b+2)])
+                    g.block('drape',pts,uv,faces,colors,wind,phase)
+    g.fit(8,8,9);willow_export(g)
+def willow_export(g):
+    cap=dict(radius=.56,height=3.62,center=[0,1.81,0],axis='+Y')
+    g.export(dict(site='C5',assetId=g.asset,source='SK-29',collision='trunk capsule',capsule=cap,ground='root origin, adapt lower vertices to bank tangent',wind='UV1.x response UV1.y phase, drape tips only',material='MAT-17'))
+if __name__=='__main__' and 'TRE-06' in sys.argv:
+    for lod in (0,1):willow(lod)
+    import canopy
+    canopy.make()

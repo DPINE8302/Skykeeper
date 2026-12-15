@@ -159,8 +159,65 @@ def deck_nodes():
     for end in (-1,1):
         for j,(a,b) in enumerate([(-1.27,-.587),(-.413,.413),(.587,1.27)]):
             box(f'Noggin{end}.{j}',(1.397*end,.5*(a+b),.51),(.177,b-a,.22))
+def piles():
+    # The cap runs ACROSS the deck stringers. All four bearing posts share one datum.
+    for side in (-1,1):
+        g=side*.465
+        timber(f'Cap.{side}',(g,-.749,.29),(g,.749,.29),.262,.22,.016,.94)
+        timber(f'Binder.{side}',(-.749,g,.076),(.749,g,.076),.25,.208,.014,.82,vertical=True)
+        for sign in [-1,1]:
+            y=sign*.465
+            s=f'{side}.{sign}'
+            st=[(0,.047),(.16,.013),(.74,.002),(1.15,.0),(1.62,.001),(2.2,.0035),(3.18,.0),(3.37,.001),(3.48,.0),(3.568,.004),(3.572,.007)] if lod==0 else [(0,.035),(.16,.004),(3.245,.001),(3.572,.0)] if lod==1 else None
+            timber('Leg.'+s,(g,y,-3.6),(g,y,-.028),.251,.251,.037,.87,stations=st,vertical=True)
+            # Headed drawbores stay visible at all tiers.
+            peg('Cap.Pin.'+s,(g,sign*.65,.29),(g,sign*.75,.29),.034,.39)
+            peg('Binder.Pin.'+s,(side*.685,y,.08),(side*.75,y,.08),.032,.31)
+                # Horizontal rails between uprights as shear ties above and below the brace.
+        for n,z in enumerate((-.264,-2.785)):
+            if lod==2 and n==0:continue
+            timber(f'TieE.{side}.{n}',(g,-.343,z),(g,.343,z),.17,.156,.013,.83,vertical=True)
+            timber(f'TieN.{side}.{n}',(-.343,g,z),(.343,g,z),.17,.156,.013,.87,vertical=True)
+        # Face-braced clockwise against racking; braces sit in shallow side housings.
+        x1=side*.485;x2=-x1
+        timber(f'Rake.N.{side}',(x1,side*.629,-2.86),(x2,side*.629,-.163),.096,.172,.012,.91,vertical=True)
+        timber(f'Rake.E.{side}',(side*.629,x2,-2.86),(side*.629,x1,-.163),.096,.172,.012,.92,vertical=True)
+        if lod<2:
+            for j,z in enumerate((-.264,-2.785)):
+                x=(-1 if j==0 else 1)*g
+                width=.15 if lod==0 else .126
+                # Oak keys and dark, hardwood pins compress the braces against the posts.
+                for face in [0,1]:
+                    def P(d,z):return (x,d*side,z) if face==0 else (d*side,-x,z)
+                    keyname=f'Key.{side}.{j}.{face}'
+                    timber(keyname,P(.691,z-.114),P(.691,z+.114),width if face==0 else .035,.035 if face==0 else width,.007,.655,vertical=True)
+                    peg(keyname+'.Pin',P(.512,z),P(.728,z),.038,.36,N=8 if lod==0 else 6)
+                    if lod==0:
+                        # A shorter secondary key set into each knot.
+                        peg(keyname+'.Pin2',P(.604,z-.064),P(.718,z-.064),.015,.68)
+                        peg(keyname+'.Pin3',P(.604,z+.064),P(.718,z+.064),.015,.68)
+def pile_nodes():
+    # Physical boxes per beam; brace collision follows its own angle, no solid cages.
+    for s in (-1,1):
+        socket(f'CAP_{s}',(s*.465,0,.4))
+        box('Cap'+str(s),(s*.465,0,.29),(.262,1.5,.22))
+        box('Binder'+str(s),(0,s*.465,.076),(1.5,.25,.208))
+        for j in (-1,1):
+            x=s*.465;y=j*.465
+            box(f'Leg{s}.{j}',(x,y,-1.814),(.251,.251,3.572))
+            socket(f'FOOT_{s}_{j}',(x,y,-3.6))
+        for n,z in enumerate((-.264,-2.785)):
+            box(f'TieE.{s}.{n}',(s*.465,0,z),(.17,.686,.156))
+            box(f'TieN.{s}.{n}',(0,s*.465,z),(.686,.17,.156))
+        for k in [0,1]:
+            x1=s*.485;x2=-x1
+            a,b=(V((x1,s*.629,-2.86)),V((x2,s*.629,-.163))) if k==0 else (V((s*.629,x2,-2.86)),V((s*.629,x1,-.163)))
+            box(f'Rake{s}.{k}',(a+b)*.5,(.172,.096,(b-a).length) if k==0 else (.096,.172,(b-a).length))
+            # Align with the long axis, maintaining the brace's exterior thickness.
+            bpy.context.object.rotation_euler=V((0,0,1)).rotation_difference((b-a).normalized()).to_euler()
+
 # ADD_ASSETS
-makers={'QUA-01':(deck,deck_nodes)}
+makers={'QUA-01':(deck,deck_nodes),'QUA-02':(piles,pile_nodes)}
 collision=newparent('COLLISION_'+KEY,root)
 tiers=[]
 for lod in range(3):

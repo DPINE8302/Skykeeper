@@ -11,3 +11,6 @@ Base f7062820bedb3c67f37333b9d51c5dc89fa27748; version candidate v001. Scope **Q
 
 ## 16:48 UTC • QUA-01 clean import
 3.000 × 0.300 × 3.000 m in all LODs; 7608 / 728 / 264 triangles. Raw GLB includes UV0, COLOR_0, normals, tangents and four embedded texture images. Fresh Blender imported the three visual LODs and eleven collider boxes. Seven lines across three snapped colliders passed 6307 analytical support samples; top Y +0.70, zero step and zero gap. Not an engine walk. See [measurements](qa/QUA-01.json). No package uploaded yet. Next: inspect first render and test the supporting assembly.
+
+## 16:54 UTC • QUA-02 clean import
+Four keyed and braced posts per cluster. At 1.500 × 4.000 × 1.500 m for all LODs: 4048 / 1296 / 416 triangles. Eight clusters under the triple deck. Actual imported mesh rays confirmed 32 cap/stringer contact points and continuity across upper joinery. Profile cut generated from the imported triangle planes. [Section](proof/B5-bearing.jpg), [contacts](qa/Bearing.json), [GLB checks](qa/QUA-02.json). The bed is not mated. See #7. QUA-03 still pending. No OneDrive or Unity completion.

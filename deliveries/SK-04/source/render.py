@@ -1,17 +1,17 @@
-"""Cloud Cycles product and transparent fit studies from reimported production glTFs."""
+"""Cloud EEVEE product and transparent fit studies from reimported production glTFs."""
 from pathlib import Path
 import bpy,math,sys
 from mathutils import Vector as V
 ROOT=Path(__file__).resolve().parent.parent
 key,mode,ww,samples=sys.argv[sys.argv.index('--')+1:]
 bpy.ops.wm.read_factory_settings(use_empty=True)
-sc=bpy.context.scene;sc.render.engine='CYCLES'
+sc=bpy.context.scene;sc.render.engine='BLENDER_EEVEE_NEXT';sc.eevee.taa_render_samples=int(samples)
 sc.cycles.samples=int(samples);sc.cycles.use_denoising=False
 sc.cycles.max_bounces=4;sc.cycles.diffuse_bounces=2;sc.cycles.glossy_bounces=3
 sc.render.resolution_x=int(ww);sc.render.resolution_y=round(int(ww)*.625);sc.render.resolution_percentage=100
 sc.render.image_settings.file_format='PNG'
 sc.view_settings.view_transform='AgX'
-sc.view_settings.look='AgX - Medium High Contrast'
+sc.view_settings.look='AgX - High Contrast';sc.view_settings.exposure=-1.05
 sc.render.filepath=str(ROOT/'renders'/f'{key}-{mode}.png')
 world=bpy.data.worlds.new('Haze');sc.world=world;world.use_nodes=True
 sky=world.node_tree.nodes.get('Background')
@@ -60,8 +60,13 @@ if key!='B5':
     z0={'QUA-01':.4,'QUA-02':-3.6,'QUA-03':.405}[key];z1={'QUA-01':.70,'QUA-02':.4,'QUA-03':.655}[key]
     y={'QUA-01':0,'QUA-02':0,'QUA-03':-1.625}[key]
     c=(0,y,(z0+z1)/2)
-    studio();plane(z0-.007,ivory)
-    if mode=='wire':wire(mesh)
+    studio()
+    if mode in ('front','side'):sky.inputs[0].default_value=(1.30,1.2,1.1,1)
+    else:plane(z0-.007,ivory)
+    if key=='QUA-02':
+        light((2.6,-4,-1.7),(1.,.84,.66),530,4)
+        light((4,1,-1.35),(.75,.86,1),350,3)
+    if mode in {'wire','wire2'}:wire(mesh)
     if mode=='snap':
         for x in [-3,3]:at(master,(x,0,0))
         view((4.8,-12,8.4),(0,0,.5),10.9)

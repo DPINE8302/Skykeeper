@@ -1,7 +1,7 @@
 # SK-72 · Fern
 
-GEO-03 · Layered buttress
+GEO-03 · Layered buttress · prototype built
 
-GEO-06 · Scree slab
+GEO-06 · Scree slab · prototype built
 
-Claimed for prototype production. No site placement.
+Individual stills indexed. Independent visual review and CORE acceptance pending. No world placement.

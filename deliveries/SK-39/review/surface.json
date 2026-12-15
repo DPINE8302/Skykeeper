@@ -1,0 +1,23 @@
+[
+  {
+    "lod": 0,
+    "coincident": {
+      "AGR-06_LOD0": 0,
+      "AGR-08_LOD0": 0
+    }
+  },
+  {
+    "lod": 1,
+    "coincident": {
+      "AGR-06_LOD1": 0,
+      "AGR-08_LOD1": 0
+    }
+  },
+  {
+    "lod": 2,
+    "coincident": {
+      "AGR-06_LOD2": 0,
+      "AGR-08_LOD2": 0
+    }
+  }
+]

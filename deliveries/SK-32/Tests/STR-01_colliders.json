@@ -1,0 +1,182 @@
+[
+  {
+    "name": "COL_Tread_01",
+    "parent": "STR-01",
+    "centre": [
+      1.5,
+      0.075,
+      0.1375
+    ],
+    "size": [
+      3,
+      0.15,
+      0.275
+    ],
+    "role": "static"
+  },
+  {
+    "name": "COL_Tread_02",
+    "parent": "STR-01",
+    "centre": [
+      1.5,
+      0.22499999999999998,
+      0.41250000000000003
+    ],
+    "size": [
+      3,
+      0.15,
+      0.275
+    ],
+    "role": "static"
+  },
+  {
+    "name": "COL_Tread_03",
+    "parent": "STR-01",
+    "centre": [
+      1.5,
+      0.37499999999999994,
+      0.6875
+    ],
+    "size": [
+      3,
+      0.15,
+      0.275
+    ],
+    "role": "static"
+  },
+  {
+    "name": "COL_Tread_04",
+    "parent": "STR-01",
+    "centre": [
+      1.5,
+      0.525,
+      0.9625000000000001
+    ],
+    "size": [
+      3,
+      0.15,
+      0.275
+    ],
+    "role": "static"
+  },
+  {
+    "name": "COL_Tread_05",
+    "parent": "STR-01",
+    "centre": [
+      1.5,
+      0.675,
+      1.2375
+    ],
+    "size": [
+      3,
+      0.15,
+      0.275
+    ],
+    "role": "static"
+  },
+  {
+    "name": "COL_Tread_06",
+    "parent": "STR-01",
+    "centre": [
+      1.5,
+      0.825,
+      1.5125
+    ],
+    "size": [
+      3,
+      0.15,
+      0.275
+    ],
+    "role": "static"
+  },
+  {
+    "name": "COL_Tread_07",
+    "parent": "STR-01",
+    "centre": [
+      1.5,
+      0.9750000000000001,
+      1.7875
+    ],
+    "size": [
+      3,
+      0.15,
+      0.275
+    ],
+    "role": "static"
+  },
+  {
+    "name": "COL_Tread_08",
+    "parent": "STR-01",
+    "centre": [
+      1.5,
+      1.125,
+      2.0625000000000004
+    ],
+    "size": [
+      3,
+      0.15,
+      0.275
+    ],
+    "role": "static"
+  },
+  {
+    "name": "COL_Tread_09",
+    "parent": "STR-01",
+    "centre": [
+      1.5,
+      1.275,
+      2.3375000000000004
+    ],
+    "size": [
+      3,
+      0.15,
+      0.275
+    ],
+    "role": "static"
+  },
+  {
+    "name": "COL_Tread_10",
+    "parent": "STR-01",
+    "centre": [
+      1.5,
+      1.425,
+      2.6125000000000003
+    ],
+    "size": [
+      3,
+      0.15,
+      0.275
+    ],
+    "role": "static"
+  },
+  {
+    "name": "COL_Tread_11",
+    "parent": "STR-01",
+    "centre": [
+      1.5,
+      1.575,
+      2.8875
+    ],
+    "size": [
+      3,
+      0.15,
+      0.275
+    ],
+    "role": "static"
+  },
+  {
+    "name": "COL_Tread_12",
+    "parent": "STR-01",
+    "centre": [
+      1.5,
+      1.7249999999999999,
+      3.1625000000000005
+    ],
+    "size": [
+      3,
+      0.15,
+      0.275
+    ],
+    "role": "static"
+  }
+]

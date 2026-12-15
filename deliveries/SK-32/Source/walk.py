@@ -129,3 +129,4 @@ def audit(l):
     return meta
 records=[audit(i) for i in range(3)]
 (P/'Tests/motion.json').write_text(json.dumps(dict(method='Stepped static AABBs, swept-foot samples via lower hemisphere tangent height plus 2 mm. Camera: nominal 2.35 m chase from 1.4 m pivot rising .54 m, 7 segment rays vs triangles + 160 mm expanded box. Orbit is 24 horizontal directions at 15 degrees, every eighth sample against expanded boxes. Retract 35 mm before first contact. No Unity or dynamic motor.',levels=records),indent=2))
+

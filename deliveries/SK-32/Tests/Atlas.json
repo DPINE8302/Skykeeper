@@ -1,0 +1,107 @@
+{
+  "version": "1.2 • production planning",
+  "units": "Metres • local plans: +x right, +z inward, door at (doorX,0). yawIn clockwise from world north. World Y up.",
+  "assets": [
+    {
+      "id": "STR-01",
+      "name": "Straight flight",
+      "group": "Vertical circulation",
+      "site": "A",
+      "material": "MAT-01",
+      "dims": [
+        3,
+        1.8,
+        3.3
+      ],
+      "basis": "individual target",
+      "pivot": "Bottom tread forward • 12 rises per flight",
+      "kind": "structure",
+      "owner": "IRIS",
+      "sheet": 7,
+      "uses": [],
+      "primaryMaterial": "Ivory ashlar",
+      "collision": "Compound boxes or simplified static hull. Leave every opening clear.",
+      "triangles": "12k / 5k / 1k",
+      "texture": "512 px/m • shared trim strips",
+      "familyPlate": "Family-03.png",
+      "dressingIn": []
+    },
+    {
+      "id": "STR-04",
+      "name": "Half landing",
+      "group": "Vertical circulation",
+      "site": "A",
+      "material": "MAT-01",
+      "dims": [
+        3,
+        0.18,
+        1.8
+      ],
+      "basis": "individual target",
+      "pivot": "Bottom tread forward • 12 rises per flight",
+      "kind": "structure",
+      "owner": "IRIS",
+      "sheet": 7,
+      "uses": [],
+      "primaryMaterial": "Ivory ashlar",
+      "collision": "Compound boxes or simplified static hull. Leave every opening clear.",
+      "triangles": "12k / 5k / 1k",
+      "texture": "512 px/m • shared trim strips",
+      "familyPlate": "Family-03.png",
+      "dressingIn": []
+    },
+    {
+      "id": "STR-11",
+      "name": "Landing rail",
+      "group": "Vertical circulation",
+      "site": "A",
+      "material": "MAT-01",
+      "dims": [
+        3,
+        1,
+        0.15
+      ],
+      "basis": "individual target",
+      "pivot": "Bottom tread forward • 12 rises per flight",
+      "kind": "structure",
+      "owner": "IRIS",
+      "sheet": 7,
+      "uses": [],
+      "primaryMaterial": "Ivory ashlar",
+      "collision": "Compound boxes or simplified static hull. Leave every opening clear.",
+      "triangles": "12k / 5k / 1k",
+      "texture": "512 px/m • shared trim strips",
+      "familyPlate": "Family-03.png",
+      "dressingIn": []
+    }
+  ],
+  "materials": [
+    {
+      "id": "MAT-01",
+      "name": "Ivory ashlar",
+      "color": "#e3cfac",
+      "metal": 0,
+      "smooth": 0.31,
+      "tile": 1.5,
+      "recipe": "Stagger cut blocks and soften corners with a narrow baked bevel"
+    },
+    {
+      "id": "MAT-03",
+      "name": "Lapis tile",
+      "color": "#244788",
+      "metal": 0,
+      "smooth": 0.68,
+      "tile": 0.5,
+      "recipe": "Inset grout and vary tile normal by cell"
+    },
+    {
+      "id": "MAT-04",
+      "name": "Brushed brass",
+      "color": "#ce973f",
+      "metal": 1,
+      "smooth": 0.66,
+      "tile": 0.4,
+      "recipe": "Orient hairlines around axle and break gloss under handles"
+    }
+  ]
+}

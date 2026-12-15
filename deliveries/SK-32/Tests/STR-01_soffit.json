@@ -1,0 +1,72 @@
+{
+  "role": "Optional static hull below COL_Tread_01..12; do not use as walkable ramp or replace tread boxes.",
+  "space": "STR-01 local glTF metres",
+  "points_xyz": [
+    [
+      0,
+      0.0,
+      0.0
+    ],
+    [
+      0,
+      0.0,
+      0.456
+    ],
+    [
+      0,
+      1.521,
+      3.3
+    ],
+    [
+      0,
+      1.8,
+      3.3
+    ],
+    [
+      3,
+      0.0,
+      0.0
+    ],
+    [
+      3,
+      0.0,
+      0.456
+    ],
+    [
+      3,
+      1.521,
+      3.3
+    ],
+    [
+      3,
+      1.8,
+      3.3
+    ]
+  ],
+  "axis": "X",
+  "note": "Conservative closure under the stringers. No through route authorised below. Not inside the GLBs.",
+  "probes": [
+    {
+      "level": 0,
+      "vertices": 19967,
+      "below_walk_boxes": 1036,
+      "outside_union": 0,
+      "max_below_box_m": 0.22133
+    },
+    {
+      "level": 1,
+      "vertices": 4246,
+      "below_walk_boxes": 390,
+      "outside_union": 0,
+      "max_below_box_m": 0.220386
+    },
+    {
+      "level": 2,
+      "vertices": 1766,
+      "below_walk_boxes": 312,
+      "outside_union": 0,
+      "max_below_box_m": 0.15
+    }
+  ],
+  "hull_cap_probes": 33001
+}

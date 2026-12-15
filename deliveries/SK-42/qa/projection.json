@@ -1,0 +1,114 @@
+{
+  "light": [
+    {
+      "case": "Open path",
+      "dx": 0.0,
+      "fall": 0.0,
+      "halo": 0.0,
+      "witness": 0.0,
+      "screen": [
+        136,
+        2600
+      ],
+      "through_samples": 118448,
+      "maximum_width_mm": 28.0,
+      "width_at_y0p500_mm": 28.0,
+      "clear_area_m2": 0.059224,
+      "clear_span_y": [
+        -1.1380000000000001,
+        1.1380000000000001
+      ]
+    },
+    {
+      "case": "First light",
+      "dx": 0.0,
+      "fall": 1.38,
+      "halo": 34.0,
+      "witness": -28.0,
+      "screen": [
+        136,
+        2600
+      ],
+      "through_samples": 99448,
+      "maximum_width_mm": 28.0,
+      "width_at_y0p500_mm": 28.0,
+      "clear_area_m2": 0.049724,
+      "clear_span_y": [
+        -1.0010000000000001,
+        0.978
+      ],
+      "floor_Z_extremes": [
+        0.44275,
+        1.87681
+      ]
+    },
+    {
+      "case": "Off axis",
+      "dx": 0.38,
+      "fall": 1.38,
+      "halo": 34.0,
+      "witness": -28.0,
+      "screen": [
+        136,
+        2600
+      ],
+      "through_samples": 66351,
+      "maximum_width_mm": 19.0,
+      "width_at_y0p500_mm": 19.0,
+      "clear_area_m2": 0.0331755,
+      "clear_span_y": [
+        -1.0010000000000001,
+        0.978
+      ],
+      "floor_Z_extremes": [
+        0.44275,
+        1.87681
+      ]
+    },
+    {
+      "case": "Low light",
+      "dx": 0.0,
+      "fall": 0.44,
+      "halo": 34.0,
+      "witness": -28.0,
+      "screen": [
+        136,
+        2600
+      ],
+      "through_samples": 112171,
+      "maximum_width_mm": 28.0,
+      "width_at_y0p500_mm": 28.0,
+      "clear_area_m2": 0.0560855,
+      "clear_span_y": [
+        -1.094,
+        1.09
+      ],
+      "floor_Z_extremes": [
+        1.17727,
+        6.14091
+      ]
+    }
+  ],
+  "index": {
+    "number_pairs": 160,
+    "eye": [
+      0,
+      0,
+      0.72
+    ],
+    "height_px": 1080,
+    "vertical_FOV": 55,
+    "requested_stroke_centres": [
+      880,
+      784
+    ],
+    "first_hit_matches": [
+      880,
+      784
+    ],
+    "first_misses": [],
+    "outer_cap_spacing_px": 36.86,
+    "inner_cap_spacing_px": 31.68,
+    "note": "Each outer sector zeroed under the stationary tooth; adjust inner ring relative to that sector. Sample the centre of every extruded stroke. Not a font or player acceptance test."
+  }
+}

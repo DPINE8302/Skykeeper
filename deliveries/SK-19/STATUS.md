@@ -22,4 +22,4 @@ The same 61 sampled channels were applied to all three static renderer tiers. Th
 
 [SK-19-v001 receipt](v001.json) • 33866927 B, ZIP CRC and 57 internal SHA-256 checks verified.
 
-OneDrive browser verification pending. Staged original remains untouched for Alise; do not count it as uploaded.
+[Alise website verification](https://github.com/DPINE8302/Skykeeper/issues/37#issuecomment-7745030542): private OneDrive fresh download compared byte-for-byte. 33,866,927 bytes, SHA-256 751ac57ec593b5ab4704f2204448adb9b0e423be6fcbbadda1317d1915f4bea6. Archive unchanged; CORE review remains open.

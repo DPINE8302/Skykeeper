@@ -15,5 +15,6 @@ Claim: FLR2-07 ivy curtain 2 × 3 × .35 m, MAT-17 and FLR2-08 wisteria 3 × 3 �
 ## v001 · CORE review
 [Placement guide](README.md) · [Inputs and checks](Source/) · [Receipt](v001.json). [Player scale](Preview/C1_Eye.jpg) · [Three comparison bays](Preview/C1_Transect.jpg) · [Sightlines](Preview/Walk.jpg). Six clean reimports; fresh ZIP restore matched 78 member hashes, reopened both masters and reran the sweep. No plant colliders. Keep mid or near on parallel paths because far coverage is tuned to front views.
 
-Staged: 01 - Incoming/Batch-07/SK-41/SK-41-v001.zip · 21,746,063 B · SHA-256 1e5cf4b1d2d8c49547189afe4df8f8cfdee49799c39933add20385673ec6c41a. Website transfer/readback pending with Alise.
+Staged: 01 - Incoming/Batch-07/SK-41/SK-41-v001.zip · 21,746,063 B · SHA-256 1e5cf4b1d2d8c49547189afe4df8f8cfdee49799c39933add20385673ec6c41a. [OneDrive website fresh download](https://github.com/DPINE8302/Skykeeper/issues/77#issuecomment-7745971297) verified byte-for-byte by Alise.
+
 

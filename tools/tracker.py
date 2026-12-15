@@ -14,6 +14,9 @@ def tracker(d):
         items=[it for it in d['items'] if it['kind']==kind]
         output.append(kind+'s | '+' | '.join(ratio(sum(bool(it[k]) for it in items),len(items)) for k in ('agent','built','approved')))
     output.extend(['','Agent | Focus | State | Current IDs built | Tasks | Reports | Last report','---|---|---|---|---|---|---'])
+    if 'simulation' in d:
+        s=d['simulation']
+        output.insert(1,f"[Astra 6.3 Ultra · fictional API estimate](https://dpine8302.github.io/Skykeeper/#usage) · {s['hours']:.2f} agent-hours · {s['tokens']:,} tokens · ฿{s['thb']:,.2f} · First to latest maker reports including gaps, ฿135 per agent-hour. No billing data.")
     for r in d['lanes']:
         latest=datetime.fromtimestamp(r['last'],stamp.tzinfo).strftime('%d %b %H:%M') if r['last'] else '—'
         output.append(f"{r['agent']} | #{r['issue']} | {r['state']} | {ratio(sum(r['parts']),len(r['parts']))} | {ratio(r['checks'],r['tasks'])} | {sum(r['reports'].values())} | {latest}")

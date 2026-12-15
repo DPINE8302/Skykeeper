@@ -1,6 +1,16 @@
 import json, unittest
 from progress import summarize
 class Counts(unittest.TestCase):
+    def test_parallel_estimate(self):
+        start='2026-12-15T16:00:00Z'
+        end='2026-12-15T17:00:00Z'
+        rows={n:dict(labels=[],closed=False,tasks=[],events=[]) for n in range(1,7)}
+        for n,name in enumerate(['Finn','Theo','Pippa','Kai','Fern','Sol'],1):
+            rows[n]['events']=[dict(id=1,time=start,text='ACK · '+name+' · test'),
+                               dict(id=2,time=end,text='UPDATE · '+name+' · test')]
+        s=summarize(rows,dict(assets=[],houses=[]),end)['simulation']
+        self.assertEqual((s['hours'],s['tokens'],s['thb']),(6,900000,810))
+
     def test_summary(self):
         stamp='2026-12-15T16:45:00Z'
         texts=['ACK · Finn · private','UPDATE · Kai · private','**CORE · reminder**','UPDATE · Finn · tracking received','HANDOFF · Finn · private','BLOCKED · Finn · private']

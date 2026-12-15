@@ -2,7 +2,7 @@
  const $=id=>document.getElementById(id), local=location.origin==='http://127.0.0.1:8769'
  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';')
  const repo='https://github.com/DPINE8302/Skykeeper'
- const names={[-4]:'Renders & QA',[-3]:'Next work',0:'Overview',[-1]:'Inventory',[-2]:'Batches',9:'Director’s desk',7:'Discussion',8:'CORE review'}
+ const names={[-5]:'Runtime & cost',[-4]:'Renders & QA',[-3]:'Next work',0:'Overview',[-1]:'Inventory',[-2]:'Batches',9:'Director’s desk',7:'Discussion',8:'CORE review'}
  const hints={ORDER:'Priority, deliverable, constraints, completion test and replaced order',ACK:'Call sign, session ID, branch, first proof and access gaps',UPDATE:'Part ID, measured result, evidence and next step',BLOCKED:'Impact, attempted fix and decision needed',HOLD:'Affected scope and conditions for resuming',HANDOFF:'Revision, PR, manifest, upload verification and defects',REVIEW:'Revision, independent test, decision and next owner'}
  const fmt=s=>new Date(s).toLocaleString([], {month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'})
  let jobs=[],data=null,selected=0,busy=false,stale=false,writing=false,tab='Tasks',pending=null
@@ -201,9 +201,47 @@
    $('renderMore').onclick=()=>{gallery.limit+=18;draw()}
    draw()
  }
+ let scenario={}
+ try{scenario=JSON.parse(localStorage.getItem('skyRunV1'))||{}}catch{}
+ function simulate(){
+   const box=$('usageDesk'),s=progress?.simulation
+   if(!s){box.textContent='Waiting for a GitHub runtime snapshot…';return}
+   const fields={input:'Input tokens / agent-hour',output:'Output tokens / agent-hour',read:'฿ / million input tokens',write:'฿ / million output tokens',hours:'Projected wall hours'}
+   const defaults={...s,hours:8}
+   const rows=progress.lanes.map(l=>({...l,h:(l.lastSignal-l.firstSignal)/3600}))
+   const starts=rows.map(r=>r.firstSignal).filter(Boolean),start=Math.min(...starts),end=Math.max(...rows.map(r=>r.lastSignal))
+   const span=starts.length?(end-start)/3600:0
+   const val=k=>Number.isFinite(scenario[k])?scenario[k]:defaults[k]
+   const num=x=>Math.round(x).toLocaleString('en-US'),money=x=>'฿'+x.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})
+   const stamp=t=>new Date(t*1000).toLocaleString('en-GB',{timeZone:'Asia/Bangkok',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})
+   box.innerHTML=`<div class=hubLine><h2>Runtime & cost</h2><small>Astra 6.3 Ultra · 6 makers</small></div>
+   <p>Fictional API simulation in Thai baht. GitHub supplies report times only. Token counts and prices are assumptions.</p>
+   <div id=runTotals></div>
+   <h3>Parallel timeline</h3><p class=hubFine>${starts.length?stamp(start)+' – '+stamp(end)+' · Bangkok':'Waiting for reports'} · First to latest report per maker, including idle gaps. Overlapping time counts once per maker.</p>
+   <div id=runLines></div>
+   <h3>Plan another shift</h3><div class=hubTabs>${[1,8,12,24].map(h=>`<button data-hours="${h}">${h} h</button>`).join('')}</div>
+   <div id=runForecast aria-live=polite></div>
+   <div class=hubLine><h3>Assumptions</h3><button id=runReset>Reset</button></div>
+   <div class=runFields>${Object.entries(fields).map(([k,label])=>`<label>${label}<input type=number min=0 max="${k==='hours'?8760:1e9}" step=any data-rate="${k}" value="${val(k)}" required></label>`).join('')}</div>
+   <p class=hubFine>Saved on this device. Forecast assumes six simultaneous agents for the entire selected shift. Excludes Alise, QA, rendering hardware and storage. GitHub uses the default scenario.</p>`
+   function draw(){
+     const input=val('input'),output=val('output'),rate=(input*val('read')+output*val('write'))/1e6
+     const h=s.hours,f=6*val('hours')
+     $('runTotals').innerHTML=`<div class=runStats>${[[money(h*rate),'Estimated spend'],[num(h*(input+output)),'Estimated tokens'],[span.toFixed(2)+' h','Wall time'],[h.toFixed(2)+' h','Agent time']].map(([v,l])=>`<div><small>${l}</small><b>${v}</b></div>`).join('')}</div>
+     <p class=hubFine>Input · ${num(h*input)} tokens · ${money(h*input*val('read')/1e6)}<br>Output · ${num(h*output)} tokens · ${money(h*output*val('write')/1e6)}</p>`
+     $('runLines').innerHTML=rows.map(r=>`<div class=runRow><strong>${esc(r.agent)}</strong><div class=runTrack><i style="left:${span&&r.firstSignal?100*(r.firstSignal-start)/(span*3600):0}%;width:${span?100*r.h/span:0}%"></i></div><span>${r.h.toFixed(2)} h · ${money(r.h*rate)}</span><small>${r.firstSignal?stamp(r.firstSignal)+' – '+stamp(r.lastSignal):'No signals'} · ${num(r.h*(input+output))} tokens</small></div>`).join('')
+     $('runForecast').innerHTML=`<strong>${money(f*rate)} for ${val('hours')} h</strong><br>${num(f*(input+output))} tokens · ${money(rate*6)}/h across all six`
+     try{localStorage.setItem('skyRunV1',JSON.stringify(scenario))}catch{}
+   }
+   box.querySelectorAll('[data-rate]').forEach(el=>el.oninput=()=>{if(el.validity.valid){scenario[el.dataset.rate]=el.valueAsNumber;draw()}})
+   box.querySelectorAll('[data-hours]').forEach(el=>el.onclick=()=>{scenario.hours=+el.dataset.hours;box.querySelector('[data-rate=hours]').value=scenario.hours;draw()})
+   $('runReset').onclick=()=>{scenario={};simulate()}
+   draw()
+ }
  function route(){
-   const active=['#alise','#alise-next','#renders'].includes(location.hash)
-   if(location.hash==='#renders')selected=-4
+   const active=['#alise','#alise-next','#renders','#usage'].includes(location.hash)
+   if(location.hash==='#usage')selected=-5
+   else if(location.hash==='#renders')selected=-4
    else if(location.hash==='#alise-next')selected=-3
    $('alise').hidden=!active
    document.querySelector('main').hidden=active
@@ -265,6 +303,7 @@
     <div class=hubLinks><a href="#pipeline">World plan</a><a href="#handoff">Downloads</a><a href="${repo}/blob/main/coordination/TEAM.md">Team guide ↗</a></div>`
  }
  function detail(n){
+   if(n===-5)return '<div id=usageDesk></div>'
    if(n===-4)return '<div id=renderDesk>Reading renders…</div>'
    if(n===-3)return nextWork()
    if(n<0)return register(n)
@@ -286,11 +325,11 @@
  }
  function paint(){
    $('hubCounts').innerHTML=summary()
-   $('hubChannels').innerHTML=[0,-4,-3,-1,-2,9,7,8].map(n=>go(n,who(n))).join('')
+   $('hubChannels').innerHTML=[0,-4,-5,-3,-1,-2,9,7,8].map(n=>go(n,who(n))).join('')
    $('hubCrew').innerHTML=jobs.map((j,i)=>go(issue(i),`<span class=hubInitial>${j.agent[0]}</span><span><strong>${j.agent}</strong><span>${status(issue(i))}</span></span>`)).join('')
    $('hubCrew').innerHTML+=go(-4,`<span class=hubInitial>M</span><span><strong>Mira · QA</strong><span>${progress?.miraAck?'Checked in':local?'Review desk':'Awaiting ACK'}</span></span>`)
    $('hubDetail').innerHTML=selected?detail(selected):overview()
-   if(selected===-4)bindGallery();else if(selected===-3)bindQueue();else if(selected<0)bindRegister()
+   if(selected===-5)simulate();else if(selected===-4)bindGallery();else if(selected===-3)bindQueue();else if(selected<0)bindRegister()
    const pre=$('hubPrompt')
    if(pre){
      const copy=$('copyHubPrompt')
@@ -318,7 +357,7 @@
    document.querySelector('.hubWork').scrollIntoView({block:'nearest'})
  }
  async function sync(){
-   if($('renderZoom')?.open||$('renderSearch')?.matches(':focus')||busy||writing||$('hubConfirm').open)return
+   if($('usageDesk')?.querySelector('input:focus')||$('renderZoom')?.open||$('renderSearch')?.matches(':focus')||busy||writing||$('hubConfirm').open)return
    busy=true;$('syncTeam').disabled=true
    $('syncInfo').textContent='Reading GitHub…'
    try{
@@ -360,7 +399,7 @@
    const {channel,tab:t,check,art}=b.dataset
    if(channel==='-2'||channel==='-1'){filters.search='';filters.agent=filters.batch=filters.state=filters.kind='';filters.page=0}
    if(b.dataset.kind){filters.kind=b.dataset.kind;filters.page=0;filters.search='';filters.agent=filters.state=filters.batch='';select(-1);return}
-   if(channel!==undefined){history.replaceState(null,'',+channel===-4?'#renders':+channel===-3?'#alise-next':'#alise');select(+channel)}
+   if(channel!==undefined){history.replaceState(null,'',+channel===-5?'#usage':+channel===-4?'#renders':+channel===-3?'#alise-next':'#alise');select(+channel)}
    if(t){tab=t;paint()}
    if(art&&typeof enlarge==='function')enlarge(art)
    if(check!==undefined&&!stale){

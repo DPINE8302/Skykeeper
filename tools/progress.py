@@ -43,6 +43,7 @@ def task_id(t):
 
 def summarize(rows,reviews,time):
     orders=[]
+    signals={agent:[] for agent in AGENTS}
     approved=set(reviews['assets']+reviews['houses']+reviews.get('rooms',[]))
     for n,r in sorted(rows.items()):
         info=header(n,r)
@@ -71,6 +72,7 @@ def summarize(rows,reviews,time):
                 latest=kind
                 continue
             if owner!=agent:continue
+            if kind=='ACK' or kind in reports:signals[agent].append(minute(event['time']))
             if kind=='ACK':ack=True
             elif kind in reports:
                 reports[kind]+=1
@@ -108,12 +110,17 @@ def summarize(rows,reviews,time):
         working=[o for o in active if o['state'] in ('Building','Acknowledged','Blocked','On hold')]
         focus=(working or active or group)[-1]
         own=[dict(id=k,built=done,approved=k in approved) for k,(o,done) in current.items() if o['agent']==agent]
-        lanes.append(dict(focus,parts=[it['built'] for it in own],ids=[it['id'] for it in own],
+        events=signals[agent]
+        lanes.append(dict(focus,firstSignal=min(events,default=0),lastSignal=max(events,default=0),parts=[it['built'] for it in own],ids=[it['id'] for it in own],
                           approved=sum(it['approved'] for it in own),
                           reports={k:sum(o['reports'][k] for o in group) for k in focus['reports']},
                           last=max(o['last'] for o in group),
                           **{k:sum(o[k] for o in group) for k in ('checks','tasks')}))
-    return dict(plan=generate(items,approved|set(reviews.get("gates",[]))),asOf=minute(time),lanes=lanes,orders=orders,items=items,assets=len(reviews['assets']),
+    hours=sum(x['lastSignal']-x['firstSignal'] for x in lanes)/3600
+    sim=dict(input=120000,output=30000,read=500,write=2500)
+    sim.update(hours=hours,tokens=round(hours*(sim['input']+sim['output'])),
+               thb=hours*(sim['input']*sim['read']+sim['output']*sim['write'])/1e6)
+    return dict(simulation=sim,plan=generate(items,approved|set(reviews.get("gates",[]))),asOf=minute(time),lanes=lanes,orders=orders,items=items,assets=len(reviews['assets']),
                 buildings=len(reviews['houses']),rooms=len(reviews.get('rooms',[])))
 
 if __name__=='__main__':

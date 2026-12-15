@@ -89,3 +89,10 @@ html[data-theme=dark]{color-scheme:dark;background:#101113}
 #assemblyView ul{padding-left:18px}
 #assemblyView li a+a{margin-left:6px;font-weight:600}
 @media(max-width:740px){.steps{grid-template-columns:1fr}#assemblyPlanner label{width:100%}#assemblyView .grid{grid-template-columns:minmax(0,1fr)}}
+.dispatch{border-block:1px solid var(--l);margin-top:20px}
+.dispatch summary{font-size:16px;padding:18px 0}
+.duties{margin:0 0 20px;font-size:14px}
+.duties ol{padding-left:20px}
+.duties li{margin-bottom:10px}
+.duties p{min-height:0}
+#jobs .duties summary{font-size:15px}

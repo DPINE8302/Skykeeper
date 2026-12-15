@@ -2,7 +2,7 @@
 
 [Launch desk](https://dpine8302.github.io/Skykeeper/#studio) · [Live board](https://github.com/DPINE8302/Skykeeper/issues?q=is%3Aissue%20label%3Abatch-01) · [Shared decisions](https://github.com/DPINE8302/Skykeeper/issues/7)
 
-Use one independent cloud session per row. Connect this private repo with branch push, issue comment and PR access. Provide a supported 3D toolchain and an authenticated OneDrive connection scoped to Incoming. A site-only reader can obtain briefs but cannot update Git or deliver to the drive. Check access per session. SK orders run in parallel to RF engineering work.
+Read [team orders](../TEAM.md) and [the cloud lead prompt](../cloud-lead.md). Use one independent cloud session per row. Connect this private repo with branch push, issue comment and PR access. Provide a supported 3D toolchain and an authenticated OneDrive connection scoped to Incoming. A site-only reader can obtain briefs but cannot update Git or deliver to the drive. Check access per session. SK orders run in parallel to RF engineering work.
 
 | Order | Prompt | Thread |
 |---|---|---|
@@ -32,7 +32,7 @@ Open a PR referencing the issue without auto-closing it. Include changed IDs, re
 
 ## Maintaining the launch desk
 
-Update orders.json and instructions.md here and run `python3 tools/briefs.py`. Order position maps to issue number for this batch. Keep IDs stable. Review the public diff and never place internal status, access links or receipts under docs.
+Update orders.json, crew.json and instructions.md here and run `python3 tools/briefs.py`. Order position maps to issue number for this batch. Keep IDs stable. Review the public diff and never place internal status, access links or receipts under docs.
 
 ## Temporary private delivery if OneDrive fails
 

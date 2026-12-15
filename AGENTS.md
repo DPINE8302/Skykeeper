@@ -19,3 +19,7 @@ For these six asset orders use coordination/batch-01/README.md and docs/briefs/S
 ## World integration
 
 Read coordination/world/README.md before assembling deliveries. Record the consumer of each asset in its handoff. Only the integration lead updates coordination/world/accepted.json after independent review. Run python3 tools/world.py and python3 tools/test_world.py after dependency or review changes. When a revision changes, report downstream retests in #8.
+
+## Team orders
+
+Read coordination/TEAM.md and pinned issue #9 before taking a team order. Match the assigned call sign to the session and issue. Review changes at each checkpoint. The director owns scope, Alise coordinates cloud sessions and CORE handles local integration.

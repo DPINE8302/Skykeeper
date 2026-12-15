@@ -13,7 +13,16 @@
       "Family-13.png",
       "Sheet-09.png"
     ],
-    "thread": "https://github.com/DPINE8302/Skykeeper/issues/1"
+    "thread": "https://github.com/DPINE8302/Skykeeper/issues/1",
+    "agent": "Finn",
+    "role": "Shipwright",
+    "target": "RF-02 · vessel continuity",
+    "peer": "Send Kai in #4 the waterline, hull envelope and boarding height. Compare against the pier datum.",
+    "steps": [
+      "Shape the keel hull around one waterline root and verify the bow faces +Z.",
+      "Fit the deck within the hull and mark the boarding edge.",
+      "Fit the cabin, walk the perimeter and show the stern view and transverse section."
+    ]
   },
   {
     "key": "SK-02",
@@ -30,7 +39,16 @@
       "Sheet-08.png",
       "Family-03.png"
     ],
-    "thread": "https://github.com/DPINE8302/Skykeeper/issues/2"
+    "thread": "https://github.com/DPINE8302/Skykeeper/issues/2",
+    "agent": "Theo",
+    "role": "Architect",
+    "target": "L-02 · Orchard cottage",
+    "peer": "Give Fern in #5 the threshold datum and approach clearance. Ask Pippa in #3 to check basket clearance.",
+    "steps": [
+      "Build the open bay with a clear 1.5 × 2.4 m passage.",
+      "Hang the plank door with independent hinge and latch. Test the open leaf against a player proxy.",
+      "Join the solid bay on both sides and check for gaps, collision lips and visible seams."
+    ]
   },
   {
     "key": "SK-03",
@@ -46,7 +64,16 @@
       "Family-08.png",
       "Sheet-01.png"
     ],
-    "thread": "https://github.com/DPINE8302/Skykeeper/issues/3"
+    "thread": "https://github.com/DPINE8302/Skykeeper/issues/3",
+    "agent": "Pippa",
+    "role": "Workshop artist",
+    "target": "L-03 · Cider press",
+    "peer": "Compare the harvest basket with Theo’s doorway in #2. Send Fern in #5 the ladder reach needed at harvest.",
+    "steps": [
+      "Separate the press screw and platen. Show their motion and the handle sweep.",
+      "Fit a loaded basket through the doorway and demonstrate tipping fruit into the press.",
+      "Place the ladder on orchard ground and check the feet, rung spacing and reachable fruit height."
+    ]
   },
   {
     "key": "SK-04",
@@ -62,7 +89,16 @@
       "Family-05.png",
       "Sheet-02.png"
     ],
-    "thread": "https://github.com/DPINE8302/Skykeeper/issues/4"
+    "thread": "https://github.com/DPINE8302/Skykeeper/issues/4",
+    "agent": "Kai",
+    "role": "Harbour builder",
+    "target": "B5 · Harbour berth",
+    "peer": "Compare the fender and deck heights with Finn in #1. Keep the berth free of buildings.",
+    "steps": [
+      "Snap three pier decks together at the lake datum and test the walking surface.",
+      "Place the pile cluster beneath the deck and show the load path in section.",
+      "Test the fender against a 4 × 2.5 × 11 m cutter proxy. Remove the proxy before export."
+    ]
   },
   {
     "key": "SK-05",
@@ -78,7 +114,16 @@
       "Family-12.png",
       "Sheet-11.png"
     ],
-    "thread": "https://github.com/DPINE8302/Skykeeper/issues/5"
+    "thread": "https://github.com/DPINE8302/Skykeeper/issues/5",
+    "agent": "Fern",
+    "role": "Vegetation artist",
+    "target": "L1 · Apple lane",
+    "peer": "Check Theo’s door approach in #2 and Pippa’s ladder reach in #3. Keep both spaces clear.",
+    "steps": [
+      "Plant the apple tree at a stable root pivot and preserve headroom on the path.",
+      "Place the fern on a slope and verify wind anchors and cutout edges.",
+      "Place the wildflower patch outside the walking line. Compare all three silhouettes across LODs."
+    ]
   },
   {
     "key": "SK-06",
@@ -94,6 +139,15 @@
       "Family-09.png",
       "Sheet-04.png"
     ],
-    "thread": "https://github.com/DPINE8302/Skykeeper/issues/6"
+    "thread": "https://github.com/DPINE8302/Skykeeper/issues/6",
+    "agent": "Sol",
+    "role": "Optical engineer",
+    "target": "S2 · Lower mirror",
+    "peer": "Send the local integration lead in #8 the pivot diagram, travel limits and proposed interaction socket.",
+    "steps": [
+      "Build the concave mirror with a named optical centre. Diagram incident and reflected rays.",
+      "Fit the tilting fork and sweep the permitted angle range. Document interference.",
+      "Place the prism mount as a separate receiver and show a clear beam path through the test scene."
+    ]
   }
 ]

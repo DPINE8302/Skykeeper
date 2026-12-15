@@ -4,15 +4,18 @@ async function openStudio(){
   const response=await fetch('briefs/index.json')
   if(!response.ok)throw Error('Missing orders')
   const jobs=await response.json()
-  list.innerHTML=jobs.map(({key,name,task,ids,refs,thread})=>`
+  list.innerHTML=jobs.map(({key,name,task,ids,refs,thread,agent,role,target,steps,peer})=>`
    <article id="${key}">
     <a href="art/${refs[0]}" target="_blank" rel="noopener"><img loading="lazy" alt="${name} scene reference" src="preview/${refs[0]}.jpg"></a>
     <div class="brief">
-    <small><a href="#${key}">${key}</a></small><h3>${name}</h3>
+    <small><a href="#${key}">${key}</a> · ${agent} / ${role}</small><h3>${name}</h3>
     <div class=ids>${ids.map(id=>`<a href="#item-${id}">${id}</a>`).join('')}</div>
     <p>${task}</p>
+    <details class=duties><summary>${agent}’s checklist</summary>
+    <ol>${steps.map((step,i)=>`<li><b>${ids[i]}</b> · ${step}</li>`).join('')}</ol>
+    <b>${target}</b><p>${peer}</p><a href="${thread}">Update checklist on GitHub ↗</a></details>
     <div class=refs>${refs.map((r,i)=>`<a href="art/${r}" target="_blank" rel="noopener" title="${r}"><img loading="lazy" src="preview/${r}.jpg" alt="">${i?r.slice(0,-4):'Scene'}</a>`).join('')}</div>
-    <div class=row><button data-copy="${key}">Copy prompt</button><a href="${thread}">Issue ↗</a></div>
+    <div class=row><button data-copy="${key}">Copy prompt</button><a href="${thread}">Work thread ↗</a></div>
     <details><summary>Read prompt</summary><a href="briefs/${key}.md" download>Download Markdown</a><pre tabindex="0">Loading…</pre></details>
     <div role=status></div></div></article>`).join('')
   for(const button of list.querySelectorAll('button')){

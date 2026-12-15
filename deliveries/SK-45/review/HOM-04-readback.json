@@ -1,0 +1,510 @@
+[
+  {
+    "sha256": "c2a08c8a82259dab545a3ae01eb857fddacaee96aa5fbf2077c125f238dc1322",
+    "bytes": 1384616,
+    "mapCount": 18,
+    "materialIDs": [
+      "MAT-06_BareFoot",
+      "MAT-31_HarbourWare",
+      "MAT-31_Cobalt",
+      "MAT-04_Brass",
+      "MAT-31_LimeScale",
+      "MAT-08_Bronze",
+      "MAT-05_Burnished",
+      "MAT-05_OakSockets",
+      "MAT-05_Oak",
+      "MAT-05_Soaked",
+      "MAT-05_Mineral",
+      "MAT-03_Lapis",
+      "MAT-07_CutEnd",
+      "MAT-07_Pine",
+      "MAT-10_Bleached",
+      "MAT-10_Indigo",
+      "MAT-10_GoldThread",
+      "MAT-35_WashBar"
+    ],
+    "primitives": 23,
+    "nodes": {
+      "GlazedShell": [
+        0,
+        0,
+        0
+      ],
+      "GRIP_Basin_Left": [
+        -0.28700000047683716,
+        0.14399999380111694,
+        0
+      ],
+      "GRIP_Basin_Right": [
+        0.28700000047683716,
+        0.14399999380111694,
+        0
+      ],
+      "LiftBails": [
+        0,
+        0,
+        0
+      ],
+      "CarryBasin": [
+        -0.12300000339746475,
+        0.7639999985694885,
+        0.328000009059906
+      ],
+      "COL_Box": [
+        0,
+        0.5,
+        0.30000001192092896
+      ],
+      "RinseFrame": [
+        0,
+        0,
+        0
+      ],
+      "ShelfLinen": [
+        0,
+        0,
+        0
+      ],
+      "GRIP_Bar": [
+        0,
+        0.06300002336502075,
+        0
+      ],
+      "WashBar": [
+        0.3919999897480011,
+        0.8025000095367432,
+        0.31700000166893005
+      ],
+      "HOM-04_LOD0": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "GlazedShell": {
+        "triangles": 924,
+        "boundsMin": [
+          -0.362,
+          -0.567,
+          0.764
+        ],
+        "boundsMax": [
+          0.116,
+          -0.089,
+          0.945
+        ]
+      },
+      "LiftBails": {
+        "triangles": 368,
+        "boundsMin": [
+          -0.427,
+          -0.426,
+          0.861
+        ],
+        "boundsMax": [
+          0.181,
+          -0.23,
+          0.924168
+        ]
+      },
+      "RinseFrame": {
+        "triangles": 1456,
+        "boundsMin": [
+          -0.6,
+          -0.6,
+          0.0
+        ],
+        "boundsMax": [
+          0.6,
+          0.0,
+          1.0
+        ]
+      },
+      "ShelfLinen": {
+        "triangles": 168,
+        "boundsMin": [
+          -0.356,
+          -0.4615,
+          0.235
+        ],
+        "boundsMax": [
+          0.005,
+          -0.1495,
+          0.37
+        ]
+      },
+      "WashBar": {
+        "triangles": 56,
+        "boundsMin": [
+          0.3115,
+          -0.3715,
+          0.8025
+        ],
+        "boundsMax": [
+          0.4725,
+          -0.2625,
+          0.863
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 2972,
+    "minimumXYZ": [
+      -0.6,
+      -0.6,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.6,
+      0.0,
+      1.0
+    ],
+    "boundsXYZ_glTF": [
+      1.2,
+      1.0,
+      0.6
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "05b456078f8fb94276fc0f7d0bca9024916e81067c91a451e45ed683fb952dfd",
+    "bytes": 1144760,
+    "mapCount": 16,
+    "materialIDs": [
+      "MAT-06_BareFoot",
+      "MAT-31_HarbourWare",
+      "MAT-31_Cobalt",
+      "MAT-31_LimeScale",
+      "MAT-04_Brass",
+      "MAT-05_OakSockets",
+      "MAT-05_Oak",
+      "MAT-05_Soaked",
+      "MAT-05_Mineral",
+      "MAT-05_Burnished",
+      "MAT-03_Lapis",
+      "MAT-08_Bronze",
+      "MAT-07_CutEnd",
+      "MAT-07_Pine",
+      "MAT-10_Bleached",
+      "MAT-35_WashBar"
+    ],
+    "primitives": 17,
+    "nodes": {
+      "GlazedShell": [
+        0,
+        0,
+        0
+      ],
+      "GRIP_Basin_Left": [
+        -0.28700000047683716,
+        0.14399999380111694,
+        0
+      ],
+      "GRIP_Basin_Right": [
+        0.28700000047683716,
+        0.14399999380111694,
+        0
+      ],
+      "LiftBails": [
+        0,
+        0,
+        0
+      ],
+      "CarryBasin": [
+        -0.12300000339746475,
+        0.7639999985694885,
+        0.328000009059906
+      ],
+      "COL_Box": [
+        0,
+        0.5,
+        0.30000001192092896
+      ],
+      "RinseFrame": [
+        0,
+        0,
+        0
+      ],
+      "ShelfLinen": [
+        0,
+        0,
+        0
+      ],
+      "GRIP_Bar": [
+        0,
+        0.06300002336502075,
+        0
+      ],
+      "WashBar": [
+        0.3919999897480011,
+        0.8025000095367432,
+        0.31700000166893005
+      ],
+      "HOM-04_LOD1": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "GlazedShell": {
+        "triangles": 164,
+        "boundsMin": [
+          -0.36,
+          -0.565,
+          0.764
+        ],
+        "boundsMax": [
+          0.114,
+          -0.091,
+          0.945
+        ]
+      },
+      "LiftBails": {
+        "triangles": 88,
+        "boundsMin": [
+          -0.423406,
+          -0.415887,
+          0.873012
+        ],
+        "boundsMax": [
+          0.177406,
+          -0.240113,
+          0.921822
+        ]
+      },
+      "RinseFrame": {
+        "triangles": 416,
+        "boundsMin": [
+          -0.6,
+          -0.6,
+          0.0
+        ],
+        "boundsMax": [
+          0.6,
+          0.0,
+          1.0
+        ]
+      },
+      "ShelfLinen": {
+        "triangles": 24,
+        "boundsMin": [
+          -0.356,
+          -0.4595,
+          0.2365
+        ],
+        "boundsMax": [
+          0.005,
+          -0.1535,
+          0.3685
+        ]
+      },
+      "WashBar": {
+        "triangles": 12,
+        "boundsMin": [
+          0.3115,
+          -0.3715,
+          0.8025
+        ],
+        "boundsMax": [
+          0.4725,
+          -0.2625,
+          0.8605
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 704,
+    "minimumXYZ": [
+      -0.6,
+      -0.6,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.6,
+      0.0,
+      1.0
+    ],
+    "boundsXYZ_glTF": [
+      1.2,
+      1.0,
+      0.6
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "58327385b323e01befa995c0aee5117bd2a16c22b36960515fdd441db18fa9d7",
+    "bytes": 995472,
+    "mapCount": 12,
+    "materialIDs": [
+      "MAT-06_BareFoot",
+      "MAT-31_HarbourWare",
+      "MAT-31_Cobalt",
+      "MAT-31_LimeScale",
+      "MAT-04_Brass",
+      "MAT-05_OakSockets",
+      "MAT-05_Oak",
+      "MAT-05_Burnished",
+      "MAT-05_Mineral",
+      "MAT-07_Pine",
+      "MAT-10_Bleached",
+      "MAT-35_WashBar"
+    ],
+    "primitives": 12,
+    "nodes": {
+      "GlazedShell": [
+        0,
+        0,
+        0
+      ],
+      "GRIP_Basin_Left": [
+        -0.28700000047683716,
+        0.14399999380111694,
+        0
+      ],
+      "GRIP_Basin_Right": [
+        0.28700000047683716,
+        0.14399999380111694,
+        0
+      ],
+      "LiftBails": [
+        0,
+        0,
+        0
+      ],
+      "CarryBasin": [
+        -0.12300000339746475,
+        0.7639999985694885,
+        0.328000009059906
+      ],
+      "COL_Box": [
+        0,
+        0.5,
+        0.30000001192092896
+      ],
+      "RinseFrame": [
+        0,
+        0,
+        0
+      ],
+      "ShelfLinen": [
+        0,
+        0,
+        0
+      ],
+      "GRIP_Bar": [
+        0,
+        0.06300002336502075,
+        0
+      ],
+      "WashBar": [
+        0.3919999897480011,
+        0.8025000095367432,
+        0.31700000166893005
+      ],
+      "HOM-04_LOD2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "GlazedShell": {
+        "triangles": 76,
+        "boundsMin": [
+          -0.363,
+          -0.568,
+          0.764
+        ],
+        "boundsMax": [
+          0.117,
+          -0.088,
+          0.944
+        ]
+      },
+      "LiftBails": {
+        "triangles": 24,
+        "boundsMin": [
+          -0.418,
+          -0.36,
+          0.891
+        ],
+        "boundsMax": [
+          0.172,
+          -0.296,
+          0.915
+        ]
+      },
+      "RinseFrame": {
+        "triangles": 108,
+        "boundsMin": [
+          -0.6,
+          -0.6,
+          0.0
+        ],
+        "boundsMax": [
+          0.6,
+          0.0,
+          1.0
+        ]
+      },
+      "ShelfLinen": {
+        "triangles": 12,
+        "boundsMin": [
+          -0.356,
+          -0.4595,
+          0.2365
+        ],
+        "boundsMax": [
+          0.004,
+          -0.1605,
+          0.3005
+        ]
+      },
+      "WashBar": {
+        "triangles": 12,
+        "boundsMin": [
+          0.3115,
+          -0.3715,
+          0.8025
+        ],
+        "boundsMax": [
+          0.4725,
+          -0.2625,
+          0.8605
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 232,
+    "minimumXYZ": [
+      -0.6,
+      -0.6,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.6,
+      0.0,
+      1.0
+    ],
+    "boundsXYZ_glTF": [
+      1.2,
+      1.0,
+      0.6
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  }
+]

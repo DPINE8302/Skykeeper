@@ -1,0 +1,239 @@
+{
+  "size": [
+    2048,
+    2048
+  ],
+  "pad": 10,
+  "region_xywh": {
+    "oak": [
+      0,
+      0,
+      560,
+      762
+    ],
+    "pine": [
+      560,
+      0,
+      474,
+      588
+    ],
+    "shine": [
+      1036,
+      0,
+      281,
+      531
+    ],
+    "tide": [
+      1320,
+      0,
+      272,
+      477
+    ],
+    "pineleg": [
+      1592,
+      0,
+      221,
+      395
+    ],
+    "blue": [
+      1816,
+      0,
+      161,
+      368
+    ],
+    "end": [
+      1816,
+      368,
+      205,
+      332
+    ],
+    "bronze": [
+      1592,
+      395,
+      175,
+      286
+    ],
+    "dark": [
+      1320,
+      477,
+      236,
+      270
+    ],
+    "or": [
+      1036,
+      531,
+      198,
+      202
+    ],
+    "pot": [
+      560,
+      588,
+      271,
+      180
+    ],
+    "old": [
+      832,
+      588,
+      164,
+      157
+    ],
+    "linen": [
+      1556,
+      681,
+      160,
+      153
+    ],
+    "indigo": [
+      1716,
+      700,
+      151,
+      153
+    ],
+    "grey": [
+      1868,
+      700,
+      165,
+      148
+    ],
+    "mud": [
+      996,
+      733,
+      174,
+      148
+    ],
+    "rub": [
+      832,
+      745,
+      149,
+      148
+    ],
+    "edge": [
+      1172,
+      747,
+      222,
+      141
+    ],
+    "leather": [
+      1396,
+      747,
+      149,
+      133
+    ],
+    "salt": [
+      0,
+      762,
+      219,
+      128
+    ],
+    "gold": [
+      220,
+      762,
+      144,
+      126
+    ],
+    "clay": [
+      364,
+      768,
+      262,
+      116
+    ],
+    "cream": [
+      628,
+      768,
+      128,
+      116
+    ]
+  },
+  "results": [
+    {
+      "file": "HOM-04_LOD0.glb",
+      "sha256": "71fd1c6e6638ffb474ca207490462e5c02a5446d8eda12dbc7b51dd6df577779",
+      "bytes": 2523648,
+      "triangles": 2972,
+      "sourcePrimitives": 23,
+      "runtimePrimitives": 5,
+      "uvSamples": 4619,
+      "maxTexelDrift": 6.103515625e-05
+    },
+    {
+      "file": "HOM-04_LOD1.glb",
+      "sha256": "858e7ae963ed46d2188eb4fc4a96697ff0649e3b1cfbdd17d047ee704c859cf6",
+      "bytes": 2348700,
+      "triangles": 704,
+      "sourcePrimitives": 17,
+      "runtimePrimitives": 5,
+      "uvSamples": 1261,
+      "maxTexelDrift": 6.103515625e-05
+    },
+    {
+      "file": "HOM-04_LOD2.glb",
+      "sha256": "9cb16ecba954640c31a7a2c7e2587e8b35657841494bd99779868e7f270589a5",
+      "bytes": 2305664,
+      "triangles": 232,
+      "sourcePrimitives": 12,
+      "runtimePrimitives": 5,
+      "uvSamples": 425,
+      "maxTexelDrift": 6.103515625e-05
+    },
+    {
+      "file": "HOM-05_LOD0.glb",
+      "sha256": "f42cdbf421b4589de27002cfd9a5c6d2cb5c24163b6d66003829ca0671a39fab",
+      "bytes": 2502560,
+      "triangles": 2948,
+      "sourcePrimitives": 18,
+      "runtimePrimitives": 3,
+      "uvSamples": 4224,
+      "maxTexelDrift": 6.103515625710543e-05
+    },
+    {
+      "file": "HOM-05_LOD1.glb",
+      "sha256": "3a16c43488e27a6094303f933aafae9b6ffd81b31cace139b2b741a286951d74",
+      "bytes": 2343192,
+      "triangles": 692,
+      "sourcePrimitives": 18,
+      "runtimePrimitives": 3,
+      "uvSamples": 1186,
+      "maxTexelDrift": 6.103515625e-05
+    },
+    {
+      "file": "HOM-05_LOD2.glb",
+      "sha256": "845d8e7f7540a1c7a308d8e5901578c20c6d60c2efcbefc10ecc6a26d1b3ac87",
+      "bytes": 2301092,
+      "triangles": 208,
+      "sourcePrimitives": 11,
+      "runtimePrimitives": 3,
+      "uvSamples": 372,
+      "maxTexelDrift": 6.103515625e-05
+    },
+    {
+      "file": "HOM-06_LOD0.glb",
+      "sha256": "43ead848c91855f40b31b4fa33542db5e638826b690524d3da1471a20207c9c0",
+      "bytes": 2477248,
+      "triangles": 2544,
+      "sourcePrimitives": 15,
+      "runtimePrimitives": 3,
+      "uvSamples": 3641,
+      "maxTexelDrift": 6.103515625710543e-05
+    },
+    {
+      "file": "HOM-06_LOD1.glb",
+      "sha256": "9f37d4ce6cff9d369357ea5439829f46ba072e1953f7438a0d1c4ef99a2761ec",
+      "bytes": 2341692,
+      "triangles": 786,
+      "sourcePrimitives": 13,
+      "runtimePrimitives": 3,
+      "uvSamples": 1127,
+      "maxTexelDrift": 6.103515625e-05
+    },
+    {
+      "file": "HOM-06_LOD2.glb",
+      "sha256": "1694db83957c7cfac9a3eee2747c5982dcb6e9af55e7c18c66b3d34fab55ddf3",
+      "bytes": 2304392,
+      "triangles": 224,
+      "sourcePrimitives": 10,
+      "runtimePrimitives": 3,
+      "uvSamples": 434,
+      "maxTexelDrift": 5.9127807620740214e-05
+    }
+  ]
+}

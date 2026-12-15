@@ -1,0 +1,281 @@
+{
+  "layout": "assembly",
+  "id": "L-16",
+  "site": "L6",
+  "name": "Hull wash house",
+  "main": "Rinse trough",
+  "story": "Mineral streaks match the lake at Bellwake",
+  "role": "civic",
+  "roof": "Clerestory",
+  "hero": false,
+  "centre": [
+    -3288.56,
+    -783.17
+  ],
+  "radius": 16.971,
+  "doorXZ": [
+    -3278.21,
+    -792.82
+  ],
+  "y": 321,
+  "terrain": 321,
+  "yawIn": 345,
+  "width": 24,
+  "depth": 24,
+  "entry": 0,
+  "doorX": 19.5,
+  "rooms": [
+    {
+      "label": "Rinse trough",
+      "rect": [
+        0,
+        0,
+        24,
+        6
+      ]
+    },
+    {
+      "label": "Records",
+      "rect": [
+        0,
+        6,
+        15,
+        18
+      ]
+    },
+    {
+      "label": "Service",
+      "rect": [
+        15,
+        6,
+        9,
+        18
+      ]
+    }
+  ],
+  "openings": [
+    [
+      1,
+      0,
+      7.5,
+      6
+    ],
+    [
+      2,
+      1,
+      15,
+      13.5
+    ]
+  ],
+  "foundation": "Stone plinth",
+  "maxRelief": 0.9,
+  "feature": "HOM-04",
+  "height": 7.2,
+  "kit": {
+    "WAL-02": 1,
+    "DOR-01": 1,
+    "WAL-03": 13,
+    "WIN-01": 13,
+    "WAL-01": 18,
+    "FLR-01": 64,
+    "LMP-01": 1,
+    "HOM-04": 1
+  },
+  "front": "open stoop",
+  "wallHeight": 3.6,
+  "exteriorBays": 32,
+  "mainRoom": [
+    0,
+    0,
+    24,
+    6
+  ],
+  "frontBays": [
+    "WAL-03",
+    "WAL-01",
+    "WAL-03",
+    "WAL-01",
+    "WAL-03",
+    "WAL-01",
+    "WAL-02",
+    "WAL-01"
+  ],
+  "walls": [
+    [
+      "WAL-03",
+      "WAL-01",
+      "WAL-03",
+      "WAL-01",
+      "WAL-03",
+      "WAL-01",
+      "WAL-02",
+      "WAL-01"
+    ],
+    [
+      "WAL-03",
+      "WAL-03",
+      "WAL-03",
+      "WAL-03",
+      "WAL-03",
+      "WAL-03",
+      "WAL-03",
+      "WAL-03"
+    ],
+    [
+      "WAL-01",
+      "WAL-03",
+      "WAL-01",
+      "WAL-03",
+      "WAL-01",
+      "WAL-01",
+      "WAL-01",
+      "WAL-01"
+    ],
+    [
+      "WAL-01",
+      "WAL-01",
+      "WAL-01",
+      "WAL-01",
+      "WAL-01",
+      "WAL-01",
+      "WAL-01",
+      "WAL-01"
+    ]
+  ],
+  "segments": [
+    [
+      0,
+      0,
+      18.75,
+      0
+    ],
+    [
+      20.25,
+      0,
+      24,
+      0
+    ],
+    [
+      0,
+      24,
+      24,
+      24
+    ],
+    [
+      0,
+      0,
+      0,
+      24
+    ],
+    [
+      24,
+      0,
+      24,
+      24
+    ],
+    [
+      0,
+      6,
+      3,
+      6
+    ],
+    [
+      3,
+      6,
+      6,
+      6
+    ],
+    [
+      6,
+      6,
+      6.75,
+      6
+    ],
+    [
+      8.25,
+      6,
+      9,
+      6
+    ],
+    [
+      9,
+      6,
+      12,
+      6
+    ],
+    [
+      12,
+      6,
+      15,
+      6
+    ],
+    [
+      15,
+      6,
+      18,
+      6
+    ],
+    [
+      18,
+      6,
+      21,
+      6
+    ],
+    [
+      21,
+      6,
+      24,
+      6
+    ],
+    [
+      15,
+      6,
+      15,
+      9
+    ],
+    [
+      15,
+      9,
+      15,
+      12
+    ],
+    [
+      15,
+      12,
+      15,
+      12.75
+    ],
+    [
+      15,
+      14.25,
+      15,
+      15
+    ],
+    [
+      15,
+      15,
+      15,
+      18
+    ],
+    [
+      15,
+      18,
+      15,
+      21
+    ],
+    [
+      15,
+      21,
+      15,
+      24
+    ]
+  ],
+  "status": "Plan clearance checked • unfurnished",
+  "gradeReview": "Blockout",
+  "dressing": [
+    "FUR-11",
+    "FUR-03",
+    "PAP-11",
+    "LMP-04"
+  ]
+}

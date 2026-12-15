@@ -1,0 +1,383 @@
+[
+  {
+    "sha256": "38a5e276f21390126cdd133729cdecaf4f98080d190f9fb3e99f6f3faf6a0a40",
+    "bytes": 667796,
+    "mapCount": 10,
+    "materialIDs": [
+      "MAT-07_CutEnd",
+      "MAT-07_Pine",
+      "MAT-07_RainDark",
+      "MAT-08_Bronze",
+      "MAT-04_Brass",
+      "MAT-03_Lapis",
+      "MAT-36_Mud",
+      "MAT-23_JointPatina",
+      "MAT-23_HeelGrain",
+      "MAT-23_SealBrown"
+    ],
+    "primitives": 18,
+    "nodes": {
+      "COL_Box": [
+        0,
+        0.30000001192092896,
+        0.22499999403953552
+      ],
+      "DrainRack": [
+        0,
+        0,
+        0
+      ],
+      "GRIP_StormBoot_L": [
+        0,
+        0.06400001049041748,
+        0.1499999761581421
+      ],
+      "StormBoot_L": [
+        0,
+        0,
+        0
+      ],
+      "Move_StormBoot_L": [
+        -0.125,
+        0.08500000089406967,
+        0.23499999940395355
+      ],
+      "GRIP_StormBoot_R": [
+        0,
+        0.06400001049041748,
+        0.1499999761581421
+      ],
+      "StormBoot_R": [
+        0,
+        0,
+        0
+      ],
+      "Move_StormBoot_R": [
+        0.125,
+        0.08500000089406967,
+        0.23499999940395355
+      ],
+      "HOM-05_LOD0": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "DrainRack": {
+        "triangles": 1548,
+        "boundsMin": [
+          -0.45,
+          -0.45,
+          0.0
+        ],
+        "boundsMax": [
+          0.45,
+          0.0,
+          0.6
+        ]
+      },
+      "StormBoot_L": {
+        "triangles": 700,
+        "boundsMin": [
+          -0.200621,
+          -0.393782,
+          0.085
+        ],
+        "boundsMax": [
+          -0.054822,
+          -0.084207,
+          0.359196
+        ]
+      },
+      "StormBoot_R": {
+        "triangles": 700,
+        "boundsMin": [
+          0.054822,
+          -0.393782,
+          0.085
+        ],
+        "boundsMax": [
+          0.200621,
+          -0.084207,
+          0.359196
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 2948,
+    "minimumXYZ": [
+      -0.45,
+      -0.45,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.45,
+      0.0,
+      0.6
+    ],
+    "boundsXYZ_glTF": [
+      0.9,
+      0.6,
+      0.45
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "aa3280212ab0ec576a0cffc0b9d8c6c2418d163f1b1457d21725895cf8ecd1b4",
+    "bytes": 514128,
+    "mapCount": 10,
+    "materialIDs": [
+      "MAT-07_CutEnd",
+      "MAT-07_Pine",
+      "MAT-07_RainDark",
+      "MAT-03_Lapis",
+      "MAT-04_Brass",
+      "MAT-08_Bronze",
+      "MAT-36_Mud",
+      "MAT-23_HeelGrain",
+      "MAT-23_SealBrown",
+      "MAT-23_JointPatina"
+    ],
+    "primitives": 18,
+    "nodes": {
+      "COL_Box": [
+        0,
+        0.30000001192092896,
+        0.22499999403953552
+      ],
+      "DrainRack": [
+        0,
+        0,
+        0
+      ],
+      "GRIP_StormBoot_L": [
+        0,
+        0.06400001049041748,
+        0.1499999761581421
+      ],
+      "StormBoot_L": [
+        0,
+        0,
+        0
+      ],
+      "Move_StormBoot_L": [
+        -0.125,
+        0.08500000089406967,
+        0.23499999940395355
+      ],
+      "GRIP_StormBoot_R": [
+        0,
+        0.06400001049041748,
+        0.1499999761581421
+      ],
+      "StormBoot_R": [
+        0,
+        0,
+        0
+      ],
+      "Move_StormBoot_R": [
+        0.125,
+        0.08500000089406967,
+        0.23499999940395355
+      ],
+      "HOM-05_LOD1": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "DrainRack": {
+        "triangles": 388,
+        "boundsMin": [
+          -0.45,
+          -0.45,
+          0.0
+        ],
+        "boundsMax": [
+          0.45,
+          0.0,
+          0.6
+        ]
+      },
+      "StormBoot_L": {
+        "triangles": 152,
+        "boundsMin": [
+          -0.195798,
+          -0.381864,
+          0.085
+        ],
+        "boundsMax": [
+          -0.053099,
+          -0.086827,
+          0.338
+        ]
+      },
+      "StormBoot_R": {
+        "triangles": 152,
+        "boundsMin": [
+          0.05475,
+          -0.383173,
+          0.085
+        ],
+        "boundsMax": [
+          0.198624,
+          -0.088136,
+          0.338
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 692,
+    "minimumXYZ": [
+      -0.45,
+      -0.45,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.45,
+      0.0,
+      0.6
+    ],
+    "boundsXYZ_glTF": [
+      0.9,
+      0.6,
+      0.45
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "9924e369a894d80c76e12e020580bf7f61f768be85275ed6b564b513ddc615d4",
+    "bytes": 406980,
+    "mapCount": 7,
+    "materialIDs": [
+      "MAT-07_CutEnd",
+      "MAT-07_Pine",
+      "MAT-07_RainDark",
+      "MAT-36_Mud",
+      "MAT-23_SealBrown",
+      "MAT-03_Lapis",
+      "MAT-23_JointPatina"
+    ],
+    "primitives": 11,
+    "nodes": {
+      "COL_Box": [
+        0,
+        0.30000001192092896,
+        0.22499999403953552
+      ],
+      "DrainRack": [
+        0,
+        0,
+        0
+      ],
+      "GRIP_StormBoot_L": [
+        0,
+        0.06400001049041748,
+        0.1499999761581421
+      ],
+      "StormBoot_L": [
+        0,
+        0,
+        0
+      ],
+      "Move_StormBoot_L": [
+        -0.125,
+        0.08500000089406967,
+        0.23499999940395355
+      ],
+      "GRIP_StormBoot_R": [
+        0,
+        0.06400001049041748,
+        0.1499999761581421
+      ],
+      "StormBoot_R": [
+        0,
+        0,
+        0
+      ],
+      "Move_StormBoot_R": [
+        0.125,
+        0.08500000089406967,
+        0.23499999940395355
+      ],
+      "HOM-05_LOD2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "DrainRack": {
+        "triangles": 96,
+        "boundsMin": [
+          -0.45,
+          -0.45,
+          0.0
+        ],
+        "boundsMax": [
+          0.45,
+          0.0,
+          0.6
+        ]
+      },
+      "StormBoot_L": {
+        "triangles": 56,
+        "boundsMin": [
+          -0.19463,
+          -0.363885,
+          0.085
+        ],
+        "boundsMax": [
+          -0.058092,
+          -0.106115,
+          0.338
+        ]
+      },
+      "StormBoot_R": {
+        "triangles": 56,
+        "boundsMin": [
+          0.058092,
+          -0.363885,
+          0.085
+        ],
+        "boundsMax": [
+          0.19463,
+          -0.106115,
+          0.338
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 208,
+    "minimumXYZ": [
+      -0.45,
+      -0.45,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.45,
+      0.0,
+      0.6
+    ],
+    "boundsXYZ_glTF": [
+      0.9,
+      0.6,
+      0.45
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  }
+]

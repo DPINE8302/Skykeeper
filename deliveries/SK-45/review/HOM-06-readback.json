@@ -1,0 +1,403 @@
+[
+  {
+    "sha256": "dd9e09df6cf3215257e5f43695fe515786dd3e2752f1b573c7e473d6b7f61cf4",
+    "bytes": 906080,
+    "mapCount": 12,
+    "materialIDs": [
+      "MAT-23_HeelGrain",
+      "MAT-04_Brass",
+      "MAT-23_JointPatina",
+      "MAT-10_GoldThread",
+      "MAT-03_Lapis",
+      "MAT-10_Indigo",
+      "MAT-10_Bleached",
+      "MAT-05_Soaked",
+      "MAT-05_Oak",
+      "MAT-05_Burnished",
+      "MAT-08_Bronze",
+      "MAT-05_OakSockets"
+    ],
+    "primitives": 15,
+    "nodes": {
+      "COL_Box": [
+        0,
+        0.875,
+        0.32499998807907104
+      ],
+      "PEG_Back": [
+        0,
+        1.4450000524520874,
+        0.15699999034404755
+      ],
+      "PEG_Port": [
+        -0.1679999977350235,
+        1.4450000524520874,
+        0.32499998807907104
+      ],
+      "PEG_Starboard": [
+        0.1679999977350235,
+        1.4450000524520874,
+        0.32499998807907104
+      ],
+      "GRIP_Loop": [
+        0.061000000685453415,
+        0,
+        0.013000011444091797
+      ],
+      "KeeperLoop": [
+        0,
+        0,
+        0
+      ],
+      "TideScarf": [
+        0,
+        0,
+        0
+      ],
+      "ReleaseLoop": [
+        0,
+        1.4889999628067017,
+        0.5009999871253967
+      ],
+      "TurnedOak": [
+        0,
+        0,
+        0
+      ],
+      "HOM-06_LOD0": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "KeeperLoop": {
+        "triangles": 228,
+        "boundsMin": [
+          -0.067,
+          -0.532,
+          1.3865
+        ],
+        "boundsMax": [
+          0.067,
+          -0.475,
+          1.554982
+        ]
+      },
+      "TideScarf": {
+        "triangles": 456,
+        "boundsMin": [
+          -0.223567,
+          -0.557659,
+          0.749758
+        ],
+        "boundsMax": [
+          0.180403,
+          -0.454841,
+          1.409
+        ]
+      },
+      "TurnedOak": {
+        "triangles": 1860,
+        "boundsMin": [
+          -0.325,
+          -0.65,
+          0.0
+        ],
+        "boundsMax": [
+          0.325,
+          0.0,
+          1.75
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 2544,
+    "minimumXYZ": [
+      -0.325,
+      -0.65,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.325,
+      0.0,
+      1.75
+    ],
+    "boundsXYZ_glTF": [
+      0.65,
+      1.75,
+      0.65
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "80d3464679f6be7b129fb8597ef0493f689ad3b1c1ffb5c8b8bfb360122d0a46",
+    "bytes": 754924,
+    "mapCount": 11,
+    "materialIDs": [
+      "MAT-23_HeelGrain",
+      "MAT-04_Brass",
+      "MAT-23_JointPatina",
+      "MAT-10_GoldThread",
+      "MAT-10_Bleached",
+      "MAT-10_Indigo",
+      "MAT-05_Soaked",
+      "MAT-05_Oak",
+      "MAT-03_Lapis",
+      "MAT-05_Burnished",
+      "MAT-05_OakSockets"
+    ],
+    "primitives": 13,
+    "nodes": {
+      "COL_Box": [
+        0,
+        0.875,
+        0.32499998807907104
+      ],
+      "PEG_Back": [
+        0,
+        1.4450000524520874,
+        0.15699999034404755
+      ],
+      "PEG_Port": [
+        -0.1679999977350235,
+        1.4450000524520874,
+        0.32499998807907104
+      ],
+      "PEG_Starboard": [
+        0.1679999977350235,
+        1.4450000524520874,
+        0.32499998807907104
+      ],
+      "GRIP_Loop": [
+        0.061000000685453415,
+        0,
+        0.013000011444091797
+      ],
+      "KeeperLoop": [
+        0,
+        0,
+        0
+      ],
+      "TideScarf": [
+        0,
+        0,
+        0
+      ],
+      "ReleaseLoop": [
+        0,
+        1.4889999628067017,
+        0.5009999871253967
+      ],
+      "TurnedOak": [
+        0,
+        0,
+        0
+      ],
+      "HOM-06_LOD1": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "KeeperLoop": {
+        "triangles": 108,
+        "boundsMin": [
+          -0.067,
+          -0.523,
+          1.389
+        ],
+        "boundsMax": [
+          0.067,
+          -0.479,
+          1.556
+        ]
+      },
+      "TideScarf": {
+        "triangles": 96,
+        "boundsMin": [
+          -0.217096,
+          -0.548914,
+          0.775552
+        ],
+        "boundsMax": [
+          0.174904,
+          -0.457021,
+          1.409
+        ]
+      },
+      "TurnedOak": {
+        "triangles": 582,
+        "boundsMin": [
+          -0.325,
+          -0.65,
+          0.0
+        ],
+        "boundsMax": [
+          0.325,
+          0.0,
+          1.75
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 786,
+    "minimumXYZ": [
+      -0.325,
+      -0.65,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.325,
+      0.0,
+      1.75
+    ],
+    "boundsXYZ_glTF": [
+      0.65,
+      1.75,
+      0.65
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "ba6a41ff3861c2cd7bebe7907ece99f4f29eb66e03f2e54ed47d7b19e167ea9b",
+    "bytes": 647140,
+    "mapCount": 9,
+    "materialIDs": [
+      "MAT-23_HeelGrain",
+      "MAT-04_Brass",
+      "MAT-23_JointPatina",
+      "MAT-10_Indigo",
+      "MAT-10_GoldThread",
+      "MAT-05_Soaked",
+      "MAT-05_Oak",
+      "MAT-03_Lapis",
+      "MAT-05_Burnished"
+    ],
+    "primitives": 10,
+    "nodes": {
+      "COL_Box": [
+        0,
+        0.875,
+        0.32499998807907104
+      ],
+      "PEG_Back": [
+        0,
+        1.4450000524520874,
+        0.15699999034404755
+      ],
+      "PEG_Port": [
+        -0.1679999977350235,
+        1.4450000524520874,
+        0.32499998807907104
+      ],
+      "PEG_Starboard": [
+        0.1679999977350235,
+        1.4450000524520874,
+        0.32499998807907104
+      ],
+      "GRIP_Loop": [
+        0.061000000685453415,
+        0,
+        0.013000011444091797
+      ],
+      "KeeperLoop": [
+        0,
+        0,
+        0
+      ],
+      "TideScarf": [
+        0,
+        0,
+        0
+      ],
+      "ReleaseLoop": [
+        0,
+        1.4889999628067017,
+        0.5009999871253967
+      ],
+      "TurnedOak": [
+        0,
+        0,
+        0
+      ],
+      "HOM-06_LOD2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "KeeperLoop": {
+        "triangles": 48,
+        "boundsMin": [
+          -0.073,
+          -0.513,
+          1.42578
+        ],
+        "boundsMax": [
+          0.073,
+          -0.488,
+          1.55222
+        ]
+      },
+      "TideScarf": {
+        "triangles": 12,
+        "boundsMin": [
+          0.00044,
+          -0.522501,
+          0.795552
+        ],
+        "boundsMax": [
+          0.153915,
+          -0.460557,
+          1.429
+        ]
+      },
+      "TurnedOak": {
+        "triangles": 164,
+        "boundsMin": [
+          -0.325,
+          -0.65,
+          0.0
+        ],
+        "boundsMax": [
+          0.325,
+          0.0,
+          1.75
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 224,
+    "minimumXYZ": [
+      -0.325,
+      -0.65,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.325,
+      0.0,
+      1.75
+    ],
+    "boundsXYZ_glTF": [
+      0.65,
+      1.75,
+      0.65
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  }
+]

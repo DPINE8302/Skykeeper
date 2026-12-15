@@ -9,3 +9,7 @@ Family-05 crane and tackle, prior Bellwake quay work and vessel interface. B1 / 
 - QUA-10 • 1 × 8 × 1 m mooring mast. Separate timber assembly, tie points and clear distance from the crane and circulation strip.
 
 No real site, grade, water, load capacity, operating safety or native runtime claim. The previous B5 grounding and survey hold remains with CORE.
+
+## 2026-12-15 18:39 UTC · Reimport and sweep
+
+Both models reimported with exact rest envelopes, all LODs, 4 mapped textures and wearing tints, plus separate guard boxes. Original work caught a disconnected hoist neck; added a cross-pin and exactly 132 / 85 / 49 crane meshes now connect to deck bearings. The mast UV initially stretched on the taper; mapped each station independently and retested. 58 / 38 / 18 closed mast elements connected. Animated ±26° crane on all LODs; 193 poses per tier. An independent 1.02 × .50 × .65 m cargo envelope retains 146.8 mm to the quay edge at worst. 2,281 visitor samples on the separate fixture. No real operating clearance, certification, terrain or native claim. Individual stills pending.

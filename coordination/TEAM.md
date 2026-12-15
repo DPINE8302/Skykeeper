@@ -59,3 +59,5 @@ Read [the hub guide](HUB.md). Start each report with ACK, UPDATE, BLOCKED or HAN
 Read [Next work](world/NEXT.md) at handoff. Existing numbered work comes first. Scope studies are proposals, never automatic assignments.
 
 All makers and Mira follow [individual renders and QA](RENDERS.md) before handoff.
+
+[Final QA and retests](FINAL-QA.md) belong to Mira. GitHub issues and branches are public. Never include private storage links.

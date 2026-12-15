@@ -51,7 +51,9 @@ def export(d,out,comments):
             print('Skipped invalid still',item['id'])
             continue
         item.update(render=sha,visualQA=reviews.get((item['id'],sha),'Pending'))
-    d['miraAck']=any(c['author_association'] in ('OWNER','MEMBER','COLLABORATOR') and c['body'].startswith('ACK · Mira ·') for c in comments)
+    import finalqa
+    d['finalQA']=finalqa.summary(d['items'],comments)
+    d['miraAck']=d['finalQA']['ack']
 if __name__=='__main__':
     p=Path(sys.argv[1])
     d=json.loads(p.read_text())

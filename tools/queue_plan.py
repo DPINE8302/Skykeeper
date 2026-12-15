@@ -94,7 +94,7 @@ def generate(items,valid):
         ('Kai','B5','RF-04','Access and infrastructure','Reconcile shore, fenders and ramp in section. Produce a route-by-route collision and recovery checklist for CORE, including the three open sites.'),
         ('Fern','C5','ZONE-C','Ecology and scenery','Compare tree scale, wind anchors, water contact, alpha edges and LOD transitions along the forest route. Return collision and occlusion risks by viewpoint.'),
         ('Sol','S2','LIGHT','Puzzle continuity','Map each control, beam, receiver and reset state from the first mirror to Everlight. Supply interrupted and restored state tests for CORE.')]:
-        push('Specialist QA','QA-'+owner.upper(),title,owner,[],[gate_id],test,site,'After your last assigned kit, audit its consumers. Submit findings and isolated fixes only. CORE owns the native run.')
+        push('Maker checks','QA-'+owner.upper(),title,owner,[],[gate_id],test,site,'After your last assigned kit, audit its consumers. Submit findings and isolated fixes only. CORE owns the native run.')
     gate('Campaign','WORLD','CORE','Connect all sites and route transitions. Compare first playthrough and optional exploration, re-entry and saved state across the complete continent.',requires=['SLICE'])
     for key,title,deps,owner,proof in world.finish:
         gate('Gameplay' if key in ('CONTROL','TRAVEL','LIGHT','STATE','SLICE') else 'Release',key,owner,proof)
@@ -124,8 +124,8 @@ def brief(packet,index):
        '- [ ] Confirm scope, owner, dependencies, actual source revision and recovery location. Preserve existing branches.',
        '- [ ] Review relevant art and measurements. Report missing interfaces before making shared changes.',
        '- [ ] Reproduce the test above. Record the version, environment, evidence, failures and next exact action.',
-       '- [ ] Cloud work goes in the assigned private thread with a PR and restorable package. Verify the downloaded SHA-256 or mark pending. Never mark native work complete using a render.',
-       '- [ ] CORE records independent results and any rework in #8. No automatic approval or release.']
+       '- [ ] Post public-safe progress on the assigned issue and PR. Keep production files and private links off GitHub. Verify the downloaded SHA-256 or mark pending. Never mark native work complete using a render.',
+       '- [ ] Mira alone owns final QA. See coordination/FINAL-QA.md. CORE records native results and any rework in #8. No automatic approval or release.']
     return '\n'.join(lines)+'\n'
 
 def archive(data,dest):

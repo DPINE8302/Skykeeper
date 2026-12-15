@@ -123,3 +123,4 @@
 #renderZoom{background:var(--surf);color:var(--text);border:none;border-radius:18px;width:min(1120px,94vw);overflow-wrap:anywhere}
 #renderZoom::backdrop{background:#000b}
 #renderZoom img{width:100%;max-height:65vh;object-fit:contain}
+.finalReview{background:var(--tile);padding:16px;border-radius:14px;margin:16px 0}.finalReview summary{cursor:pointer;font-weight:600}

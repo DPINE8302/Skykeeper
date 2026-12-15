@@ -28,6 +28,9 @@ def tracker(d):
     output+=['','### [Render gallery](https://dpine8302.github.io/Skykeeper/#renders) · Mira #91',
              f"{len(pics)} images · {sum(i['visualQA']=='PASS' for i in pics)} visual passes · {sum(i['visualQA']=='FIX' for i in pics)} fixes · {len(gaps)} built without images",
              'Backfill · '+(', '.join(gaps) or 'None')]
+    if 'finalQA' in d:
+        f=d['finalQA']
+        output+=['', '### Final review · Mira #91',f"{f['pending']} awaiting visual or native approval · {f['open']} open findings · {f['passes']}/2 clean candidate runs", '[Fix and retest protocol](https://github.com/DPINE8302/Skykeeper/blob/main/coordination/FINAL-QA.md)']
     queue=d['plan']
     output+=['','### Next work · proposed only','[Live queue](https://dpine8302.github.io/Skykeeper/#alise-next) · [Download briefs](https://dpine8302.github.io/Skykeeper/next-work.zip)','','Lead | Next unassigned study | IDs','---|---|---']
     for lane in d['lanes']:

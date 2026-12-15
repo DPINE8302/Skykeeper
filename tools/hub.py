@@ -39,7 +39,7 @@ def snapshot():
         rows={}
         for x in issues.result():
             n=x['number']
-            if 'pull_request' in x: continue
+            if 'pull_request' in x or x.get('author_association') not in ('OWNER','MEMBER','COLLABORATOR'): continue
             if n>9 and not header(n,dict(title=x['title'],body=x.get('body') or '',labels=[a['name'] for a in x['labels']])):continue
             body=x['body'] or ''
             rows[n]=dict(title=x['title'],body=body,updated=x['updated_at'],closed=x['state']=='closed',
@@ -48,7 +48,7 @@ def snapshot():
         if not set(range(1,10))<=rows.keys(): raise ValueError('Missing issue')
         for c in comments.result():
             n=int(c['issue_url'].split('/')[-1])
-            if n in rows:
+            if n in rows and c.get('author_association') in ('OWNER','MEMBER','COLLABORATOR'):
                 rows[n]['events'].append(dict(author=c['user']['login'],time=c['created_at'],
                                          text=c['body'] or '',id=c['id']))
         stamp=datetime.datetime.now(datetime.timezone.utc).isoformat()

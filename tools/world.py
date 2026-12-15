@@ -55,7 +55,10 @@ add('WORLD','Continuous campaign',['RF-04',*['ZONE-'+k for k in regions],
     *[r['start']+'-'+r['end'] for r in roads]])
 finish=read('coordination/world/finish.json')
 for key,label,requires,owner,proof in finish:
-    add(key,label,requires.split())
+    needs=requires.split()
+    if key=='AUDIT':
+        needs.extend([a['id'] for a in p['assets']]+list(room_ids)+[b['id'] for b in p['buildings']])
+    add(key,label,needs)
 if set(extra)-set(p['sites'])-{b['id'] for b in p['buildings']}:
     raise ValueError('Unknown extra scope')
 if set(ledger)-set(nodes):
@@ -85,7 +88,8 @@ def evaluate(ledger):
         if k not in ledger:
             continue
         entry=ledger[k]
-        if (not all(d in valid for d in deps) or entry.get('basis')!=signature(k,valid)
+        if ((k in ('FINALQA','RELEASE') and entry.get('revision')!=ledger.get('RC',{}).get('revision'))
+            or not all(d in valid for d in deps) or entry.get('basis')!=signature(k,valid)
             or not all(str(entry.get(f,'')).strip() for f in ('reviewer','revision','evidence','date'))):
             stale.append(k)
         else:

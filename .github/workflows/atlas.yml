@@ -47,7 +47,7 @@ jobs:
       - run: python3 tools/queue_plan.py docs/progress.json docs/next-work.zip
       - run: python3 tools/progress_card.py docs/progress.json > docs/progress.svg
       - run: python3 tools/tracker.py docs/progress.json docs/progress.csv > "$RUNNER_TEMP/board.md"
-      - name: Update the private GitHub tracker
+      - name: Update the public GitHub tracker
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh api --method PATCH repos/DPINE8302/Skykeeper/issues/10 -F "body=@$RUNNER_TEMP/board.md" --silent
@@ -76,3 +76,9 @@ jobs:
       - id: retry
         if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346
+
+      - name: Validate any recorded final signoff against current evidence
+        run: |
+          if grep -Eq '"(FINALQA|RELEASE)"' coordination/world/accepted.json; then
+            python3 tools/finalqa.py docs/progress.json
+          fi

@@ -165,6 +165,10 @@
    <p><strong>${have} / ${assets.length} assets pictured · ${pct(have,assets.length)}</strong> · ${all.filter(missing).length} built without images</p>
    <div class=hubMeter><i style="width:${pct(have,assets.length)}"></i></div>
    <p>${n('Pending')} awaiting review · ${n('FIX')} need changes · ${n('PASS')} passed visual QA<br>CORE checks Unity separately. Published ${fmt(d.asOf*1000)}.</p>
+   ${d.finalQA?`<details class="finalReview"><summary>Final QA · ${d.finalQA.ready?'Ready for CORE review':'On hold'} · ${d.finalQA.passes}/2 clean runs</summary>
+   <p>Mira · ${d.finalQA.ack?'Checked in':'Awaiting check-in'} · ${d.finalQA.open} open findings<br>${d.finalQA.pending} of ${d.items.length} records still need visual or Unity approval.</p>
+   <p>Maker fixes → Mira retests → CORE verifies the candidate. Any changed build requires both runs again.</p>
+   <a href="${repo}/blob/main/coordination/FINAL-QA.md">Review instructions ↗</a></details>`:''}
    <div class=renderTools><input id=renderSearch aria-label="Search renders" placeholder="Name or ID" value="${esc(gallery.q)}">
    <select id=renderView aria-label="Review state">${['Renders','Pending','FIX','PASS','Built without image','All records'].map(v=>`<option ${v===gallery.view?'selected':''}>${v}</option>`).join('')}</select>
    <select id=renderOwner aria-label="Maker"><option value="">All makers</option>${jobs.map(j=>`<option ${gallery.owner===j.agent?'selected':''}>${esc(j.agent)}</option>`).join('')}</select></div>
@@ -257,7 +261,7 @@
     <p>Other signoffs　${esc(data.reviews.gates.join(', ')||'None')}</p>
     <p>Recheck　${esc(data.reviews.stale.join(', ')||'None')}</p>
     <p>Rooms　${esc(data.reviews.rooms?.join(', ')||'None')}</p></details>`:
-    '<h3>Working together</h3><p>Choose an agent to read their brief and inspect their parts. Open the private hub for live checklists and messages.</p>'}
+    '<h3>Working together</h3><p>Choose an agent to read their brief and inspect their parts. Open the local hub for live checklists and messages.</p>'}
     <div class=hubLinks><a href="#pipeline">World plan</a><a href="#handoff">Downloads</a><a href="${repo}/blob/main/coordination/TEAM.md">Team guide ↗</a></div>`
  }
  function detail(n){
@@ -275,7 +279,7 @@
      <p>${esc(j.task)}</p><div class="hubPics">${j.refs.map(f=>`<button data-art="${f}"><img src="preview/${f}.jpg" alt="${f}"></button>`).join('')}</div>
      <ol>${j.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol><b>${esc(j.target)}</b><p>${esc(j.peer)}</p>
      <button type="button" id="copyHubPrompt">Copy prompt</button><details><summary>Full agent prompt</summary><pre id=hubPrompt>Loading…</pre></details>`:''
-   if(!r)return header+(brief||(o?'Open the private work thread for the full brief.':'')||'<p>Read private instructions and reports in the signed-in hub.</p>')
+   if(!r)return header+(brief||(o?'Open the public work thread for the full brief.':'')||'<p>Read team instructions and reports in the signed-in hub.</p>')
    const menu=`<div class=hubTabs>${buttons.map(t=>`<button data-tab="${t}" aria-pressed="${t===tab}">${t==='Thread'?t+' ('+r.events.length+')':t}</button>`).join('')}</div>`
    const tasks=r.tasks.map((t,i)=>`<button class=hubTask data-check="${i}" aria-pressed="${t.done}" ${stale?'disabled':''}><span>${t.done?'✓':' '}</span>${esc(t.text)}</button>`).join('')
    return header+menu+(tab==='Tasks'?(tasks||'<p>Use the thread for design questions.</p>'):tab==='Thread'?events(r.events.map(e=>({...e,n}))):brief+`<details ${j?'':'open'}><summary>Original GitHub order</summary><pre>${esc(r.body)}</pre></details>`)
@@ -331,7 +335,7 @@
      if(!response.ok)throw Error()
      data=await response.json();progress=data.progress;stale=false
      $('syncInfo').textContent='GitHub · '+fmt(data.time)
-     $('hubNote').textContent='Private · Updates every 60 seconds while open. ACK means a worker reported reading the order. Confirm launch permission at the director’s desk.'
+     $('hubNote').textContent='Public GitHub posts · Updates every 60 seconds while open. ACK means a worker reported reading the order. Confirm launch permission at the director’s desk.'
    }catch{
      if(!local){$('syncInfo').textContent=progress?'Refresh failed · '+fmt(progress.asOf*1000):'Progress unavailable';return}
      stale=true;$('syncInfo').textContent='Offline'

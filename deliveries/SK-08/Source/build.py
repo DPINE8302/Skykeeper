@@ -171,7 +171,7 @@ def wall(k):
             var=k.rng.uniform(.78,.99)
             ash(a+.002,b-.002,low+.001,high-.001,.095+(.002 if j%2 else 0),.010,(var,var*.94,var*.87))
     k.group='Spandrels'
-    N=20 if M else 12
+    N=20  # Same crown profile under mixed LOD streaming.
     def A(i,o=0):
         t=pi*i/N
         return (1.5+(.75+o)*cos(t),2.05+(.6+o)*sin(t))
@@ -218,7 +218,7 @@ def wall(k):
 
 def win(k):
     box,pr=k.box,k.prism
-    l=k.l;F=l==0;M=l<2;n=20 if M else 12
+    l=k.l;F=l==0;M=l<2;n=20  # Match wall arch even when either side drops detail.
     k.group='Pane'
     def xy(i,r=.744,h=.594):return (r*cos(pi*i/n),1.2+h*sin(pi*i/n))
     pane=[(-.744,.015),(.744,.015)]+[xy(i) for i in range(n+1)]
@@ -259,12 +259,12 @@ def win(k):
         d=-side;px=side*.714
         for y in (.216,.946):
             box(px-.032,px+.032,y-.066,y+.066,-.115,-.084,.003 if F else 0,8)
-            for h in (y-.047,y+.047):
+            for h in ((y-.047,y+.047) if M else ()):
                 box(px-.012,px+.012,h-.011,h+.011,-.147,-.110,.002 if F else 0,8)
             k.lathe(px,-.144,[(y-.071,.008),(y-.065,.015),(y-.057,.015),(y-.056,.009),(y+.056,.009),(y+.057,.015),(y+.065,.015),(y+.071,.008)] if M else [(y-.069,.009),(y+.069,.009)],10 if F else 6,4,axis=1)
         k.p=empty('Pivot_'+name,(px,.0,-.144),k.root,opening_deg_y=d*142,axis='Y')
         k.group='Shutter_'+name
-        k.col('COL_'+name,(d*.364,.584,0),(.686,1.132,.044),'moving',k.p)
+        k.col('COL_'+name,(d*.364,.584,.0015),(.686,1.132,.031),'moving',k.p)
         def line(a,b,y0,y1,z0,z1,be=0,m=11,col=1,grain=None):
             box(*sorted([d*a,d*b]),y0,y1,z0,z1,be,m,col,grain)
         # Through-tenon rail boards with a relieved, louvred field.
@@ -282,7 +282,8 @@ def win(k):
             line(.1,.625,.617,1.07,-.008,.009)
         for y in (.216,.946):
             k.disk(0,0,.016,y-.033,y+.033,12 if F else 6,0,4,axis=1)
-            pr([(d*u,y+v) for u,v in [(.0,-.012),(.067,-.018),(.166,-.013),(.194,0),(.166,.013),(.067,.018),(.0,.012)]],-.017,-.012,.001 if F else 0,8)
+            if not M:line(.0,.194,y-.012,y+.012,-.017,-.012,0,8)
+            else:pr([(d*u,y+v) for u,v in [(.0,-.012),(.067,-.018),(.166,-.013),(.194,0),(.166,.013),(.067,.018),(.0,.012)]],-.017,-.012,.001 if F else 0,8)
             if M:
                 k.disk(d*.070,y,.010,-.020,-.016,8 if F else 5,0,4)
         k.disk(d*.666,.562,.022,-.022,-.012,14 if M else 6,0,4)
@@ -344,8 +345,11 @@ def floor(k):
 
 if __name__=="__main__":
     ids=sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else []
+    levels=range(3)
+    if "lod2" in ids:levels=[2];ids.remove("lod2")
     for part in ids or ['WAL-03','WIN-01','FLR-01']:
-        for level in range(3):
+        for level in levels:
             clear();k=Kit(part,level)
             (win if part=='WIN-01' else floor if part=='FLR-01' else wall)(k)
             k.export()
+

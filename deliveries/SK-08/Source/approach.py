@@ -53,3 +53,4 @@ for l in range(3):
     checks.append({'lod':l,'proxy_x_height_depth':[.70,1.83,.70],'door_open_deg':100,'shutter_angles_magnitude_deg':[142,0],'lanes_x':[4.25,4.50,4.75],'Z_range_m':[-2.5,2.5],'both_directions_step_m':.025,'proxy_positions':primary,'obstacle_triangle_BVH_hits':0,'support_rays':probes,'support_missing':0,'max_grout_m':round(depth,6)})
     print('WALK',checks[-1])
 (P/'Tests'/'approach.json').write_text(json.dumps({'models_read':ref,'checks':checks},indent=2))
+

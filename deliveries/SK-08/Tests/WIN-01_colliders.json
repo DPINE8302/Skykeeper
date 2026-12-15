@@ -1,0 +1,47 @@
+[
+  {
+    "name": "COL_Window_Stop",
+    "parent": "WIN-01",
+    "centre": [
+      0,
+      0.6,
+      -0.052
+    ],
+    "size": [
+      1.48,
+      1.2,
+      0.04
+    ],
+    "role": "glazing"
+  },
+  {
+    "name": "COL_L",
+    "parent": "Pivot_L",
+    "centre": [
+      0.364,
+      0.584,
+      0.0015
+    ],
+    "size": [
+      0.686,
+      1.132,
+      0.031
+    ],
+    "role": "moving"
+  },
+  {
+    "name": "COL_R",
+    "parent": "Pivot_R",
+    "centre": [
+      -0.364,
+      0.584,
+      0.0015
+    ],
+    "size": [
+      0.686,
+      1.132,
+      0.031
+    ],
+    "role": "moving"
+  }
+]

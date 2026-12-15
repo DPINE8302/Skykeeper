@@ -98,8 +98,8 @@
       ]
     },
     "WAL-03_LOD2.glb": {
-      "sha256": "6952b43b81b8a8115577d154b874b47a5e31efa7920baf49220d2c1df2f5e4fc",
-      "bytes": 1286664,
+      "sha256": "f202a39481e7503627c8795488980bac47fc23ec961659b42229e906f10710a6",
+      "bytes": 1306536,
       "xyz": [
         [
           0.0,
@@ -119,7 +119,7 @@
         0.0,
         -0.0
       ],
-      "triangles": 556,
+      "triangles": 732,
       "budget": 1000,
       "renderMeshes": 7,
       "materials": [
@@ -140,8 +140,8 @@
       ]
     },
     "WIN-01_LOD0.glb": {
-      "sha256": "a2db8e9c5309cb73ba30697a60b7fea2fd46fede5d77416c6b756cde06eb3df2",
-      "bytes": 1171724,
+      "sha256": "722b377d4b2226e548a5ce0050fb2e605ebb086a9921e882ddf6e3bdec8b0282",
+      "bytes": 1171764,
       "xyz": [
         [
           -0.75,
@@ -188,8 +188,8 @@
       ]
     },
     "WIN-01_LOD1.glb": {
-      "sha256": "80065f5238454dae2f0cfd22dbbef115a8ac46520a950611fb30fd86a9dedca1",
-      "bytes": 829312,
+      "sha256": "5a18dcb588cb4484a9c54e466caf5a5a44ab3d7f0f342dae1c08c81eb0ac9235",
+      "bytes": 829352,
       "xyz": [
         [
           -0.75,
@@ -236,8 +236,8 @@
       ]
     },
     "WIN-01_LOD2.glb": {
-      "sha256": "2df673cd0bb90f43a4b5429ef4f049ed361cd45ad1265a01a3b81581de57f61d",
-      "bytes": 659640,
+      "sha256": "f973cc28f34c94e8de6743999473af75914ffdeeb30c8bc78f7323ba30916501",
+      "bytes": 658072,
       "xyz": [
         [
           -0.75,
@@ -257,7 +257,7 @@
         0.0,
         -0.0
       ],
-      "triangles": 988,
+      "triangles": 972,
       "budget": 1000,
       "renderMeshes": 12,
       "materials": [

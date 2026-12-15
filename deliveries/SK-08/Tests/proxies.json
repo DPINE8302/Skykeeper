@@ -1,0 +1,26 @@
+[
+  {
+    "lod": 0,
+    "angle_step_deg": 0.25,
+    "paired_poses": 569,
+    "proxy_sat_contacts": 0,
+    "min_sample_axis_gap_m": 0.003436,
+    "max_projection_beyond_wall_m": 0.701203
+  },
+  {
+    "lod": 1,
+    "angle_step_deg": 0.25,
+    "paired_poses": 569,
+    "proxy_sat_contacts": 0,
+    "min_sample_axis_gap_m": 0.003436,
+    "max_projection_beyond_wall_m": 0.701203
+  },
+  {
+    "lod": 2,
+    "angle_step_deg": 0.25,
+    "paired_poses": 569,
+    "proxy_sat_contacts": 0,
+    "min_sample_axis_gap_m": 0.003436,
+    "max_projection_beyond_wall_m": 0.701203
+  }
+]

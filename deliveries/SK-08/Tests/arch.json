@@ -1,0 +1,88 @@
+{
+  "method": "Vertical rays, X .751 to 2.249 at 1mm, glTF Z -.058, positive = through-gap and negative = overbuild, vertical distance",
+  "fit_packed": true,
+  "paired_colliders_verified": true,
+  "checks": [
+    {
+      "wall_lod": 0,
+      "window_lod": 0,
+      "height_samples": 1499,
+      "min_gap_m": -0.0018032,
+      "max_gap_m": 2e-07,
+      "no_gap_at_0_01_mm": true,
+      "within_2mm_rebate": true
+    },
+    {
+      "wall_lod": 0,
+      "window_lod": 1,
+      "height_samples": 1499,
+      "min_gap_m": -0.0018032,
+      "max_gap_m": 2e-07,
+      "no_gap_at_0_01_mm": true,
+      "within_2mm_rebate": true
+    },
+    {
+      "wall_lod": 0,
+      "window_lod": 2,
+      "height_samples": 1499,
+      "min_gap_m": -0.0018032,
+      "max_gap_m": 2e-07,
+      "no_gap_at_0_01_mm": true,
+      "within_2mm_rebate": true
+    },
+    {
+      "wall_lod": 1,
+      "window_lod": 0,
+      "height_samples": 1499,
+      "min_gap_m": -7e-07,
+      "max_gap_m": 5e-07,
+      "no_gap_at_0_01_mm": true,
+      "within_2mm_rebate": true
+    },
+    {
+      "wall_lod": 1,
+      "window_lod": 1,
+      "height_samples": 1499,
+      "min_gap_m": -7e-07,
+      "max_gap_m": 5e-07,
+      "no_gap_at_0_01_mm": true,
+      "within_2mm_rebate": true
+    },
+    {
+      "wall_lod": 1,
+      "window_lod": 2,
+      "height_samples": 1499,
+      "min_gap_m": -7e-07,
+      "max_gap_m": 5e-07,
+      "no_gap_at_0_01_mm": true,
+      "within_2mm_rebate": true
+    },
+    {
+      "wall_lod": 2,
+      "window_lod": 0,
+      "height_samples": 1499,
+      "min_gap_m": -7e-07,
+      "max_gap_m": 5e-07,
+      "no_gap_at_0_01_mm": true,
+      "within_2mm_rebate": true
+    },
+    {
+      "wall_lod": 2,
+      "window_lod": 1,
+      "height_samples": 1499,
+      "min_gap_m": -7e-07,
+      "max_gap_m": 5e-07,
+      "no_gap_at_0_01_mm": true,
+      "within_2mm_rebate": true
+    },
+    {
+      "wall_lod": 2,
+      "window_lod": 2,
+      "height_samples": 1499,
+      "min_gap_m": -7e-07,
+      "max_gap_m": 5e-07,
+      "no_gap_at_0_01_mm": true,
+      "within_2mm_rebate": true
+    }
+  ]
+}

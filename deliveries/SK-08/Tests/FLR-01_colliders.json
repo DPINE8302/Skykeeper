@@ -1,0 +1,17 @@
+[
+  {
+    "name": "COL_Courtyard",
+    "parent": "FLR-01",
+    "centre": [
+      1.5,
+      -0.09,
+      1.5
+    ],
+    "size": [
+      3,
+      0.18,
+      3
+    ],
+    "role": "static"
+  }
+]

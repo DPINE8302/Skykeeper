@@ -66,7 +66,7 @@ def wireframe():
             c=n.new('ShaderNodeMixRGB');c.inputs[1].default_value=(.040,.084,.144,1);c.inputs[2].default_value=(.79,.925,1.0,1)
             lk(w.outputs['Fac'],c.inputs[0]);lk(c.outputs['Color'],e.inputs[0]);lk(e.outputs[0],next(q for q in n if q.type=='OUTPUT_MATERIAL').inputs['Surface'])
 def elevation(id):
-    for kind in ['Front','Side','Rear','Perspective','Wireframe']:
+    for kind in ['Front','Side','Rear','Perspective','Wireframe']+(['Top'] if id=='FLR-01' else []):
         s=reset();obj=load(id)
         leaf=id=='WIN-01'
         w,h=((0,.90) if leaf else (1.5,1.80))
@@ -92,5 +92,22 @@ def elevation(id):
             s.cycles.max_bounces=2
             do(id+'-'+kind,424,464,7)
 
+def floor_view(kind):
+    s=bpy.context.scene;at=(1.5,-.09,1.5);studio()
+    # isolated floor tile floats just above the studio surface
+    for o in bpy.data.objects:
+        if o.name.startswith('Plane'):o.location.z=-.23
+    if kind in ['Perspective','Wireframe']:
+        camera((4.9,5.4,-4.4),at,4.85,63,kind=='Wireframe')
+        if kind=='Wireframe':wireframe();s.cycles.max_bounces=0
+        do('FLR-01-'+kind,650,719,6 if kind=='Wireframe' else 14)
+    else:
+        v={'Front':(1.5,-.09,-8),'Rear':(1.5,-.09,11),'Side':(10,-.09,1.5),'Top':(1.5,9,1.499)}[kind]
+        if kind!='Top':
+            for o in bpy.data.objects:
+                if o.name.startswith('Plane'):o.hide_render=True
+        camera(v,at,3.37)
+        do('FLR-01-'+kind,540,540 if kind=='Top' else 206,9)
 if __name__=='__main__':
     for id in sys.argv[sys.argv.index('--')+1:]:elevation(id)
+

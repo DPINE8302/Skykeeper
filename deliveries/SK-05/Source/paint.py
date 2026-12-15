@@ -53,9 +53,9 @@ def orchard():
             h=random.uniform(.81,1)*(445,355,220)[layer]
             def k(t,d=0):return (512+h*(t*cos(angle)-d*sin(angle)),527+h*(t*sin(angle)+d*cos(angle)))
             T.d.line([k(.02),k(.46),k(.8)],(107,87,32),width=9)
-            col=random.choice([(141,164,47),(142,163,62),(183,180,61),(129,153,53),(166,183,62)])
+            col=random.choice([(104,145,27),(98,134,43),(171,177,36),(85,121,32),(132,161,36)])
             for i,(t,d) in enumerate([(.27,-.26),(.36,.24),(.55,-.21),(.6,.23),(.65,0)]):
-                f=(.73+.108*i)*(.9+layer*.07)
+                f=(.70+.114*i)*(.97+layer*.08)
                 T.leaf(k(t),k(1 if i==4 else t+.262,d),.102*h,rgb(col,f),random.uniform(-.082,.088),.044)
     save_alpha(T.im,'MAT-17_canopy.png',320,320)
     # A smaller spray lets the outer silhouette break into recognisable apples leaves.
@@ -104,3 +104,21 @@ def farfruit():
     save_alpha(Image.fromarray(np.uint8(np.clip(col,0,255))),'MAT-37_far.png',64,64)
 if __name__=='__main__':farfruit()
 
+def fern_atlas():
+    # Bent fern pinnae: the same tapered form for individual near blades and
+    # reduced curved rachis atlas. The second blade is offset along the stem.
+    T=Painter(512,1024)
+    T.leaf((256,1018),(252,7),219,(139,172,55),.019,.078,True,.48)
+    save_alpha(T.im,'MAT-17_pinna.png',80,160)
+    T=Painter(768,2048)
+    T.d.line([(384,2047),(384,42)],(185,193,64),width=27)
+    for i in range(13):
+        t=i/13;dx=(.56+.42*sin(pi*t)**.58)*(1-.41*t)
+        for j in (-1,1):
+            y=2048-2048*(.14+.774*t+(.014 if j==1 else 0))
+            T.leaf((384,y),(384+j*dx*385,y-146+25*t),53-19*t,rgb((145,173,49),.7+.30*t),.068*j,.06)
+    T.leaf((384,254),(384,8),45,(167,184,66),.03,.048)
+    save_alpha(T.im,'MAT-17_frond.png',112,256)
+    stem=np.array([[[54+int(22*sin(pi*x/32)),79+int(22*sin(pi*x/32)),29+int(12*sin(pi*x/32))] for x in range(32)] for _ in range(128)],dtype=np.uint8)
+    Image.fromarray(stem).save(maps/'MAT-17_stem.png')
+if __name__=='__main__':fern_atlas()

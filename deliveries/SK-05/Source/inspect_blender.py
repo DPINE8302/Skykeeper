@@ -5,32 +5,44 @@ from pathlib import Path
 from math import pi,radians
 D=bpy.data
 P=Path.cwd()
+bpy.context.preferences.filepaths.save_version=0
 def reset():
     bpy.ops.wm.read_factory_settings(use_empty=True)
-    sc=bpy.context.scene;sc.unit_settings.system='METRIC'
+    bpy.context.preferences.filepaths.save_version=0;sc=bpy.context.scene;sc.unit_settings.system='METRIC'
     sc.render.engine='CYCLES';sc.cycles.device='CPU'
     sc.cycles.samples=int(os.environ.get('SAMPLES',6));sc.cycles.use_denoising=False
-    sc.cycles.max_bounces=3;sc.cycles.transparent_max_bounces=30
-    sc.render.resolution_percentage=100;sc.view_settings.view_transform='AgX'
-    sc.view_settings.look='AgX - Medium High Contrast'
+    sc.cycles.max_bounces=3;sc.cycles.transparent_max_bounces=22
+    sc.render.resolution_percentage=100;sc.view_settings.view_transform='Khronos PBR Neutral';sc.view_settings.exposure=-.32
+    sc.view_settings.look='None'
     sc.world=D.worlds.new('Lantern • haze');sc.world.use_nodes=True
-    bg=sc.world.node_tree.nodes.get('Background');bg.inputs[0].default_value=(.78,.865,1,1);bg.inputs[1].default_value=1.2
+    bg=sc.world.node_tree.nodes.get('Background');bg.inputs[0].default_value=(.78,.865,1,1);bg.inputs[1].default_value=.77
     return sc
 def load(asset,lod):
     f=f'{asset}_LOD{lod}'
     bpy.ops.import_scene.gltf(filepath=str(P/'Models'/(f+'.glb')),import_pack_images=True,merge_vertices=False,import_shading='NORMALS')
-    return D.objects[f]
+    ob=D.objects[f]
+    # GLB alphaMode MASK is normative. Blender glTF imports this as an
+    # extra compare node where supported. Match 0.43 explicitly if omitted.
+    for m in ob.data.materials:
+        if m.name.startswith(('MAT-17_','MAT-18_','MAT-37_far')):
+            nt=m.node_tree
+            bs=next(n for n in nt.nodes if n.type=='BSDF_PRINCIPLED')
+            tex=next(n for n in nt.nodes if n.type=='TEX_IMAGE')
+            if not bs.inputs['Alpha'].links or bs.inputs['Alpha'].links[0].from_node.type=='TEX_IMAGE':
+                cut=nt.nodes.new('ShaderNodeMath');cut.operation='GREATER_THAN';cut.inputs[1].default_value=.43;cut.location=(-150,-310)
+                nt.links.new(tex.outputs['Alpha'],cut.inputs[0]);nt.links.new(cut.outputs[0],bs.inputs['Alpha'])
+    return ob
 def point(obj,target):
     obj.rotation_euler=(Vector(target)-obj.location).to_track_quat('-Z','Y').to_euler()
 def light():
-    for nm,loc,typ,col,pw,width in (('Afternoon',(-3,-4,6),'SUN',(1,.81,.60),3.3,.17),('Edge',(2.0,3,4),'SUN',(1,.88,.54),4,.23),('Bounce',(1,-5,2),'AREA',(.85,.94,1),130,6)):
+    for nm,loc,typ,col,pw,width in (('Afternoon',(-3,-4,6),'SUN',(1,.81,.60),3.05,.25),('Edge',(2.0,3,4),'SUN',(1,.88,.54),2.4,.19),('Bounce',(1,-5,2),'AREA',(.85,.94,1),130,6)):
         bpy.ops.object.light_add(type=typ,location=loc)
         ob=bpy.context.object;ob.name=nm;ob.data.energy=pw;ob.data.color=col
         if typ=='SUN':ob.data.angle=width
         else:ob.data.size=width
         point(ob,(0,0,1.0))
-def floor(col=(.58,.51,.39)):
-    bpy.ops.mesh.primitive_plane_add(size=100,location=(0,0,-.002))
+def floor(col=(.58,.56,.505)):
+    bpy.ops.mesh.primitive_plane_add(size=20000,location=(0,0,-.002))
     ob=bpy.context.object;ob.name='Review • Ground'
     mat=D.materials.new('Review • warm stone');mat.diffuse_color=(*col,1)
     ob.data.materials.append(mat);return ob
@@ -75,6 +87,7 @@ def process(asset):
     res=int(os.environ.get('RES',768))
     cam=camera(sc,(0,-9,mid+(1.68 if asset!='TRE-02' else .5)),(0,0,mid),size)
     for l in range(3):
+        if os.environ.get("NEAR_ONLY") and l:continue
         for j,o in enumerate(obs):o.hide_render=l!=j
         render(sc,asset+'_LOD'+str(l),res,res)
         if os.environ.get('ONE'):return

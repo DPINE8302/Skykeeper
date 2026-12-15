@@ -4,5 +4,5 @@
 
 **Work** work/SK-05 only. v001 target TRE-02, FLR2-01, FLR2-02. L1 Apple lane; preserve original site IDs. Check first clean reimport and orchard clearance before extending. Dependencies: #2 threshold approach; #3 ladder and harvest reach; #8 CORE Unity calibration and review. No approval here.
 
-**16:48 UTC • TRE-02 first import.** 4 × 4 × 4 m clean Blender GLB readback; 4,393/931/160 tris; neutral TRS, embedded maps and wind UV. [WIP](TRE-02-WIP.jpg). Reviewing visible stalk connections, foliage accents and ladder clearance before final. No Unity or storage acceptance.
+**16:53 UTC • Two source candidates through fresh import.** TRE-02 4,733/931/160 triangles, FLR2-01 4,841/836/150. [WIP pair](first-pair.jpg) · [wireframe](tree-wire.jpg). #3 ladder envelope misses all triangles to 2.50 m; adjusted a supporting twig to clear 3.25m over its footprint. Fern slope test 18°. Finishing wildflower, player view and complete validation. OneDrive not yet verified. No Unity approval.
 

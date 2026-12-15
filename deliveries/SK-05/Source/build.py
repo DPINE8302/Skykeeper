@@ -13,6 +13,7 @@ def UP(a):return V(cos(a),sin(a),0)
 def axis(a):return a[:,[0,2,1]]*[1.,1.,-1.]
 def mix(a,b,t):return a*(1-t)+b*t
 palette={
+'pinna':('MAT-17',.81,1),
 'bark':('MAT-20',.82,0),'wax':('MAT-37',.55,0),
 'canopy':('MAT-17',.81,1),'spray':('MAT-17',.81,1),'frond':('MAT-17',.81,1),
 'violet':('MAT-18',.78,1),'lance':('MAT-17',.81,1),'meadow':('MAT-18',.78,1),
@@ -119,7 +120,7 @@ def tube(g,key,points,radii,sides,color=(1,1,1),ripple=0,wr=0,phase=.5):
     g.block(key,pts,uvs,faces,colors,wt,phase,norm)
     # End faces as their own UV islands, unless at a tiny tapered, fully buried tip.
     for j in (0,len(points)-1):
-        if radii[j]<.032 or (j==0 and points[0][2]>.15):continue
+        if (radii[j]<.032 and not (key=='stem' and j and radii[j]>.008)) or (j==0 and points[0][2]>.15):continue
         start=j*(sides+1); poly=pts[start:start+sides]
         if not j:poly=poly[::-1]
         g.block(key,poly,[(.4+.06*cos(tau*k/sides),.4+.06*sin(tau*k/sides)) for k in range(sides)],[(0,k,k+1) for k in range(1,sides-1)],color,wr if j else 0,phase)
@@ -133,6 +134,10 @@ def fan(g,key,center,h,v,tint,wind,phase,bend=0.0,up=None):
         q.append(center+n*bend);uv.append((.5,.5));fs=[(j,(j+1)%4,4) for j in range(4)]
         wt.append(wind*.32)
     normals=None if up is None else [unit(up+(p-center)*.44) for p in q]
+    if up is not None:
+        if np.dot(n,up)<0:
+            fs=[(a,c,b) for a,b,c in fs];n=-n
+        normals=[unit(n*.6+v*.4) for v in normals]
     g.block(key,q,uv,fs,tint,wt,phase,normals)
 def fruit(g,p,r,c,n=8):
     # Hand-cut lobes, recessed stalk dimple and calyx.
@@ -173,7 +178,7 @@ def tree(level):
     [(-.06,.05,1.11),(-.27,.05,1.38),(-.56,-.02,1.61),(-.87,-.11,1.72),(-1.1,-.22,1.88),(-1.27,-.21,2.10),(-1.52,-.32,2.39)],
     [(.04,.02,1.4),(.32,-.08,1.76),(.60,-.15,1.98),(.94,-.15,2.08),(1.18,-.26,2.21),(1.29,-.48,2.50),(1.49,-.55,2.77)],
     [(-.04,.04,1.67),(-.02,.27,1.85),(.23,.55,2.02),(.42,.93,2.1),(.52,1.26,2.22),(.46,1.4,2.5),(.39,1.52,2.7)],
-    [(-.10,.03,1.89),(-.29,-.18,2.16),(-.27,-.49,2.34),(-.21,-.74,2.64),(-.13,-.96,2.84),(.03,-1.08,2.9),(.25,-1.28,3.17)],
+    [(-.10,.03,1.89),(-.29,-.18,2.16),(-.27,-.49,2.34),(-.21,-.74,2.64),(-.13,-.96,2.84),(.03,-1.08,2.9),(.25,-1.12,3.17)],
     [(-.05,.09,2.15),(-.29,.19,2.4),(-.49,.35,2.54),(-.71,.53,2.59),(-.78,.71,2.79),(-.91,.85,2.96),(-1.14,1.04,3.1)]]
     for i,p in enumerate(limbs):
         if level==2 and i>=3:continue
@@ -215,16 +220,29 @@ def tree(level):
         if level==0:
             for j in range(5):
                 a=j*2.4+i*.61;d=UP(a); h=UP(a+pi/2)
-                center=C+d*r*.83+Z*r*rng.uniform(-.28,.34)
-                B=unit(d*.62+Z*rng.uniform(-.64,.4))
-                fan(g,'spray',center,h*.40,B*.42,(.96,.94,1),.44,phase,bend=-.04,up=unit(d+Z*.65))
+                center=C+d*r*.64+Z*r*rng.uniform(-.28,.34)
+                B=unit(d*.50+Z*rng.uniform(-.64,.4))
+                fan(g,'spray',center,unit(h+Z*rng.uniform(-.55,.55))*.42,B*.46,(.96,.94,1),.44,phase,bend=-.04,up=unit(d+Z*.65))
     fruitloc=[(0,-1.3,2.65,.12),(-1.51,-.59,2.12,.108),(-1.32,-.75,2.04,.093),(-.91,-1.32,2.08,.109),
-    (-.633,-1.23,2.02,.10),(-.15,-1.50,2.81,.093),(1.15,-1.14,2.26,.11),(1.51,-.82,2.32,.099),
+    (-.633,-1.23,2.02,.10),(-.52,-1.47,2.81,.093),(1.15,-1.14,2.26,.11),(1.51,-.82,2.32,.099),
     (1.69,-.55,2.39,.104),(1.57,.55,2.06,.102),(1.38,.69,1.99,.097),(.80,1.45,2.19,.111),
     (.51,1.62,2.23,.099),(-.45,1.58,2.11,.107),(-1.09,1.02,2.61,.101),(-1.42,.71,1.95,.115),(-.65,-.37,2.61,.093)]
     for i,(x,y,z,r) in enumerate(fruitloc):
         if level==2 and i in [2,5,8,10]:continue
-        if level==0:fruit(g,V(x,y,z),r,(i*.386+.3)%1,7)
+        if level==0:
+            P=V(x,y,z)
+            fruit(g,P,r,(i*.386+.3)%1,7)
+            # A tapered spur runs from the nearest scaffold to each fruit pedicel.
+            base=V(*min(groups,key=lambda a:np.linalg.norm(P-V(*a[2:5])))[2:5])
+            top=P+Z*r*1.87+X*.024
+            mid=mix(base,top,.56)+Z*.055
+            if i in (0,5):base=V(.03,-1.08,2.9);mid=V(.044,-1.14,3.005)
+            if i==5:mid=V(-.46,-1.12,3.08)
+            tube(g,'bark',[base,mid,top],[.021,.015,.005],4,phase=.04*i,wr=.075)
+            radial=unit(V(x,y,0))
+            tangent=unit(np.cross(Z,radial))
+            h=unit(tangent+Z*.33)
+            fan(g,'spray',top+radial*.086+Z*.042,h*.27,unit(radial+Z*.34)*.251,(1,.97,.78),.36,i*.051,bend=.042,up=unit(Z+radial*.38))
         else:
             # Sun-coloured impostor facing out from crown.
             d=unit(V(x,y,0)); h=unit(np.cross(Z,d))
@@ -247,3 +265,76 @@ def tree(level):
 if __name__=='__main__':
     for level in range(3):tree(level)
 
+def stem_curve(az,reach,mid,top,bow,t):
+    d=UP(az);u=UP(az+pi/2)
+    return d*reach*(.077+.923*t**1.41)+Z*(top*t+4*(mid-.5*top)*t*(1-t))+u*bow*sin(t*pi*.83)
+def fern(level):
+    g=Build('FLR2-01',level)
+    # Outer descending fronds, an intermediate ruff and emerging central spears.
+    for k in range((20,19,15)[level]):
+        rng=random.Random(1550+k);var=rng.uniform
+        j=(k*7)%20
+        az=j*2.39996+var(-.14,.14)
+        if j<8:reach=var(.38,.46);mid=var(.222,.31);top=var(.095,.22)
+        elif j<15:reach=var(.301,.384);mid=var(.267,.36);top=var(.287,.477)
+        else:reach=var(.13,.279);mid=var(.27,.371);top=var(.487,.615)
+        bend=var(-.07,.07);phase=var(0,1);tilt=var(-.32,.32);size=var(.94,1.065)
+        def P(t):return stem_curve(az,reach,mid,top,bend,t)
+        def frame(t):
+            T=unit(P(t+.001)-P(max(0,t-.001)))
+            H=UP(az+pi/2)
+            H=unit(H-T*np.dot(H,T))
+            N=unit(np.cross(T,H))
+            tilt_=tilt*sin(pi*t)+.19*cos(t*2*pi+phase*tau)
+            return T,unit(H*cos(tilt_)+N*sin(tilt_)),unit(N*cos(tilt_)-H*sin(tilt_))
+        colour=np.array((.63+.017*j,.69+.013*j,.72+.013*j))
+        if level==0:
+            tube(g,'stem',[P(t) for t in np.linspace(0,.985,12)],np.linspace(.006,.0012,12),4,(1,1,1),wr=.65,phase=phase)
+            for i in range(13):
+                v=i/13
+                for sign in (-1,1):
+                    t=.14+.774*v+(.014 if sign==1 else 0)
+                    T,H,N=frame(t)
+                    w=.094*(.56+.42*sin(pi*v)**.58)*(1-.41*v)*size
+                    O=P(t)
+                    length=H*w*sign+T*(.045-.01*v)+N*(.013-.021*v)
+                    broad=unit(np.cross(length,N))
+                    half=(.017-.006*v)*size
+                    Q=[O-broad*half,O+broad*half,O+length*.48+broad*half+N*.012,O+length+broad*half,O+length-broad*half,O+length*.48-broad*half+N*.012]
+                    F=[(0,1,2),(0,2,5),(5,2,3),(5,3,4)]
+                    uv=[(0,1),(1,1),(1,.5),(1,0),(0,0),(0,.5)]
+                    g.block('pinna',Q,uv,F,colour*(.78+.27*t),[.65*t,.65*t,.67*t,.71*t,.71*t,.67*t],phase)
+            T,H,N=frame(.97)
+            fan(g,'pinna',P(.957),-H*.036,T*.074,colour,.7,phase,.005)
+        else:
+            sections=11 if level==1 else 5
+            Q=[];UV=[];WT=[];C=[];F=[]
+            cols=3 if level==1 else 2
+            for i,t in enumerate(np.linspace(0,1,sections+1)):
+                T,H,N=frame(t)
+                for j1,x in enumerate(np.linspace(-1,1,cols)):
+                    Q.append(P(t)+H*x*.094*size+N*(abs(x)*.017*sin(t*pi) if level==1 else 0))
+                    UV.append(((1+x)*.5,1-t));WT.append(t*.67);C.append(colour)
+                    if i<sections and j1<cols-1:
+                        a=i*cols+j1;b=a+cols;F.extend([(a,b,b+1),(a,b+1,a+1)])
+            g.block('frond',Q,UV,F,C,WT,phase)
+    # Fiddleheads: tender tips unrolling in opposing directions.
+    if level==0:
+        for i in range(3):
+            p=UP(i*2.1+.70);q=UP(i*2.1+.70+pi/2)
+            top=.50+i*.046
+            path=[p*(.017+.11*t)+Z*t*top+q*sin(t*pi)*.04 for t in np.linspace(0,1,9)]
+            for j in range(1,19):
+                a=j*pi*1.72/18;r=.046*(1-j/23)
+                path.append(p*(.127-.046+r*cos(a))+Z*(top+r*sin(a)))
+            tube(g,'stem',path,np.linspace(.005,.009,len(path)),5,(1,1,.53),wr=.51,phase=i*.25)
+            for j in range(5,16):
+                apex=path[j];advance=unit(path[j+1]-apex)
+                for sign in [-1,1]:
+                    sprout=unit(advance*.84+q*sign*.6+Z*.2)
+                    span=unit(np.cross(advance,sprout))
+                    fan(g,'pinna',apex+sprout*.013,span*.013,sprout*.035,(1,.91,.68),.51*j/26,i*.25)
+    g.normalise(.95,.64)
+    g.export(dict(catalogueSite='C1',consumer='L1',wind='TEXCOORD_1.x, phase .y',collision='none',visualLOD=level))
+if __name__=='__main__':
+    for level in range(3):fern(level)

@@ -1,5 +1,5 @@
 # SK-29 • At the water’s edge
-**Fern · Batch 05 · #53 · v001**. Two original source models ready for CORE review. Website transfer/readback pending with Alise.
+**Fern · Batch 05 · #53 · v001**. Two original source models ready for CORE review. [OneDrive website fresh download](https://github.com/DPINE8302/Skykeeper/issues/53#issuecomment-7745035442) verified byte-for-byte by Alise.
 
 ![Willow and reeds](Preview/SK-29_Showcase.jpg)
 
@@ -18,3 +18,4 @@
 - [Manifest](v001.json). 47,813,455 bytes • SHA-256 `026775231dd1ad9a61c2b8c0474a38c2a8bab8ef750112d260cabee508e811e3`. Fresh extraction verified 87 hashed files and repeated master and bank tests.
 
 **CORE**: inspect alpha mips, 4K distant willow map residency (254 px/m after gutters), stem shadows, trunk response, water and terrain fit, LOD transitions, wind, Unity URP and Mac. No native approval, world edits or live water simulation.
+

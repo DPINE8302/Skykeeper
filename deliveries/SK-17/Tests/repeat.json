@@ -1,0 +1,16 @@
+{
+  "Maps/MAT-16_blade.png": "d410c263441978e31906cbbd353bdad1560989ae89e650738ea3ac9711a14767",
+  "Maps/MAT-16_culm.png": "03196cb1fdbc7c0db27e0f2257e5d989704b874a48f213b62dbe62b0cddc156d",
+  "Maps/MAT-16_ear.png": "24a6cd5a2f3919c29b29d44e4a1d06c73437dcdd6f6a2c0ab98846e98bcb349b",
+  "Maps/MAT-16_sheaf.png": "8250bc4b490848ea2232af2c9e248b6471c8dd64c15cc4882efc8f77eb5e43db",
+  "Maps/MAT-20_cork.png": "16ad40736a2540790a88a97a60c1c6134a62d25b4ad4110a80685cde996997df",
+  "Maps/MAT-20_ridge.png": "152f311e3372748922823c7f4a66a7f17caf6bb86bef50498168f82ff81664cf",
+  "Models/FLR2-09_LOD0.glb": "b6550da33b8f027b688b17ba1f4ab300d4ff68dea3bbcbd40da41ba7b5092ecd",
+  "Models/FLR2-09_LOD1.glb": "4ada91b9888ce5c4e03a4eb6c8f6332a2e5f35036b4f33e7cc688df50b25f6bd",
+  "Models/FLR2-09_LOD2.glb": "8d894a5441aca9d32b3d7d6bdba3051a9050b39b2211cddf7c7eeab63fdab765",
+  "Models/FLR2-12_LOD0.glb": "aa26eebd17f872e8b94c61a896cb144b00253f7296f35c08defa50080461ee8f",
+  "Models/FLR2-12_LOD1.glb": "2711fb09a661e752908809b8c25de3898fd46487f61ec688e18556a75ee71a73",
+  "Models/FLR2-12_LOD2.glb": "161a6db9bd2761e68da4341228dcfaf908a217c97c32de9ba66949c2ef2db2bb",
+  "Tests/geometry.json": "ec901e8b46dbfadcff42743695d89f8b3091f6cab1582324a0c15d8d018389ac",
+  "Tests/banks.json": "e3390e644ad4d917ab42f5ebd40e73f9d21685adeb3771e84140eb9add7098b5"
+}

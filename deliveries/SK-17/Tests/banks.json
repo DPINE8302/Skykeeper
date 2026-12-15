@@ -1,0 +1,439 @@
+{
+  "frame": "authoring, Z up; isolated proof only",
+  "slopeDegrees": 18,
+  "bankStart_m": 2.43,
+  "pathWidth_m": 2.0,
+  "reservationsXY": {
+    "door": [
+      -1,
+      1,
+      3.5,
+      6.4
+    ],
+    "ladder": [
+      1.22,
+      2.02,
+      -3.5,
+      -2.5
+    ],
+    "route": [
+      -1,
+      1,
+      -8,
+      9
+    ]
+  },
+  "minimumWindPaddedGap_m": {
+    "door": 2.13527,
+    "ladder": 1.22269,
+    "route": 2.13527
+  },
+  "instances": 24,
+  "models": {
+    "FLR2-09_LOD0": {
+      "coreMaterial": "MAT-16_culm",
+      "corePinnedVertices": 120,
+      "allPinnedVertices": 700,
+      "bankDegrees": [
+        0,
+        9,
+        18,
+        27
+      ],
+      "bankMinDistance_m": -0.0,
+      "windDryRunPhases": 24,
+      "peakLateralOffset_m": 0.044459,
+      "peakGroundMotion_m": 0
+    },
+    "FLR2-09_LOD1": {
+      "coreMaterial": "MAT-16_culm",
+      "corePinnedVertices": 80,
+      "allPinnedVertices": 260,
+      "bankDegrees": [
+        0,
+        9,
+        18,
+        27
+      ],
+      "bankMinDistance_m": -0.0,
+      "windDryRunPhases": 24,
+      "peakLateralOffset_m": 0.044459,
+      "peakGroundMotion_m": 0
+    },
+    "FLR2-09_LOD2": {
+      "coreMaterial": "MAT-16_sheaf",
+      "corePinnedVertices": 60,
+      "allPinnedVertices": 60,
+      "bankDegrees": [
+        0,
+        9,
+        18,
+        27
+      ],
+      "bankMinDistance_m": -0.0,
+      "windDryRunPhases": 24,
+      "peakLateralOffset_m": 0.041039,
+      "peakGroundMotion_m": 0
+    },
+    "FLR2-12_LOD0": {
+      "coreMaterial": "MAT-20_ridge",
+      "corePinnedVertices": 484,
+      "allPinnedVertices": 534,
+      "bankDegrees": [
+        0,
+        9,
+        18,
+        27
+      ],
+      "bankMinDistance_m": -0.0,
+      "windDryRunPhases": 24,
+      "peakLateralOffset_m": 0.0,
+      "peakGroundMotion_m": 0
+    },
+    "FLR2-12_LOD1": {
+      "coreMaterial": "MAT-20_ridge",
+      "corePinnedVertices": 156,
+      "allPinnedVertices": 178,
+      "bankDegrees": [
+        0,
+        9,
+        18,
+        27
+      ],
+      "bankMinDistance_m": -0.0,
+      "windDryRunPhases": 24,
+      "peakLateralOffset_m": 0.0,
+      "peakGroundMotion_m": 0
+    },
+    "FLR2-12_LOD2": {
+      "coreMaterial": "MAT-20_ridge",
+      "corePinnedVertices": 78,
+      "allPinnedVertices": 98,
+      "bankDegrees": [
+        0,
+        9,
+        18,
+        27
+      ],
+      "bankMinDistance_m": -0.0,
+      "windDryRunPhases": 24,
+      "peakLateralOffset_m": 0.0,
+      "peakGroundMotion_m": 0
+    }
+  },
+  "placements": [
+    {
+      "model": "FLR2-12_LOD0",
+      "originXYZ": [
+        -4.85,
+        -5.98,
+        0.78631
+      ],
+      "gaps_m": {
+        "door": 8.4894,
+        "ladder": 5.20947,
+        "route": 2.89646
+      }
+    },
+    {
+      "model": "FLR2-09_LOD0",
+      "originXYZ": [
+        -3.88,
+        -6.84,
+        0.47113
+      ],
+      "gaps_m": {
+        "door": 10.05108,
+        "ladder": 5.27391,
+        "route": 2.25203
+      }
+    },
+    {
+      "model": "FLR2-09_LOD0",
+      "originXYZ": [
+        -3.91,
+        -5.3,
+        0.48088
+      ],
+      "gaps_m": {
+        "door": 8.56514,
+        "ladder": 4.67383,
+        "route": 2.28203
+      }
+    },
+    {
+      "model": "FLR2-12_LOD1",
+      "originXYZ": [
+        -4.94256,
+        -2.07,
+        0.81638
+      ],
+      "gaps_m": {
+        "door": 5.04958,
+        "ladder": 5.20888,
+        "route": 2.98888
+      }
+    },
+    {
+      "model": "FLR2-09_LOD1",
+      "originXYZ": [
+        -3.88,
+        -2.93,
+        0.47113
+      ],
+      "gaps_m": {
+        "door": 6.29835,
+        "ladder": 4.46269,
+        "route": 2.24269
+      }
+    },
+    {
+      "model": "FLR2-09_LOD1",
+      "originXYZ": [
+        -3.91,
+        -1.39,
+        0.48088
+      ],
+      "gaps_m": {
+        "door": 4.90396,
+        "ladder": 4.52815,
+        "route": 2.27269
+      }
+    },
+    {
+      "model": "FLR2-12_LOD2",
+      "originXYZ": [
+        -4.95002,
+        1.84,
+        0.81881
+      ],
+      "gaps_m": {
+        "door": 3.00323,
+        "ladder": 5.94165,
+        "route": 2.99897
+      }
+    },
+    {
+      "model": "FLR2-09_LOD2",
+      "originXYZ": [
+        -3.88,
+        0.98,
+        0.47113
+      ],
+      "gaps_m": {
+        "door": 2.9113,
+        "ladder": 5.25413,
+        "route": 2.13527
+      }
+    },
+    {
+      "model": "FLR2-09_LOD2",
+      "originXYZ": [
+        -3.91,
+        2.52,
+        0.48088
+      ],
+      "gaps_m": {
+        "door": 2.20932,
+        "ladder": 6.26831,
+        "route": 2.16527
+      }
+    },
+    {
+      "model": "FLR2-12_LOD2",
+      "originXYZ": [
+        -4.86552,
+        5.75,
+        0.79135
+      ],
+      "gaps_m": {
+        "door": 2.91447,
+        "ladder": 8.48088,
+        "route": 2.91447
+      }
+    },
+    {
+      "model": "FLR2-09_LOD2",
+      "originXYZ": [
+        -3.88,
+        4.89,
+        0.47113
+      ],
+      "gaps_m": {
+        "door": 2.13527,
+        "ladder": 8.11644,
+        "route": 2.13527
+      }
+    },
+    {
+      "model": "FLR2-09_LOD2",
+      "originXYZ": [
+        -3.91,
+        6.43,
+        0.48088
+      ],
+      "gaps_m": {
+        "door": 2.16527,
+        "ladder": 9.46601,
+        "route": 2.16527
+      }
+    },
+    {
+      "model": "FLR2-12_LOD0",
+      "originXYZ": [
+        4.85,
+        -5.79,
+        0.78631
+      ],
+      "gaps_m": {
+        "door": 8.31105,
+        "ladder": 2.03598,
+        "route": 2.89646
+      }
+    },
+    {
+      "model": "FLR2-09_LOD0",
+      "originXYZ": [
+        3.88,
+        -6.65,
+        0.47113
+      ],
+      "gaps_m": {
+        "door": 9.86601,
+        "ladder": 2.88214,
+        "route": 2.25203
+      }
+    },
+    {
+      "model": "FLR2-09_LOD0",
+      "originXYZ": [
+        3.91,
+        -5.11,
+        0.48088
+      ],
+      "gaps_m": {
+        "door": 8.38216,
+        "ladder": 1.6517,
+        "route": 2.28203
+      }
+    },
+    {
+      "model": "FLR2-12_LOD1",
+      "originXYZ": [
+        4.94256,
+        -1.88,
+        0.81638
+      ],
+      "gaps_m": {
+        "door": 4.89773,
+        "ladder": 1.96888,
+        "route": 2.98888
+      }
+    },
+    {
+      "model": "FLR2-09_LOD1",
+      "originXYZ": [
+        3.88,
+        -2.74,
+        0.47113
+      ],
+      "gaps_m": {
+        "door": 6.12118,
+        "ladder": 1.22269,
+        "route": 2.24269
+      }
+    },
+    {
+      "model": "FLR2-09_LOD1",
+      "originXYZ": [
+        3.91,
+        -1.2,
+        0.48088
+      ],
+      "gaps_m": {
+        "door": 4.73642,
+        "ladder": 1.4629,
+        "route": 2.27269
+      }
+    },
+    {
+      "model": "FLR2-12_LOD2",
+      "originXYZ": [
+        4.95002,
+        2.03,
+        0.81881
+      ],
+      "gaps_m": {
+        "door": 2.99897,
+        "ladder": 3.61901,
+        "route": 2.99897
+      }
+    },
+    {
+      "model": "FLR2-09_LOD2",
+      "originXYZ": [
+        3.88,
+        1.17,
+        0.47113
+      ],
+      "gaps_m": {
+        "door": 2.78563,
+        "ladder": 3.32178,
+        "route": 2.13527
+      }
+    },
+    {
+      "model": "FLR2-09_LOD2",
+      "originXYZ": [
+        3.91,
+        2.71,
+        0.48088
+      ],
+      "gaps_m": {
+        "door": 2.17954,
+        "ladder": 4.80737,
+        "route": 2.16527
+      }
+    },
+    {
+      "model": "FLR2-12_LOD2",
+      "originXYZ": [
+        4.86552,
+        5.94,
+        0.79135
+      ],
+      "gaps_m": {
+        "door": 2.91447,
+        "ladder": 7.19393,
+        "route": 2.91447
+      }
+    },
+    {
+      "model": "FLR2-09_LOD2",
+      "originXYZ": [
+        3.88,
+        5.08,
+        0.47113
+      ],
+      "gaps_m": {
+        "door": 2.13527,
+        "ladder": 7.12677,
+        "route": 2.13527
+      }
+    },
+    {
+      "model": "FLR2-09_LOD2",
+      "originXYZ": [
+        3.91,
+        6.62,
+        0.48088
+      ],
+      "gaps_m": {
+        "door": 2.16527,
+        "ladder": 8.65507,
+        "route": 2.16527
+      }
+    }
+  ],
+  "unityStatus": "not tested"
+}

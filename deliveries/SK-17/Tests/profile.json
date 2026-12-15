@@ -1,0 +1,26 @@
+{
+  "FLR2-12_LOD0": {
+    "surfaceParts": 30,
+    "directlyGrounded": 25,
+    "connectedByIntersection": 30,
+    "unconnectedParts": [],
+    "unpairedOrReversedWeldedEdges": 0,
+    "windDisplacement_m": 0
+  },
+  "FLR2-12_LOD1": {
+    "surfaceParts": 12,
+    "directlyGrounded": 11,
+    "connectedByIntersection": 12,
+    "unconnectedParts": [],
+    "unpairedOrReversedWeldedEdges": 0,
+    "windDisplacement_m": 0
+  },
+  "FLR2-12_LOD2": {
+    "surfaceParts": 5,
+    "directlyGrounded": 5,
+    "connectedByIntersection": 5,
+    "unconnectedParts": [],
+    "unpairedOrReversedWeldedEdges": 0,
+    "windDisplacement_m": 0
+  }
+}

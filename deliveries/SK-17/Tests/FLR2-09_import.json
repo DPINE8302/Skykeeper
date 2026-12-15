@@ -1,0 +1,85 @@
+{
+  "blender": "4.3.2",
+  "records": {
+    "FLR2-09_LOD0": {
+      "dimensionsXYZ_m": [
+        1.0,
+        0.85,
+        1.0
+      ],
+      "triangles": 5000,
+      "packedMaps": [
+        "MAT-16_culm",
+        "MAT-16_ear",
+        "MAT-16_blade"
+      ],
+      "materials": [
+        "MAT-16_culm",
+        "MAT-16_ear",
+        "MAT-16_blade"
+      ],
+      "uv": [
+        "UVMap",
+        "UVMap.001"
+      ],
+      "minFaceArea": 3.58447250619065e-05,
+      "identityTRS": true,
+      "windRange": [
+        0.0,
+        0.78
+      ]
+    },
+    "FLR2-09_LOD1": {
+      "dimensionsXYZ_m": [
+        1.0,
+        0.85,
+        1.0
+      ],
+      "triangles": 940,
+      "packedMaps": [
+        "MAT-16_culm",
+        "MAT-16_ear",
+        "MAT-16_blade"
+      ],
+      "materials": [
+        "MAT-16_culm",
+        "MAT-16_ear",
+        "MAT-16_blade"
+      ],
+      "uv": [
+        "UVMap",
+        "UVMap.001"
+      ],
+      "minFaceArea": 9.218354534823447e-05,
+      "identityTRS": true,
+      "windRange": [
+        0.0,
+        0.78
+      ]
+    },
+    "FLR2-09_LOD2": {
+      "dimensionsXYZ_m": [
+        1.0,
+        0.85,
+        1.0
+      ],
+      "triangles": 160,
+      "packedMaps": [
+        "MAT-16_sheaf"
+      ],
+      "materials": [
+        "MAT-16_sheaf"
+      ],
+      "uv": [
+        "UVMap",
+        "UVMap.001"
+      ],
+      "minFaceArea": 0.06662613898515701,
+      "identityTRS": true,
+      "windRange": [
+        0.0,
+        0.72
+      ]
+    }
+  }
+}

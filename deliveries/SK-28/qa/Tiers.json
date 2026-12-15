@@ -1,0 +1,26 @@
+{
+  "LOD0": {
+    "contact_tests": 1449,
+    "max_bearing_error_m": 0.0,
+    "arch_height_tests": 301,
+    "max_intrados_mismatch_m": 4.4e-06,
+    "seam_pairs": 53,
+    "max_seam_delta_m": 1e-07
+  },
+  "LOD1": {
+    "contact_tests": 1449,
+    "max_bearing_error_m": 0.0,
+    "arch_height_tests": 301,
+    "max_intrados_mismatch_m": 4.4e-06,
+    "seam_pairs": 53,
+    "max_seam_delta_m": 1e-07
+  },
+  "LOD2": {
+    "contact_tests": 1449,
+    "max_bearing_error_m": 0.0,
+    "arch_height_tests": 301,
+    "max_intrados_mismatch_m": 4.4e-06,
+    "seam_pairs": 53,
+    "max_seam_delta_m": 1e-07
+  }
+}

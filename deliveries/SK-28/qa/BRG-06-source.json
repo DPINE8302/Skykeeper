@@ -1,0 +1,44 @@
+{
+  "id": "BRG-06",
+  "editor": "4.3.2",
+  "packed": [
+    "Span_base.png",
+    "Span_normal.png",
+    "Span_orm.png"
+  ],
+  "lod": {
+    "0": {
+      "closed_editable_members": 241,
+      "triangles": 6204,
+      "ground": [
+        "Full bearing",
+        "Full bearing.001",
+        "Full bearing.002"
+      ],
+      "reachable_by_triangle_contact": 241,
+      "detached": []
+    },
+    "1": {
+      "closed_editable_members": 115,
+      "triangles": 1460,
+      "ground": [
+        "Full bearing.003",
+        "Full bearing.004",
+        "Full bearing.005"
+      ],
+      "reachable_by_triangle_contact": 115,
+      "detached": []
+    },
+    "2": {
+      "closed_editable_members": 14,
+      "triangles": 168,
+      "ground": [
+        "Full bearing.006",
+        "Full bearing.007",
+        "Full bearing.008"
+      ],
+      "reachable_by_triangle_contact": 14,
+      "detached": []
+    }
+  }
+}

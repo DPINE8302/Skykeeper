@@ -9,3 +9,7 @@ Family-05 stone water channels and Sheet-07 aqueduct service references. The con
 - BRG-12 • 3 × 1.5 × 0.3 m canal lining. Place the +Z dressed wet face inward on each side by rotation, repeat along the channel on 3 m centres and check seams, support and outside maintenance space.
 
 Do not change any live level, terrain, water, foundations or placement. Native adoption and grades belong to CORE.
+
+## 2026-12-15 18:25 UTC · Dry mate and reimport
+
+Both original candidates passed Blender reimport and packed source reopen. The first lining pass had a missing corner ray in the top 2 mm. Keeping the step cut but squaring off the last coping arris restored all 14,017 wet-face hits per level. The registered lip sits on 120 mm test packers in the fixture, its approach flush with SK-34’s sill to within 0.95 mm on the sample. Centre crest is 80 mm higher. No flow simulation, site, terrain or closure assertions. Context views, service evidence, restorable archive and PR preparing.

@@ -1,0 +1,201 @@
+{
+  "id": "BRG-12",
+  "editor": "4.3.2",
+  "units": "RH glTF +Y up +Z toward terminal, metres",
+  "purpose": "Rigid geometry reimport, not Unity, fluid simulation or placement.",
+  "LOD0": {
+    "file": "BRG-12.glb",
+    "sha256": "d71c607a23b10adadc27b97b6c03e82d6e55e30c28c4a86ed60ad295b190067c",
+    "XYZ": [
+      3.0,
+      1.5,
+      0.3
+    ],
+    "limits": [
+      [
+        -1.5,
+        0.0,
+        -0.15
+      ],
+      [
+        1.5,
+        1.5,
+        0.15
+      ]
+    ],
+    "triangles": 3488,
+    "images": 3,
+    "materials": 1,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "uv0_texels_per_m_mean": 512.0,
+    "zero_area_faces": 0,
+    "zero_area_uv": 0,
+    "external_files": 0,
+    "sockets": {
+      "SOCKET_COPING_L": [
+        -1.5,
+        1.5,
+        -0.0
+      ],
+      "SOCKET_COPING_R": [
+        1.5,
+        1.5,
+        -0.0
+      ],
+      "SOCKET_REPAIR": [
+        -0.5,
+        0.84,
+        -0.149
+      ],
+      "SOCKET_SEAT_L": [
+        -1.5,
+        0.0,
+        -0.0
+      ],
+      "SOCKET_SEAT_R": [
+        1.5,
+        0.0,
+        -0.0
+      ],
+      "SOCKET_WET_L": [
+        -1.5,
+        0.4,
+        0.15
+      ],
+      "SOCKET_WET_R": [
+        1.5,
+        0.4,
+        0.15
+      ]
+    },
+    "bearing_contacts": 1445,
+    "lined_face": {
+      "rays": 14017,
+      "low_face": 0.15,
+      "min_z": 0.1232,
+      "max_z": 0.15
+    }
+  },
+  "LOD1": {
+    "file": "BRG-12_LOD1.glb",
+    "sha256": "2df82e8b44e7363d590001c6989dfa284b9c188982258e074d4ad4532294413d",
+    "XYZ": [
+      3.0,
+      1.5,
+      0.3
+    ],
+    "limits": [
+      [
+        -1.5,
+        0.0,
+        -0.15
+      ],
+      [
+        1.5,
+        1.5,
+        0.15
+      ]
+    ],
+    "triangles": 484,
+    "images": 3,
+    "materials": 1,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "uv0_texels_per_m_mean": 512.0,
+    "zero_area_faces": 0,
+    "zero_area_uv": 0,
+    "external_files": 0,
+    "sockets": {},
+    "bearing_contacts": 1445,
+    "lined_face": {
+      "rays": 14017,
+      "low_face": 0.15,
+      "min_z": 0.1232,
+      "max_z": 0.15
+    }
+  },
+  "LOD2": {
+    "file": "BRG-12_LOD2.glb",
+    "sha256": "45ed149c88575b2d9f025446f0dad1ab495e84a412f906c732c64b530b127ea7",
+    "XYZ": [
+      3.0,
+      1.5,
+      0.3
+    ],
+    "limits": [
+      [
+        -1.5,
+        0.0,
+        -0.15
+      ],
+      [
+        1.5,
+        1.5,
+        0.15
+      ]
+    ],
+    "triangles": 56,
+    "images": 3,
+    "materials": 1,
+    "attributes": [
+      "COLOR_0",
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "uv0_texels_per_m_mean": 512.0,
+    "zero_area_faces": 0,
+    "zero_area_uv": 0,
+    "external_files": 0,
+    "sockets": {},
+    "bearing_contacts": 1445,
+    "lined_face": {
+      "rays": 14017,
+      "low_face": 0.15,
+      "min_z": 0.126,
+      "max_z": 0.15
+    }
+  },
+  "collider": {
+    "file": "BRG-12_Collision.glb",
+    "sha256": "81be7533c66e663a074bf476fe1c2f539bf32b38fe6913326ee031c071d51661",
+    "XYZ": [
+      3.0,
+      1.5,
+      0.3
+    ],
+    "limits": [
+      [
+        -1.5,
+        0.0,
+        -0.15
+      ],
+      [
+        1.5,
+        1.5,
+        0.15
+      ]
+    ],
+    "triangles": 12,
+    "sockets": {},
+    "bearing_contacts": 1445,
+    "lined_face": {
+      "rays": 14017,
+      "low_face": 0.15,
+      "min_z": 0.15,
+      "max_z": 0.15
+    }
+  }
+}

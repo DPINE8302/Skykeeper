@@ -1,0 +1,38 @@
+{
+  "id": "BRG-12",
+  "editor": "4.3.2",
+  "packed": [
+    "Span_base.png",
+    "Span_normal.png",
+    "Span_orm.png"
+  ],
+  "lod": {
+    "0": {
+      "closed_editable_members": 93,
+      "triangles": 3488,
+      "ground": [
+        "Haunch"
+      ],
+      "reachable_by_triangle_contact": 93,
+      "detached": []
+    },
+    "1": {
+      "closed_editable_members": 37,
+      "triangles": 484,
+      "ground": [
+        "Haunch.001"
+      ],
+      "reachable_by_triangle_contact": 37,
+      "detached": []
+    },
+    "2": {
+      "closed_editable_members": 3,
+      "triangles": 56,
+      "ground": [
+        "Haunch.002"
+      ],
+      "reachable_by_triangle_contact": 3,
+      "detached": []
+    }
+  }
+}

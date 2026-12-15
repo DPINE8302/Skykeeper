@@ -1,0 +1,16 @@
+{
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "width": 960,
+        "height": 540,
+        "avg_frame_rate": "24/1",
+        "duration": "14.000000",
+        "nb_read_frames": "336"
+      }
+    ]
+  },
+  "method": "Per-frame transforms from reopened Blender rig at 24 fps, projected LOD0 GLB triangles including frozen reference bay(s), texture and static local diffuse approximation. Not native playback."
+}

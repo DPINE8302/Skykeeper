@@ -1,0 +1,89 @@
+{
+  "sources": [
+    {
+      "file": "AGR-04_LOD0.blend",
+      "meshes": 6,
+      "packedMapCount": 9
+    },
+    {
+      "file": "AGR-04_LOD1.blend",
+      "meshes": 6,
+      "packedMapCount": 8
+    },
+    {
+      "file": "AGR-04_LOD2.blend",
+      "meshes": 5,
+      "packedMapCount": 6
+    },
+    {
+      "file": "LMP-01_LOD0.blend",
+      "meshes": 7,
+      "packedMapCount": 6
+    },
+    {
+      "file": "LMP-01_LOD1.blend",
+      "meshes": 7,
+      "packedMapCount": 6
+    },
+    {
+      "file": "LMP-01_LOD2.blend",
+      "meshes": 5,
+      "packedMapCount": 3
+    },
+    {
+      "file": "Proof-Bench.blend",
+      "meshes": 14,
+      "packedMapCount": 15
+    }
+  ],
+  "bench": [
+    {
+      "lod": 0,
+      "feet": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lampSurface": 0.823,
+      "slide": {
+        "travel_m": 0.294,
+        "samples": 99,
+        "drawerFrameHits": [],
+        "openFrontProjection_m": 0.643
+      }
+    },
+    {
+      "lod": 1,
+      "feet": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lampSurface": 0.823,
+      "slide": {
+        "travel_m": 0.294,
+        "samples": 99,
+        "drawerFrameHits": [],
+        "openFrontProjection_m": 0.64231
+      }
+    },
+    {
+      "lod": 2,
+      "feet": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lampSurface": 0.823,
+      "slide": {
+        "travel_m": 0.294,
+        "samples": 99,
+        "drawerFrameHits": [],
+        "openFrontProjection_m": 0.632
+      }
+    }
+  ]
+}

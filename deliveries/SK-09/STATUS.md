@@ -6,3 +6,6 @@ AGR-04 grafting bench and LMP-01 oil lantern for L-02. Confirm imagery, art stan
 
 ### First readback · 17:11 UTC
 AGR-04, LMP-01 exported and reopened at target dimensions across all three LODs. [Worktop and open drawer](review/BenchStudy.jpg) · [bench/wire](review/AGR-04.jpg) · [lamp/wire](review/LMP-01.jpg). 99 drawer positions checked against pine trestles and the work surface with no intersection. Flame node pivot coincides with the wick socket; emissive material preserved on import. Next: interaction demo, clearance and fixture QA, then web handoff. Confirmed past SK-03 browser receipt on #3 is separate from SK-09.
+
+### Motion and clearance · 17:18 UTC
+[Proxy route](review/Route.svg) • [dimensions](review/circulation.json) • [scale](review/Scale.jpg) • [LOD](review/LOD.jpg) • [material maps](review/Materials.jpg). 2,118 static placements, minimum extra clearance 0.156 m above a 0.30 m radius. Drawer clear at 99 positions per LOD; all seven .blend sources reopened with packed images; lamp and drawer timed interaction read back at all 96 frames. Twelve GLBs including the optional atlas set, all reimported; exactly two unique props. No room or native approval. Final contextual render and versioned packaging follow.

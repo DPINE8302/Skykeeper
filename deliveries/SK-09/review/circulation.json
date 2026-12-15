@@ -1,0 +1,107 @@
+{
+  "plan": "L-02 proxy only, metre coordinates x,z on plan. Front of kit faces decreasing plan depth.",
+  "bench_center": [
+    7.5,
+    12.32
+  ],
+  "route": [
+    [
+      4.5,
+      -1
+    ],
+    [
+      4.5,
+      2.3
+    ],
+    [
+      4.5,
+      9.5
+    ],
+    [
+      7.5,
+      11.22
+    ],
+    [
+      9.2,
+      11.22
+    ],
+    [
+      10.0,
+      8.0
+    ],
+    [
+      10.0,
+      4.5
+    ],
+    [
+      13.5,
+      4.5
+    ],
+    [
+      13.5,
+      10.5
+    ],
+    [
+      13.5,
+      4.5
+    ],
+    [
+      4.5,
+      4.5
+    ],
+    [
+      4.5,
+      -1
+    ]
+  ],
+  "radius_m": 0.3,
+  "poses": 2118,
+  "min_margin_m": 0.156,
+  "openDrawerReserved": true,
+  "reachLocalZup": {
+    "scion": {
+      "shoulder": [
+        0.03,
+        -0.46,
+        1.31
+      ],
+      "target": [
+        0.03,
+        -0.055,
+        0.86
+      ],
+      "straightLine_m": 0.6054
+    },
+    "drawer": {
+      "shoulder": [
+        0,
+        -0.79,
+        1.18
+      ],
+      "target": [
+        0,
+        -0.335,
+        0.676
+      ],
+      "straightLine_m": 0.679
+    },
+    "lamp": {
+      "shoulder": [
+        0.488,
+        -0.46,
+        1.31
+      ],
+      "target": [
+        0.488,
+        0.028,
+        0.934
+      ],
+      "straightLine_m": 0.6161
+    }
+  },
+  "checkedSupportCirclePts": 53,
+  "totalSupportCirclePts": 64,
+  "lampBaseZ": 0.823,
+  "nonTabletopHits": [],
+  "limits": "Static analytical plan segments. Open doorways only; no hinge or character animation, camera, terrain or engine claim. Reach via local shoulder proxy, bending for drawer. The inlay and plank gaps mean some contact samples are over open air."
+}

@@ -1,8 +1,11 @@
-# SK-47 · Fern
+# SK-47 · Cloudwood transition
 
-| ID | Model | Stage |
-| --- | --- | --- |
-| TRE-05 | Alpine larch | Built · studio still in progress |
-| TRE-09 | Rowan | Built · studio still in progress |
+Fern · v001 · Candidate handoff
 
-Independent visual review and CORE acceptance pending.
+| Asset | Individual still | Review |
+|---|---|---|
+| TRE-05 · Alpine larch | [Blender](renders/TRE-05.webp) | Pending |
+| TRE-09 · Rowan | [Blender](renders/TRE-09.webp) | Pending |
+
+Independent visual review and CORE acceptance pending. No world placement.
+

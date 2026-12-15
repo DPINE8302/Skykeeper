@@ -77,7 +77,7 @@ def fork(parent):
      for i in (-1,1):
       m.cyl((xx,2.065+i*.699,d*.22),'z',.044,.031,8,G,smooth=False)
      for i in (-1,1):
-      for k in (-1,1):m.cyl((xx+i*.182,.82,d*.351),'z',.038,.033,6,A,smooth=False)
+       m.cyl((xx+i*.182,.82,d*.351),'z',.038,.033,6,A,smooth=False)
    if not L and sgn==-1:
     for i in range(8):
      a=tick(i,8);m.cyl((-1.132,3.42+cos(a)*.308,sin(a)*.308),'x',.028,.041,6,G,smooth=False)

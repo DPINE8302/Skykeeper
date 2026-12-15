@@ -29,3 +29,9 @@ OPT-04 2 × 2 × 2 m, 8,416 / 2,496 / 1,184 triangles. The removable lens and gu
 ![Receiver](preview/04-beauty.jpg)
 
 [OPT-02 wire](preview/02-wire.jpg) · [OPT-04 wire](preview/04-wire.jpg) · [Readback](qa/reimport.json) · [Sightlines](qa/path.json)
+
+## 17:02 UTC · final offline geometry gate
+
+A byte-level audit removed eight coincident bolt shells from OPT-02; its measured LOD0 count is now **12,492**. No other LOD count changed. [Final dimensions and geometry](qa/audit.json) and [test report](README.md) supersede the older checkpoint. Nine visible GLBs have zero missing images, zero open or coincident edges in the per-mesh positional weld audit, zero degenerate triangles, zero rejected normals and zero rejected tangents. Fourteen labelled proxy meshes, including two triggers, reopened separately. All 38 sampled elevations cleared the checked frame proxies. [Views](preview/views.jpg) · [Material tiles and scale](preview/family.jpg) · [Collision test](qa/proxies.json). Context render and remote receipt pending.
+
+![Front / side / rear by ID](preview/views.jpg)

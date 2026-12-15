@@ -76,4 +76,4 @@ if 'hero' in mode or 'walk' in mode:
  if size>1200:
   bpy.ops.file.pack_all()
   bpy.ops.wm.save_as_mainfile(filepath=str(D/'source'/'Sunspire-Review.blend'),compress=True)
-bpy.ops.render.render(write_still=True)
+if 'save-only' not in args:bpy.ops.render.render(write_still=True)

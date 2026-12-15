@@ -20,3 +20,11 @@ Reference stack: Family-09 (waxing and waning discs, geared openwork and an enam
 | AST-10 | 320 × 300 × 80 mm | 9,988 / 4,200 / 744 | Authored. Open index now frames rather than obscures the numeral. 41 recessed ticks, 1.45 mm deep on LOD0/1. |
 
 Avoided a coplanar hub and cut the dial's third level back from 2,320 triangles. Rebuilt sextant braces at their shared centre edge. No inter-group triangle contacts over 360 poses per export; this samples the arm through −40°…+40° and independent control through all integer angles. No continuous or native claim. Next: instrument-scale approach, context, ZIP and handoff.
+
+## 17:35 UTC • Inspection and approach
+
+[Moon dial views](preview/AST-05-views.jpg) · [Sextant views](preview/AST-10-views.jpg) · [Player scale and magnified readouts](preview/scale.jpg) · [Motion excerpt](preview/motion.jpg).
+
+The reopened fixture places the interaction points within 564 mm / 449 mm of the proposed standing line (horizontal, equal height). The counter is tighter than the instruments: 41 mm spare to a radius 320 mm body. [Measured positions](qa/stage.json). No native character test.
+
+[Visual support calculation](qa/support.json): all parent triangles separated against ideal rotational envelopes. Minimum lower bounds approximately 3 mm at the dial and 1 mm at the sextant. [Instructions, remaining work and test limitations](README.md). Both original masters and the review scene [opened independently](qa/source-check.json). No CORE acceptance or upload claim.

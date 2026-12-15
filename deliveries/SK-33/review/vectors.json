@@ -1,0 +1,86 @@
+[
+  {
+    "file": "out/HOM-02_LOD0.glb",
+    "sampledVertices": 4496,
+    "maxUnitOrOrthogonalityError": 8.514523506164551e-05,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 2488
+  },
+  {
+    "file": "out/HOM-02_LOD1.glb",
+    "sampledVertices": 1022,
+    "maxUnitOrOrthogonalityError": 4.696846008300781e-05,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 502
+  },
+  {
+    "file": "out/HOM-02_LOD2.glb",
+    "sampledVertices": 360,
+    "maxUnitOrOrthogonalityError": 4.011392593383789e-05,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 180
+  },
+  {
+    "file": "out/KIT-02_LOD0.glb",
+    "sampledVertices": 4639,
+    "maxUnitOrOrthogonalityError": 0.00010774657130241394,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 2380
+  },
+  {
+    "file": "out/KIT-02_LOD1.glb",
+    "sampledVertices": 1136,
+    "maxUnitOrOrthogonalityError": 9.986758232116699e-05,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 616
+  },
+  {
+    "file": "out/KIT-02_LOD2.glb",
+    "sampledVertices": 353,
+    "maxUnitOrOrthogonalityError": 7.502734661102295e-05,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 204
+  },
+  {
+    "file": "out/atlas/HOM-02_LOD0.glb",
+    "sampledVertices": 4648,
+    "maxUnitOrOrthogonalityError": 8.514523506164551e-05,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 2488
+  },
+  {
+    "file": "out/atlas/HOM-02_LOD1.glb",
+    "sampledVertices": 1050,
+    "maxUnitOrOrthogonalityError": 4.696846008300781e-05,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 502
+  },
+  {
+    "file": "out/atlas/HOM-02_LOD2.glb",
+    "sampledVertices": 372,
+    "maxUnitOrOrthogonalityError": 4.011392593383789e-05,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 180
+  },
+  {
+    "file": "out/atlas/KIT-02_LOD0.glb",
+    "sampledVertices": 5665,
+    "maxUnitOrOrthogonalityError": 0.00010774657130241394,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 2380
+  },
+  {
+    "file": "out/atlas/KIT-02_LOD1.glb",
+    "sampledVertices": 1406,
+    "maxUnitOrOrthogonalityError": 9.986758232116699e-05,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 616
+  },
+  {
+    "file": "out/atlas/KIT-02_LOD2.glb",
+    "sampledVertices": 446,
+    "maxUnitOrOrthogonalityError": 7.502734661102295e-05,
+    "collapsedTexcoordTriangles": 0,
+    "negativeUVDeterminants": 204
+  }
+]

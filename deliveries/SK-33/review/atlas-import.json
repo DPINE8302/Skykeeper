@@ -1,0 +1,56 @@
+[
+  {
+    "file": "HOM-02_LOD0.glb",
+    "triangles": 2528,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK33_Bakehouse_PBR"
+    ],
+    "sha256": "3d521fe984d1ae48c5848812d2954e0b9d6037bd5c6cd0f953e02ebd97e42f38"
+  },
+  {
+    "file": "HOM-02_LOD1.glb",
+    "triangles": 516,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK33_Bakehouse_PBR"
+    ],
+    "sha256": "ea2d687fa103215b98b005b04a9f732c7a19f59b9e3bf3b191b4fb12b1af0a9a"
+  },
+  {
+    "file": "HOM-02_LOD2.glb",
+    "triangles": 180,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK33_Bakehouse_PBR"
+    ],
+    "sha256": "a38fdf92c73aeb00ecee837189a2ddcbb9b4fd12568f3539aad0fcfb19b7e0a2"
+  },
+  {
+    "file": "KIT-02_LOD0.glb",
+    "triangles": 2660,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK33_Bakehouse_PBR"
+    ],
+    "sha256": "5b0f1a76f00a2f768d50f610b8a7de6bb4becb26faef2ec0f815ecb9a29ef62c"
+  },
+  {
+    "file": "KIT-02_LOD1.glb",
+    "triangles": 680,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK33_Bakehouse_PBR"
+    ],
+    "sha256": "9d068e3fae26e65f6f53e23b77d5dcbc7707472c530b3c470223085145f25dfd"
+  },
+  {
+    "file": "KIT-02_LOD2.glb",
+    "triangles": 204,
+    "maxVertexError": 0.0,
+    "materials": [
+      "SK33_Bakehouse_PBR"
+    ],
+    "sha256": "d8a5b85363dfe551a8bfb26259f042529ad87bb9045be6a766a3ede8517fcd34"
+  }
+]

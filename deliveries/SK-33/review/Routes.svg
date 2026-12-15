@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="860" viewBox="0 0 640 860"><rect width="640" height="860" fill="#0e3039"/><g font-family="sans-serif" fill="#ffe7bf">
+<text x="40" y="49" font-size="26">L-08   /   Bread counter route</text>
+<text x="40" y="79" font-size="16">Oven in blue   •   Lid sweep in red   •   Walking width in mint</text>
+<text x="40" y="130" font-size="19">L-08   /   Oven room to supply and repair   /   proxy</text>
+<rect x="40" y="160" width="525" height="600" fill="#f4e6c9"/>
+<rect x="420.0" y="472.5" width="79.99999999999999" height="102.49999999999999" fill="#dcb688"/>
+<rect x="356.25" y="720.0" width="42.499999999999986" height="42.50000000000001" fill="#dcb688"/>
+<rect x="56.25" y="344.99999999999994" width="42.50000000000001" height="42.50000000000003" fill="#dcb688"/>
+<rect x="187.5" y="251.24999999999994" width="42.499999999999986" height="42.50000000000007" fill="#dcb688"/>
+<rect x="356.25" y="720.0" width="4.999999999999982" height="42.50000000000001" fill="#70513b"/>
+<rect x="56.25" y="344.99999999999994" width="4.999999999999999" height="42.50000000000003" fill="#70513b"/>
+<rect x="187.5" y="288.74999999999994" width="42.499999999999986" height="5.000000000000071" fill="#70513b"/>
+<path d="M 40.00,760.00 L 358.75,760.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 396.25,760.00 L 565.00,760.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 40.00,160.00 L 565.00,160.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 40.00,760.00 L 40.00,160.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 565.00,760.00 L 565.00,160.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 40.00,385.00 L 58.75,385.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 96.25,385.00 L 115.00,385.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 115.00,385.00 L 190.00,385.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 190.00,385.00 L 265.00,385.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 265.00,385.00 L 340.00,385.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 340.00,385.00 L 415.00,385.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 415.00,385.00 L 490.00,385.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 490.00,385.00 L 565.00,385.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 190.00,385.00 L 190.00,310.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 190.00,310.00 L 190.00,291.25" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 190.00,253.75 L 190.00,235.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 190.00,235.00 L 190.00,160.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<rect x="272.5" y="388.0" width="59.999999999999964" height="45.000000000000014" fill="#214b8d"/>
+<rect x="278.5" y="422.0" width="21.05000000000001" height="9.499999999999975" fill="#bb5630"/>
+<polyline points="377.50,785.00 377.50,525.62 308.00,525.62 308.00,444.50 289.02,444.50 246.75,444.50 246.75,472.50 77.50,472.50 77.50,272.50 238.00,272.50 77.50,272.50 77.50,472.50 246.75,472.50 377.50,472.50 377.50,785.00" stroke="#75baad" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="377.50,785.00 377.50,525.62 308.00,525.62 308.00,444.50 289.02,444.50 246.75,444.50 246.75,472.50 77.50,472.50 77.50,272.50 238.00,272.50 77.50,272.50 77.50,472.50 246.75,472.50 377.50,472.50 377.50,785.00" stroke="#0f4c53" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="40" y="835" font-size="16">4021 samples per LOD  /  R 0.30 m  /  0.160 m spare</text>
+</g></svg>

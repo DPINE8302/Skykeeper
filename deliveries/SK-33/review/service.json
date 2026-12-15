@@ -1,0 +1,44 @@
+{
+  "stats": [
+    {
+      "lod": 0,
+      "jarContactVertices": 224,
+      "parkedContactVertices": 196,
+      "sweepSamples": 164,
+      "jarHits": 0,
+      "ovenHits": 0,
+      "closedRimAngles": 144,
+      "minRimWidthM": 0.0184,
+      "handleProbeRadiusM": 0.014,
+      "breadSteps": 113,
+      "breadHits": 0
+    },
+    {
+      "lod": 1,
+      "jarContactVertices": 48,
+      "parkedContactVertices": 48,
+      "sweepSamples": 164,
+      "jarHits": 0,
+      "ovenHits": 0,
+      "closedRimAngles": 144,
+      "minRimWidthM": 0.02,
+      "handleProbeRadiusM": 0.014,
+      "breadSteps": 113,
+      "breadHits": 0
+    },
+    {
+      "lod": 2,
+      "jarContactVertices": 24,
+      "parkedContactVertices": 24,
+      "sweepSamples": 164,
+      "jarHits": 0,
+      "ovenHits": 0,
+      "closedRimAngles": 144,
+      "minRimWidthM": 0.0252,
+      "handleProbeRadiusM": 0.014,
+      "breadSteps": 113,
+      "breadHits": 0
+    }
+  ],
+  "scope": "Imported triangles; boot and parked lid support at 0.925 m; BVH excludes only positive separation samples; open bread envelope mathematical only. Rim width at radial 0.4 mm spacing."
+}

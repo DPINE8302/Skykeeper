@@ -1,0 +1,281 @@
+{
+  "instances": 12,
+  "models": {
+    "TRE-04_LOD0": {
+      "pinnedAtBase": 75,
+      "peakGroundMotion_m": 0,
+      "offlinePhases": 24,
+      "peakDryRunSway_m": 0.077583,
+      "fullSwayPad_m": 0.0782,
+      "slopeDegrees": [
+        -18,
+        -9,
+        0,
+        9,
+        18
+      ],
+      "minimumFaceDotPostFit": 0.753737,
+      "minimumGroundGap_m": 0.0
+    },
+    "TRE-04_LOD1": {
+      "pinnedAtBase": 38,
+      "peakGroundMotion_m": 0,
+      "offlinePhases": 24,
+      "peakDryRunSway_m": 0.077583,
+      "fullSwayPad_m": 0.0782,
+      "slopeDegrees": [
+        -18,
+        -9,
+        0,
+        9,
+        18
+      ],
+      "minimumFaceDotPostFit": 0.951057,
+      "minimumGroundGap_m": 0.0
+    },
+    "TRE-04_LOD2": {
+      "pinnedAtBase": 12,
+      "peakGroundMotion_m": 0,
+      "offlinePhases": 24,
+      "peakDryRunSway_m": 0.077583,
+      "fullSwayPad_m": 0.0782,
+      "slopeDegrees": [
+        -18,
+        -9,
+        0,
+        9,
+        18
+      ],
+      "minimumFaceDotPostFit": 0.951057,
+      "minimumGroundGap_m": 0.0
+    },
+    "TRE-08_LOD0": {
+      "pinnedAtBase": 66,
+      "peakGroundMotion_m": 0,
+      "offlinePhases": 24,
+      "peakDryRunSway_m": 0.05542,
+      "fullSwayPad_m": 0.05542,
+      "slopeDegrees": [
+        -18,
+        -9,
+        0,
+        9,
+        18
+      ],
+      "minimumFaceDotPostFit": 0.948609,
+      "minimumGroundGap_m": 0.0
+    },
+    "TRE-08_LOD1": {
+      "pinnedAtBase": 29,
+      "peakGroundMotion_m": 0,
+      "offlinePhases": 24,
+      "peakDryRunSway_m": 0.05542,
+      "fullSwayPad_m": 0.05542,
+      "slopeDegrees": [
+        -18,
+        -9,
+        0,
+        9,
+        18
+      ],
+      "minimumFaceDotPostFit": 0.951057,
+      "minimumGroundGap_m": 0.0
+    },
+    "TRE-08_LOD2": {
+      "pinnedAtBase": 10,
+      "peakGroundMotion_m": 0,
+      "offlinePhases": 24,
+      "peakDryRunSway_m": 0.03825,
+      "fullSwayPad_m": 0.03825,
+      "slopeDegrees": [
+        -18,
+        -9,
+        0,
+        9,
+        18
+      ],
+      "minimumFaceDotPostFit": 0.951057,
+      "minimumGroundGap_m": 0.0
+    }
+  },
+  "stand": "neutral Z-up authoring; local lower-tree fit only",
+  "slope": 18,
+  "length_m": 37.6,
+  "pathWidth_m": 2,
+  "minimumWindPaddedGap_m": {
+    "route": 2.80492,
+    "door": 2.88387,
+    "ladder": 2.05957
+  },
+  "minimumWindPaddedCrownGap_m": 1.23721,
+  "placements": [
+    {
+      "asset": "TRE-04_LOD0",
+      "root": [
+        -6.52,
+        -15.76,
+        1.32242
+      ],
+      "yaw_rad": -0.09482,
+      "gaps_m": {
+        "route": 2.84115,
+        "door": 12.09546,
+        "ladder": 10.1144
+      }
+    },
+    {
+      "asset": "TRE-08_LOD0",
+      "root": [
+        -6.85259,
+        -9.61,
+        1.43049
+      ],
+      "yaw_rad": -0.53482,
+      "gaps_m": {
+        "route": 3.79824,
+        "door": 7.13722,
+        "ladder": 6.74364
+      }
+    },
+    {
+      "asset": "TRE-04_LOD1",
+      "root": [
+        -6.38186,
+        -3.46,
+        1.27754
+      ],
+      "yaw_rad": -1.14482,
+      "gaps_m": {
+        "route": 2.88387,
+        "door": 2.88387,
+        "ladder": 5.10387
+      }
+    },
+    {
+      "asset": "TRE-08_LOD1",
+      "root": [
+        -6.24479,
+        2.69,
+        1.233
+      ],
+      "yaw_rad": -1.75482,
+      "gaps_m": {
+        "route": 3.18769,
+        "door": 3.18769,
+        "ladder": 6.74359
+      }
+    },
+    {
+      "asset": "TRE-04_LOD2",
+      "root": [
+        -6.77245,
+        8.84,
+        1.40445
+      ],
+      "yaw_rad": -2.36482,
+      "gaps_m": {
+        "route": 3.10766,
+        "door": 5.77086,
+        "ladder": 11.03406
+      }
+    },
+    {
+      "asset": "TRE-08_LOD2",
+      "root": [
+        -6.69035,
+        14.99,
+        1.37777
+      ],
+      "yaw_rad": -2.97482,
+      "gaps_m": {
+        "route": 3.56315,
+        "door": 12.09537,
+        "ladder": 17.35079
+      }
+    },
+    {
+      "asset": "TRE-08_LOD0",
+      "root": [
+        6.72305,
+        -15.0,
+        1.3884
+      ],
+      "yaw_rad": 0.15513,
+      "gaps_m": {
+        "route": 3.61672,
+        "door": 12.25148,
+        "ladder": 9.08451
+      }
+    },
+    {
+      "asset": "TRE-04_LOD0",
+      "root": [
+        6.7446,
+        -8.85,
+        1.3954
+      ],
+      "yaw_rad": 0.59513,
+      "gaps_m": {
+        "route": 3.02293,
+        "door": 5.75841,
+        "ladder": 2.76153
+      }
+    },
+    {
+      "asset": "TRE-08_LOD1",
+      "root": [
+        6.22366,
+        -2.7,
+        1.22614
+      ],
+      "yaw_rad": 1.20513,
+      "gaps_m": {
+        "route": 3.07957,
+        "door": 3.07957,
+        "ladder": 2.05957
+      }
+    },
+    {
+      "asset": "TRE-04_LOD1",
+      "root": [
+        6.41849,
+        3.45,
+        1.28944
+      ],
+      "yaw_rad": 1.81513,
+      "gaps_m": {
+        "route": 3.03145,
+        "door": 3.03145,
+        "ladder": 4.71198
+      }
+    },
+    {
+      "asset": "TRE-08_LOD2",
+      "root": [
+        6.8585,
+        9.6,
+        1.43241
+      ],
+      "yaw_rad": 2.42513,
+      "gaps_m": {
+        "route": 3.70402,
+        "door": 7.12229,
+        "ladder": 11.20944
+      }
+    },
+    {
+      "asset": "TRE-04_LOD2",
+      "root": [
+        6.48091,
+        15.75,
+        1.30972
+      ],
+      "yaw_rad": 3.03513,
+      "gaps_m": {
+        "route": 2.80492,
+        "door": 12.06086,
+        "ladder": 16.62626
+      }
+    }
+  ]
+}

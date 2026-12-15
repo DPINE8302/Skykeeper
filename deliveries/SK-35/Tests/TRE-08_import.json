@@ -1,0 +1,87 @@
+{
+  "blender": "4.3.2",
+  "records": {
+    "TRE-08_LOD0": {
+      "dimensionsXYZ_m": [
+        4.0,
+        5.0,
+        4.0
+      ],
+      "triangles": 4738,
+      "packedMaps": [
+        "MAT-20_coppice",
+        "MAT-17_fan",
+        "MAT-20_nut"
+      ],
+      "materials": [
+        "MAT-20_coppice",
+        "MAT-17_fan",
+        "MAT-20_nut"
+      ],
+      "uv": [
+        "UVMap",
+        "UVMap.001"
+      ],
+      "minFaceArea": 1.5986490325303748e-05,
+      "identityTRS": true,
+      "windRange": [
+        0.0,
+        0.652
+      ]
+    },
+    "TRE-08_LOD1": {
+      "dimensionsXYZ_m": [
+        4.0,
+        5.0,
+        4.0
+      ],
+      "triangles": 984,
+      "packedMaps": [
+        "MAT-20_coppice",
+        "MAT-17_fan",
+        "MAT-20_nut"
+      ],
+      "materials": [
+        "MAT-20_coppice",
+        "MAT-17_fan",
+        "MAT-20_nut"
+      ],
+      "uv": [
+        "UVMap",
+        "UVMap.001"
+      ],
+      "minFaceArea": 1.817435804696288e-05,
+      "identityTRS": true,
+      "windRange": [
+        0.0,
+        0.652
+      ]
+    },
+    "TRE-08_LOD2": {
+      "dimensionsXYZ_m": [
+        4.0,
+        5.0,
+        4.0
+      ],
+      "triangles": 160,
+      "packedMaps": [
+        "MAT-20_coppice",
+        "MAT-17_farleaf"
+      ],
+      "materials": [
+        "MAT-20_coppice",
+        "MAT-17_farleaf"
+      ],
+      "uv": [
+        "UVMap",
+        "UVMap.001"
+      ],
+      "minFaceArea": 0.00012637724285013974,
+      "identityTRS": true,
+      "windRange": [
+        0.0,
+        0.45
+      ]
+    }
+  }
+}

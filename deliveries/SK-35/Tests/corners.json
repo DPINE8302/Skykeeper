@@ -1,0 +1,44 @@
+{
+  "TRE-04_LOD0": {
+    "comparedCornerCount": 14970,
+    "positionUV0UV1CornerSignaturesEqual": true,
+    "quantum": 1e-05,
+    "maximumLinearColourError": 0.00443655252456665,
+    "colourStorage": "BYTE_COLOR"
+  },
+  "TRE-04_LOD1": {
+    "comparedCornerCount": 2988,
+    "positionUV0UV1CornerSignaturesEqual": true,
+    "quantum": 1e-05,
+    "maximumLinearColourError": 0.00443655252456665,
+    "colourStorage": "BYTE_COLOR"
+  },
+  "TRE-04_LOD2": {
+    "comparedCornerCount": 480,
+    "positionUV0UV1CornerSignaturesEqual": true,
+    "quantum": 1e-05,
+    "maximumLinearColourError": 0.004208803176879883,
+    "colourStorage": "BYTE_COLOR"
+  },
+  "TRE-08_LOD0": {
+    "comparedCornerCount": 14214,
+    "positionUV0UV1CornerSignaturesEqual": true,
+    "quantum": 1e-05,
+    "maximumLinearColourError": 0.004456281661987305,
+    "colourStorage": "BYTE_COLOR"
+  },
+  "TRE-08_LOD1": {
+    "comparedCornerCount": 2952,
+    "positionUV0UV1CornerSignaturesEqual": true,
+    "quantum": 1e-05,
+    "maximumLinearColourError": 0.004160463809967041,
+    "colourStorage": "BYTE_COLOR"
+  },
+  "TRE-08_LOD2": {
+    "comparedCornerCount": 480,
+    "positionUV0UV1CornerSignaturesEqual": true,
+    "quantum": 1e-05,
+    "maximumLinearColourError": 0.0036815404891967773,
+    "colourStorage": "BYTE_COLOR"
+  }
+}

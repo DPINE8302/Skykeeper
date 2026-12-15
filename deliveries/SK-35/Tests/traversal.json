@@ -1,0 +1,40 @@
+{
+  "approach": "swept AABBs over entire 36.4 m incl radius at both ends against full-sway bounds",
+  "eyeRadius": 0.075,
+  "eyeHeight": 1.62,
+  "bodyHeight": 1.8,
+  "bodyRadius": 0.32,
+  "result": [
+    {
+      "name": "body",
+      "laneX": -0.64,
+      "clearanceLowerBound_m": 2.88115
+    },
+    {
+      "name": "eye",
+      "laneX": -0.64,
+      "clearanceLowerBound_m": 3.12615
+    },
+    {
+      "name": "body",
+      "laneX": 0,
+      "clearanceLowerBound_m": 3.48492
+    },
+    {
+      "name": "eye",
+      "laneX": 0,
+      "clearanceLowerBound_m": 3.72992
+    },
+    {
+      "name": "body",
+      "laneX": 0.64,
+      "clearanceLowerBound_m": 2.84492
+    },
+    {
+      "name": "eye",
+      "laneX": 0.64,
+      "clearanceLowerBound_m": 3.08992
+    }
+  ],
+  "engine": "not tested"
+}

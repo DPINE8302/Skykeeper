@@ -1,0 +1,17 @@
+{
+  "Maps/MAT-17_fan.png": "ea323d140f3799f53a82b7c1891fdb30a38a4b5299e62e0614f05a78c057af90",
+  "Maps/MAT-17_farleaf.png": "b12b97405ee239ec7249f9f2ff48f1b6421f9db4674c7b2122fa629471eda662",
+  "Maps/MAT-17_herring.png": "e9edd03bc61e3ece063a992493f085cb9852a0c6fbf349b309dc49ec9660c2f0",
+  "Maps/MAT-20_cone.png": "6b98e55e01b7685e041641cccba0a921324500a90f70d1c34e473950121e1acb",
+  "Maps/MAT-20_coppice.png": "53a231d6e2a3d0496b2492b29cb073d80c9bc07d27a893c5ba13975ba8508ffb",
+  "Maps/MAT-20_nut.png": "a325f8187d64c1802728ba4074311404aeef2e1c4455bcaccbe4ce8b11cc79fc",
+  "Maps/MAT-20_trunk.png": "24bcad05a90a9da93557eda5cf64dc81e236ec75f0fddfd9c619b1eae5ee2c17",
+  "Models/TRE-04_LOD0.glb": "6cfad1521e88fa8d9caf48da7e79c3a18c1cfa976faef3ee8a2675072618c6b3",
+  "Models/TRE-04_LOD1.glb": "d53f07e576480b1e2b419503209d0304a601fa315d8b1f24b9579e68715eb7ab",
+  "Models/TRE-04_LOD2.glb": "e1198bcab64eb1b5eb158ff380415345ed98e9260606eb660020db934cb91bb7",
+  "Models/TRE-08_LOD0.glb": "058d8cfda220744f33b05de8f51f2ee010ecc7c82b5340e9872b5e0a05876f92",
+  "Models/TRE-08_LOD1.glb": "a0844f5c9ddc4e8baffbbdce8d38a7024a6d5094eef199efe85fce9f39f24492",
+  "Models/TRE-08_LOD2.glb": "e75567ec616b824ea5d1afc00869ce95cc392e913ab224305d0f2f7d6aa57fb7",
+  "Tests/geometry.json": "4384d6ef7454fe5c75618f26c6d7758763b1e2bf878c2df0ffad42a21f153957",
+  "Tests/banks.json": "9c85211373020364b0231a8ad37106d2a0915ee2f543212d6c7c8323dbda301c"
+}

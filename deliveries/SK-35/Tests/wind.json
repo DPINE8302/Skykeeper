@@ -1,0 +1,134 @@
+{
+  "TRE-04_LOD0": {
+    "phases": 12,
+    "amplitude_m": 0.085,
+    "triangleContactIncludingCards": true,
+    "parts": 288,
+    "disconnected": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "opaqueEdgeDefects": 0,
+    "native": "not tested"
+  },
+  "TRE-04_LOD1": {
+    "phases": 12,
+    "amplitude_m": 0.085,
+    "triangleContactIncludingCards": true,
+    "parts": 152,
+    "disconnected": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "opaqueEdgeDefects": 0,
+    "native": "not tested"
+  },
+  "TRE-04_LOD2": {
+    "phases": 12,
+    "amplitude_m": 0.085,
+    "triangleContactIncludingCards": true,
+    "parts": 61,
+    "disconnected": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "opaqueEdgeDefects": 0,
+    "native": "not tested"
+  },
+  "TRE-08_LOD0": {
+    "phases": 12,
+    "amplitude_m": 0.085,
+    "triangleContactIncludingCards": true,
+    "parts": 242,
+    "disconnected": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "opaqueEdgeDefects": 0,
+    "native": "not tested"
+  },
+  "TRE-08_LOD1": {
+    "phases": 12,
+    "amplitude_m": 0.085,
+    "triangleContactIncludingCards": true,
+    "parts": 231,
+    "disconnected": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "opaqueEdgeDefects": 0,
+    "native": "not tested"
+  },
+  "TRE-08_LOD2": {
+    "phases": 12,
+    "amplitude_m": 0.085,
+    "triangleContactIncludingCards": true,
+    "parts": 41,
+    "disconnected": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "opaqueEdgeDefects": 0,
+    "native": "not tested"
+  }
+}

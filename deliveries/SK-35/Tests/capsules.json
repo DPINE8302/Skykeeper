@@ -1,0 +1,110 @@
+{
+  "TRE-04_LOD0": {
+    "recipe": {
+      "radius": 0.35,
+      "height": 3.96,
+      "center": [
+        0,
+        1.98,
+        0
+      ],
+      "axis": "+Y"
+    },
+    "standingWoodSectionSamples": 36,
+    "minimumIntersectionDepth_m": 0.061512,
+    "ground_m": 0.0,
+    "radialPlayerTests": 64,
+    "playerRadius_m": 0.32,
+    "native": "pending"
+  },
+  "TRE-04_LOD1": {
+    "recipe": {
+      "radius": 0.35,
+      "height": 3.96,
+      "center": [
+        0,
+        1.98,
+        0
+      ],
+      "axis": "+Y"
+    },
+    "standingWoodSectionSamples": 36,
+    "minimumIntersectionDepth_m": 0.020975,
+    "ground_m": 0.0,
+    "radialPlayerTests": 64,
+    "playerRadius_m": 0.32,
+    "native": "pending"
+  },
+  "TRE-04_LOD2": {
+    "recipe": {
+      "radius": 0.35,
+      "height": 3.96,
+      "center": [
+        0,
+        1.98,
+        0
+      ],
+      "axis": "+Y"
+    },
+    "standingWoodSectionSamples": 36,
+    "minimumIntersectionDepth_m": 0.072815,
+    "ground_m": 0.0,
+    "radialPlayerTests": 64,
+    "playerRadius_m": 0.32,
+    "native": "pending"
+  },
+  "TRE-08_LOD0": {
+    "recipe": {
+      "radius": 0.35,
+      "height": 2.29,
+      "center": [
+        0,
+        1.145,
+        0
+      ],
+      "axis": "+Y"
+    },
+    "standingWoodSectionSamples": 36,
+    "minimumIntersectionDepth_m": 0.238778,
+    "ground_m": 0.0,
+    "radialPlayerTests": 64,
+    "playerRadius_m": 0.32,
+    "native": "pending"
+  },
+  "TRE-08_LOD1": {
+    "recipe": {
+      "radius": 0.35,
+      "height": 2.29,
+      "center": [
+        0,
+        1.145,
+        0
+      ],
+      "axis": "+Y"
+    },
+    "standingWoodSectionSamples": 36,
+    "minimumIntersectionDepth_m": 0.224982,
+    "ground_m": 0.0,
+    "radialPlayerTests": 64,
+    "playerRadius_m": 0.32,
+    "native": "pending"
+  },
+  "TRE-08_LOD2": {
+    "recipe": {
+      "radius": 0.35,
+      "height": 2.29,
+      "center": [
+        0,
+        1.145,
+        0
+      ],
+      "axis": "+Y"
+    },
+    "standingWoodSectionSamples": 36,
+    "minimumIntersectionDepth_m": 0.224952,
+    "ground_m": 0.0,
+    "radialPlayerTests": 64,
+    "playerRadius_m": 0.32,
+    "native": "pending"
+  }
+}

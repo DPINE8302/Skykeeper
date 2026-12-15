@@ -1,0 +1,44 @@
+{
+  "FLR2-07_LOD0": {
+    "comparedCornerCount": 14010,
+    "positionUV0UV1CornerSignaturesEqual": true,
+    "quantum": 1e-05,
+    "maximumLinearColourError": 0.004467010498046875,
+    "colourStorage": "BYTE_COLOR"
+  },
+  "FLR2-07_LOD1": {
+    "comparedCornerCount": 2982,
+    "positionUV0UV1CornerSignaturesEqual": true,
+    "quantum": 1e-05,
+    "maximumLinearColourError": 0.004348576068878174,
+    "colourStorage": "BYTE_COLOR"
+  },
+  "FLR2-07_LOD2": {
+    "comparedCornerCount": 468,
+    "positionUV0UV1CornerSignaturesEqual": true,
+    "quantum": 1e-05,
+    "maximumLinearColourError": 0.00415569543838501,
+    "colourStorage": "BYTE_COLOR"
+  },
+  "FLR2-08_LOD0": {
+    "comparedCornerCount": 12276,
+    "positionUV0UV1CornerSignaturesEqual": true,
+    "quantum": 1e-05,
+    "maximumLinearColourError": 0.004467010498046875,
+    "colourStorage": "BYTE_COLOR"
+  },
+  "FLR2-08_LOD1": {
+    "comparedCornerCount": 2670,
+    "positionUV0UV1CornerSignaturesEqual": true,
+    "quantum": 1e-05,
+    "maximumLinearColourError": 0.0043253302574157715,
+    "colourStorage": "BYTE_COLOR"
+  },
+  "FLR2-08_LOD2": {
+    "comparedCornerCount": 468,
+    "positionUV0UV1CornerSignaturesEqual": true,
+    "quantum": 1e-05,
+    "maximumLinearColourError": 0.00415569543838501,
+    "colourStorage": "BYTE_COLOR"
+  }
+}

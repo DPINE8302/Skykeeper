@@ -5,3 +5,9 @@ Claim: FLR2-07 ivy curtain 2 × 3 × .35 m, MAT-17 and FLR2-08 wisteria 3 × 3 �
 
 ## Ivy first import 
 [Cycles](Ivy.jpg) · [Wire](Ivy-wire.jpg) · [Master QA](Tests/FLR2-07_import.json). 4,670 / 994 / 156 triangles. Twelve hanging runners, 268 individually bent leaves in LOD0, three locked mortar anchors. Wisteria and shared clearance pending.
+
+## Two measured candidates
+[Showcase](Preview/SK-41_Showcase.jpg) · [Ivy wire](Preview/FLR2-07_wire.jpg) · [Wisteria wire](Preview/FLR2-08_wire.jpg) · [Pigments](Preview/Pigments.jpg) · [Clearance](Preview/GroundWind.jpg) · [Angles](Preview/FourViews.jpg) · [Near to far](Preview/LODs.jpg).
+
+[Measured imports](Tests/geometry.json): 4,670 / 994 / 156 and 4,092 / 890 / 156. Fixed hanging bell UV direction, lightened tips and reduced mid-level losses by restoring the rope of young stems. [Whole triangle wind study](Tests/wind.json): twelve phases; root and rear pads rigid. [Bench rays](Tests/contacts.json): 180 grout contacts, 166 foot samples, 1,521 clear openings rays. [Sweep](Tests/banks.json): 18 protected volumes; 10 m through each 1.50 × 2.40 doorway in three bays. No world or Unity acceptance implied.
+

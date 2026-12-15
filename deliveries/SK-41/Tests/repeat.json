@@ -1,0 +1,18 @@
+{
+  "Maps/MAT-17_ivy.png": "2e3d083943322ac1ca0de72bd73985b2248368a33aff05863619e5aebd893fff",
+  "Maps/MAT-17_ivyfar.png": "d52fc27871ba36e030799ef6db706862fc732a32da72652389de73c2c93959eb",
+  "Maps/MAT-17_leaf.png": "ae1a491e77243bb11369d9d4b37dd8e30847f5dc0ff251f1e43f73d93a61ad59",
+  "Maps/MAT-18_bells.png": "76a52a4f7440355e1e861064aa37e1c6bfb0050143566f56ae7d9bb0122d13db",
+  "Maps/MAT-18_bloom.png": "43e2708e4e86b98e426ac5587899c6a8c473cb0db4faef77699e9afafc62adc4",
+  "Maps/MAT-18_wisfar.png": "b6a57f052e451491c1040b63ff5989cb838dcd4afc70e2c293868ac812d04836",
+  "Maps/MAT-20_cane.png": "4de7ae696b104ed649e10cb3860f5c6f3533c41c4664a9f13d39e22af84ad864",
+  "Maps/MAT-20_pad.png": "1b05082875b69131baaadf2fd14dec373c069d723d111e9639a55d6f35345852",
+  "Models/FLR2-07_LOD0.glb": "a3c4df0260dc8a3f9482cca455aa8590d8374e80edbd3a272734d166d714b80d",
+  "Models/FLR2-07_LOD1.glb": "c7a867aadc131497765ade05b11c50b0477d6754c509b8f8175522941ddea6e5",
+  "Models/FLR2-07_LOD2.glb": "f4efc3ed958bbad216804409d67256f28f2375b9990f8888c7e28972c4f706da",
+  "Models/FLR2-08_LOD0.glb": "edb1bfdbeee556b9a4937df2d8ed7cf14d969dba1bba6e34b00f822bd62d4fe9",
+  "Models/FLR2-08_LOD1.glb": "e42e681bbe90b05f203a29becb41fbfbdfc21e444e8ced585e35c1b824a45ad1",
+  "Models/FLR2-08_LOD2.glb": "68cf2b9e78d99fa5eb8cb6adf0c5d6df4275c8fe5e953566df33e1679fdad3da",
+  "Tests/geometry.json": "b05436cb0cd88686d6dbb367df56a956ae62847b3c2d6442e75436c1824857ed",
+  "Tests/banks.json": "c26e675a81a00b20b2b5aa4f4a6e7ad13e74e66cd0e65fd2e065e6127909b701"
+}

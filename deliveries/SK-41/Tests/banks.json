@@ -1,0 +1,519 @@
+{
+  "models": {
+    "FLR2-07_LOD0": {
+      "origin": [
+        -4.7,
+        -0.083,
+        0
+      ],
+      "slope": 18,
+      "probes": [
+        {
+          "angle": -18,
+          "minNormalDot": 0.951057,
+          "groundErrorMax": 0.0
+        },
+        {
+          "angle": -9,
+          "minNormalDot": 0.987688,
+          "groundErrorMax": 0.0
+        },
+        {
+          "angle": 0,
+          "minNormalDot": 1.0,
+          "groundErrorMax": 0.0
+        },
+        {
+          "angle": 9,
+          "minNormalDot": 0.987688,
+          "groundErrorMax": 0.0
+        },
+        {
+          "angle": 18,
+          "minNormalDot": 0.951057,
+          "groundErrorMax": 0.0
+        }
+      ],
+      "sha256": "a3c4df0260dc8a3f9482cca455aa8590d8374e80edbd3a272734d166d714b80d",
+      "peakGroundMotion_m": 0.0,
+      "groundVerts": 50,
+      "wallContactVerts": 42,
+      "maxPadShiftVsNear_m": 0.0,
+      "holdfastsXYZ_glTF": [
+        [
+          -0.07064333089865964,
+          0.4996168150374671,
+          -0.083
+        ],
+        [
+          0.11585165713580658,
+          1.4996849681144904,
+          -0.083
+        ],
+        [
+          -0.09784340431143695,
+          2.499693956728934,
+          -0.083
+        ]
+      ]
+    },
+    "FLR2-08_LOD0": {
+      "origin": [
+        4.2,
+        -0.156,
+        0
+      ],
+      "slope": 18,
+      "probes": [
+        {
+          "angle": -18,
+          "minNormalDot": 0.951057,
+          "groundErrorMax": 0.0
+        },
+        {
+          "angle": -9,
+          "minNormalDot": 0.987688,
+          "groundErrorMax": 0.0
+        },
+        {
+          "angle": 0,
+          "minNormalDot": 1.0,
+          "groundErrorMax": 0.0
+        },
+        {
+          "angle": 9,
+          "minNormalDot": 0.987688,
+          "groundErrorMax": 0.0
+        },
+        {
+          "angle": 18,
+          "minNormalDot": 0.951057,
+          "groundErrorMax": 0.0
+        }
+      ],
+      "sha256": "edb1bfdbeee556b9a4937df2d8ed7cf14d969dba1bba6e34b00f822bd62d4fe9",
+      "peakGroundMotion_m": 0.0,
+      "groundVerts": 56,
+      "wallContactVerts": 42,
+      "maxPadShiftVsNear_m": 0.0,
+      "holdfastsXYZ_glTF": [
+        [
+          0.09401200254501342,
+          0.4996168150374671,
+          -0.156
+        ],
+        [
+          -0.12727389792159371,
+          1.4996849681144904,
+          -0.156
+        ],
+        [
+          0.06946292512094746,
+          2.499693956728934,
+          -0.156
+        ]
+      ]
+    },
+    "FLR2-07_LOD1": {
+      "origin": [
+        -19.7,
+        -0.083,
+        0
+      ],
+      "slope": 9,
+      "probes": [
+        {
+          "angle": -18,
+          "minNormalDot": 0.951057,
+          "groundErrorMax": 0.0
+        },
+        {
+          "angle": -9,
+          "minNormalDot": 0.987688,
+          "groundErrorMax": 0.0
+        },
+        {
+          "angle": 0,
+          "minNormalDot": 1.0,
+          "groundErrorMax": 0.0
+        },
+        {
+          "angle": 9,
+          "minNormalDot": 0.987688,
+          "groundErrorMax": 0.0
+        },
+        {
+          "angle": 18,
+          "minNormalDot": 0.951057,
+          "groundErrorMax": 0.0
+        }
+      ],
+      "sha256": "c7a867aadc131497765ade05b11c50b0477d6754c509b8f8175522941ddea6e5",
+      "peakGroundMotion_m": 0.0,
+      "groundVerts": 10,
+      "wallContactVerts": 24,
+      "maxPadShiftVsNear_m": 0.00016,
+      "holdfastsXYZ_glTF": [
+        [
+          -0.07054567701592496,
+          0.49961681503746713,
+          -0.083
+        ],
+        [
+          0.11569150947577073,
+          1.4996849681144904,
+          -0.083
+        ],
+        [
+          -0.09770815037862485,
+          2.4996939567289336,
+          -0.083
+        ]
+      ]
+    },
+    "FLR2-08_LOD1": {
+      "origin": [
+        -10.8,
+        -0.156,
+        0
+      ],
+      "slope": 9,
+      "probes": [
+        {
+          "angle": -18,
+          "minNormalDot": 0.951057,
+          "groundErrorMax": 0.0
+        },
+        {
+          "angle": -9,
+          "minNormalDot": 0.987688,
+          "groundErrorMax": 0.0
+        },
+        {
+          "angle": 0,
+          "minNormalDot": 1.0,
+          "groundErrorMax": 0.0
+        },
+        {
+          "angle": 9,
+          "minNormalDot": 0.987688,
+          "groundErrorMax": 0.0
+        },
+        {
+          "angle": 18,
+          "minNormalDot": 0.951057,
+          "groundErrorMax": 0.0
+        }
+      ],
+      "sha256": "e42e681bbe90b05f203a29becb41fbfbdfc21e444e8ced585e35c1b824a45ad1",
+      "peakGroundMotion_m": 0.0,
+      "groundVerts": 34,
+      "wallContactVerts": 24,
+      "maxPadShiftVsNear_m": 0.002208,
+      "holdfastsXYZ_glTF": [
+        [
+          0.09564264502956395,
+          0.49961681503746713,
+          -0.156
+        ],
+        [
+          -0.12948146950295564,
+          1.4996849681144904,
+          -0.156
+        ],
+        [
+          0.07066776273462486,
+          2.4996939567289336,
+          -0.156
+        ]
+      ]
+    },
+    "FLR2-07_LOD2": {
+      "origin": [
+        10.3,
+        -0.083,
+        0
+      ],
+      "slope": 0,
+      "probes": [
+        {
+          "angle": -18,
+          "minNormalDot": 0.951057,
+          "groundErrorMax": 0.0
+        },
+        {
+          "angle": -9,
+          "minNormalDot": 0.987688,
+          "groundErrorMax": 0.0
+        },
+        {
+          "angle": 0,
+          "minNormalDot": 1.0,
+          "groundErrorMax": 0.0
+        },
+        {
+          "angle": 9,
+          "minNormalDot": 0.987688,
+          "groundErrorMax": 0.0
+        },
+        {
+          "angle": 18,
+          "minNormalDot": 0.951057,
+          "groundErrorMax": 0.0
+        }
+      ],
+      "sha256": "f4efc3ed958bbad216804409d67256f28f2375b9990f8888c7e28972c4f706da",
+      "peakGroundMotion_m": 0.0,
+      "groundVerts": 8,
+      "wallContactVerts": 24,
+      "maxPadShiftVsNear_m": 0.02077,
+      "holdfastsXYZ_glTF": [
+        [
+          -0.08330859890552085,
+          0.49961681503746713,
+          -0.083
+        ],
+        [
+          0.13662208610621948,
+          1.4996849681144904,
+          -0.083
+        ],
+        [
+          -0.11538522917365535,
+          2.4996939567289336,
+          -0.083
+        ]
+      ]
+    },
+    "FLR2-08_LOD2": {
+      "origin": [
+        19.2,
+        -0.156,
+        0
+      ],
+      "slope": 0,
+      "probes": [
+        {
+          "angle": -18,
+          "minNormalDot": 0.951057,
+          "groundErrorMax": 0.0
+        },
+        {
+          "angle": -9,
+          "minNormalDot": 0.987688,
+          "groundErrorMax": 0.0
+        },
+        {
+          "angle": 0,
+          "minNormalDot": 1.0,
+          "groundErrorMax": 0.0
+        },
+        {
+          "angle": 9,
+          "minNormalDot": 0.987688,
+          "groundErrorMax": 0.0
+        },
+        {
+          "angle": 18,
+          "minNormalDot": 0.951057,
+          "groundErrorMax": 0.0
+        }
+      ],
+      "sha256": "68cf2b9e78d99fa5eb8cb6adf0c5d6df4275c8fe5e953566df33e1679fdad3da",
+      "peakGroundMotion_m": 0.0,
+      "groundVerts": 8,
+      "wallContactVerts": 24,
+      "maxPadShiftVsNear_m": 0.013104,
+      "holdfastsXYZ_glTF": [
+        [
+          0.10369140315464224,
+          0.49961681503746713,
+          -0.156
+        ],
+        [
+          -0.14037791668283917,
+          1.4996849681144904,
+          -0.156
+        ],
+        [
+          0.07661477234854341,
+          2.4996939567289336,
+          -0.156
+        ]
+      ]
+    }
+  },
+  "instances": 6,
+  "minimumWindPaddedGap_m": {
+    "route": 2.457346,
+    "door": 2.707346,
+    "window": 0.357346,
+    "bed": 0.157346,
+    "bayEdge": 0.959662
+  },
+  "sweeps": [
+    {
+      "lod": 0,
+      "dx": -0.35,
+      "radius": 0.32,
+      "top": 1.8,
+      "doorSideGap": 0.08,
+      "headGap": 0.6,
+      "length": 10.0
+    },
+    {
+      "lod": 0,
+      "dx": -0.35,
+      "radius": 0.075,
+      "top": 1.695,
+      "doorSideGap": 0.325,
+      "headGap": 0.705,
+      "length": 10.0
+    },
+    {
+      "lod": 0,
+      "dx": 0,
+      "radius": 0.32,
+      "top": 1.8,
+      "doorSideGap": 0.43,
+      "headGap": 0.6,
+      "length": 10.0
+    },
+    {
+      "lod": 0,
+      "dx": 0,
+      "radius": 0.075,
+      "top": 1.695,
+      "doorSideGap": 0.675,
+      "headGap": 0.705,
+      "length": 10.0
+    },
+    {
+      "lod": 0,
+      "dx": 0.35,
+      "radius": 0.32,
+      "top": 1.8,
+      "doorSideGap": 0.08,
+      "headGap": 0.6,
+      "length": 10.0
+    },
+    {
+      "lod": 0,
+      "dx": 0.35,
+      "radius": 0.075,
+      "top": 1.695,
+      "doorSideGap": 0.325,
+      "headGap": 0.705,
+      "length": 10.0
+    },
+    {
+      "lod": 1,
+      "dx": -0.35,
+      "radius": 0.32,
+      "top": 1.8,
+      "doorSideGap": 0.08,
+      "headGap": 0.6,
+      "length": 10.0
+    },
+    {
+      "lod": 1,
+      "dx": -0.35,
+      "radius": 0.075,
+      "top": 1.695,
+      "doorSideGap": 0.325,
+      "headGap": 0.705,
+      "length": 10.0
+    },
+    {
+      "lod": 1,
+      "dx": 0,
+      "radius": 0.32,
+      "top": 1.8,
+      "doorSideGap": 0.43,
+      "headGap": 0.6,
+      "length": 10.0
+    },
+    {
+      "lod": 1,
+      "dx": 0,
+      "radius": 0.075,
+      "top": 1.695,
+      "doorSideGap": 0.675,
+      "headGap": 0.705,
+      "length": 10.0
+    },
+    {
+      "lod": 1,
+      "dx": 0.35,
+      "radius": 0.32,
+      "top": 1.8,
+      "doorSideGap": 0.08,
+      "headGap": 0.6,
+      "length": 10.0
+    },
+    {
+      "lod": 1,
+      "dx": 0.35,
+      "radius": 0.075,
+      "top": 1.695,
+      "doorSideGap": 0.325,
+      "headGap": 0.705,
+      "length": 10.0
+    },
+    {
+      "lod": 2,
+      "dx": -0.35,
+      "radius": 0.32,
+      "top": 1.8,
+      "doorSideGap": 0.08,
+      "headGap": 0.6,
+      "length": 10.0
+    },
+    {
+      "lod": 2,
+      "dx": -0.35,
+      "radius": 0.075,
+      "top": 1.695,
+      "doorSideGap": 0.325,
+      "headGap": 0.705,
+      "length": 10.0
+    },
+    {
+      "lod": 2,
+      "dx": 0,
+      "radius": 0.32,
+      "top": 1.8,
+      "doorSideGap": 0.43,
+      "headGap": 0.6,
+      "length": 10.0
+    },
+    {
+      "lod": 2,
+      "dx": 0,
+      "radius": 0.075,
+      "top": 1.695,
+      "doorSideGap": 0.675,
+      "headGap": 0.705,
+      "length": 10.0
+    },
+    {
+      "lod": 2,
+      "dx": 0.35,
+      "radius": 0.32,
+      "top": 1.8,
+      "doorSideGap": 0.08,
+      "headGap": 0.6,
+      "length": 10.0
+    },
+    {
+      "lod": 2,
+      "dx": 0.35,
+      "radius": 0.075,
+      "top": 1.695,
+      "doorSideGap": 0.325,
+      "headGap": 0.705,
+      "length": 10.0
+    }
+  ],
+  "method": "Swept enclosing boxes y -8 to +2; spans [-.75,.75] x [0,2.40]. Exterior 2 m lane. Independent amplitude bound per vertex, whole triangles, rest wall, no Unity results."
+}

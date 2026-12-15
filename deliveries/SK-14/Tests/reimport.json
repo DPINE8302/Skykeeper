@@ -1,0 +1,504 @@
+{
+  "app": "4.3.2",
+  "axis_witness_xyz": [
+    0.271,
+    1.129,
+    0.653
+  ],
+  "axis_witness_roundtrip": true,
+  "models": {
+    "ROF-01_LOD0.glb": {
+      "sha256": "e25f223999322de3bfa4e5679ef399207cd14cd5973f2769fa7678f84c4ab3dd",
+      "bytes": 1857952,
+      "xyz": [
+        [
+          0.0,
+          3.0
+        ],
+        [
+          0.0,
+          1.5
+        ],
+        [
+          -0.0,
+          3.0
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 9664,
+      "budget": 12000,
+      "renderMeshes": 3,
+      "materials": [
+        "MAT-06 Terracotta"
+      ],
+      "embedded_images": [
+        "MAT-06_BaseColor",
+        "MAT-06_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Pitch"
+      ]
+    },
+    "ROF-01_LOD1.glb": {
+      "sha256": "e6f0ac487c0561de9d65c9e1a36ac5ff49d8f15cf842d8077b822bb7db89c114",
+      "bytes": 1022404,
+      "xyz": [
+        [
+          0.0,
+          3.0
+        ],
+        [
+          0.0,
+          1.5
+        ],
+        [
+          -0.0,
+          3.0
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 3232,
+      "budget": 5000,
+      "renderMeshes": 2,
+      "materials": [
+        "MAT-06 Terracotta"
+      ],
+      "embedded_images": [
+        "MAT-06_BaseColor",
+        "MAT-06_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Pitch"
+      ]
+    },
+    "ROF-01_LOD2.glb": {
+      "sha256": "b476dd2a57d31eee13c023860f07e70a9ca5480fb240470ea2da963c54a43175",
+      "bytes": 751396,
+      "xyz": [
+        [
+          0.0,
+          3.0
+        ],
+        [
+          0.0,
+          1.5
+        ],
+        [
+          -0.0,
+          3.0
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 476,
+      "budget": 1000,
+      "renderMeshes": 2,
+      "materials": [
+        "MAT-06 Terracotta"
+      ],
+      "embedded_images": [
+        "MAT-06_BaseColor",
+        "MAT-06_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Pitch"
+      ]
+    },
+    "ROF-02_LOD0.glb": {
+      "sha256": "d6b0fae27d6f0484be14e31b27070dd1cc77d895f99fb393a2286d425b2dac19",
+      "bytes": 1743356,
+      "xyz": [
+        [
+          0.0,
+          3.0
+        ],
+        [
+          0.0,
+          0.25
+        ],
+        [
+          -0.2,
+          0.2
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 6856,
+      "budget": 12000,
+      "renderMeshes": 5,
+      "materials": [
+        "MAT-03 Lapis tile",
+        "MAT-04 Brushed brass",
+        "MAT-06 Terracotta"
+      ],
+      "embedded_images": [
+        "MAT-03_BaseColor",
+        "MAT-03_Normal",
+        "MAT-04_BaseColor",
+        "MAT-04_Normal",
+        "MAT-06_BaseColor",
+        "MAT-06_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Ridge"
+      ]
+    },
+    "ROF-02_LOD1.glb": {
+      "sha256": "ade7f68031a9c9ef4f0b4c9b707fe918e021a1ad63026bdb5c00f6865481cbb1",
+      "bytes": 1104308,
+      "xyz": [
+        [
+          0.0,
+          3.0
+        ],
+        [
+          0.0,
+          0.25
+        ],
+        [
+          -0.2,
+          0.2
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 1928,
+      "budget": 5000,
+      "renderMeshes": 5,
+      "materials": [
+        "MAT-03 Lapis tile",
+        "MAT-04 Brushed brass",
+        "MAT-06 Terracotta"
+      ],
+      "embedded_images": [
+        "MAT-03_BaseColor",
+        "MAT-03_Normal",
+        "MAT-04_BaseColor",
+        "MAT-04_Normal",
+        "MAT-06_BaseColor",
+        "MAT-06_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Ridge"
+      ]
+    },
+    "ROF-02_LOD2.glb": {
+      "sha256": "f34e841fef11338eb0108dfc4d530a6de4eb66a7caf391127b3da79a8968282f",
+      "bytes": 776284,
+      "xyz": [
+        [
+          0.0,
+          3.0
+        ],
+        [
+          0.0,
+          0.25
+        ],
+        [
+          -0.2,
+          0.2
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 764,
+      "budget": 1000,
+      "renderMeshes": 3,
+      "materials": [
+        "MAT-06 Terracotta"
+      ],
+      "embedded_images": [
+        "MAT-06_BaseColor",
+        "MAT-06_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Ridge"
+      ]
+    },
+    "ROF-06_LOD0.glb": {
+      "sha256": "0e4f887c8f426116b5cb3c23c1a20adfa8266135e61329ed86a3d5e1a65226c8",
+      "bytes": 4603928,
+      "xyz": [
+        [
+          0.0,
+          3.0
+        ],
+        [
+          0.0,
+          1.5
+        ],
+        [
+          -0.15,
+          0.15
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 2580,
+      "budget": 12000,
+      "renderMeshes": 9,
+      "materials": [
+        "MAT-01 Ivory ashlar",
+        "MAT-03 Lapis tile",
+        "MAT-04 Brushed brass",
+        "MAT-06 Terracotta",
+        "MAT-32 Plaster"
+      ],
+      "embedded_images": [
+        "MAT-01_BaseColor",
+        "MAT-01_Normal",
+        "MAT-03_BaseColor",
+        "MAT-03_Normal",
+        "MAT-04_BaseColor",
+        "MAT-04_Normal",
+        "MAT-06_BaseColor",
+        "MAT-06_Normal",
+        "MAT-32_BaseColor",
+        "MAT-32_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Gable"
+      ]
+    },
+    "ROF-06_LOD1.glb": {
+      "sha256": "86c2863033f7f01b4cd64a6cb61ae7323a2b1542a8dd37cd5aa2278a63eae79f",
+      "bytes": 4426016,
+      "xyz": [
+        [
+          0.0,
+          3.0
+        ],
+        [
+          0.0,
+          1.5
+        ],
+        [
+          -0.15,
+          0.15
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 1044,
+      "budget": 5000,
+      "renderMeshes": 9,
+      "materials": [
+        "MAT-01 Ivory ashlar",
+        "MAT-03 Lapis tile",
+        "MAT-04 Brushed brass",
+        "MAT-06 Terracotta",
+        "MAT-32 Plaster"
+      ],
+      "embedded_images": [
+        "MAT-01_BaseColor",
+        "MAT-01_Normal",
+        "MAT-03_BaseColor",
+        "MAT-03_Normal",
+        "MAT-04_BaseColor",
+        "MAT-04_Normal",
+        "MAT-06_BaseColor",
+        "MAT-06_Normal",
+        "MAT-32_BaseColor",
+        "MAT-32_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Gable"
+      ]
+    },
+    "ROF-06_LOD2.glb": {
+      "sha256": "60ed5128a67516003e84cd84ed1996980c13ff30987fb8ea036a389e2be61907",
+      "bytes": 4344704,
+      "xyz": [
+        [
+          0.0,
+          3.0
+        ],
+        [
+          0.0,
+          1.5
+        ],
+        [
+          -0.15,
+          0.15
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 348,
+      "budget": 1000,
+      "renderMeshes": 7,
+      "materials": [
+        "MAT-01 Ivory ashlar",
+        "MAT-03 Lapis tile",
+        "MAT-04 Brushed brass",
+        "MAT-06 Terracotta",
+        "MAT-32 Plaster"
+      ],
+      "embedded_images": [
+        "MAT-01_BaseColor",
+        "MAT-01_Normal",
+        "MAT-03_BaseColor",
+        "MAT-03_Normal",
+        "MAT-04_BaseColor",
+        "MAT-04_Normal",
+        "MAT-06_BaseColor",
+        "MAT-06_Normal",
+        "MAT-32_BaseColor",
+        "MAT-32_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Gable"
+      ]
+    },
+    "ROF-07_LOD0.glb": {
+      "sha256": "ec61a89eb0214a425d3f22e61fa9fa15d73ff66c79918117fa5f7e1c49d5be34",
+      "bytes": 1733024,
+      "xyz": [
+        [
+          0.0,
+          3.0
+        ],
+        [
+          0.0,
+          0.25
+        ],
+        [
+          -0.125,
+          0.125
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 6668,
+      "budget": 12000,
+      "renderMeshes": 4,
+      "materials": [
+        "MAT-03 Lapis tile",
+        "MAT-04 Brushed brass",
+        "MAT-06 Terracotta"
+      ],
+      "embedded_images": [
+        "MAT-03_BaseColor",
+        "MAT-03_Normal",
+        "MAT-04_BaseColor",
+        "MAT-04_Normal",
+        "MAT-06_BaseColor",
+        "MAT-06_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Verge"
+      ]
+    },
+    "ROF-07_LOD1.glb": {
+      "sha256": "6260f88ae7be683a5520c73c65e22c653ccd23c3f28e81b1c72bd55f3c9a3443",
+      "bytes": 1122516,
+      "xyz": [
+        [
+          0.0,
+          3.0
+        ],
+        [
+          0.0,
+          0.25
+        ],
+        [
+          -0.125,
+          0.125
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 2044,
+      "budget": 5000,
+      "renderMeshes": 4,
+      "materials": [
+        "MAT-03 Lapis tile",
+        "MAT-04 Brushed brass",
+        "MAT-06 Terracotta"
+      ],
+      "embedded_images": [
+        "MAT-03_BaseColor",
+        "MAT-03_Normal",
+        "MAT-04_BaseColor",
+        "MAT-04_Normal",
+        "MAT-06_BaseColor",
+        "MAT-06_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Verge"
+      ]
+    },
+    "ROF-07_LOD2.glb": {
+      "sha256": "061e1c4f88b0583fee6cc4c1c3e94e29598815b044232064655cccf6976f724f",
+      "bytes": 762616,
+      "xyz": [
+        [
+          0.0,
+          3.0
+        ],
+        [
+          0.0,
+          0.25
+        ],
+        [
+          -0.125,
+          0.125
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "triangles": 624,
+      "budget": 1000,
+      "renderMeshes": 2,
+      "materials": [
+        "MAT-06 Terracotta"
+      ],
+      "embedded_images": [
+        "MAT-06_BaseColor",
+        "MAT-06_Normal"
+      ],
+      "collider_nodes": [
+        "COL_Verge"
+      ]
+    }
+  },
+  "editable_blends_reopened": 5
+}

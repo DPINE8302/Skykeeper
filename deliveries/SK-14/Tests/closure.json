@@ -1,0 +1,88 @@
+{
+  "method": "Ray coverage and imported-mesh contacts only. Not a rain simulation, code certification, native engine test or span calculation.",
+  "eave": 3.5999,
+  "pitch_deg": 24.22774531795417,
+  "levels": [
+    {
+      "level": 0,
+      "wall_heel_contact_mm": [
+        0.0,
+        0.0999
+      ],
+      "counts": {
+        "skin_grid": 99000,
+        "joint_edges": 3000,
+        "eave_ridge_bands": 5400,
+        "underlay": 5400,
+        "gable_rebate": 3000,
+        "wall_eave_closure": 2400,
+        "bearing_top": 1200,
+        "heel_bottom": 1200,
+        "wall_gable_closure": 600,
+        "floor": 1320,
+        "headroom": 1320
+      },
+      "missing": 0,
+      "clear_prism_positions": 1446,
+      "min_max_underside_m": [
+        3.5999,
+        4.9499
+      ],
+      "minimum_extra_above_183cm": 1.7699
+    },
+    {
+      "level": 1,
+      "wall_heel_contact_mm": [
+        0.0999,
+        0.0999
+      ],
+      "counts": {
+        "skin_grid": 99000,
+        "joint_edges": 3000,
+        "eave_ridge_bands": 5400,
+        "underlay": 5400,
+        "gable_rebate": 3000,
+        "wall_eave_closure": 2400,
+        "bearing_top": 1200,
+        "heel_bottom": 1200,
+        "wall_gable_closure": 600,
+        "floor": 1320,
+        "headroom": 1320
+      },
+      "missing": 0,
+      "clear_prism_positions": 1446,
+      "min_max_underside_m": [
+        3.5999,
+        4.9499
+      ],
+      "minimum_extra_above_183cm": 1.7699
+    },
+    {
+      "level": 2,
+      "wall_heel_contact_mm": [
+        0.0999,
+        0.0999
+      ],
+      "counts": {
+        "skin_grid": 99000,
+        "joint_edges": 3000,
+        "eave_ridge_bands": 5400,
+        "underlay": 5400,
+        "gable_rebate": 3000,
+        "wall_eave_closure": 2400,
+        "bearing_top": 1200,
+        "heel_bottom": 1200,
+        "wall_gable_closure": 600,
+        "floor": 1320,
+        "headroom": 1320
+      },
+      "missing": 0,
+      "clear_prism_positions": 1446,
+      "min_max_underside_m": [
+        3.5999,
+        4.9499
+      ],
+      "minimum_extra_above_183cm": 1.7699
+    }
+  ]
+}

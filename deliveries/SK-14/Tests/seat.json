@@ -1,0 +1,47 @@
+{
+  "method": "positive overlap / negative floating, in vertical section. Ridge shoes intentionally overlap the field. Verge seats coincide on the sloping gable rebate.",
+  "levels": [
+    {
+      "lod": 0,
+      "ridge_onto_field": {
+        "samples": 2400,
+        "minimum_mm": 1.5163,
+        "maximum_mm": 6.0673
+      },
+      "verge_onto_gable": {
+        "samples": 1560,
+        "minimum_mm": -0.0005,
+        "maximum_mm": 0.001
+      },
+      "peak_m": 5.1649
+    },
+    {
+      "lod": 1,
+      "ridge_onto_field": {
+        "samples": 2400,
+        "minimum_mm": 1.5163,
+        "maximum_mm": 6.0673
+      },
+      "verge_onto_gable": {
+        "samples": 1560,
+        "minimum_mm": -0.0005,
+        "maximum_mm": 0.001
+      },
+      "peak_m": 5.1649
+    },
+    {
+      "lod": 2,
+      "ridge_onto_field": {
+        "samples": 2400,
+        "minimum_mm": 1.5163,
+        "maximum_mm": 6.0673
+      },
+      "verge_onto_gable": {
+        "samples": 1560,
+        "minimum_mm": -0.0005,
+        "maximum_mm": 0.001
+      },
+      "peak_m": 5.1649
+    }
+  ]
+}

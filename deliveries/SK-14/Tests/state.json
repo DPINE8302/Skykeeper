@@ -1,0 +1,54 @@
+{
+  "batch": "03",
+  "order": "SK-14",
+  "version": "v001",
+  "owner": "Theo",
+  "consumer": "L-02",
+  "source": "Atlas 1.2",
+  "assets": {
+    "ROF-01": {
+      "status": "clean GLB reimport in Blender 4.3.2",
+      "onedrive": "pending external receipt",
+      "nativeUnity": "pending CORE",
+      "sourceBlendSHA256": "fadd9d63bf63c833dc9919f2415a20c8a0d0cd657600ebce6f717bcc274b2b8c",
+      "files": {
+        "ROF-01_LOD0.glb": "e25f223999322de3bfa4e5679ef399207cd14cd5973f2769fa7678f84c4ab3dd",
+        "ROF-01_LOD1.glb": "e6f0ac487c0561de9d65c9e1a36ac5ff49d8f15cf842d8077b822bb7db89c114",
+        "ROF-01_LOD2.glb": "b476dd2a57d31eee13c023860f07e70a9ca5480fb240470ea2da963c54a43175"
+      }
+    },
+    "ROF-02": {
+      "status": "clean GLB reimport in Blender 4.3.2",
+      "onedrive": "pending external receipt",
+      "nativeUnity": "pending CORE",
+      "sourceBlendSHA256": "e051f3a6246b90848903cd98724c8f1e8f9da92f04d66e9e33627e3530f6521f",
+      "files": {
+        "ROF-02_LOD0.glb": "d6b0fae27d6f0484be14e31b27070dd1cc77d895f99fb393a2286d425b2dac19",
+        "ROF-02_LOD1.glb": "ade7f68031a9c9ef4f0b4c9b707fe918e021a1ad63026bdb5c00f6865481cbb1",
+        "ROF-02_LOD2.glb": "f34e841fef11338eb0108dfc4d530a6de4eb66a7caf391127b3da79a8968282f"
+      }
+    },
+    "ROF-06": {
+      "status": "clean GLB reimport in Blender 4.3.2",
+      "onedrive": "pending external receipt",
+      "nativeUnity": "pending CORE",
+      "sourceBlendSHA256": "a8192c73bcc0fbf7b93150ea20dbf8d187b60849cd53df40d829d81b44e71143",
+      "files": {
+        "ROF-06_LOD0.glb": "0e4f887c8f426116b5cb3c23c1a20adfa8266135e61329ed86a3d5e1a65226c8",
+        "ROF-06_LOD1.glb": "86c2863033f7f01b4cd64a6cb61ae7323a2b1542a8dd37cd5aa2278a63eae79f",
+        "ROF-06_LOD2.glb": "60ed5128a67516003e84cd84ed1996980c13ff30987fb8ea036a389e2be61907"
+      }
+    },
+    "ROF-07": {
+      "status": "clean GLB reimport in Blender 4.3.2",
+      "onedrive": "pending external receipt",
+      "nativeUnity": "pending CORE",
+      "sourceBlendSHA256": "b4161bd6a10378b23454dcc99231d6ba1a105ff447f9b642fa210848aaf7aac8",
+      "files": {
+        "ROF-07_LOD0.glb": "ec61a89eb0214a425d3f22e61fa9fa15d73ff66c79918117fa5f7e1c49d5be34",
+        "ROF-07_LOD1.glb": "6260f88ae7be683a5520c73c65e22c653ccd23c3f28e81b1c72bd55f3c9a3443",
+        "ROF-07_LOD2.glb": "061e1c4f88b0583fee6cc4c1c3e94e29598815b044232064655cccf6976f724f"
+      }
+    }
+  }
+}

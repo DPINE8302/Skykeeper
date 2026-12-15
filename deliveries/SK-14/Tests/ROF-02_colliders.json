@@ -1,0 +1,17 @@
+[
+  {
+    "name": "COL_Ridge",
+    "parent": "ROF-02",
+    "centre": [
+      1.5,
+      0.125,
+      0
+    ],
+    "size": [
+      3,
+      0.25,
+      0.4
+    ],
+    "role": "static"
+  }
+]

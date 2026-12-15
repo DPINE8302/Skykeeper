@@ -1,0 +1,193 @@
+{
+  "level": 0,
+  "sources": {
+    "ROF-01_LOD0.glb": "e25f223999322de3bfa4e5679ef399207cd14cd5973f2769fa7678f84c4ab3dd",
+    "ROF-02_LOD0.glb": "d6b0fae27d6f0484be14e31b27070dd1cc77d895f99fb393a2286d425b2dac19",
+    "ROF-06_LOD0.glb": "0e4f887c8f426116b5cb3c23c1a20adfa8266135e61329ed86a3d5e1a65226c8",
+    "ROF-07_LOD0.glb": "ec61a89eb0214a425d3f22e61fa9fa15d73ff66c79918117fa5f7e1c49d5be34",
+    "WAL-02_LOD0.glb": "ae485a72b2c21bd2f4b16fcf34306cbac36c54db3a74b564469478439a7b7991",
+    "DOR-01_LOD0.glb": "764c9b442103fc8395064c0ca2eda1c981c76f396ea0ed93b56521e9efdc7ebd",
+    "WAL-01_LOD0.glb": "762f40fa47613f4110ac8125103350d5a0ee49b85399eb3e5f6717509fa10c2c",
+    "WAL-03_LOD0.glb": "c974f814ef9d1d53db5295314f122eae30a2ea14ce6687bb3b24a11b0c551f2e",
+    "WIN-01_LOD0.glb": "722b377d4b2226e548a5ce0050fb2e605ebb086a9921e882ddf6e3bdec8b0282",
+    "FLR-01_LOD0.glb": "275d39ba5adfe70d8bde1bd5a48e1dcf869d6228ed74554aaa0d619ee4cd3952"
+  },
+  "placements": [
+    {
+      "part": "ROF-01",
+      "occurrence": "run.A",
+      "origin": [
+        0,
+        3.5999,
+        0
+      ],
+      "yaw_Y": 0,
+      "first_rotate_Z": 0
+    },
+    {
+      "part": "ROF-01",
+      "occurrence": "run.B",
+      "origin": [
+        3,
+        3.5999,
+        6
+      ],
+      "yaw_Y": 180,
+      "first_rotate_Z": 0
+    },
+    {
+      "part": "ROF-02",
+      "occurrence": "ridge",
+      "origin": [
+        0,
+        4.914899999999999,
+        3
+      ],
+      "yaw_Y": 0,
+      "first_rotate_Z": 0
+    },
+    {
+      "part": "ROF-06",
+      "occurrence": "gable.A",
+      "origin": [
+        -0.15,
+        3.5999,
+        0
+      ],
+      "yaw_Y": -90,
+      "first_rotate_Z": 0
+    },
+    {
+      "part": "ROF-07",
+      "occurrence": "verge.A",
+      "origin": [
+        -0.15,
+        3.6816,
+        0.126
+      ],
+      "yaw_Y": -90,
+      "first_rotate_Z": 24.22774531795417
+    },
+    {
+      "part": "ROF-06",
+      "occurrence": "gable.B",
+      "origin": [
+        -0.15,
+        3.5999,
+        6
+      ],
+      "yaw_Y": 90,
+      "first_rotate_Z": 0
+    },
+    {
+      "part": "ROF-07",
+      "occurrence": "verge.B",
+      "origin": [
+        -0.15,
+        3.6816,
+        5.874
+      ],
+      "yaw_Y": 90,
+      "first_rotate_Z": 24.22774531795417
+    },
+    {
+      "part": "WAL-02",
+      "occurrence": "entry",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "yaw_Y": 0,
+      "first_rotate_Z": 0
+    },
+    {
+      "part": "DOR-01",
+      "occurrence": "leaf",
+      "origin": [
+        0.667,
+        0,
+        0.248
+      ],
+      "yaw_Y": 0,
+      "first_rotate_Z": 0
+    },
+    {
+      "part": "WAL-01",
+      "occurrence": "rear",
+      "origin": [
+        3,
+        0,
+        6
+      ],
+      "yaw_Y": 180,
+      "first_rotate_Z": 0
+    },
+    {
+      "part": "WAL-03",
+      "occurrence": "window.0",
+      "origin": [
+        -0.15,
+        0.0,
+        3
+      ],
+      "yaw_Y": 90,
+      "first_rotate_Z": 0
+    },
+    {
+      "part": "WIN-01",
+      "occurrence": "unit.0",
+      "origin": [
+        -0.15,
+        0.85,
+        1.5
+      ],
+      "yaw_Y": 90,
+      "first_rotate_Z": 0
+    },
+    {
+      "part": "FLR-01",
+      "occurrence": "floor.0",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "yaw_Y": 0,
+      "first_rotate_Z": 0
+    },
+    {
+      "part": "WAL-03",
+      "occurrence": "window.1",
+      "origin": [
+        -0.15,
+        0.0,
+        6
+      ],
+      "yaw_Y": 90,
+      "first_rotate_Z": 0
+    },
+    {
+      "part": "WIN-01",
+      "occurrence": "unit.1",
+      "origin": [
+        -0.15,
+        0.85,
+        4.5
+      ],
+      "yaw_Y": 90,
+      "first_rotate_Z": 0
+    },
+    {
+      "part": "FLR-01",
+      "occurrence": "floor.1",
+      "origin": [
+        0,
+        0,
+        3
+      ],
+      "yaw_Y": 0,
+      "first_rotate_Z": 0
+    }
+  ]
+}

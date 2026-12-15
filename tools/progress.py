@@ -111,7 +111,7 @@ def summarize(rows,reviews,time):
         focus=(working or active or group)[-1]
         own=[dict(id=k,built=done,approved=k in approved) for k,(o,done) in current.items() if o['agent']==agent]
         events=signals[agent]
-        lanes.append(dict(focus,firstSignal=min(events,default=0),lastSignal=max(events,default=0),parts=[it['built'] for it in own],ids=[it['id'] for it in own],
+        lanes.append(dict(focus,signals=sorted(events),firstSignal=min(events,default=0),lastSignal=max(events,default=0),parts=[it['built'] for it in own],ids=[it['id'] for it in own],
                           approved=sum(it['approved'] for it in own),
                           reports={k:sum(o['reports'][k] for o in group) for k in focus['reports']},
                           last=max(o['last'] for o in group),

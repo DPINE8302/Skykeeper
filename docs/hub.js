@@ -214,28 +214,45 @@
    const val=k=>Number.isFinite(scenario[k])?scenario[k]:defaults[k]
    const num=x=>Math.round(x).toLocaleString('en-US'),money=x=>'฿'+x.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})
    const stamp=t=>new Date(t*1000).toLocaleString('en-GB',{timeZone:'Asia/Bangkok',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})
-   box.innerHTML=`<div class=hubLine><h2>Runtime & cost</h2><small>Astra 6.3 Ultra · 6 makers</small></div>
-   <p>Fictional API simulation in Thai baht. GitHub supplies report times only. Token counts and prices are assumptions.</p>
+   const duration=h=>Math.floor(Math.round(h*60)/60)+'h '+Math.round(h*60)%60+'m'
+   const signals=rows.flatMap(r=>r.signals||[])
+   const bins=Array(16).fill(0)
+   const pos=t=>span?100*(t-start)/(span*3600):0
+   signals.forEach(t=>bins[Math.min(15,Math.floor(pos(t)*.16))]++)
+   const clock=t=>stamp(t).slice(-5)
+   box.innerHTML=`<div class=hubLine><h2>Runtime & cost</h2><span class=simPill>Simulated · THB</span></div>
+   <div class=runSub>Astra 6.3 Ultra · Six agents · ${stamp(progress.asOf)} Bangkok</div>
    <div id=runTotals></div>
-   <h3>Parallel timeline</h3><p class=hubFine>${starts.length?stamp(start)+' – '+stamp(end)+' · Bangkok':'Waiting for reports'} · First to latest report per maker, including idle gaps. Overlapping time counts once per maker.</p>
-   <div id=runLines></div>
-   <h3>Plan another shift</h3><div class=hubTabs>${[1,8,12,24].map(h=>`<button data-hours="${h}">${h} h</button>`).join('')}</div>
-   <div id=runForecast aria-live=polite></div>
-   <div class=hubLine><h3>Assumptions</h3><button id=runReset>Reset</button></div>
+   <section class=runPanel><div class=hubLine><h3>Parallel activity</h3><small>Bangkok · ${starts.length?clock(start)+' – '+clock(end):'—'}</small></div>
+   <div id=runLines></div></section>
+   <section class=runPanel><div class=hubLine><h3>Shift forecast</h3><div class=runToggle>${[1,8,12,24].map(h=>`<button data-hours="${h}">${h} h</button>`).join('')}</div></div>
+   <div id=runForecast aria-live=polite></div></section>
+   <details class=runPanel id=pricing><summary>Rates & calculation</summary>
+   <p>Time spans the first and latest GitHub signals for each maker, including gaps. Estimated tokens equal combined agent hours × tokens per hour. Prices are fictional.</p>
    <div class=runFields>${Object.entries(fields).map(([k,label])=>`<label>${label}<input type=number min=0 max="${k==='hours'?8760:1e9}" step=any data-rate="${k}" value="${val(k)}" required></label>`).join('')}</div>
-   <p class=hubFine>Saved on this device. Forecast assumes six simultaneous agents for the entire selected shift. Excludes Alise, QA, rendering hardware and storage. GitHub uses the default scenario.</p>`
+   <button id=runReset>Reset rates & shift</button></details>`
    function draw(){
      const input=val('input'),output=val('output'),rate=(input*val('read')+output*val('write'))/1e6
-     const h=s.hours,f=6*val('hours')
-     $('runTotals').innerHTML=`<div class=runStats>${[[money(h*rate),'Estimated spend'],[num(h*(input+output)),'Estimated tokens'],[span.toFixed(2)+' h','Wall time'],[h.toFixed(2)+' h','Agent time']].map(([v,l])=>`<div><small>${l}</small><b>${v}</b></div>`).join('')}</div>
-     <p class=hubFine>Input · ${num(h*input)} tokens · ${money(h*input*val('read')/1e6)}<br>Output · ${num(h*output)} tokens · ${money(h*output*val('write')/1e6)}</p>`
-     $('runLines').innerHTML=rows.map(r=>`<div class=runRow><strong>${esc(r.agent)}</strong><div class=runTrack><i style="left:${span&&r.firstSignal?100*(r.firstSignal-start)/(span*3600):0}%;width:${span?100*r.h/span:0}%"></i></div><span>${r.h.toFixed(2)} h · ${money(r.h*rate)}</span><small>${r.firstSignal?stamp(r.firstSignal)+' – '+stamp(r.lastSignal):'No signals'} · ${num(r.h*(input+output))} tokens</small></div>`).join('')
-     $('runForecast').innerHTML=`<strong>${money(f*rate)} for ${val('hours')} h</strong><br>${num(f*(input+output))} tokens · ${money(rate*6)}/h across all six`
+     const h=s.hours,f=6*val('hours'),cost=h*rate,share=cost?100*h*input*val('read')/1e6/cost:0
+     const split=(label,tokens,price)=>`<div class=splitLine><div><b>${label}</b><small>${num(tokens*h)} tokens</small></div><strong>${money(tokens*h*price/1e6)}</strong></div>`
+     $('runTotals').innerHTML=`<div class=runStats>${[[money(cost),'Estimated cost'],[num(h*(input+output)),'Tokens'],[duration(span),'Elapsed'],[duration(h),'Agent time']].map(([v,l])=>`<div><small>${l}</small><b>${v}</b></div>`).join('')}</div>
+     <div class=runPair><section class=runPanel><div class=hubLine><h3>GitHub activity</h3><small id=barLabel>${signals.length} signals</small></div>
+     <div class=runBars>${bins.map((n,i)=>`<button style="--height:${100*n/Math.max(...bins,1)}%" aria-label="${starts.length?clock(start+i*span*3600/bins.length)+'–'+clock(start+(i+1)*span*3600/bins.length):'—'} · ${n} signals"><i></i></button>`).join('')}</div>
+     <div class=hubLine><small>${starts.length?clock(start):'—'}</small><small>${starts.length?clock(end):'—'}</small></div></section>
+     <section class=runPanel><h3>Cost breakdown</h3><div class=runSplit><div class=runRing style="--share:${share}%;${cost?'':'background:var(--edge)'}"><span>${cost?Math.round(share)+'%':'—'}<small>Input</small></span></div>
+     <div>${split('Input',input,val('read'))}${split('Output',output,val('write'))}</div></div></section></div>`
+     box.querySelectorAll('.runBars button').forEach(el=>{
+       el.onfocus=el.onmouseenter=el.onclick=()=>$('barLabel').textContent=el.getAttribute('aria-label')
+       el.onblur=el.onmouseleave=()=>$('barLabel').textContent=signals.length+' signals'
+     })
+     $('runLines').innerHTML=rows.map(r=>`<div class=runRow><strong>${esc(r.agent)}</strong><div class=runTrack><i style="left:${pos(r.firstSignal||start)}%;width:${span?100*r.h/span:0}%"></i>${(r.signals||[]).map(t=>`<em title="${stamp(t)}" style="left:${pos(t)}%"></em>`).join('')}</div><span>${duration(r.h)}</span><span>${num(r.h*(input+output))} tokens</span><strong>${money(r.h*rate)}</strong></div>`).join('')
+     box.querySelectorAll('[data-hours]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.hours===val('hours')))
+     $('runForecast').innerHTML=`<b>${money(f*rate)}</b><span>${val('hours')} h × 6 agents · ${num(f*(input+output))} tokens · ${money(rate*6)}/h</span>`
      try{localStorage.setItem('skyRunV1',JSON.stringify(scenario))}catch{}
    }
    box.querySelectorAll('[data-rate]').forEach(el=>el.oninput=()=>{if(el.validity.valid){scenario[el.dataset.rate]=el.valueAsNumber;draw()}})
    box.querySelectorAll('[data-hours]').forEach(el=>el.onclick=()=>{scenario.hours=+el.dataset.hours;box.querySelector('[data-rate=hours]').value=scenario.hours;draw()})
-   $('runReset').onclick=()=>{scenario={};simulate()}
+   $('runReset').onclick=()=>{scenario={};simulate();$('pricing').open=true}
    draw()
  }
  function route(){
@@ -243,6 +260,7 @@
    if(location.hash==='#usage')selected=-5
    else if(location.hash==='#renders')selected=-4
    else if(location.hash==='#alise-next')selected=-3
+   else if(location.hash==='#alise'&&selected===-5)selected=0
    $('alise').hidden=!active
    document.querySelector('main').hidden=active
    if(active){window.scrollTo(0,0);if(jobs.length)sync()}
@@ -324,6 +342,7 @@
    return header+menu+(tab==='Tasks'?(tasks||'<p>Use the thread for design questions.</p>'):tab==='Thread'?events(r.events.map(e=>({...e,n}))):brief+`<details ${j?'':'open'}><summary>Original GitHub order</summary><pre>${esc(r.body)}</pre></details>`)
  }
  function paint(){
+   $('alise').classList.toggle('usageMode',selected===-5)
    $('hubCounts').innerHTML=summary()
    $('hubChannels').innerHTML=[0,-4,-5,-3,-1,-2,9,7,8].map(n=>go(n,who(n))).join('')
    $('hubCrew').innerHTML=jobs.map((j,i)=>go(issue(i),`<span class=hubInitial>${j.agent[0]}</span><span><strong>${j.agent}</strong><span>${status(issue(i))}</span></span>`)).join('')

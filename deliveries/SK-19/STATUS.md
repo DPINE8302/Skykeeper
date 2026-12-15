@@ -6,3 +6,5 @@
 - SHP-05 cream sail, 6 × 8 × .2 m. Separate joint, one split solar print, reinforce battens, neutral and reefed tests. No hull/controller change.
 
 Family-13, Sheet-09 and Atlas checked. Validate against actual SK-01 hull / deck / cabin, SK-13 helm and crew path. OneDrive receipt and Unity acceptance not yet claimed.
+
+WIP: [full](previews/Reef1.webp), [mid](previews/Reef31.webp), [reef](previews/Reef61.webp). Real first binary imports. Next: stay routing, traveller contact, route and lens checks before accepting any count.

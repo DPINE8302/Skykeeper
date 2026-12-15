@@ -1,0 +1,17 @@
+[
+  {
+    "name": "COL_Solid",
+    "parent": "WAL-01",
+    "centre": [
+      1.5,
+      1.8,
+      0
+    ],
+    "size": [
+      3,
+      3.6,
+      0.3
+    ],
+    "role": "static"
+  }
+]

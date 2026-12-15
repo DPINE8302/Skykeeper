@@ -23,3 +23,9 @@ Next: solid bay and full repeat check. OneDrive receipt pending.
 Three candidates reimported, none Unity approved. [WAL-01 wire](previews/WAL-01-Wire.jpg), [three-bay WIP](previews/Three-bay-WIP.jpg).
 WAL-01 LODs 4,324 / 1,188 / 156. The first seam scan detected a slender daylight slit near the cap. Extended bedding within the same envelope, then reimported and cast 11,488 rays per LOD across both seams with zero misses. The latest WAL-02 LOD2 retains the brass motif (624 triangles). Ledger in Tests/reimport.json. Door and basket checks repeated after the fix. This is a private threshold bench, not the final L-02 frontage: actual neighbouring openings are WAL-03. No building or room claimed.
 Next: remaining presentation renders, archive SHA, PR and OneDrive website readback.
+
+## 2026-12-15 17:04 UTC · v001 cloud staging
+[Private context](previews/Hero.jpg) · [wires](previews/Geometry.jpg) · [orthos](previews/Orthos.jpg) · [materials and scale](previews/Materials.jpg)
+- WAL-02, DOR-01 and WAL-01: source, model, export, fresh Blender reimport and cloud tests recorded. No Unity approval; 0 buildings and 0 rooms claimed.
+- 52,840,457-byte ZIP, 70 interior file hashes rechecked + inventory. Receipt in [v001.json](v001.json). The production archive was handed to Alise in private cloud staging. OneDrive first-party browser transfer and fresh-download result are PENDING independently. No browser receipt claimed.
+- Four editable packed .blend sources including a fitted 144-frame latch/open/return bench, nine GLBs, maps and QA. [Technical handoff](README.md), [review dependencies only](L-02-fit.md). Next owner: CORE, isolated Unity material, orientation, LOD, collider, interaction and traversal tests. No source approval or shared scene changes.

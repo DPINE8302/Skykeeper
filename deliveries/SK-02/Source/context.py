@@ -35,10 +35,10 @@ def context(peer,basket,quick):
     s=reset();row(0,0)
     s.world.node_tree.nodes['Background'].inputs['Color'].default_value=(.41,.61,1,1)
     s.world.node_tree.nodes['Background'].inputs['Strength'].default_value=.62
-    s.cycles.max_bounces=4
+    s.cycles.max_bounces=2;s.cycles.diffuse_bounces=1;s.render.threads=1
     # Dawn from the south-west, restrained fill and a hard key to read relief.
-    light((-6,5,-5),5.0,.055,(1.,.77,.48),target=(1.,1.,0),sun=True)
-    light((3,4,-3.5),290,4.6,(.65,.76,1.0))
+    light((-6,5,-5),4.2,.037,(1.,.77,.48),target=(1.,1.,0),sun=True)
+    light((3,4,-3.5),180,4.2,(.65,.76,1.0))
     ground((.28,.254,.162,1))
     records={}
     def ref(f,at,rot=0):
@@ -52,14 +52,14 @@ def context(peer,basket,quick):
         anchor.location=B(at);anchor.rotation_euler.z=rot
         records[f.name]=hashlib.sha256(f.read_bytes()).hexdigest()
     for sign in [-1,1]:
-        ref(peer/'TRE-02_LOD0.glb',(1.5+5.25*sign,0,-2.50),.45 if sign==1 else -.72)
+        ref(peer/'TRE-02_LOD0.glb',(1.5+5.15*sign,0,-1.82),.45 if sign==1 else -.72)
         ref(peer/'FLR2-01_LOD0.glb',(1.5+3.59*sign,0,-.85),sign*.4)
         ref(peer/'FLR2-02_LOD0.glb',(1.5+3.63*sign,0,-1.62),sign*.34)
     ref(basket,(.24,0,-.53),.17)
     ref(basket,(-.30,0,-.45),-1.20)
     (P/'Tests'/'context-only.json').write_text(json.dumps(records,indent=2))
-    camera((3.14,1.43,-6.85),(1.55,1.65,0),8.0,33.5,False)
-    do('Lantern-Cottage-Test' if quick else 'Lantern-Cottage',700 if quick else 1430,382 if quick else 800,5 if quick else 48)
+    camera((3.12,1.41,-7.95),(1.5,1.68,-.25),8.0,30.75,False)
+    do('Lantern-Cottage-Test' if quick else 'Lantern-Cottage',700 if quick else 1216,382 if quick else 728,5 if quick else 32)
 def materialview():
     s=reset();entry();exterior()
     camera((2.36,1.06,-1.34),(1.82,1.38,.12),1.,40,False);do('Oak-Metal',830,650,28)

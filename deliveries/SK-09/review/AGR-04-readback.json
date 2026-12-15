@@ -1,0 +1,514 @@
+[
+  {
+    "sha256": "b5c521ad1ac82fedff26bee9df8ef340a069604a753f398cb2483e93a62555e9",
+    "bytes": 768888,
+    "mapCount": 9,
+    "materialIDs": [
+      "MAT-10_Linen",
+      "MAT-03_Lapis",
+      "MAT-04_Brass",
+      "MAT-07_Heartwood",
+      "MAT-08_Bronze",
+      "MAT-12_Hemp",
+      "MAT-07_Pine",
+      "MAT-07_Cut",
+      "MAT-17_Leaf"
+    ],
+    "primitives": 29,
+    "nodes": {
+      "BindingCradle": [
+        0,
+        0,
+        0
+      ],
+      "COL_Box": [
+        0,
+        0.41200000047683716,
+        0
+      ],
+      "Drawer": [
+        0,
+        0.6769999861717224,
+        0.27900001406669617
+      ],
+      "Gauge": [
+        -0.42100000381469727,
+        0.8320000171661377,
+        0.10199999809265137
+      ],
+      "PineTrestles": [
+        0,
+        0,
+        0
+      ],
+      "Scion": [
+        -0.18700000643730164,
+        0.8539999723434448,
+        0.1459999978542328
+      ],
+      "SOCKET_Drawer": [
+        0,
+        0.6759999990463257,
+        0.33500000834465027
+      ],
+      "SOCKET_Lamp": [
+        0.4880000054836273,
+        0.8230000138282776,
+        -0.12999999523162842
+      ],
+      "SOCKET_Scion": [
+        0.029999999329447746,
+        0.8600000143051147,
+        0.054999999701976776
+      ],
+      "WorkSurface": [
+        0,
+        0,
+        0
+      ],
+      "AGR-04_LOD0": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "BindingCradle": {
+        "triangles": 368,
+        "boundsMin": [
+          -0.513,
+          -0.256,
+          0.823
+        ],
+        "boundsMax": [
+          0.3455,
+          0.295,
+          0.9
+        ]
+      },
+      "Drawer": {
+        "triangles": 464,
+        "boundsMin": [
+          -0.3285,
+          -0.349,
+          0.608
+        ],
+        "boundsMax": [
+          0.3285,
+          0.197,
+          0.743
+        ]
+      },
+      "Gauge": {
+        "triangles": 188,
+        "boundsMin": [
+          -0.46,
+          -0.209,
+          0.823
+        ],
+        "boundsMax": [
+          -0.412,
+          0.117,
+          0.851
+        ]
+      },
+      "PineTrestles": {
+        "triangles": 1088,
+        "boundsMin": [
+          -0.67,
+          -0.326,
+          0.0
+        ],
+        "boundsMax": [
+          0.67,
+          0.326,
+          0.7675
+        ]
+      },
+      "Scion": {
+        "triangles": 520,
+        "boundsMin": [
+          -0.190222,
+          -0.187523,
+          0.840922
+        ],
+        "boundsMax": [
+          0.286611,
+          0.124572,
+          0.896765
+        ]
+      },
+      "WorkSurface": {
+        "triangles": 364,
+        "boundsMin": [
+          -0.75,
+          -0.35,
+          0.749
+        ],
+        "boundsMax": [
+          0.75,
+          0.35,
+          0.827
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 2992,
+    "minimumXYZ": [
+      -0.75,
+      -0.35,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.75,
+      0.35,
+      0.9
+    ],
+    "boundsXYZ_glTF": [
+      1.5,
+      0.9,
+      0.7
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "test": {
+      "travel_m": 0.294,
+      "samples": 99,
+      "drawerFrameHits": [],
+      "openFrontProjection_m": 0.643
+    },
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "f7f22c1082508f037f4dfdf2e7c3d9788d2b93b2b0e97f4f1d53fe916bbe57c1",
+    "bytes": 568004,
+    "mapCount": 8,
+    "materialIDs": [
+      "MAT-10_Linen",
+      "MAT-03_Lapis",
+      "MAT-04_Brass",
+      "MAT-07_Heartwood",
+      "MAT-12_Hemp",
+      "MAT-07_Pine",
+      "MAT-17_Leaf",
+      "MAT-08_Bronze"
+    ],
+    "primitives": 20,
+    "nodes": {
+      "BindingCradle": [
+        0,
+        0,
+        0
+      ],
+      "COL_Box": [
+        0,
+        0.41200000047683716,
+        0
+      ],
+      "Drawer": [
+        0,
+        0.6769999861717224,
+        0.27900001406669617
+      ],
+      "Gauge": [
+        -0.42100000381469727,
+        0.8320000171661377,
+        0.10199999809265137
+      ],
+      "PineTrestles": [
+        0,
+        0,
+        0
+      ],
+      "Scion": [
+        -0.18700000643730164,
+        0.8539999723434448,
+        0.1459999978542328
+      ],
+      "SOCKET_Drawer": [
+        0,
+        0.6759999990463257,
+        0.33500000834465027
+      ],
+      "SOCKET_Lamp": [
+        0.4880000054836273,
+        0.8230000138282776,
+        -0.12999999523162842
+      ],
+      "SOCKET_Scion": [
+        0.029999999329447746,
+        0.8600000143051147,
+        0.054999999701976776
+      ],
+      "WorkSurface": [
+        0,
+        0,
+        0
+      ],
+      "AGR-04_LOD1": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "BindingCradle": {
+        "triangles": 248,
+        "boundsMin": [
+          -0.513,
+          -0.256,
+          0.823
+        ],
+        "boundsMax": [
+          0.3455,
+          0.295,
+          0.9
+        ]
+      },
+      "Drawer": {
+        "triangles": 132,
+        "boundsMin": [
+          -0.3285,
+          -0.348315,
+          0.608
+        ],
+        "boundsMax": [
+          0.3285,
+          0.197,
+          0.743
+        ]
+      },
+      "Gauge": {
+        "triangles": 64,
+        "boundsMin": [
+          -0.46,
+          -0.209,
+          0.823
+        ],
+        "boundsMax": [
+          -0.412,
+          0.117,
+          0.851
+        ]
+      },
+      "PineTrestles": {
+        "triangles": 304,
+        "boundsMin": [
+          -0.6625,
+          -0.3245,
+          0.0
+        ],
+        "boundsMax": [
+          0.6625,
+          0.3245,
+          0.764
+        ]
+      },
+      "Scion": {
+        "triangles": 156,
+        "boundsMin": [
+          -0.190407,
+          -0.187,
+          0.845514
+        ],
+        "boundsMax": [
+          0.286,
+          0.124,
+          0.896
+        ]
+      },
+      "WorkSurface": {
+        "triangles": 84,
+        "boundsMin": [
+          -0.75,
+          -0.35,
+          0.749
+        ],
+        "boundsMax": [
+          0.75,
+          0.35,
+          0.8245
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 988,
+    "minimumXYZ": [
+      -0.75,
+      -0.35,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.75,
+      0.35,
+      0.9
+    ],
+    "boundsXYZ_glTF": [
+      1.5,
+      0.9,
+      0.7
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  },
+  {
+    "sha256": "2406f6d119cfc0d154bbbb29f84e26e55e9d5aec4d622e76c5dd3179dbb9c4b4",
+    "bytes": 443260,
+    "mapCount": 6,
+    "materialIDs": [
+      "MAT-10_Linen",
+      "MAT-12_Hemp",
+      "MAT-07_Pine",
+      "MAT-04_Brass",
+      "MAT-07_Heartwood",
+      "MAT-17_Leaf"
+    ],
+    "primitives": 10,
+    "nodes": {
+      "BindingCradle": [
+        0,
+        0,
+        0
+      ],
+      "COL_Box": [
+        0,
+        0.41200000047683716,
+        0
+      ],
+      "Drawer": [
+        0,
+        0.6769999861717224,
+        0.27900001406669617
+      ],
+      "PineTrestles": [
+        0,
+        0,
+        0
+      ],
+      "Scion": [
+        -0.18700000643730164,
+        0.8539999723434448,
+        0.1459999978542328
+      ],
+      "SOCKET_Drawer": [
+        0,
+        0.6759999990463257,
+        0.33500000834465027
+      ],
+      "SOCKET_Lamp": [
+        0.4880000054836273,
+        0.8230000138282776,
+        -0.12999999523162842
+      ],
+      "SOCKET_Scion": [
+        0.029999999329447746,
+        0.8600000143051147,
+        0.054999999701976776
+      ],
+      "WorkSurface": [
+        0,
+        0,
+        0
+      ],
+      "AGR-04_LOD2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "meshStats": {
+      "BindingCradle": {
+        "triangles": 24,
+        "boundsMin": [
+          -0.509,
+          -0.256,
+          0.823
+        ],
+        "boundsMax": [
+          0.3455,
+          0.291,
+          0.9
+        ]
+      },
+      "Drawer": {
+        "triangles": 36,
+        "boundsMin": [
+          -0.3285,
+          -0.338,
+          0.609
+        ],
+        "boundsMax": [
+          0.3285,
+          0.195,
+          0.743
+        ]
+      },
+      "PineTrestles": {
+        "triangles": 132,
+        "boundsMin": [
+          -0.659,
+          -0.321,
+          0.0
+        ],
+        "boundsMax": [
+          0.659,
+          0.321,
+          0.764
+        ]
+      },
+      "Scion": {
+        "triangles": 24,
+        "boundsMin": [
+          -0.19232,
+          -0.158316,
+          0.840412
+        ],
+        "boundsMax": [
+          0.251,
+          0.121,
+          0.89
+        ]
+      },
+      "WorkSurface": {
+        "triangles": 12,
+        "boundsMin": [
+          -0.75,
+          -0.35,
+          0.749
+        ],
+        "boundsMax": [
+          0.75,
+          0.35,
+          0.823
+        ]
+      }
+    },
+    "readback": "Blender 4.3.2 fresh glTF import",
+    "triangles": 228,
+    "minimumXYZ": [
+      -0.75,
+      -0.35,
+      0.0
+    ],
+    "maximumXYZ": [
+      0.75,
+      0.35,
+      0.9
+    ],
+    "boundsXYZ_glTF": [
+      1.5,
+      0.9,
+      0.7
+    ],
+    "degenerate": 0,
+    "collapsedUV": 0,
+    "basis": "boundsXYZ_glTF is Y-up; meshStats / minimumXYZ / maximumXYZ are Blender Z-up",
+    "withinBudget": true,
+    "meetsEnvelope": true
+  }
+]

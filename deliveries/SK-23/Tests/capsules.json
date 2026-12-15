@@ -1,0 +1,56 @@
+{
+  "TRE-03_LOD0": {
+    "recipe": {
+      "radius": 0.24,
+      "height": 4.35,
+      "axis": "+Y",
+      "center": [
+        0,
+        2.175,
+        0
+      ]
+    },
+    "standingWoodSectionSamples": 36,
+    "minimumIntersectionDepth_m": 0.109959,
+    "ground_m": 0.0,
+    "radialPlayerTests": 64,
+    "playerRadius_m": 0.32,
+    "native": "pending"
+  },
+  "TRE-03_LOD1": {
+    "recipe": {
+      "radius": 0.24,
+      "height": 4.35,
+      "axis": "+Y",
+      "center": [
+        0,
+        2.175,
+        0
+      ]
+    },
+    "standingWoodSectionSamples": 36,
+    "minimumIntersectionDepth_m": 0.063615,
+    "ground_m": 0.0,
+    "radialPlayerTests": 64,
+    "playerRadius_m": 0.32,
+    "native": "pending"
+  },
+  "TRE-03_LOD2": {
+    "recipe": {
+      "radius": 0.24,
+      "height": 4.35,
+      "axis": "+Y",
+      "center": [
+        0,
+        2.175,
+        0
+      ]
+    },
+    "standingWoodSectionSamples": 36,
+    "minimumIntersectionDepth_m": 0.053941,
+    "ground_m": 0.0,
+    "radialPlayerTests": 64,
+    "playerRadius_m": 0.32,
+    "native": "pending"
+  }
+}

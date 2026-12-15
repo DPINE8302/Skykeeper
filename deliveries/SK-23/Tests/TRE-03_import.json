@@ -1,0 +1,89 @@
+{
+  "blender": "4.3.2",
+  "records": {
+    "TRE-03_LOD0": {
+      "dimensionsXYZ_m": [
+        2.0,
+        11.0,
+        2.0
+      ],
+      "triangles": 4944,
+      "packedMaps": [
+        "MAT-20_trunk",
+        "MAT-17_leaf",
+        "MAT-17_spray"
+      ],
+      "materials": [
+        "MAT-20_trunk",
+        "MAT-17_leaf",
+        "MAT-17_spray"
+      ],
+      "uv": [
+        "UVMap",
+        "UVMap.001"
+      ],
+      "minFaceArea": 1.3121085430611856e-05,
+      "identityTRS": true,
+      "windRange": [
+        0.0,
+        0.84257
+      ]
+    },
+    "TRE-03_LOD1": {
+      "dimensionsXYZ_m": [
+        2.0,
+        11.0,
+        2.0
+      ],
+      "triangles": 992,
+      "packedMaps": [
+        "MAT-20_trunk",
+        "MAT-17_leaf",
+        "MAT-17_spray"
+      ],
+      "materials": [
+        "MAT-20_trunk",
+        "MAT-17_leaf",
+        "MAT-17_spray"
+      ],
+      "uv": [
+        "UVMap",
+        "UVMap.001"
+      ],
+      "minFaceArea": 2.2175316189532168e-05,
+      "identityTRS": true,
+      "windRange": [
+        0.0,
+        0.83756
+      ]
+    },
+    "TRE-03_LOD2": {
+      "dimensionsXYZ_m": [
+        2.0,
+        11.0,
+        2.0
+      ],
+      "triangles": 160,
+      "packedMaps": [
+        "MAT-20_trunk",
+        "MAT-17_leaf",
+        "MAT-17_spray"
+      ],
+      "materials": [
+        "MAT-20_trunk",
+        "MAT-17_leaf",
+        "MAT-17_spray"
+      ],
+      "uv": [
+        "UVMap",
+        "UVMap.001"
+      ],
+      "minFaceArea": 0.0007429137476719916,
+      "identityTRS": true,
+      "windRange": [
+        0.0,
+        0.52
+      ]
+    }
+  }
+}

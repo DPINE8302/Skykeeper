@@ -1,0 +1,13 @@
+# Skykeeper macOS builds
+
+Keep at most four Skykeeper macOS app bundles outside Trash across this workspace, temporary build folders, and installed copies. Check the count before and after creating or copying a standalone build. When at the limit, replace an existing build or move a superseded bundle to Trash before building another.
+
+Reuse the current terrain review build path for successive terrain passes. Use Unity Play Mode for captures when a standalone build is unnecessary. Preserve Unity projects, assets, and captures when cleaning up app bundles.
+
+## Local and cloud handoffs
+
+Read README.md, coordination/work-orders.md and the relevant worklane before starting. Fetch origin, check open pull requests and use one shared branch per order named work/RF-NN. Record owner, environment, scope and dependencies in the lane file. Push the claim as the first commit. If someone has already claimed the order, coordinate with them before editing it. Never force push over another agent.
+
+Use isolated checkouts. Keep Unity changes with matching metadata. Record test commands, evidence, unresolved risks and the next step in the same branch. Submit a pull request. One integrator reviews cross-lane changes. Work is only shared once pushed. A cloud test cannot establish native Mac performance.
+
+Everything under docs/ is public. Keep secrets, personal information, private discussions, proprietary third-party files, production libraries and builds out of the site. Only put approved public references in docs/art. Keep private status notes in worklanes. Use the same RF and site IDs in code and on the site.

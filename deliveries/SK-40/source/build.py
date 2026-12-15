@@ -162,7 +162,14 @@ def ogee():
                     cub(n+' bottom score',s*(x-.017),s*(x+.017),.111,.177,.035,.084,.745,.002,'brass')
 def lining():
     # +Z receives the channel. First 535 mm are flush, including the interface to a raised sill.
-    long('Haunch',[(-.15,.0),(.15,.0),(.15,.539),(.129,.573),(-.110,.573),(-.110,.272),(-.150,.216)],-1.5,1.5,.823)
+    # Two 75 mm continuous seat ribbons; the underside's locating groove returns at both ends.
+    long('Haunch',[(-.15,.0),(-.075,0),(-.054,.037),(.054,.037),(.075,.0),(.15,.0),(.15,.539),(.129,.573),(-.110,.573),(-.110,.272),(-.150,.216)],-1.5,1.5,.823)
+    if tier<2:
+        for x in (-1.,0.,1.):
+            prism('Foot locator',[(x-.153,-.043),(x+.153,-.043),(x+.177,0.),(x+.153,.043),(x-.153,.043),(x-.177,0.)],.021,.044,'Z','ash',.701,.002)
+            if not tier:
+                for u in (-.103,.103):
+                    disk('Underset heel pin',x+u,0,.018,.015,.026,'Z','brass',10,.657,.001)
     if tier==2:
         cub('Lining mass',-1.5,1.5,-.119,.126,.535,1.405,.866)
         long('Cap',[(-.15,1.36),(-.15,1.469),(-.118,1.5),(.129,1.50),(.15,1.46),(.15,1.36)],-1.5,1.5,.922)

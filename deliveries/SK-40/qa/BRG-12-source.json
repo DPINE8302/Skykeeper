@@ -8,26 +8,26 @@
   ],
   "lod": {
     "0": {
-      "closed_editable_members": 93,
-      "triangles": 3488,
+      "closed_editable_members": 102,
+      "triangles": 4092,
       "ground": [
         "Haunch"
       ],
-      "reachable_by_triangle_contact": 93,
+      "reachable_by_triangle_contact": 102,
       "detached": []
     },
     "1": {
-      "closed_editable_members": 37,
-      "triangles": 484,
+      "closed_editable_members": 40,
+      "triangles": 560,
       "ground": [
         "Haunch.001"
       ],
-      "reachable_by_triangle_contact": 37,
+      "reachable_by_triangle_contact": 40,
       "detached": []
     },
     "2": {
       "closed_editable_members": 3,
-      "triangles": 56,
+      "triangles": 72,
       "ground": [
         "Haunch.002"
       ],

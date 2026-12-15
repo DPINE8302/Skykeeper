@@ -59,7 +59,7 @@ for level,suffix in enumerate(['','_LOD1','_LOD2','_Collision']):
     G=BVH(geometry(obj),obj.matrix_world)
     n=0
     for x in (np.hstack([np.linspace(-1.44,-.96,23),np.linspace(.96,1.44,23)])if lip else np.linspace(-1.491,1.491,85)):
-        for z in (np.linspace(-.27,.125,25)if lip else np.linspace(-.136,.136,17)):
+        for z in (np.linspace(-.27,.125,25)if lip else np.hstack([np.linspace(-.136,-.079,9),np.linspace(.079,.136,9)])):
             p=G.ray_cast((x,-z,-.05),(0,0,1),.12)[0]
             assert p and abs(p.z)<1.e-5,(level,p,x,z);n+=1
     r['bearing_contacts']=n
@@ -76,6 +76,10 @@ for level,suffix in enumerate(['','_LOD1','_LOD2','_Collision']):
         arr=np.array(vals)
         r['lip_probe']=dict(traces=len(vals),rays=arr.size,approach=neat([arr[:,0].min(),arr[:,0].max()]),exit=neat([arr[:,-1].min(),arr[:,-1].max()]),crest=neat([arr.max(1).min(),arr.max(1).max()]),median_line=neat(arr[len(vals)//2]))
     else:
+        if level<3:
+            centre=[G.ray_cast((x,0.,-.03),(0,0,1),.1)[0].z for x in np.linspace(-1.499,1.499,301)]
+            assert min(centre)>.012 and .0369<max(centre)<.03701
+            r['underside_reveal']=dict(probes=len(centre),low_m=round(min(centre),6),high_m=round(max(centre),6))
         depth=[]
         for x in np.linspace(-1.499,1.499,131):
             for h in np.linspace(.001,1.498,107):

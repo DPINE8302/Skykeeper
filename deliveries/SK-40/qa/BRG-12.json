@@ -5,7 +5,7 @@
   "purpose": "Rigid geometry reimport, not Unity, fluid simulation or placement.",
   "LOD0": {
     "file": "BRG-12.glb",
-    "sha256": "d71c607a23b10adadc27b97b6c03e82d6e55e30c28c4a86ed60ad295b190067c",
+    "sha256": "959068ba4368758e469c642a09401fede853a9337f68b7f04caefc5d6cb21d68",
     "XYZ": [
       3.0,
       1.5,
@@ -23,7 +23,7 @@
         0.15
       ]
     ],
-    "triangles": 3488,
+    "triangles": 4092,
     "images": 3,
     "materials": 1,
     "attributes": [
@@ -74,7 +74,12 @@
         0.15
       ]
     },
-    "bearing_contacts": 1445,
+    "bearing_contacts": 1530,
+    "underside_reveal": {
+      "probes": 301,
+      "low_m": 0.015,
+      "high_m": 0.037
+    },
     "lined_face": {
       "rays": 14017,
       "low_face": 0.15,
@@ -84,7 +89,7 @@
   },
   "LOD1": {
     "file": "BRG-12_LOD1.glb",
-    "sha256": "2df82e8b44e7363d590001c6989dfa284b9c188982258e074d4ad4532294413d",
+    "sha256": "fb7282e561ada3131413a522cf30bf924893f35a49bb88559388a5ede0d66afd",
     "XYZ": [
       3.0,
       1.5,
@@ -102,7 +107,7 @@
         0.15
       ]
     ],
-    "triangles": 484,
+    "triangles": 560,
     "images": 3,
     "materials": 1,
     "attributes": [
@@ -117,7 +122,12 @@
     "zero_area_uv": 0,
     "external_files": 0,
     "sockets": {},
-    "bearing_contacts": 1445,
+    "bearing_contacts": 1530,
+    "underside_reveal": {
+      "probes": 301,
+      "low_m": 0.021,
+      "high_m": 0.037
+    },
     "lined_face": {
       "rays": 14017,
       "low_face": 0.15,
@@ -127,7 +137,7 @@
   },
   "LOD2": {
     "file": "BRG-12_LOD2.glb",
-    "sha256": "45ed149c88575b2d9f025446f0dad1ab495e84a412f906c732c64b530b127ea7",
+    "sha256": "a99163bf11a88757c9a5a42072ddad565c90a17e3c65170cd03dfd7235c49c6b",
     "XYZ": [
       3.0,
       1.5,
@@ -145,7 +155,7 @@
         0.15
       ]
     ],
-    "triangles": 56,
+    "triangles": 72,
     "images": 3,
     "materials": 1,
     "attributes": [
@@ -160,7 +170,12 @@
     "zero_area_uv": 0,
     "external_files": 0,
     "sockets": {},
-    "bearing_contacts": 1445,
+    "bearing_contacts": 1530,
+    "underside_reveal": {
+      "probes": 301,
+      "low_m": 0.037,
+      "high_m": 0.037
+    },
     "lined_face": {
       "rays": 14017,
       "low_face": 0.15,
@@ -190,7 +205,7 @@
     ],
     "triangles": 12,
     "sockets": {},
-    "bearing_contacts": 1445,
+    "bearing_contacts": 1530,
     "lined_face": {
       "rays": 14017,
       "low_face": 0.15,

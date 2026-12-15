@@ -13,3 +13,7 @@ Do not change any live level, terrain, water, foundations or placement. Native a
 ## 2026-12-15 18:25 UTC · Dry mate and reimport
 
 Both original candidates passed Blender reimport and packed source reopen. The first lining pass had a missing corner ray in the top 2 mm. Keeping the step cut but squaring off the last coping arris restored all 14,017 wet-face hits per level. The registered lip sits on 120 mm test packers in the fixture, its approach flush with SK-34’s sill to within 0.95 mm on the sample. Centre crest is 80 mm higher. No flow simulation, site, terrain or closure assertions. Context views, service evidence, restorable archive and PR preparing.
+
+## 2026-12-15 18:29 UTC · Underside and alignment pass
+
+BRG-12 now includes a recessed keyway between 75 mm longitudinal bearing ribbons, with three locating plates and captive heel pins. [Underside inspection](proof/Reach-bearings.jpg). The final mesh has 4,092 / 560 / 72 triangles. 1,530 contact probes and 301 centre probes per visual tier, 15–37 mm LOD0 recess. BRG-11 unchanged. The first assembly image caught a missed rotation in a quaternion-mode scene wrapper; fixed the preview and added transformed-corner and face-normal assertions before any context image is generated. The actual geometry and fit were correct, verified again. Replacing provisional captures with final reimports.

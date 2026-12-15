@@ -65,7 +65,7 @@ class Build:
             img=id+'_'+key+'.png'; tex=Path('Maps',img).read_bytes()
             gl['images'].append(dict(name=img[:-4],bufferView=view(tex),mimeType='image/png'))
             gl['textures'].append(dict(source=i,sampler=0))
-            mat=dict(name=id+'_'+key,pbrMetallicRoughness=dict(baseColorTexture={'index':i},metallicFactor=0,roughnessFactor=rough),doubleSided=bool(alpha))
+            mat=dict(name=id+'_'+key,pbrMetallicRoughness=dict(baseColorTexture={'index':i},metallicFactor=0,roughnessFactor=rough),doubleSided=bool(alpha or (key=="stem" and self.lod==2)))
             if alpha:mat.update(alphaMode='MASK',alphaCutoff=.43)
             gl['materials'].append(mat)
             sums=np.cumsum([0]+[len(p[0]) for p in pieces])
@@ -246,7 +246,7 @@ def tree(level):
         else:
             # Sun-coloured impostor facing out from crown.
             d=unit(V(x,y,0)); h=unit(np.cross(Z,d))
-            fan(g,'far',V(x,y,z),h*2.2*r,Z*2.22*r,(1,1,1),.075,(i*.386+.3)%1)
+            fan(g,'far',V(x,y,z)+Z*1.17*r,h*2.2*r,Z*4.68*r,(.93,.86,.84),.075,(i*.386+.3)%1)
     lo,hi=g.bounds()
     # Keep the orchard pivot and authoritative fruit target exactly fixed;
     # shrink the outer fringe without shearing the ladder interface.
@@ -271,7 +271,7 @@ def stem_curve(az,reach,mid,top,bow,t):
 def fern(level):
     g=Build('FLR2-01',level)
     # Outer descending fronds, an intermediate ruff and emerging central spears.
-    for k in range((20,19,15)[level]):
+    for k in range((20,20,16)[level]):
         rng=random.Random(1550+k);var=rng.uniform
         j=(k*7)%20
         az=j*2.39996+var(-.14,.14)
@@ -338,3 +338,95 @@ def fern(level):
     g.export(dict(catalogueSite='C1',consumer='L1',wind='TEXCOORD_1.x, phase .y',collision='none',visualLOD=level))
 if __name__=='__main__':
     for level in range(3):fern(level)
+def tile(coords,off):
+    return [((u+off%2)*.5,(v+off//2)*.5) for u,v in coords]
+def meadow(level):
+    g=Build('FLR2-02',level); rng=random.Random(733);var=rng.uniform
+    flowerheads=[]
+    for k in range(24):
+        # Sculpt the perimeter, reserving gaps in the warm-white edge flowers.
+        a=2.39996*k+.09
+        radius=((k+.30)/24)**.5*.423
+        P=UP(a)*radius
+        h=(.475-.165*(k/24)+var(-.108,.086))
+        idx=0 if k<10 or k in (13,15,17,21) else 1 if k%3==0 else 2
+        r=(.070 if idx==0 else .055)*var(.85,1.16)
+        side=UP(a+pi/2)
+        skew=var(-.025,.025);bend=var(-.038,.032)
+        shift=V(0,0,0)
+        orig=P+UP(a)*(bend*sin(4.3))+Z*h
+        for n in range(28):
+            for other,pr in flowerheads:
+                delta=orig+shift-other
+                wanted=1.055*(r+pr)
+                if np.linalg.norm(delta)<wanted:
+                    shift+=unit(delta)*(wanted-np.linalg.norm(delta))*.99
+        def stem(t):
+            return P*(.83+t*.17)+side*(skew*sin(pi*t))+UP(a)*(bend*sin(t*4.3))+Z*h*t+shift*t*t
+        center=stem(1.)
+        az=a+var(-.81,.85)
+        normal=unit(UP(az)*var(.52,1.19)+Z*.79-Y*.18)
+        e1=UP(az+pi/2)
+        e1=unit(e1-normal*np.dot(e1,normal));e2=unit(np.cross(normal,e1))
+        phase=var(0,1);phases=var(0,tau)
+        if level<2:
+            segs=5 if level==0 else 2
+            tube(g,'stem',[stem(t) for t in np.linspace(0,1,segs+1)],np.linspace(.0045,.0023,segs+1),5 if level==0 else 3,(.84,.94,.79),wr=.83,phase=phase)
+        else:
+            # Two-sided narrow ribbon using the leaf material, no collision.
+            u=np.array([.005,0,0]);v=stem(0)
+            g.block('stem',[v-u,v+u,center+u,center-u],[(0,1),(1,1),(1,0),(0,0)],[(0,1,2),(0,2,3)],(.87,1,.75),[0,0,.83,.83],phase)
+        if level==0:
+            petals=(5,8,10)[idx]
+            for j in range(petals):
+                angle=j*tau/petals+phases
+                d=e1*cos(angle)+e2*sin(angle);u=-e1*sin(angle)+e2*cos(angle)
+                p=center+d*.002
+                w=(.755 if idx==0 else .46 if idx==1 else .406)*r
+                cr=(.29 if idx==0 else .22)*r*(1+.31*sin(6*j+phase*23))
+                pts=[];uv=[];fs=[]
+                for row in range(4):
+                    t=row/3
+                    for col in range(3):
+                        s=col-1
+                        pts.append(p+d*(r*t)+u*(s*w*(.44+.6*t))+normal*(cr*(t**1.5)+.104*r*abs(s)*(.15+t)))
+                        uv.append((.018+.482*col,.98-.96*t))
+                        if row<3 and col<2:
+                            e=row*3+col;fs.extend([(e,e+3,e+4),(e,e+4,e+1)])
+                g.block('silk',pts,tile(uv,idx),fs,(.86 if idx==0 else 1,.66+.14*sin(k)**2 if idx==0 else .96,1),.83,phase)
+            ps=[center+normal*r*.26];uv=[(.5,.5)]
+            for j in range(9):
+                a1=tau*j/9;ps.append(center+normal*r*.052+(cos(a1)*e1+sin(a1)*e2)*r*.226)
+                uv.append((.5+.454*cos(a1),.5+.454*sin(a1)))
+            g.block('silk',ps,tile(uv,3),[(0,j+1,1+(j+1)%9) for j in range(9)],(1,.96,.99),.83,phase)
+        else:
+            pts=[center+e1*x*r*1.07+e2*y*r*1.07+normal*r*.19 for x,y in [(-1,-1),(1,-1),(1,1),(-1,1)]]
+            g.block('violet',pts,tile([(.02,.98),(.98,.98),(.98,.02),(.02,.02)],idx),[(0,1,2),(0,2,3)],(.66,.49,.82) if idx==0 else (.95,.9,.82),.83,phase)
+        count=(5,2,0)[level]
+        for j in range(count):
+            t=.17+.128*j
+            p=stem(t);d=UP(a+j*2.399)
+            H=UP(a+j*2.399+pi/2)
+            size=(.162-j*.013)
+            Vt=unit(d+Z*.56)*size
+            fan(g,'pinna',p+Vt*.43,-H*size*.39,Vt,(.43,.64,.83),t*.86,phase,bend=.013)
+        flowerheads.append((center,r))
+    # Rosette silhouettes at ground level. These are rooted inside the patch.
+    for k in range((49,36,26)[level]):
+        rng=random.Random(410+k);ang=k*2.39996+.259;u=UP(ang);t=UP(ang+pi/2)
+        R=rng.uniform(.05,.33);width=rng.uniform(.163,.28);h=rng.uniform(.132,.294)
+        O=u*R
+        base=u*.024
+        top=u*rng.uniform(.048,.162)+Z*h
+        col=rng.uniform(.65,1.0)
+        Q=[O+base-width*t*.5,O+base+width*t*.5,O+top+width*t*.5,O+top-width*t*.5]
+        fs=[(0,1,2),(0,2,3)]
+        uv=[(0,1),(1,1),(1,0),(0,0)];w=[0,0,.66,.66]
+        if level!=2:
+            Q.append(O+mix(base,top,.5)-u*.046);fs=[(i,(i+1)%4,4) for i in range(4)]
+            uv.append((.5,.5));w.append(.29)
+        g.block('lance',Q,uv,fs,(col,col,.82),w,rng.random())
+    g.normalise(1.0,.60)
+    g.export(dict(catalogueSite='C1',consumer='L1',wind='TEXCOORD_1.x, phase .y',collision='none',visualLOD=level))
+if __name__=='__main__':
+    for level in range(3):meadow(level)

@@ -87,10 +87,12 @@ def process(asset):
     res=int(os.environ.get('RES',768))
     cam=camera(sc,(0,-9,mid+(1.68 if asset!='TRE-02' else .5)),(0,0,mid),size)
     for l in range(3):
+        if os.environ.get('FAR_ONLY') and not l:continue
         if os.environ.get("NEAR_ONLY") and l:continue
         for j,o in enumerate(obs):o.hide_render=l!=j
         render(sc,asset+'_LOD'+str(l),res,res)
         if os.environ.get('ONE'):return
+    if os.environ.get('FAR_ONLY'):return
     for j,o in enumerate(obs):o.hide_render=bool(j)
     cam.location=(8,0,mid+.36);point(cam,(0,0,mid));render(sc,asset+'_side',res,res)
     cam.location=(4.2,-7.2,mid+(1.3 if asset=='TRE-02' else 3));point(cam,(0,0,mid));render(sc,asset+'_hero',res,res)

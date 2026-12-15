@@ -101,7 +101,12 @@ def farfruit():
     light=np.exp(-((x+.38)**2+(y+.34)**2)/.22)
     dot=np.exp(-((x+.37)**2+(y+.36)**2)/.012)
     col=np.stack([163+67*light-32*y+96*dot,32+49*light+127*dot,28+23*light+85*dot,a*255],axis=2)
-    save_alpha(Image.fromarray(np.uint8(np.clip(col,0,255))),'MAT-37_far.png',64,64)
+    canvas=Image.new('RGBA',(64,128))
+    canvas.paste(Image.fromarray(np.uint8(np.clip(col,0,255))),(0,64))
+    d=ImageDraw.Draw(canvas)
+    d.line([(32,76),(35,48),(44,14),(46,1)],(91,68,40),4)
+    d.ellipse((4,23,36,40),(112,142,32)); d.ellipse((34,14,63,27),(95,128,39))
+    save_alpha(canvas,'MAT-37_far.png',64,128)
 if __name__=='__main__':farfruit()
 
 def fern_atlas():
@@ -111,14 +116,62 @@ def fern_atlas():
     T.leaf((256,1018),(252,7),219,(139,172,55),.019,.078,True,.48)
     save_alpha(T.im,'MAT-17_pinna.png',80,160)
     T=Painter(768,2048)
-    T.d.line([(384,2047),(384,42)],(185,193,64),width=27)
+    T.d.line([(384,2047),(384,42)],(124,163,44),width=38)
     for i in range(13):
         t=i/13;dx=(.56+.42*sin(pi*t)**.58)*(1-.41*t)
         for j in (-1,1):
             y=2048-2048*(.14+.774*t+(.014 if j==1 else 0))
-            T.leaf((384,y),(384+j*dx*385,y-146+25*t),53-19*t,rgb((145,173,49),.7+.30*t),.068*j,.06)
+            T.leaf((384,y),(384+j*dx*385,y-146+25*t),62-20*t,rgb((145,173,49),.7+.30*t),.068*j,.06)
     T.leaf((384,254),(384,8),45,(167,184,66),.03,.048)
     save_alpha(T.im,'MAT-17_frond.png',112,256)
     stem=np.array([[[54+int(22*sin(pi*x/32)),79+int(22*sin(pi*x/32)),29+int(12*sin(pi*x/32))] for x in range(32)] for _ in range(128)],dtype=np.uint8)
     Image.fromarray(stem).save(maps/'MAT-17_stem.png')
 if __name__=='__main__':fern_atlas()
+def flora_atlas():
+    # Petal swatches: gradient from deep throat to near porcelain, with veins
+    # radiating to the rim. Reuse a 2x2 atlas for three types and their heart.
+    rng=random.Random(734);T=Painter(1024,1024)
+    palette=[((85,32,120),(220,188,252)),((247,156,29),(254,225,62)),((233,195,92),(255,252,232))]
+    for i,(base,tip) in enumerate(palette):
+        x=512*(i%2);y=512*(i//2)
+        for k in range(492):
+            t=k/492
+            f=(.09+.91*t**1.1) if i==0 else (.61+.39*t**.7)
+            c=mix(base,tip,f)
+            w=(sin(pi*t**1.8)**.36)*213*(.72+t*.36)
+            for side in (-1,1):
+                T.d.line([(x+256,y+504-k),(x+256+side*w,y+504-k)],rgb(c,1 if side==1 else .96))
+                for p in [.18,.57,.81]:
+                    start=x+256+int(side*w*p*(.91+.061*cos(.1*k)))
+                    T.d.line([(start,y+504-k),(start+2,y+504-k)],rgb(c,1.07 if p==.81 else .89))
+        for _ in range(19):
+            a=rng.uniform(-1,1);b=rng.uniform(.14,.58)
+            x0=x+256+95*a*b;y0=y+504-b*410
+            T.d.line([(x0,y0),(x0+7*a,y0-14)],rgb(base,.95),3)
+    T.d.ellipse((528,528,1008,1008),(173,85,9))
+    for i in range(187):
+        a=2.39996*i;r=15.8*sqrt(i);x=768+r*cos(a);y=768+r*sin(a)
+        T.d.ellipse((x-13,y-14,x+13,y+14),fill=rng.choice([(246,180,25),(241,160,17),(231,126,9)]))
+        T.d.ellipse((x-10,y-12,x+7,y+6),fill=(255,221,59))
+    save_alpha(T.im,'MAT-18_silk.png',160,160)
+    # LOD flowers: compact head + matching accent species on quarter tiles.
+    T=Painter(1024,1024)
+    for i in range(3):
+        x=256+512*(i%2);y=256+512*(i//2)
+        count=(5,8,10)[i]
+        for k in range(count):
+            a=k*tau/count;dx,dy=cos(a),sin(a)
+            col=palette[i][1]
+            for j in range(10):
+                t=j/9; p=.9-.37*t
+                T.d.ellipse((x+(30+138*t)*dx-(45+25*t)*([1.48,1,.87][i]),y+(30+138*t)*dy-(45+25*t)*([1.48,1,.87][i]),x+(30+138*t)*dx+(45+25*t)*([1.48,1,.87][i]),y+(30+138*t)*dy+(45+25*t)*([1.48,1,.87][i])),rgb(mix(palette[i][0],col,t*.65+.35)))
+        T.d.ellipse((x-56,y-56,x+56,y+56),(255,192,32))
+        T.d.ellipse((x-38,y-41,x+30,y+26),(255,235,94))
+    save_alpha(T.im,'MAT-18_violet.png',160,160)
+    rng=random.Random(45);T=Painter()
+    for i in range(31):
+        x0=rng.uniform(398,629);x1=rng.uniform(90,946);y1=rng.uniform(51,488)
+        T.leaf((x0,1012),(x1,y1),rng.uniform(10,26),rng.choice([(108,138,49),(154,167,54),(123,153,42),(182,182,74)]),rng.uniform(-.12,.16),.014,False)
+    save_alpha(T.im,'MAT-17_lance.png',160,160)
+if __name__=='__main__':flora_atlas()
+

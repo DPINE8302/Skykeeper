@@ -1,0 +1,92 @@
+{
+  "SHP-04_Collision.glb": {
+    "triangles": 44,
+    "primitives": 1,
+    "material_count": 1,
+    "embedded_images": 0
+  },
+  "SHP-04_LOD0.glb": {
+    "triangles": 6796,
+    "primitives": 8,
+    "material_count": 6,
+    "embedded_images": 2
+  },
+  "SHP-04_LOD1.glb": {
+    "triangles": 3220,
+    "primitives": 8,
+    "material_count": 6,
+    "embedded_images": 2
+  },
+  "SHP-04_LOD2.glb": {
+    "triangles": 340,
+    "primitives": 5,
+    "material_count": 3,
+    "embedded_images": 2
+  },
+  "SHP-04_Motion.glb": {
+    "triangles": 6796,
+    "primitives": 8,
+    "material_count": 6,
+    "embedded_images": 2,
+    "clip": {
+      "name": "Scene",
+      "start_s": 0.03333333507180214,
+      "end_s": 2.0333333015441895,
+      "tracks": {
+        "SKT_TravellingRing/translation": {
+          "keys": 61,
+          "max_error_m_rad_or_weight": 2.2406860367141235e-07
+        }
+      }
+    }
+  },
+  "SHP-05_Collision.glb": {
+    "triangles": 36,
+    "primitives": 1,
+    "material_count": 1,
+    "embedded_images": 0
+  },
+  "SHP-05_LOD0.glb": {
+    "triangles": 16868,
+    "primitives": 12,
+    "material_count": 6,
+    "embedded_images": 3
+  },
+  "SHP-05_LOD1.glb": {
+    "triangles": 6088,
+    "primitives": 9,
+    "material_count": 6,
+    "embedded_images": 3
+  },
+  "SHP-05_LOD2.glb": {
+    "triangles": 1700,
+    "primitives": 9,
+    "material_count": 6,
+    "embedded_images": 3
+  },
+  "SHP-05_Motion.glb": {
+    "triangles": 16868,
+    "primitives": 12,
+    "material_count": 6,
+    "embedded_images": 3,
+    "clip": {
+      "name": "Scene",
+      "start_s": 0.03333333507180214,
+      "end_s": 2.0333333015441895,
+      "tracks": {
+        "SHP-05_Silk_L0/weights": {
+          "keys": 61,
+          "max_error_m_rad_or_weight": 2.9087066977240283e-08
+        },
+        "SHP-05_Yard/translation": {
+          "keys": 61,
+          "max_error_m_rad_or_weight": 2.382363550879063e-07
+        },
+        "SHP-05_Yard/rotation": {
+          "keys": 61,
+          "max_error_m_rad_or_weight": 2.6957160226270815e-07
+        }
+      }
+    }
+  }
+}

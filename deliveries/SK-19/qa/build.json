@@ -1,0 +1,155 @@
+{
+  "SHP-04_Pine_L0": {
+    "triangles": 6040,
+    "sizeXYZ": [
+      0.28,
+      9.99996,
+      0.28
+    ],
+    "uv1_metres_per_tile": 5.012
+  },
+  "SHP-04_Sleeve_L0": {
+    "triangles": 756,
+    "sizeXYZ": [
+      0.28,
+      0.264,
+      0.28
+    ],
+    "uv1_metres_per_tile": 0.9064
+  },
+  "SHP-05_Silk_L0": {
+    "triangles": 11720,
+    "sizeXYZ": [
+      5.79742,
+      7.84016,
+      0.19411
+    ],
+    "uv1_metres_per_tile": 9.3043
+  },
+  "SHP-05_Foot_L0": {
+    "triangles": 3080,
+    "sizeXYZ": [
+      6.13446,
+      0.1744,
+      0.2
+    ],
+    "uv1_metres_per_tile": 4.4012
+  },
+  "SHP-05_Head_L0": {
+    "triangles": 2068,
+    "sizeXYZ": [
+      4.64789,
+      0.16773,
+      0.2
+    ],
+    "uv1_metres_per_tile": 4.108
+  },
+  "SHP-04_Pine_L1": {
+    "triangles": 2880,
+    "sizeXYZ": [
+      0.28,
+      9.99996,
+      0.28
+    ],
+    "uv1_metres_per_tile": 5.012
+  },
+  "SHP-04_Sleeve_L1": {
+    "triangles": 340,
+    "sizeXYZ": [
+      0.28,
+      0.244,
+      0.28
+    ],
+    "uv1_metres_per_tile": 0.849
+  },
+  "SHP-05_Silk_L1": {
+    "triangles": 4324,
+    "sizeXYZ": [
+      5.79742,
+      7.83826,
+      0.19489
+    ],
+    "uv1_metres_per_tile": 9.1
+  },
+  "SHP-05_Foot_L1": {
+    "triangles": 1100,
+    "sizeXYZ": [
+      6.13302,
+      0.16714,
+      0.2
+    ],
+    "uv1_metres_per_tile": 4.4013
+  },
+  "SHP-05_Head_L1": {
+    "triangles": 664,
+    "sizeXYZ": [
+      4.63748,
+      0.16958,
+      0.2
+    ],
+    "uv1_metres_per_tile": 4.108
+  },
+  "SHP-04_Pine_L2": {
+    "triangles": 276,
+    "sizeXYZ": [
+      0.28,
+      9.99996,
+      0.28
+    ],
+    "uv1_metres_per_tile": 7.3522
+  },
+  "SHP-04_Sleeve_L2": {
+    "triangles": 64,
+    "sizeXYZ": [
+      0.28,
+      0.208,
+      0.28
+    ],
+    "uv1_metres_per_tile": 0.7344
+  },
+  "SHP-05_Silk_L2": {
+    "triangles": 1280,
+    "sizeXYZ": [
+      5.79742,
+      7.84016,
+      0.1943
+    ],
+    "uv1_metres_per_tile": 8.9362
+  },
+  "SHP-05_Foot_L2": {
+    "triangles": 248,
+    "sizeXYZ": [
+      6.13302,
+      0.16714,
+      0.2
+    ],
+    "uv1_metres_per_tile": 5.9349
+  },
+  "SHP-05_Head_L2": {
+    "triangles": 172,
+    "sizeXYZ": [
+      4.63689,
+      0.16706,
+      0.2
+    ],
+    "uv1_metres_per_tile": 4.545
+  },
+  "UCX_SHP-04_Step": {
+    "triangles": 44,
+    "sizeXYZ": [
+      0.28,
+      10.0,
+      0.28
+    ],
+    "uv1_metres_per_tile": 10.012
+  },
+  "UCX_SHP-05_Foot": {
+    "triangles": 36,
+    "sizeXYZ": [
+      6.13492,
+      0.16988,
+      0.16988
+    ],
+    "uv1_metres_per_tile": 6.1469
+  }
+}

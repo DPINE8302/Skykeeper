@@ -1,0 +1,1589 @@
+{
+  "dependencies": {
+    "SK-01_LOD0.glb": "482975515f6587c4ae4993c8646e15514a6eab62f6c558333fb1e3c70a5db629",
+    "SHP-09_LOD0.glb": "2d6aef959d867b8e89d21f0c614bf51bc72787b2f38d4426a2b92ff36272ab62",
+    "SHP-04_LOD0.glb": "cd025f37c7496a9d2f6f4d0675126bbf16cd5fc5dabb7d51304ce31d56c0d1a8",
+    "SHP-05_LOD0.glb": "f0b5eb76a08f69332fe526834900e681a4b18f9be7d25851078a7063c2d7f889",
+    "SK-01_LOD1.glb": "d5d558b9e5416fc12b62229c62c9947db04fb91923e7a44f5595bcbda80a6da8",
+    "SHP-09_LOD1.glb": "432a07c5c79d2a73d2093b8664c70201765775a1c0aa627db675e1061db5f732",
+    "SHP-04_LOD1.glb": "b4d9a37636898400ba7b33e8f711e60bf5b36477a1aa2000141088881b311139",
+    "SHP-05_LOD1.glb": "f8ea270aa88b8db3a957b1780b71f30430b4d521feda8895e6e343c44b2ead9a",
+    "SK-01_LOD2.glb": "9e541a1e6e9244215ffc3b73ad34624a841f20b3227f51c3caa1f3c09cb166e7",
+    "SHP-09_LOD2.glb": "2e1fe46a71ed42aa77295fd9df42e1e84bd6e0847c8d88ff0b86c4cc1957ae88",
+    "SHP-04_LOD2.glb": "dd6399310bb99645584766eebdcd7f050bdf46ede682a042c49f49073f48baa5",
+    "SHP-05_LOD2.glb": "9ecf4d72276d91c091cc66528ab700025ba43ba7870ae8fbeb13a8488de19fe5",
+    "SK-01_Collision.glb": "898e10556a35d020622a45c04f95517ca696690169d4fd2a99b890ea1c70adc1",
+    "SHP-09_Collision.glb": "36eca693e3e87dd24ec01e1e6798a098b98c3e6d79cdaec27c34376a655cec2e",
+    "SHP-04_Collision.glb": "2f1c8a2898e9c1848b858f21cf59e4c9155af37742ef3252f6401e5b9606857e",
+    "SHP-05_Collision.glb": "b490431db7bd09070281367bc7524ae7fbaae91a4e55a9c3c7dc65cd8e56212d",
+    "SHP-04_Motion.glb": "579228a6a19bd921b8a36569c70624cf9300841721230f7e35eba3934931018f",
+    "SHP-05_Motion.glb": "1cafd4ef4e74cff82e99755a554c66553a069822ca7a5724053c01b4f9504e6a"
+  },
+  "pose": {
+    "single_root": "Cutter_WL",
+    "rig_sockets": {
+      "SKT_Sail": [
+        0.21400000154972076,
+        3.023710012435913,
+        2.609999895095825
+      ],
+      "SKT_Helm": [
+        0.4099999964237213,
+        0.699999988079071,
+        1.6100000143051147
+      ],
+      "SKT_MastFoot": [
+        0.0,
+        0.699999988079071,
+        2.609999895095825
+      ]
+    },
+    "states": [
+      {
+        "frame": 1,
+        "sail": {
+          "min": [
+            0.114,
+            2.70004,
+            -2.210001
+          ],
+          "max": [
+            0.314,
+            10.69996,
+            3.79
+          ],
+          "size": [
+            0.2,
+            7.99992,
+            6.000001
+          ]
+        },
+        "fabric": {
+          "min": [
+            0.117033,
+            2.783856,
+            -2.083288
+          ],
+          "max": [
+            0.311145,
+            10.624011,
+            3.714129
+          ],
+          "size": [
+            0.194112,
+            7.840155,
+            5.797416
+          ]
+        },
+        "traveller_height": 7.989999771118164,
+        "weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "frame": 16,
+        "sail": {
+          "min": [
+            0.114,
+            2.70004,
+            -2.210001
+          ],
+          "max": [
+            0.314,
+            10.477623,
+            3.79
+          ],
+          "size": [
+            0.2,
+            7.777583,
+            6.000001
+          ]
+        },
+        "fabric": {
+          "min": [
+            0.117033,
+            2.783856,
+            -2.083288
+          ],
+          "max": [
+            0.303046,
+            10.477623,
+            3.714129
+          ],
+          "size": [
+            0.186013,
+            7.693767,
+            5.797416
+          ]
+        },
+        "traveller_height": 7.307766914367676,
+        "weights": [
+          0.625,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "frame": 31,
+        "sail": {
+          "min": [
+            0.114,
+            2.70004,
+            -2.210001
+          ],
+          "max": [
+            0.314,
+            10.476222,
+            3.79
+          ],
+          "size": [
+            0.2,
+            7.776182,
+            6.000001
+          ]
+        },
+        "fabric": {
+          "min": [
+            0.117033,
+            2.783856,
+            -2.083288
+          ],
+          "max": [
+            0.289051,
+            10.476222,
+            3.714129
+          ],
+          "size": [
+            0.172018,
+            7.692366,
+            5.797416
+          ]
+        },
+        "traveller_height": 5.806854724884033,
+        "weights": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "frame": 46,
+        "sail": {
+          "min": [
+            0.114,
+            2.70004,
+            -2.210001
+          ],
+          "max": [
+            0.314,
+            10.4749,
+            3.79
+          ],
+          "size": [
+            0.2,
+            7.77486,
+            6.000001
+          ]
+        },
+        "fabric": {
+          "min": [
+            0.117033,
+            2.783856,
+            -2.083288
+          ],
+          "max": [
+            0.275056,
+            10.4749,
+            3.714129
+          ],
+          "size": [
+            0.158023,
+            7.691045,
+            5.797416
+          ]
+        },
+        "traveller_height": 4.305942535400391,
+        "weights": [
+          0.0,
+          0.0,
+          0.625,
+          0.375
+        ]
+      },
+      {
+        "frame": 61,
+        "sail": {
+          "min": [
+            0.114,
+            2.70004,
+            -2.210001
+          ],
+          "max": [
+            0.314,
+            10.474376,
+            3.79
+          ],
+          "size": [
+            0.2,
+            7.774336,
+            6.000001
+          ]
+        },
+        "fabric": {
+          "min": [
+            0.117033,
+            2.783856,
+            -2.083288
+          ],
+          "max": [
+            0.280999,
+            10.474376,
+            3.714129
+          ],
+          "size": [
+            0.163967,
+            7.690521,
+            5.797416
+          ]
+        },
+        "traveller_height": 3.6237101554870605,
+        "weights": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    ],
+    "samples": [
+      {
+        "frame": 1,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 1.0,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 2,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.999207,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 3,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.996865,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 4,
+        "traveller_error_m": 5e-07,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.993026,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 5,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.987744,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 6,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.981073,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 7,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.973066,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 8,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.963776,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 9,
+        "traveller_error_m": 5e-07,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.953258,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 10,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.941563,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 11,
+        "traveller_error_m": 5e-07,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.928746,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 12,
+        "traveller_error_m": 5e-07,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.91486,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 13,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.899959,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 14,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.884097,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 15,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.867325,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 16,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.849698,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 17,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.83127,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 18,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.812094,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 19,
+        "traveller_error_m": 5e-07,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.792223,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 20,
+        "traveller_error_m": 5e-07,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.771711,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 21,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.75057,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 22,
+        "traveller_error_m": 5e-07,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.728835,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 23,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.706618,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 24,
+        "traveller_error_m": 5e-07,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.683971,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 25,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.660948,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 26,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.637603,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 27,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.61399,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 28,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.590162,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 29,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.566173,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 30,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.542076,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 31,
+        "traveller_error_m": 5e-07,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.517926,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 32,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.493703,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 33,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.469533,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 34,
+        "traveller_error_m": 5e-07,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.445471,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 35,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.421571,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 36,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.397886,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 37,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.37447,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 38,
+        "traveller_error_m": 5e-07,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.351378,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 39,
+        "traveller_error_m": 5e-07,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.328662,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 40,
+        "traveller_error_m": 5e-07,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.306377,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 41,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.284577,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 42,
+        "traveller_error_m": 5e-07,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.263298,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 43,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.242599,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 44,
+        "traveller_error_m": 5e-07,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.222547,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 45,
+        "traveller_error_m": 5e-07,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.203196,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 46,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.1846,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 47,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.166813,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 48,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.149889,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 49,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.133882,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 50,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.118845,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 51,
+        "traveller_error_m": 2e-07,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.104833,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 52,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.091899,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 53,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.080098,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 54,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.069483,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 55,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.06011,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 56,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.051429,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 57,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.043642,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 58,
+        "traveller_error_m": 2e-07,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.037467,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 59,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.032978,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 60,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.030233,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      },
+      {
+        "frame": 61,
+        "traveller_error_m": 0.0,
+        "sleeve_vs_mast": 0,
+        "yard_vs_boom": 0,
+        "sail_vs_ship": 0,
+        "yard_vs_pine": 0,
+        "canvas_projection_inversions": 0,
+        "smallest_canvas_xy_ratio": 0.02931,
+        "fabric_min_y_m": 2.78386,
+        "forward_clear": true,
+        "shoulder_clear": true,
+        "camera_min_m": 0.501088
+      }
+    ]
+  },
+  "static": {
+    "LOD0": {
+      "SHP-04": {
+        "min": [
+          -0.14,
+          0.7,
+          2.47
+        ],
+        "max": [
+          0.14,
+          10.699958,
+          2.75
+        ],
+        "size": [
+          0.28,
+          9.999958,
+          0.28
+        ]
+      },
+      "SHP-05": {
+        "min": [
+          0.114,
+          2.70004,
+          -2.210001
+        ],
+        "max": [
+          0.314,
+          10.699959,
+          3.79
+        ],
+        "size": [
+          0.2,
+          7.999919,
+          6.000001
+        ]
+      },
+      "existing": {
+        "positions": 841,
+        "route_min_m": 0.03900010585784913,
+        "obstructions": 0,
+        "unsupported": 0,
+        "worst_xz": [
+          0.37285714285714283,
+          1.324
+        ]
+      },
+      "foredeck": {
+        "positions": 307,
+        "route_min_m": 0.03900010585784913,
+        "obstructions": 0,
+        "unsupported": 0,
+        "worst_xz": [
+          0.4348611111111111,
+          1.324
+        ]
+      },
+      "foot_surface_y_m": [
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071
+      ],
+      "min_sail_vertex_cabin_m": 0.24236765503883362,
+      "mast_vs_wheel": 0,
+      "min_mast_vertex_wheel_m": 0.5896264910697937,
+      "sail_vs_ship": 0
+    },
+    "LOD1": {
+      "SHP-04": {
+        "min": [
+          -0.14,
+          0.7,
+          2.47
+        ],
+        "max": [
+          0.14,
+          10.699958,
+          2.75
+        ],
+        "size": [
+          0.28,
+          9.999958,
+          0.28
+        ]
+      },
+      "SHP-05": {
+        "min": [
+          0.114,
+          2.70004,
+          -2.210001
+        ],
+        "max": [
+          0.314,
+          10.699959,
+          3.79
+        ],
+        "size": [
+          0.2,
+          7.999919,
+          6.000001
+        ]
+      },
+      "existing": {
+        "positions": 841,
+        "route_min_m": 0.03900010585784913,
+        "obstructions": 0,
+        "unsupported": 0,
+        "worst_xz": [
+          0.37285714285714283,
+          1.324
+        ]
+      },
+      "foredeck": {
+        "positions": 307,
+        "route_min_m": 0.03900010585784913,
+        "obstructions": 0,
+        "unsupported": 0,
+        "worst_xz": [
+          0.4348611111111111,
+          1.324
+        ]
+      },
+      "foot_surface_y_m": [
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071
+      ],
+      "min_sail_vertex_cabin_m": 0.39968058466911316,
+      "mast_vs_wheel": 0,
+      "min_mast_vertex_wheel_m": 0.5896807312965393,
+      "sail_vs_ship": 0
+    },
+    "LOD2": {
+      "SHP-04": {
+        "min": [
+          -0.14,
+          0.7,
+          2.47
+        ],
+        "max": [
+          0.14,
+          10.699958,
+          2.75
+        ],
+        "size": [
+          0.28,
+          9.999958,
+          0.28
+        ]
+      },
+      "SHP-05": {
+        "min": [
+          0.114,
+          2.70004,
+          -2.210001
+        ],
+        "max": [
+          0.314,
+          10.699959,
+          3.79
+        ],
+        "size": [
+          0.2,
+          7.999919,
+          6.000001
+        ]
+      },
+      "existing": {
+        "positions": 841,
+        "route_min_m": 0.03900010585784913,
+        "obstructions": 0,
+        "unsupported": 0,
+        "worst_xz": [
+          0.37285714285714283,
+          1.324
+        ]
+      },
+      "foredeck": {
+        "positions": 307,
+        "route_min_m": 0.03900010585784913,
+        "obstructions": 0,
+        "unsupported": 0,
+        "worst_xz": [
+          0.4348611111111111,
+          1.324
+        ]
+      },
+      "foot_surface_y_m": [
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071
+      ],
+      "min_sail_vertex_cabin_m": 0.40468499064445496,
+      "mast_vs_wheel": 0,
+      "min_mast_vertex_wheel_m": 0.5934997797012329,
+      "sail_vs_ship": 0
+    },
+    "Collision": {
+      "SHP-04": {
+        "min": [
+          -0.14,
+          0.7,
+          2.47
+        ],
+        "max": [
+          0.14,
+          10.7,
+          2.75
+        ],
+        "size": [
+          0.28,
+          10.0,
+          0.28
+        ]
+      },
+      "SHP-05": {
+        "min": [
+          0.129058,
+          2.684116,
+          -2.225166
+        ],
+        "max": [
+          0.298941,
+          4.156824,
+          3.805165
+        ],
+        "size": [
+          0.169883,
+          1.472708,
+          6.03033
+        ]
+      },
+      "existing": {
+        "positions": 841,
+        "route_min_m": 0.040000033378601085,
+        "obstructions": 0,
+        "unsupported": 0,
+        "worst_xz": [
+          0.0,
+          1.324
+        ]
+      },
+      "foredeck": {
+        "positions": 307,
+        "route_min_m": 0.040000033378601085,
+        "obstructions": 0,
+        "unsupported": 0,
+        "worst_xz": [
+          0.41,
+          1.324
+        ]
+      },
+      "foot_surface_y_m": [
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071
+      ],
+      "min_sail_vertex_cabin_m": 0.9008402824401855,
+      "mast_vs_wheel": 0,
+      "min_mast_vertex_wheel_m": 0.5619997978210449,
+      "sail_vs_ship": 0
+    }
+  },
+  "proxy": {
+    "height": 1.8,
+    "diameter": 0.6,
+    "axis_samples": 61,
+    "soleY": 0.7,
+    "existing": [
+      [
+        1.99,
+        0.9
+      ],
+      [
+        1.392,
+        0.9
+      ],
+      [
+        1.392,
+        -2.36
+      ],
+      [
+        1.21,
+        -2.826
+      ],
+      [
+        -1.21,
+        -2.826
+      ],
+      [
+        -1.392,
+        -2.36
+      ],
+      [
+        -1.392,
+        1.324
+      ],
+      [
+        0,
+        1.324
+      ],
+      [
+        0,
+        -1.6
+      ],
+      [
+        0,
+        1.324
+      ],
+      [
+        1.392,
+        1.324
+      ],
+      [
+        1.392,
+        0.9
+      ],
+      [
+        1.99,
+        0.9
+      ]
+    ],
+    "foredeck": [
+      [
+        0.41,
+        1.324
+      ],
+      [
+        1.305,
+        1.324
+      ],
+      [
+        1.295,
+        2.255
+      ],
+      [
+        0.74,
+        2.515
+      ],
+      [
+        0.586,
+        3.012
+      ],
+      [
+        0,
+        3.455
+      ],
+      [
+        -0.588,
+        3.012
+      ],
+      [
+        -0.76,
+        2.501
+      ],
+      [
+        -0.79,
+        1.324
+      ],
+      [
+        0.41,
+        1.324
+      ]
+    ]
+  },
+  "scope": "reimported GLB geometry only; proxy camera, roll and body tests. Not in-engine clearance.",
+  "lens": {
+    "helm": [
+      0.4099999964237213,
+      2.3399999141693115,
+      1.3240000009536743
+    ],
+    "front": [
+      0.4099999964237213,
+      2.2300000190734863,
+      5.5
+    ],
+    "shoulder": [
+      2.365000009536743,
+      2.430000066757202,
+      0.5299999713897705
+    ],
+    "yaw_range_deg": [
+      -45,
+      45
+    ],
+    "test_radius": 0.1,
+    "horizontal_hits_deg": [
+      -22,
+      -21,
+      -20,
+      -19,
+      -18,
+      -17,
+      -16,
+      -15,
+      -14
+    ]
+  },
+  "roll_envelope": {
+    "frames": 61,
+    "degrees": [
+      -15,
+      15
+    ],
+    "tested_pairs": 1891,
+    "rig_vertices_bounds_min": [
+      -2.838650281804431,
+      0.6419839531192038,
+      -2.2100005203481103
+    ],
+    "rig_vertices_bounds_max": [
+      3.0384275876678557,
+      10.702110842979438,
+      3.7900001159902112
+    ],
+    "cue": "roll about local Z at waterline. Free sailing only. Moor at neutral; do not roll at pier."
+  }
+}

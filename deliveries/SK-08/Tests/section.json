@@ -1,0 +1,8 @@
+{
+  "method": "intersection of exported triangles and x=1.200 m in bay space",
+  "segments": 608,
+  "sill_y": 0.85,
+  "outer_z": -0.15,
+  "glass_z": -0.03,
+  "reveal": 0.12
+}

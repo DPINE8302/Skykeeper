@@ -130,7 +130,7 @@ def walk():
     for i,y in enumerate([-9.21,-3.11,5.82]):
         x=52+525*i;photo(im,'Bank_Walk'+str(i+1)+'.png',x,196,505,313)
         text(d,x,537,'STATION  '+str(i+1)+'    /    Y = '+str(y)+' m'+('    /    RETURN' if i==2 else ''),grey,17)
-    text(d,52,592,'Three stills along the same 2 m path, tested separately with continuous capsule sweeps. Neutral layout; no world placement.',grey,15)
+    text(d,52,592,'Three stills along the same 2 m path, tested separately with sweeps of enclosing boxes. Neutral layout; no world placement.',grey,15)
     save(im,'Walk')
 if __name__=='__main__':
     for k in sys.argv[1:]:{'angles':angles,'lod':lod,'mat':mat,'hero':hero,'wind':wind,'walk':walk}[k]()

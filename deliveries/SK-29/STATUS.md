@@ -1,11 +1,20 @@
-# SK-29 / Cloudwood • Riverbank
-**Fern · Batch 05 · #53 · work/SK-29**. Two source models measured in an isolated Blender bank study; no live changes or sign-off.
+# SK-29 • At the water’s edge
+**Fern · Batch 05 · #53 · v001**. Two original source models ready for CORE review. Website transfer/readback pending with Alise.
 
-| Model | Footprint and height (XYZ) | LOD 0 / 1 / 2 triangles | Interaction |
+![Willow and reeds](Preview/SK-29_Showcase.jpg)
+
+| Model | Atlas XYZ (m) | Triangles 0 / 1 / 2 | Interaction |
 | --- | --- | --- | --- |
-| TRE-06 · Willow | 8 × 9 × 8 m | 4,968 / 984 / 160 | [Capsule](Tests/capsules.json) · [Wire](Preview/TRE-06_wire.jpg) |
-| FLR2-05 · Reed cluster | 1 × 1.6 × 1 m | 4,864 / 998 / 160 | [Terminal wind](Tests/spikes.json) · [Wire](Preview/FLR2-05_wire.jpg) |
+| [TRE-06 • Willow](Preview/TRE-06_wire.jpg) | 8 × 9 × 8 | 4,968 / 984 / 160 | [Trunk recipe](Tests/capsules.json) |
+| [FLR2-05 • Reed cluster](Preview/FLR2-05_wire.jpg) | 1 × 1.6 × 1 | 4,864 / 998 / 160 | [No collision; matched terminals](Tests/spikes.json) |
 
-[Clearance](Preview/GroundWind.jpg) · [Nine pigments](Preview/Pigments.jpg) · [Slope](Tests/banks.json) · [Waterline](Tests/shore.json) · [Eye rays](Tests/sightlines.json) · [Rebuild](Tests/repeat.json).
+[Four views](Preview/FourViews.jpg) · [LODs](Preview/LODs.jpg) · [Materials](Preview/Pigments.jpg) · [Clearance](Preview/GroundWind.jpg) · [Scale](Preview/Bank_Eye.jpg) · [Iris](Preview/Bank_Margin.jpg) · [Roots](Preview/Bank_Root.jpg) · [Walk](Preview/Walk.jpg) · [Full notes](README.md).
 
-Two masters reopened; six independent GLBs. 36,402 corner comparisons. Twelve reed groups straddle the illustrative water line. 2,923 ground checks on 18° bank, 207/207 eye rays clear ahead. Preparing independent restore check and CORE review. No Unity, world or Mac test.
+![Neutral bench only](Preview/Bank_Transect.jpg)
+
+### Tests
+- [36,402 matched position and UV signatures](Tests/corners.json), six imports, [two master reopens](Tests/reopen.json), [separate rebuild of 17 files](Tests/repeat.json). Corrected folded blades and a disconnected shoulder spray. All 324/104/5 willow and 122/60/20 reed parts remain connected over [12 sampled phases](Tests/wind.json), including full cutout triangles.
+- [2,923 contact rays](Tests/raycasts.json), [15 temporary placements](Tests/banks.json) on 18° slopes. [12/12 reed groups span the water line](Tests/shore.json). Clear 34.4 m body and eye [sweeps](Tests/traversal.json). [207/207 forward and 170/207 water eye rays clear of plants](Tests/sightlines.json). The bank is a measuring stand, not a connection between C5 and C1.
+- [Manifest](v001.json). 47,813,455 bytes • SHA-256 `026775231dd1ad9a61c2b8c0474a38c2a8bab8ef750112d260cabee508e811e3`. Fresh extraction verified 87 hashed files and repeated master and bank tests.
+
+**CORE**: inspect alpha mips, 4K distant willow map residency (254 px/m after gutters), stem shadows, trunk response, water and terrain fit, LOD transitions, wind, Unity URP and Mac. No native approval, world edits or live water simulation.

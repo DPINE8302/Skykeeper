@@ -1,6 +1,6 @@
-# SK-37 · Finn · B5 / RF-02 · material-only proposal • BUILDING
-#66 · main e7e2098b4c35fec88a01bbbb3818b49659bfbf70 · after #80 at 50bf61816d9a5f2d6bdc55fc4170532c7ebeeb18. No new catalogue IDs. Intended for Alise and CORE review only.
+# SK-37 · cabin crown / Finn · BUILDING
+Private material review for #66 and #7. Source: SHP-02 inside the unmodified SK-01 assembly, with SK-19 canvas and SK-13 helm. Base e7e2098b4c35fec88a01bbbb3818b49659bfbf70 • claim 928f2d366783978afd6fd98542b89b7410efc9e4. No new parts.
 
-Reference: SHP-02 cabin shell (Family-13 / Sheet-09), standalone LOD0 SHA-256 661c61e501ca5c258b5f5863b63df1f49030b78c92fc8db829bdbe5131319e20; assembly SK-01_LOD0.glb 482975515f6587c4ae4993c8646e15514a6eab62f6c558333fb1e3c70a5db629. Existing v001 sealed archive rehashed 40459f5a3c17843f0f461ab7f2f507095f1079de2a6d82606e9a262c733e0e0d.
+The fresh cobalt reference matches the earlier SK-19 Bellwake frame at 1,258 × 1,105 with zero decoded RGB differences before WebP compression. [Current cobalt](previews/CobaltWhole.webp) • [sea-glass test](previews/GlassWhole.webp). Same stage, 48 mm lens, lighting, pose and exposure. Smoked-gray comparison, shaded passage and detailed audit pending.
 
-Use the same SK-19 Bellwake camera, matching thumbnails, closer material and shaded deck views. Compare the existing cobalt read with smoked gray and desaturated sea-glass. No altered mesh, sockets, replacement game art, transparent ordering, shared definition or live change.
+No re-cut, replacement archive, public files, game setup or approval.

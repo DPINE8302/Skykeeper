@@ -1,0 +1,51 @@
+{
+  "frame": "Blender Z-up proof only",
+  "instances": 24,
+  "pathLength_m": 15.2,
+  "pathWidth_m": 2.0,
+  "method": "swept AABB vs GLB bounds padded at full TEXCOORD_1.x wind amplitude, no phase sampling",
+  "capsuleHeight_m": 1.8,
+  "capsuleRadius_m": 0.32,
+  "eyeHeight_m": 1.62,
+  "eyeRadius_m": 0.075,
+  "occupiedSweeps": 0,
+  "sweeps": [
+    {
+      "laneX": -0.64,
+      "volume": "capsule",
+      "nearest": "FLR2-09_LOD2",
+      "minClearanceLowerBound_m": 2.17527
+    },
+    {
+      "laneX": -0.64,
+      "volume": "eye",
+      "nearest": "FLR2-09_LOD2",
+      "minClearanceLowerBound_m": 2.42354
+    },
+    {
+      "laneX": 0.0,
+      "volume": "capsule",
+      "nearest": "FLR2-09_LOD2",
+      "minClearanceLowerBound_m": 2.81527
+    },
+    {
+      "laneX": 0.0,
+      "volume": "eye",
+      "nearest": "FLR2-09_LOD2",
+      "minClearanceLowerBound_m": 3.06286
+    },
+    {
+      "laneX": 0.64,
+      "volume": "capsule",
+      "nearest": "FLR2-09_LOD2",
+      "minClearanceLowerBound_m": 2.17527
+    },
+    {
+      "laneX": 0.64,
+      "volume": "eye",
+      "nearest": "FLR2-09_LOD2",
+      "minClearanceLowerBound_m": 2.42354
+    }
+  ],
+  "unity": "not tested"
+}

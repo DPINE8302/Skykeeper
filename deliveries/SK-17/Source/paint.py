@@ -84,7 +84,10 @@ def wood():
     cut=dark*(.42+.58*np.cos(A*2-B*2.5)**2)
     curl=np.sin(tau*grain+1.36)
     ridge=np.cos(tau*wave*7)+.34*np.cos(tau*wave*4+2*B)+.23*np.cos(tau*grain*3+B)
-    tone=.94+.09*curl+.16*ridge-.29*cut+.043*np.sin(43*tau*wave+2*B)
+    # Sharper raised bark ridges and split sections under the flare.
+    vein=np.maximum(0,np.cos(8*tau*wave+np.sin(A*4+B)))**12
+    pore=np.sin(88*tau*wave+3*B)**8
+    tone=.89+.108*curl+.216*ridge-.38*cut+.066*np.sin(43*tau*wave+2*B)-vein*.12-pore*.06
     base=np.clip(tone[:,:,None]*np.array([158,113,76])+np.array([7,3,0]),8,255)
     # Lenticels and pared scars do not cross an island edge.
     rng=random.Random(403)

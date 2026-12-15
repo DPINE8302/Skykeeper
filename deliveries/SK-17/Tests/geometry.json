@@ -1,0 +1,358 @@
+{
+  "FLR2-09_LOD0": {
+    "sha256": "b6550da33b8f027b688b17ba1f4ab300d4ff68dea3bbcbd40da41ba7b5092ecd",
+    "triangles": 5000,
+    "materials": {
+      "MAT-16_culm": {
+        "tris": 600,
+        "vertices": 720,
+        "textureSize": [
+          40,
+          256
+        ],
+        "windRange": [
+          0.0,
+          0.5099999904632568
+        ],
+        "medianPxPerMetre": 1508,
+        "backwardMeanNormals": 0,
+        "alphaCoverageDownsample1_2_4_8": [
+          0.7115,
+          0.7133,
+          0.7188,
+          0.7063
+        ]
+      },
+      "MAT-16_ear": {
+        "tris": 1200,
+        "vertices": 1440,
+        "textureSize": [
+          104,
+          232
+        ],
+        "windRange": [
+          0.5099999904632568,
+          0.7799999713897705
+        ],
+        "medianPxPerMetre": 1411,
+        "backwardMeanNormals": 0,
+        "alphaCoverageDownsample1_2_4_8": [
+          0.3361,
+          0.3408,
+          0.3243,
+          0.3422
+        ]
+      },
+      "MAT-16_blade": {
+        "tris": 3200,
+        "vertices": 3780,
+        "textureSize": [
+          40,
+          256
+        ],
+        "windRange": [
+          0.0,
+          0.47999998927116394
+        ],
+        "medianPxPerMetre": 1081,
+        "backwardMeanNormals": 0,
+        "alphaCoverageDownsample1_2_4_8": [
+          0.7196,
+          0.725,
+          0.7219,
+          0.7688
+        ]
+      }
+    },
+    "restBounds": [
+      [
+        -0.5,
+        0.0,
+        -0.5
+      ],
+      [
+        0.5,
+        0.8500000238418579,
+        0.5
+      ]
+    ],
+    "pinnedGroundVertices": 700,
+    "bankAngleDegrees": 18,
+    "minSlopeSignedDistance_m": -0.0,
+    "pathMinGapFromEdge_m": 3.2
+  },
+  "FLR2-09_LOD1": {
+    "sha256": "4ada91b9888ce5c4e03a4eb6c8f6332a2e5f35036b4f33e7cc688df50b25f6bd",
+    "triangles": 940,
+    "materials": {
+      "MAT-16_culm": {
+        "tris": 160,
+        "vertices": 240,
+        "textureSize": [
+          40,
+          256
+        ],
+        "windRange": [
+          0.0,
+          0.5099999904632568
+        ],
+        "medianPxPerMetre": 1248,
+        "backwardMeanNormals": 0,
+        "alphaCoverageDownsample1_2_4_8": [
+          0.7115,
+          0.7133,
+          0.7188,
+          0.7063
+        ]
+      },
+      "MAT-16_ear": {
+        "tris": 240,
+        "vertices": 320,
+        "textureSize": [
+          104,
+          232
+        ],
+        "windRange": [
+          0.5099999904632568,
+          0.7799999713897705
+        ],
+        "medianPxPerMetre": 1197,
+        "backwardMeanNormals": 0,
+        "alphaCoverageDownsample1_2_4_8": [
+          0.3361,
+          0.3408,
+          0.3243,
+          0.3422
+        ]
+      },
+      "MAT-16_blade": {
+        "tris": 540,
+        "vertices": 720,
+        "textureSize": [
+          40,
+          256
+        ],
+        "windRange": [
+          0.0,
+          0.47999998927116394
+        ],
+        "medianPxPerMetre": 740,
+        "backwardMeanNormals": 0,
+        "alphaCoverageDownsample1_2_4_8": [
+          0.7196,
+          0.725,
+          0.7219,
+          0.7688
+        ]
+      }
+    },
+    "restBounds": [
+      [
+        -0.5,
+        0.0,
+        -0.5
+      ],
+      [
+        0.5,
+        0.8500000238418579,
+        0.5
+      ]
+    ],
+    "pinnedGroundVertices": 260,
+    "bankAngleDegrees": 18,
+    "minSlopeSignedDistance_m": -0.0,
+    "pathMinGapFromEdge_m": 3.2
+  },
+  "FLR2-09_LOD2": {
+    "sha256": "8d894a5441aca9d32b3d7d6bdba3051a9050b39b2211cddf7c7eeab63fdab765",
+    "triangles": 160,
+    "materials": {
+      "MAT-16_sheaf": {
+        "tris": 160,
+        "vertices": 180,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "windRange": [
+          0.0,
+          0.7200000286102295
+        ],
+        "medianPxPerMetre": 282,
+        "backwardMeanNormals": 0,
+        "alphaCoverageDownsample1_2_4_8": [
+          0.1727,
+          0.196,
+          0.1879,
+          0.181
+        ]
+      }
+    },
+    "restBounds": [
+      [
+        -0.5,
+        0.0,
+        -0.5
+      ],
+      [
+        0.5,
+        0.8500000238418579,
+        0.5
+      ]
+    ],
+    "pinnedGroundVertices": 60,
+    "bankAngleDegrees": 18,
+    "minSlopeSignedDistance_m": -0.0,
+    "pathMinGapFromEdge_m": 3.2
+  },
+  "FLR2-12_LOD0": {
+    "sha256": "aa26eebd17f872e8b94c61a896cb144b00253f7296f35c08defa50080461ee8f",
+    "triangles": 4964,
+    "materials": {
+      "MAT-20_ridge": {
+        "tris": 4516,
+        "vertices": 2803,
+        "textureSize": [
+          384,
+          768
+        ],
+        "windRange": [
+          0.0,
+          0.0
+        ],
+        "medianPxPerMetre": 828,
+        "backwardMeanNormals": 0
+      },
+      "MAT-20_cork": {
+        "tris": 448,
+        "vertices": 508,
+        "textureSize": [
+          160,
+          160
+        ],
+        "windRange": [
+          0.0,
+          0.0
+        ],
+        "medianPxPerMetre": 1922,
+        "backwardMeanNormals": 0
+      }
+    },
+    "restBounds": [
+      [
+        -1.5,
+        0.0,
+        -1.0
+      ],
+      [
+        1.5,
+        0.4000000059604645,
+        1.0
+      ]
+    ],
+    "pinnedGroundVertices": 534,
+    "bankAngleDegrees": 18,
+    "minSlopeSignedDistance_m": -0.0,
+    "pathMinGapFromEdge_m": 2.2
+  },
+  "FLR2-12_LOD1": {
+    "sha256": "2711fb09a661e752908809b8c25de3898fd46487f61ec688e18556a75ee71a73",
+    "triangles": 988,
+    "materials": {
+      "MAT-20_ridge": {
+        "tris": 912,
+        "vertices": 616,
+        "textureSize": [
+          384,
+          768
+        ],
+        "windRange": [
+          0.0,
+          0.0
+        ],
+        "medianPxPerMetre": 651,
+        "backwardMeanNormals": 0
+      },
+      "MAT-20_cork": {
+        "tris": 76,
+        "vertices": 122,
+        "textureSize": [
+          160,
+          160
+        ],
+        "windRange": [
+          0.0,
+          0.0
+        ],
+        "medianPxPerMetre": 1177,
+        "backwardMeanNormals": 0
+      }
+    },
+    "restBounds": [
+      [
+        -1.5,
+        0.0,
+        -1.0
+      ],
+      [
+        1.5,
+        0.4000000059604645,
+        1.0
+      ]
+    ],
+    "pinnedGroundVertices": 178,
+    "bankAngleDegrees": 18,
+    "minSlopeSignedDistance_m": -0.0,
+    "pathMinGapFromEdge_m": 2.2
+  },
+  "FLR2-12_LOD2": {
+    "sha256": "161a6db9bd2761e68da4341228dcfaf908a217c97c32de9ba66949c2ef2db2bb",
+    "triangles": 160,
+    "materials": {
+      "MAT-20_ridge": {
+        "tris": 150,
+        "vertices": 120,
+        "textureSize": [
+          384,
+          768
+        ],
+        "windRange": [
+          0.0,
+          0.0
+        ],
+        "medianPxPerMetre": 506,
+        "backwardMeanNormals": 0
+      },
+      "MAT-20_cork": {
+        "tris": 10,
+        "vertices": 30,
+        "textureSize": [
+          160,
+          160
+        ],
+        "windRange": [
+          0.0,
+          0.0
+        ],
+        "medianPxPerMetre": 2783,
+        "backwardMeanNormals": 0
+      }
+    },
+    "restBounds": [
+      [
+        -1.5,
+        0.0,
+        -1.0
+      ],
+      [
+        1.5,
+        0.4000000059604645,
+        1.0
+      ]
+    ],
+    "pinnedGroundVertices": 98,
+    "bankAngleDegrees": 18,
+    "minSlopeSignedDistance_m": -0.0,
+    "pathMinGapFromEdge_m": 2.2
+  }
+}

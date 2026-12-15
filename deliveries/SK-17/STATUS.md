@@ -1,7 +1,17 @@
-# SK-17 · C1 / Moss trail
-Fern · /root/fern · private Batch 03 #24. Predecessor [SK-11 v001](https://github.com/DPINE8302/Skykeeper/pull/35) preserved, QA and PR delivered. Alise dispatch under #9. Isolated work/SK-17 branch from main e7e2098b4c35fec88a01bbbb3818b49659bfbf70, no other open claim or PR at check. 2026-12-15 17:27 UTC, Blender 4.3.2 on Dot Cloud, Git 2.56.1, private authenticated Git access. Website-only exchange through Alise pending.
+# SK-17 · Cloudwood grain & roots · Fern
+**Batch 03 · 2/2 modelled, exported, reimported and source-checked.** [Order #24](https://github.com/DPINE8302/Skykeeper/issues/24) · [Integration notes](README.md) · [v001 receipt](v001.json). Website transfer/readback pending with Alise. CORE owns Unity acceptance.
 
-Two new C1 models. FLR2-09 · 1 × 0.85 × 1 m MAT-16. FLR2-12 · 3 × 0.4 × 2 m MAT-20. Root to slope; no tree-trunk collider on understorey. Family-12, Sheet-11, Cloudwood player and overview studies: swept grain heads, green root tint and a spreading, forked profile with lengthwise fissures. First check on grass in a clean GLB import. Independent 18° bank and path study; no site or terrain edits. CORE owns final placement, Unity and Mac checks.
-## FLR2-09 • first proof
-[Render](Grain.jpg) · [Wire](Grain-Wire.jpg) · [Import](Tests/FLR2-09_import.json) · [Wind attachments](Tests/attachments.json).
-Fresh imports at 1 × 0.85 × 1 m. 5,000 / 940 / 160 triangles. 60 unique near stem bases with 290 arching blades, 40 mid stems and twenty distant projections. Revised ear bend after six mean-normal mismatches. Zero remaining. At 24 simulated phases the 60 near and 40 mid heads remained attached within 0.000001 m in both levels. Stationary base verified. No Unity or transfer claim. Next: FLR2-12 and independent test stand.
+![Near models](Preview/SK-17_Showcase.jpg)
+
+| Asset | Size X × Y × Z (m) | LOD 0 / 1 / 2 tris | Mechanical evidence |
+| --- | --- | --- | --- |
+| FLR2-09 Golden grass / MAT-16 | 1 × .85 × 1 | 5,000 / 940 / 160 | [100 heads, 24 phases](Tests/attachments.json) |
+| FLR2-12 Exposed root mat / MAT-20 | 3 × .4 × 2 | 4,964 / 988 / 160 | [30/12/5 connected parts](Tests/profile.json) |
+
+[Four views](Preview/FourViews.jpg) · [LODs](Preview/LODs.jpg) · [Materials](Preview/Pigments.jpg) · Wires [09](Preview/FLR2-09_wire.jpg) / [12](Preview/FLR2-12_wire.jpg) · [Player scale](Preview/C1_Transect.jpg) · [1.62 m eye](Preview/C1_Eye.jpg) · [Edge](Preview/C1_Margin.jpg) · [Wind](Preview/GroundWind.jpg).
+
+**Release fixes:** revised seed-head bend after six inconsistent mean normals; refitted detached feeder, raised a low scar and changed root caps. All 25 near roots now grounded and five scars attached. [6,120 rays](Tests/raycasts.json) within 0.000001 m of contact across 24 instances on 18° test banks. Minimum wind-padded gap from reserved route and doorway 2.135 m; ladder 1.223 m. [Six swept volumes](Tests/traversal.json) outside all vegetation bounds. No physical colliders on understorey, so preserve exclusion. This is a neutral proof, not a production site.
+
+[36,636 position and UV corner signatures](Tests/corners.json) matched, [two masters reopened](Tests/reopen.json), [six GLBs and six maps rebuilt identically](Tests/repeat.json). [Four-direction silhouette comparison](Tests/silhouettes.json). CORE: check mip coverage, grass overdraw and wind seams, feeder detail and transitions, actual path/terrain fit, Unity import and Mac performance.
+
+**SK-17-v001.zip** • 74 entries • 10,866,014 B • SHA-256 `178e7b76cf316591900e58b0478ed73498541e1a447f41b1d243474529de611b`. No production binaries in Git.

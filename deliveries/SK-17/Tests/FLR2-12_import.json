@@ -1,0 +1,83 @@
+{
+  "blender": "4.3.2",
+  "records": {
+    "FLR2-12_LOD0": {
+      "dimensionsXYZ_m": [
+        3.0,
+        0.4,
+        2.0
+      ],
+      "triangles": 4964,
+      "packedMaps": [
+        "MAT-20_ridge",
+        "MAT-20_cork"
+      ],
+      "materials": [
+        "MAT-20_ridge",
+        "MAT-20_cork"
+      ],
+      "uv": [
+        "UVMap",
+        "UVMap.001"
+      ],
+      "minFaceArea": 7.779324732837267e-06,
+      "identityTRS": true,
+      "windRange": [
+        0.0,
+        0.0
+      ]
+    },
+    "FLR2-12_LOD1": {
+      "dimensionsXYZ_m": [
+        3.0,
+        0.4,
+        2.0
+      ],
+      "triangles": 988,
+      "packedMaps": [
+        "MAT-20_ridge",
+        "MAT-20_cork"
+      ],
+      "materials": [
+        "MAT-20_ridge",
+        "MAT-20_cork"
+      ],
+      "uv": [
+        "UVMap",
+        "UVMap.001"
+      ],
+      "minFaceArea": 2.422535362711642e-05,
+      "identityTRS": true,
+      "windRange": [
+        0.0,
+        0.0
+      ]
+    },
+    "FLR2-12_LOD2": {
+      "dimensionsXYZ_m": [
+        3.0,
+        0.4,
+        2.0
+      ],
+      "triangles": 160,
+      "packedMaps": [
+        "MAT-20_ridge",
+        "MAT-20_cork"
+      ],
+      "materials": [
+        "MAT-20_ridge",
+        "MAT-20_cork"
+      ],
+      "uv": [
+        "UVMap",
+        "UVMap.001"
+      ],
+      "minFaceArea": 0.00017297369777224958,
+      "identityTRS": true,
+      "windRange": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

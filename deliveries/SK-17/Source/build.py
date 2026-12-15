@@ -171,3 +171,143 @@ if __name__=='__main__' and 'FLR2-09' in sys.argv:
     for lod in (0,1):cluster(lod)
     import cane_atlas
     cane_atlas.make()
+# Measured profile in authoring metres, x/y half-width and top line height.
+# Curves are authored individually; forks start inside their parent root.
+traces=[
+[(-.29,.87,.203,.272),(-.24,.54,.274,.404),(-.28,.24,.235,.333),(-.08,-.06,.174,.266),(.34,-.18,.145,.193),(.65,-.41,.09,.106),(.81,-.68,.066,.071),(1.10,-.78,.037,.042),(1.41,-.86,.012,.013)],
+[(-.34,.63,.205,.261),(-.54,.34,.205,.319),(-.78,.18,.162,.219),(-.9,-.11,.146,.154),(-1.18,-.32,.081,.096),(-1.28,-.64,.039,.063),(-1.47,-.85,.012,.014)],
+[(-.26,.62,.142,.236),(.08,.47,.163,.247),(.49,.54,.127,.174),(.77,.42,.147,.185),(1.04,.22,.106,.161),(1.26,.19,.071,.075),(1.48,-.07,.012,.015)],
+[(-.28,.37,.164,.285),(-.41,-.03,.178,.257),(-.27,-.33,.135,.177),(-.38,-.63,.085,.121),(-.65,-.84,.048,.068),(-.73,-1.05,.009,.013)],
+[(.03,.46,.116,.188),(.14,.18,.132,.184),(.47,.09,.092,.125),(.72,-.09,.074,.099),(1.08,-.18,.055,.059),(1.31,-.45,.042,.054),(1.55,-.58,.009,.016)],
+# Secondary buttresses.
+[(-.42,.47,.139,.216),(-.79,.48,.126,.182),(-1.11,.31,.104,.123),(-1.34,.38,.062,.085),(-1.56,.22,.008,.013)],
+[(-.33,-.24,.115,.144),(-.03,-.42,.076,.132),(.10,-.66,.061,.08),(.35,-.85,.042,.062),(.51,-1.02,.007,.012)],
+[(.63,.49,.09,.141),(.79,.67,.084,.124),(1.01,.74,.056,.058),(1.34,.69,.009,.012)],
+[(-.82,.13,.098,.142),(-.71,-.15,.092,.118),(-.77,-.45,.061,.073),(-.64,-.59,.042,.061),(-.69,-.78,.008,.011)],
+[(-.31,.77,.12,.157),(-.72,.75,.093,.118),(-1.01,.64,.051,.092),(-1.36,.73,.012,.013)],
+[(.54,-.29,.078,.106),(.43,-.59,.07,.098),(.61,-.83,.053,.056),(.85,-.89,.008,.013)],
+[(.15,.52,.087,.134),(.32,.78,.066,.083),(.67,.85,.011,.014)],
+[(.66,.403,.086,.119),(.80,.21,.053,.082),(.92,-.068,.032,.048),(.81,-.22,.013,.019)],
+[(.17,-.14,.067,.093),(.22,-.36,.054,.064),(.137,-.622,.024,.041),(.26,-.83,.007,.013)],
+# Feeder threads and crossing forks.
+[(-1.162,-.304,.042,.065),(-1.4,-.24,.022,.028),(-1.54,-.14,.005,.009)],
+[(.93,-.73,.043,.051),(1.12,-.56,.039,.04),(1.34,-.62,.009,.01)],
+[(-.47,-.73,.039,.04),(-.35,-.90,.037,.052),(-.18,-1.07,.007,.012)],
+[(-.81,.47,.05,.068),(-.68,.67,.042,.05),(-.83,.94,.008,.012)],
+[(.83,-.14,.047,.051),(.88,-.36,.026,.063),(.79,-.49,.009,.016)],
+[(.49,.536,.056,.081),(.55,.34,.043,.073),(.439,.2,.034,.044),(.55,.039,.009,.012)],
+[(-1.067,.304,.051,.110),(-1.31,.139,.03,.04),(-1.51,.05,.009,.011)],
+[(-.85,-.18,.062,.092),(-.99,-.46,.037,.059),(-.89,-.68,.016,.034),(-.98,-.88,.005,.009)],
+[(1.2,.21,.048,.059),(1.38,.4,.024,.035),(1.53,.44,.008,.01)],
+[(.82,.69,.042,.064),(.96,.91,.008,.01)],
+[(.01,-.41,.046,.054),(-.15,-.64,.033,.044),(-.09,-.84,.016,.022),(-.24,-.96,.005,.01)]]
+def sample(track,t):
+    q=min(1,max(0,t))*(len(track)-1)
+    i=min(int(q),len(track)-2);s=q-i
+    a,b,c,d=[np.array(track[min(len(track)-1,max(0,j))]) for j in (i-1,i,i+1,i+2)]
+    return b+.5*s*((c-a)+s*(2*a-5*b+4*c-d+s*(3*b-a-3*c+d)))
+def burrow(g,k,N,S):
+    track=traces[k];pts=[];uv=[];faces=[];colors=[];normals=[];rings=[]
+    p=np.array([sample(track,j/N) for j in range(N+1)])
+    centers=np.column_stack([p[:,:2],np.zeros(N+1)])
+    s=0;phase=.02+k*.037
+    for i,(x,y,width,h) in enumerate(p):
+        t=i/N;base=centers[i]
+        d=unit(centers[min(i+1,N)]-centers[max(0,i-1)])
+        cross=np.cross(Z,d)
+        # Keep the inside bend from folding through itself.
+        if i>0 and i<N:
+            a=unit(base-centers[i-1]);b=unit(centers[i+1]-base)
+            bend=np.linalg.norm(a-b)
+            turn=.76*min(np.linalg.norm(base-centers[i-1]),np.linalg.norm(centers[i+1]-base))/max(.0001,bend)
+            width=min(width,turn)
+        if i:s+=np.linalg.norm(base-centers[i-1])
+        width*=1 if g.lod==0 else 1.095 if g.lod==1 else 1.38
+        if g.lod==2:h*=1.10
+        ring=[]
+        for j in range(S+1):
+            a=tau*j/S-pi*.5
+            fin=.102*sin(5*a+s*1.13+k)+.062*cos(3*a-s*2)+.049*sin(7*a+s*.46)
+            lateral=(1+fin)*cos(a)*width
+            height=pow(max(0,.5+.5*sin(a)),1.19)*h*(1+fin*.84)
+            if S==3:
+                lateral=[-width,0,width,-width][j]
+                height=[0,h,0,0][j]
+                # Reverse profile order to match the other rings.
+                lateral=-lateral
+            shift=(height/max(.002,h))**1.2*width*.32*sin(k*1.7+s*2.9)
+            # Roots bridge small depressions where the old feeder has been exposed.
+            # Keep heel and toe in the ground rather than floating at the tips.
+            lift=0
+            if k in (2,5,6,8,10,13,16,21) and .18<t<.82:
+                lift=min(.061,h*.54)*sin(pi*(t-.18)/.64)**2
+            point=base+cross*(lateral+shift)+Z*(height+lift)
+            pts.append(point);ring.append(point)
+            side=cos(a) if S!=3 else [1,0,-1,1][j];nz=sin(a) if S!=3 else [-.05,1,-.05,-.05][j]
+            normals.append(unit(cross*side+Z*nz+d*.084))
+            value=.275+.716*min(1,height/max(.02,h)*1.34)+.093*cos(a*4+s*5.2)+.049*sin(6*a+1.8*s-k)
+            colors.append(V(.93,.88,.832)*(value*(.87+.123*cos(k*1.18))))
+            uv.append((phase+j/S,1-s*.615-.04*cos(3*a+phase)+k*.155))
+            if j<S and i<N:
+                a0=i*(S+1)+j;b0=a0+S+1
+                faces.extend([(a0,a0+1,b0+1),(a0,b0+1,b0)])
+        rings.append(ring[:-1])
+    g.block('ridge',pts,uv,faces,colors,0,phase,normals)
+    for j in (0,N):
+        final=rings[j] if j else rings[j][::-1]
+        uv=[(.5+.46*cos(tau*z/S),.5+.46*sin(tau*z/S)) for z in range(S)]
+        if g.lod==0:
+            cap=np.mean(final,axis=0)
+            g.block('cork',final+[cap],uv+[(.5,.5)],[(j,(j+1)%S,S) for j in range(S)],(.59,.51,.46),0,phase)
+        else:
+            g.block('cork',final,uv,[(0,z,z+1) for z in range(1,S-1)],(.59,.51,.46),0,phase)
+
+def scar(g,center,normal,longaxis,radii,sides,seed):
+    # An irregular callus lip with a recessed heartwood break.
+    z=unit(np.array(normal));x=unit(np.array(longaxis)-z*np.dot(longaxis,z));y=np.cross(z,x)
+    c=V(*center);r,s,h=radii
+    profiles=[(.89,-1.22),(1,-.34),(.83,.17),(.61,.37),(.49,.235),(.423,.14)]
+    if g.lod==1:profiles=[profiles[0],profiles[2],profiles[-1]]
+    pts=[];uv=[];colors=[];faces=[]
+    for j,(w,t) in enumerate(profiles):
+        for k in range(sides+1):
+            a=k*tau/sides
+            drift=(1+.13*sin(3*a+seed)+.093*sin(5*a-.86*seed))
+            P=c+x*(r*w*drift*cos(a)+r*.08*t)+y*(s*w*drift*sin(a)+s*.11*t)+z*(t+.12*cos(a+seed)+.08*sin(2*a-seed))*h
+            pts.append(P);uv.append((k/sides,.8-.3*t))
+            colors.append(V(.92,.82,.72)*(.53+.47*sin(pi*j/(len(profiles)-1))))
+            if k<sides and j+1<len(profiles):
+                A=j*(sides+1)+k;B=A+sides+1
+                faces.extend([(A,A+1,B+1),(A,B+1,B)])
+    g.block('ridge',pts,uv,faces,colors,0,.6)
+    # Recess and radial UVs. The buried base closes separately.
+    for side in [0,1]:
+        p=pts[-sides-1:-1] if side else list(reversed(pts[:sides]))
+        uv=[(.5+.483*cos(i*tau/sides),.5+.483*sin(i*tau/sides)) for i in range(sides)]+[(.5,.5)]
+        center=np.mean(p,axis=0)-z*.13*h
+        g.block('cork',p+[center],uv,[(i,(i+1)%sides,sides) for i in range(sides)],(.84,.72,.55) if side else (.4,.39,.3),0,.6)
+
+def mat(lod):
+    g=Build('FLR2-12',lod)
+    if lod==0:
+        for i in range(len(traces)):
+            if i<5:burrow(g,i,18,10)
+            elif i<14:burrow(g,i,11,7)
+            else:burrow(g,i,7,5)
+    elif lod==1:
+        for i in range(11):
+            if i<5:burrow(g,i,10,6)
+            else:burrow(g,i,6,4)
+    else:
+        for i in range(5):burrow(g,i,5,3)
+    if lod<2:
+        scar(g,(-.255,.568,.336),(.22,-.37,1),(-.19,-1,.12),(.175,.121,.117),13 if lod==0 else 6,32)
+    if lod==0:
+        scar(g,(-.765,.146,.179),(-.32,-.51,1),(-.66,-1,.07),(.101,.065,.081),11,41)
+        scar(g,(.42,-.233,.151),(.51,-.36,1),(1,-.52,-.21),(.094,.072,.075),10,62)
+        scar(g,(.827,.359,.167),(.42,-.51,1),(.88,-.53,-.16),(.126,.079,.066),12,75)
+        scar(g,(-.302,-.287,.16),(.27,-.55,1),(-.02,-1,-.21),(.117,.084,.074),10,78)
+    g.fit(3,2,.4)
+    g.export(dict(site='C1',assetId=g.asset,source='SK-17',collision='none',ground='align +Y to slope normal, tips downslope +Z; path exclusion',wind='rigid, UV1.x = 0',material='MAT-20'))
+if __name__=='__main__' and 'FLR2-12' in sys.argv:
+    for lod in range(3):mat(lod)

@@ -1,0 +1,16 @@
+{
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "width": 960,
+        "height": 540,
+        "avg_frame_rate": "24/1",
+        "duration": "24.333333",
+        "nb_read_frames": "584"
+      }
+    ]
+  },
+  "method": "Unsmoothed foot trace sampled every 2nd station. Extra 44 frames yaw at top pad; 1.60 m eye. Projection of real LOD0 triangles, base textures, tint and diffuse approximation, not native output. Synthetic continuation pads are teal."
+}

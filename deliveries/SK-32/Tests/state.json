@@ -1,0 +1,43 @@
+{
+  "batch": "06",
+  "order": "SK-32",
+  "version": "v001",
+  "owner": "Theo",
+  "consumer": "Isolated switchback bench",
+  "source": "Atlas 1.2",
+  "assets": {
+    "STR-01": {
+      "status": "clean GLB reimport in Blender 4.3.2",
+      "onedrive": "pending external receipt",
+      "nativeUnity": "pending CORE",
+      "sourceBlendSHA256": "40780f2f0e732cd68c488bd3763b77f3181c501db474cf677f044d80642ccb1e",
+      "files": {
+        "STR-01_LOD0.glb": "3bc9c54bbeddc633ac3b723aba0a7d50a7cf088338e2a07527522cc62462b939",
+        "STR-01_LOD1.glb": "fcfd85bf5195634d83ffb7839fef84ac98fad2fcf1ee15375e3266be2ea72f6b",
+        "STR-01_LOD2.glb": "14fc3a54c04673d4d62f12f1629f537ac6aca70ebcef470d5f19cbefb8e0836f"
+      }
+    },
+    "STR-04": {
+      "status": "clean GLB reimport in Blender 4.3.2",
+      "onedrive": "pending external receipt",
+      "nativeUnity": "pending CORE",
+      "sourceBlendSHA256": "9edfc8a6c039f035fc6f980f4c5b77787ba6d3efd04ce1f50376679e3f5f5655",
+      "files": {
+        "STR-04_LOD0.glb": "cb5945b775d0d4a75f557a286db95a1000a0a3766b68e5d5124cb146cdd769d3",
+        "STR-04_LOD1.glb": "4fe52643a9cc9225f212bac25dee5cc04c2b9b5a8a1cb657f3c136ce33b7ab04",
+        "STR-04_LOD2.glb": "d2549e88e787a8499c50dc693fa4374ba499e5ffabcf8aebfde71be42022a0b1"
+      }
+    },
+    "STR-11": {
+      "status": "clean GLB reimport in Blender 4.3.2",
+      "onedrive": "pending external receipt",
+      "nativeUnity": "pending CORE",
+      "sourceBlendSHA256": "ec13693ff70a8244a3b429d0606e362b64e12a6a8060b5105e6f6afbbe78ae50",
+      "files": {
+        "STR-11_LOD0.glb": "5da9b3cefc793ed9d49c7ff7578b6581d1aef9a84d622300732ff594c4930f6b",
+        "STR-11_LOD1.glb": "2eab57d2069d35135cc436b7ef4ecca6af53d389e08a54e155b534c098ba1e9a",
+        "STR-11_LOD2.glb": "34d02f8f354f05f7b1a591359d68cdbb4163cfdf96980c0afa10735603be8eb3"
+      }
+    }
+  }
+}

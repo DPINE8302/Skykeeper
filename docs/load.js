@@ -11,10 +11,14 @@ async function start() {
   const status = document.getElementById('loading')
   try {
     const data = request('data/blueprint.json').then(r => r.json())
+    const artwork = request('data/site-art.json').then(r => r.json()).catch(error => {
+      console.warn('Site artwork index unavailable', error)
+      return {}
+    })
     const grids = ['Relief.raw', 'Land.u8', 'Water.raw'].map(async key => {
       terrain[key] = await getBinary('data/' + key)
     })
-    ;[window.master] = await Promise.all([data, ...grids])
+    ;[window.master, window.siteArtwork] = await Promise.all([data, artwork, ...grids])
     const script = document.createElement('script')
     script.src = 'app.js'
     await new Promise((resolve, reject) => {

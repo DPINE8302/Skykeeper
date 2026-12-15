@@ -1,0 +1,38 @@
+[
+  {
+    "name": "out/HOM-06_LOD0.glb",
+    "vertices": 626,
+    "min": 0.0,
+    "max": 1.0
+  },
+  {
+    "name": "out/HOM-06_LOD1.glb",
+    "vertices": 90,
+    "min": 0.0,
+    "max": 1.0
+  },
+  {
+    "name": "out/HOM-06_LOD2.glb",
+    "vertices": 18,
+    "min": 0.0,
+    "max": 1.0
+  },
+  {
+    "name": "out/atlas/HOM-06_LOD0.glb",
+    "vertices": 626,
+    "min": 0.0,
+    "max": 1.0
+  },
+  {
+    "name": "out/atlas/HOM-06_LOD1.glb",
+    "vertices": 90,
+    "min": 0.0,
+    "max": 1.0
+  },
+  {
+    "name": "out/atlas/HOM-06_LOD2.glb",
+    "vertices": 18,
+    "min": 0.0,
+    "max": 1.0
+  }
+]

@@ -1,0 +1,413 @@
+{
+  "stats": [
+    {
+      "lod": 0,
+      "checks": [
+        {
+          "moving": "CarryBasin",
+          "positions": 104,
+          "hits": 0,
+          "probes": 208,
+          "obstructed": 0,
+          "maxReachM": 0.640957,
+          "seatPoints": 56,
+          "waypoints": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0.155
+            ],
+            [
+              0.365,
+              0.155
+            ]
+          ]
+        },
+        {
+          "moving": "WashBar",
+          "positions": 68,
+          "hits": 0,
+          "probes": 68,
+          "obstructed": 0,
+          "maxReachM": 0.633101,
+          "seatPoints": 12,
+          "waypoints": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0.08
+            ],
+            [
+              0.257,
+              0.08
+            ]
+          ]
+        },
+        {
+          "moving": "Move_StormBoot_L",
+          "positions": 203,
+          "hits": 0,
+          "probes": 203,
+          "obstructed": 0,
+          "maxReachM": 0.512328,
+          "seatPoints": 30,
+          "waypoints": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0.008
+            ],
+            [
+              0.47,
+              0.008
+            ],
+            [
+              0.47,
+              0.542
+            ]
+          ]
+        },
+        {
+          "moving": "Move_StormBoot_R",
+          "positions": 203,
+          "hits": 0,
+          "probes": 203,
+          "obstructed": 0,
+          "maxReachM": 0.512328,
+          "seatPoints": 30,
+          "waypoints": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0.008
+            ],
+            [
+              0.47,
+              0.008
+            ],
+            [
+              0.47,
+              0.542
+            ]
+          ]
+        },
+        {
+          "moving": "ReleaseLoop",
+          "positions": 109,
+          "hits": 0,
+          "probes": 109,
+          "obstructed": 0,
+          "maxReachM": 0.481674,
+          "seatPoints": 0,
+          "waypoints": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0.031
+            ],
+            [
+              0.215,
+              0.031
+            ],
+            [
+              0.215,
+              -0.26
+            ]
+          ]
+        }
+      ],
+      "hits": 0,
+      "grip": 791,
+      "positions": 687,
+      "maxReachM": 0.640957
+    },
+    {
+      "lod": 1,
+      "checks": [
+        {
+          "moving": "CarryBasin",
+          "positions": 104,
+          "hits": 0,
+          "probes": 208,
+          "obstructed": 0,
+          "maxReachM": 0.640957,
+          "seatPoints": 33,
+          "waypoints": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0.155
+            ],
+            [
+              0.365,
+              0.155
+            ]
+          ]
+        },
+        {
+          "moving": "WashBar",
+          "positions": 68,
+          "hits": 0,
+          "probes": 68,
+          "obstructed": 0,
+          "maxReachM": 0.633101,
+          "seatPoints": 12,
+          "waypoints": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0.08
+            ],
+            [
+              0.257,
+              0.08
+            ]
+          ]
+        },
+        {
+          "moving": "Move_StormBoot_L",
+          "positions": 203,
+          "hits": 0,
+          "probes": 203,
+          "obstructed": 0,
+          "maxReachM": 0.512328,
+          "seatPoints": 18,
+          "waypoints": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0.008
+            ],
+            [
+              0.47,
+              0.008
+            ],
+            [
+              0.47,
+              0.542
+            ]
+          ]
+        },
+        {
+          "moving": "Move_StormBoot_R",
+          "positions": 203,
+          "hits": 0,
+          "probes": 203,
+          "obstructed": 0,
+          "maxReachM": 0.512328,
+          "seatPoints": 27,
+          "waypoints": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0.008
+            ],
+            [
+              0.47,
+              0.008
+            ],
+            [
+              0.47,
+              0.542
+            ]
+          ]
+        },
+        {
+          "moving": "ReleaseLoop",
+          "positions": 109,
+          "hits": 0,
+          "probes": 109,
+          "obstructed": 0,
+          "maxReachM": 0.481674,
+          "seatPoints": 0,
+          "waypoints": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0.031
+            ],
+            [
+              0.215,
+              0.031
+            ],
+            [
+              0.215,
+              -0.26
+            ]
+          ]
+        }
+      ],
+      "hits": 0,
+      "grip": 791,
+      "positions": 687,
+      "maxReachM": 0.640957
+    },
+    {
+      "lod": 2,
+      "checks": [
+        {
+          "moving": "CarryBasin",
+          "positions": 104,
+          "hits": 0,
+          "probes": 208,
+          "obstructed": 0,
+          "maxReachM": 0.640957,
+          "seatPoints": 17,
+          "waypoints": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0.155
+            ],
+            [
+              0.365,
+              0.155
+            ]
+          ]
+        },
+        {
+          "moving": "WashBar",
+          "positions": 68,
+          "hits": 0,
+          "probes": 68,
+          "obstructed": 0,
+          "maxReachM": 0.633101,
+          "seatPoints": 12,
+          "waypoints": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0.08
+            ],
+            [
+              0.257,
+              0.08
+            ]
+          ]
+        },
+        {
+          "moving": "Move_StormBoot_L",
+          "positions": 203,
+          "hits": 0,
+          "probes": 203,
+          "obstructed": 0,
+          "maxReachM": 0.512328,
+          "seatPoints": 18,
+          "waypoints": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0.008
+            ],
+            [
+              0.47,
+              0.008
+            ],
+            [
+              0.47,
+              0.542
+            ]
+          ]
+        },
+        {
+          "moving": "Move_StormBoot_R",
+          "positions": 203,
+          "hits": 0,
+          "probes": 203,
+          "obstructed": 0,
+          "maxReachM": 0.512328,
+          "seatPoints": 18,
+          "waypoints": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0.008
+            ],
+            [
+              0.47,
+              0.008
+            ],
+            [
+              0.47,
+              0.542
+            ]
+          ]
+        },
+        {
+          "moving": "ReleaseLoop",
+          "positions": 109,
+          "hits": 0,
+          "probes": 109,
+          "obstructed": 0,
+          "maxReachM": 0.481674,
+          "seatPoints": 0,
+          "waypoints": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0.031
+            ],
+            [
+              0.215,
+              0.031
+            ],
+            [
+              0.215,
+              -0.26
+            ]
+          ]
+        }
+      ],
+      "hits": 0,
+      "grip": 791,
+      "positions": 687,
+      "maxReachM": 0.640957
+    }
+  ],
+  "method": "Single moving item, static imported fixtures. Sample spacing \u22645 mm; exclude deliberate seated contact and verify bearing separately. Each waypoint is forward travel followed by lift, from rest. Independent approach shoulder proxies, not IK."
+}

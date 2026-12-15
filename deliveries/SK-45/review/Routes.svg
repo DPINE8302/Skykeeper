@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="860" viewBox="0 0 680 860"><rect width="640" height="860" fill="#0e3039"/><g font-family="sans-serif" fill="#ffe7bf">
+<text x="40" y="49" font-size="26">L-16   /   Hull wash house threshold</text>
+<text x="40" y="79" font-size="16">Dry in blue   •   Wet in teal   •   Active reach in red   •   Walking width in mint</text>
+<text x="40" y="130" font-size="19">L-16   /   Rinse trough to Records and Service   /   proxy</text>
+<rect x="40" y="160" width="600" height="600" fill="#f4e6c9"/>
+<rect x="115.0" y="326.5" width="64.99999999999999" height="168.5" fill="#dcb688"/>
+<rect x="315.0" y="222.5" width="70.00000000000001" height="112.5" fill="#dcb688"/>
+<rect x="484.5" y="190.75" width="85.99999999999994" height="86.00000000000003" fill="#dcb688"/>
+<rect x="506.24999999999994" y="720.0" width="42.499999999999986" height="42.5" fill="#dcb688"/>
+<rect x="206.25" y="570.0" width="42.499999999999986" height="42.50000000000001" fill="#dcb688"/>
+<rect x="412.5" y="401.25" width="42.50000000000003" height="42.499999999999986" fill="#dcb688"/>
+<rect x="506.24999999999994" y="720.0" width="5.000000000000071" height="42.50000000000001" fill="#70513b"/>
+<rect x="206.25" y="570.0" width="4.999999999999982" height="42.499999999999986" fill="#70513b"/>
+<rect x="412.5" y="438.75" width="42.50000000000003" height="4.999999999999982" fill="#70513b"/>
+<path d="M 40.00,760.00 L 508.75,760.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 546.25,760.00 L 640.00,760.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 40.00,160.00 L 640.00,160.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 40.00,760.00 L 40.00,160.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 640.00,760.00 L 640.00,160.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 40.00,610.00 L 115.00,610.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 115.00,610.00 L 190.00,610.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 190.00,610.00 L 208.75,610.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 246.25,610.00 L 265.00,610.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 265.00,610.00 L 340.00,610.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 340.00,610.00 L 415.00,610.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 415.00,610.00 L 490.00,610.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 490.00,610.00 L 565.00,610.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 565.00,610.00 L 640.00,610.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 415.00,610.00 L 415.00,535.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 415.00,535.00 L 415.00,460.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 415.00,460.00 L 415.00,441.25" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 415.00,403.75 L 415.00,385.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 415.00,385.00 L 415.00,310.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 415.00,310.00 L 415.00,235.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<path d="M 415.00,235.00 L 415.00,160.00" stroke="#556768" stroke-linecap="square" stroke-width="5"/>
+<rect x="473.75000000000006" y="612.5" width="43.24999999999992" height="42.50000000000001" fill="#58969d"/>
+<rect x="481.24999999999994" y="613.5" width="30.00000000000007" height="23.30000000000001" fill="#bb5630"/>
+<rect x="548.75" y="613.5" width="22.499999999999964" height="21.594550000000012" fill="#bb5630"/>
+<rect x="584.375" y="613.5" width="16.250000000000053" height="19.316475" fill="#bb5630"/>
+<rect x="481.24999999999994" y="613.5" width="30.00000000000007" height="15.000000000000014" fill="#214b8d"/>
+<rect x="548.75" y="613.5" width="22.499999999999964" height="11.250000000000004" fill="#214b8d"/>
+<rect x="584.375" y="613.5" width="16.250000000000053" height="16.250000000000007" fill="#214b8d"/>
+<polyline points="527.50,785.00 527.50,672.50 592.50,672.50 560.00,672.50 496.25,672.50 227.50,672.50 227.50,422.50 527.50,422.50 227.50,422.50 227.50,672.50 527.50,672.50 527.50,785.00" stroke="#75baad" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="527.50,785.00 527.50,672.50 592.50,672.50 560.00,672.50 496.25,672.50 227.50,672.50 227.50,422.50 527.50,422.50 227.50,422.50 227.50,672.50 527.50,672.50 527.50,785.00" stroke="#0f4c53" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="40" y="835" font-size="16">4124 samples per LOD  /  R 0.30 m  /  0.350 m spare</text>
+</g></svg>

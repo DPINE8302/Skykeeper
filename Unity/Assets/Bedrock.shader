@@ -11,6 +11,7 @@ Shader "Skykeeper/Bedrock"
         _TurfN("Turf normal",2D)="gray"{}
         _Walk("_Walk",2D)="white"{}
         _Bathymetry("Signed water depth",2D)="black"{}
+        _Coast("Rim distance",2D)="white"{}
         _SkyView("_SkyView",2D)="white"{}
         _Meadow("_Meadow",2D)="white"{}
         _MeadowN("_MeadowN",2D)="white"{}
@@ -43,6 +44,7 @@ Shader "Skykeeper/Bedrock"
             TEXTURE2D(_Walk);
             TEXTURE2D(_Bathymetry);
             float _ExposeBed;
+            TEXTURE2D(_Coast);
             TEXTURE2D(_SkyView);
             TEXTURE2D(_Meadow);
             TEXTURE2D(_MeadowN);
@@ -240,6 +242,12 @@ Shader "Skykeeper/Bedrock"
                 float3 microN=lerp(float3(floorN.x,0,floorN.y),cleavage*.81+bump*.55,dry);
                 float roughness=lerp(scatter.g,ra.y,rock);
                 float2 texel=(p.xz/float2(4,2.25)+1024.5)/2049;
+                float rim=SAMPLE_TEXTURE2D_LOD(_Coast,sampler_Catchment,texel,0).r;
+                float retreat=.18+.32*scar+.22*(grain-.5)+.12*(patch-.5);
+                float outcrop=(1-smoothstep(.02,retreat,rim))*(1-snow*.87);
+                float3 limestone=lerp(stoneMap*.91,bed,.54)*float3(.94,.99,1.16);
+                base=lerp(base,limestone,outcrop);
+                n=normalize(n+bump*outcrop*.52);
                 float depth=SAMPLE_TEXTURE2D_LOD(_Bathymetry,sampler_Catchment,texel,0).r*65.535-16;
                 float cobble=fbm(q*.76+patch*3);
                 float bank=smoothstep(-.62,.095,depth+.19*(grain-.5));

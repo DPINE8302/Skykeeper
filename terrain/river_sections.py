@@ -48,9 +48,15 @@ def measure(name, guide):
         d = depths[:,mid::sign]
         assert (d<=0).any(axis=1).all() and (d[:,0]>0).all()
         j = np.argmax(d<=0,axis=1)
-        row = np.arange(len(j))
-        frac = d[row,j-1]/(d[row,j-1]-d[row,j])
-        radius = .5*(j-1+frac)
+        # A half-metre interval may cross the diagonal at the lip of the
+        # falls. Refine the zero on the actual pair of triangulated surfaces.
+        low,high=.5*(j-1),.5*j
+        for _ in range(13):
+            r=(low+high)*.5
+            bx,bz=x-tz*r*sign,z+tx*r*sign
+            wet=sample(w,bx,bz)>sample(h,bx,bz)
+            low,high=np.where(wet,r,low),np.where(wet,high,r)
+        radius=(low+high)*.5
         run = sign*(radius+10)
         rise = sample(h,x-tz*run,z+tx*run)-sample(w,x-tz*radius*sign,z+tx*radius*sign)
         return radius,rise

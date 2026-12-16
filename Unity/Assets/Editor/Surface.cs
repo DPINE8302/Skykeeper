@@ -111,6 +111,22 @@ namespace Skykeeper.Editor
             terrain.basemapDistance = 15000;
             terrain.drawInstanced = false;
             var stone = new Material(Shader.Find("Skykeeper/Bedrock"));
+            // Distance to the actual exposed edges, carried onto the grass
+            // lip independently of the water guide or a sector boundary.
+            var margin=new byte[N*N];
+            for(int z=1;z<N-1;z++)
+            for(int x=1;x<N-1;x++)
+            {
+                if(!solid[z,x] || !solid[z-1,x] || !solid[z,x-1] || !solid[z-1,x-1])continue;
+                int i=z*N+x;
+                margin[i]=(byte)Mathf.Min(255,Mathf.Min(margin[i-1]+40,margin[i-N]+23));
+            }
+            for(int i=N*N-N-2;i>N;i--)
+                margin[i]=(byte)Mathf.Min(margin[i],Mathf.Min(margin[i+1]+40,margin[i+N]+23));
+            var lip=new Texture2D(N,N,TextureFormat.R8,false,true){wrapMode=TextureWrapMode.Clamp};
+            lip.SetPixelData(margin,0);
+            lip.Apply(false,true);
+            stone.SetTexture("_Coast",Asset(lip,"Coast.asset"));
             var openness=new Texture2D(N,N,TextureFormat.R8,true,true){wrapMode=TextureWrapMode.Clamp};
             openness.SetPixelData(openings,0);
             openness.Apply();
@@ -121,7 +137,7 @@ namespace Skykeeper.Editor
             stone.SetTexture("_Bathymetry",Asset(bed,"Bathymetry.asset"));
             stone.SetTexture("_Catchment",mask);
             terrain.materialTemplate = Asset(stone, "Terrain.mat");
-            CloudCliffs.Build(solid,heights);
+            CloudCliffs.Build(solid,data.GetHeights(0,0,N,N));
             CreateWater(mask);
             return terrain;
         }

@@ -1,4 +1,4 @@
-# RF-03 watershed 8
+# RF-03 watershed 9
 
 [Open the Unity study](../Unity) · [Survey and limits](../worklanes/02-world-geography)
 
@@ -13,9 +13,10 @@ python3 -B terrain/sections.py
 python3 -B terrain/perimeters.py
 python3 -B terrain/tiles.py
 python3 -B terrain/river_sections.py
+python3 -B terrain/faces.py
 ```
 
-The second command runs the parcel audit in check.py and exports the dry-route search. Review revision.json and all four grids together. Regenerate the Unity study and refresh all three Unity survey CSVs after changing any input. Keep the Refresh 1.2 atlas unchanged.
+The second command runs the parcel audit in check.py and exports the dry-route search. Review revision.json and all four grids together. Regenerate the Unity study and refresh all four Unity survey CSVs after changing any input. Keep the Refresh 1.2 atlas unchanged.
 
 ## Outline and relief
 
@@ -47,9 +48,19 @@ The main channel passes south of the L2 plots. The [grading pass](floodplain.py)
 
 The shapes draw on [stream morphology and bank processes](https://www.tceq.texas.gov/downloads/publications/rg/swqm-procedures-manual-volume-2-rg-416.pdf/%40%40download/file/rg-416.pdf#page=116) and the [mechanics of mouth bars and branching](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2006JF000574). This is an authored height field and static free surface. Ripples and foam are visual. The study does not predict discharge, sedimentation rates or bank migration.
 
-[Cross sections](river_sections.csv) are 10 guide metres apart. The guide parameter is cumulative straight-line distance between spline controls. Each section samples both ways in 0.5 m steps until the first shore, with interpolated zero crossings. Distances to banks are positive. The deepest offset is positive left looking downstream. The last two columns give the downstream unit vector in X and Z. Rise is ground height 10 m beyond each bank relative to its waterline. At a junction the cut can include a second reach. Drop uses horizontal distance to the next sample and is a percentage. A separate 2 m check follows the channel centrelines. The [audit](river_sections.py) also tests both sides of the mouth bar, the secondary arm and the variation in width and depth. Both Unity surfaces split each grid square southwest to northeast.
+[Cross sections](river_sections.csv) are 10 guide metres apart. The guide parameter is cumulative straight-line distance between spline controls. Each section samples both ways in 0.5 m steps until the first shore, with bisection at the first zero crossing. Distances to banks are positive. The deepest offset is positive left looking downstream. The last two columns give the downstream unit vector in X and Z. Rise is ground height 10 m beyond each bank relative to its waterline. At a junction the cut can include a second reach. Drop uses horizontal distance to the next sample and is a percentage. A separate 2 m check follows the channel centrelines. The [audit](river_sections.py) also tests both sides of the mouth bar, the secondary arm and the variation in width and depth. Both Unity surfaces split each grid square southwest to northeast.
 
 [Tile register](tiles.csv) indexes the continuous surface in 512 m squares, A–P west to east and 1–9 north to south. A site and a tile can share a label. Site K1 occupies tile J4. The terrain is one shared grid, so adjoining tiles use identical elevations at their edges. [Slope bands](sections.csv) classify dry points by proximity to water. [Perimeters](perimeters.csv) track the grade around reserved plots.
+
+## Whole-surface check
+
+[Finish](finish.py) projects the relief into slope limits that change with elevation, the meltwater corridor and the gorge. [Facet projection](facets.cpp) works directly on each triangle of the active cells, using the true X and Z spacing. It removes sharp local reversals and preserves the wet mask, foundations, door approaches and waterfall. The C3 landing has a short taper into the bank. The grade solve protects its final ten metres.
+
+[Face audit](faces.py) evaluates the committed grid. For every solid quad it measures both triangle slopes and the change in normals across the diagonal and each shared side. The north and east edges are assigned to the cell which owns the measurement, including across tile boundaries. [Faces by sector](faces.csv) reports the steeper face of each cell. The coordinates point to that cell's centre. A turn angle is the difference between neighbouring normals, distinct from slope against horizontal.
+
+For a reproducible comparison, pass a previous terrain directory to `python3 -B terrain/faces.py`. That prints the earlier results without applying the current art thresholds or overwriting the register. The fixed Fracture corridor is 465 < X < 2050 and within 183 m in Z of the authored canyon spline. The review limits are 60° outside the corridor, 55° on dry lower ground with southwest elevation below 600 m outside it, 40° at the rim and 87.5° overall. Turns must stay below 90° everywhere, 60° outside the canyon and 34° at the edge. These thresholds identify defects in this study. They do not guarantee walkability.
+
+The 1 m physics survey runs on the saved Unity scene separately. The actual terrain resolution remains 4 × 2.25 m. Ground area uses the exact solid-cell count. Metre-centre counts depend on which side of the 2.25 m grid a sample falls on. The two quantities can differ slightly at the rim.
 
 ## Materials
 

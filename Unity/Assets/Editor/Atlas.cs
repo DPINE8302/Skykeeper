@@ -58,7 +58,7 @@ namespace Skykeeper.Editor
             var atlas = (Atlas)reader.ReadObject(input);
             using var revision = File.OpenRead(PathFor("revision.json"));
             atlas.revision = (Revision)new DataContractJsonSerializer(typeof(Revision), settings).ReadObject(revision);
-            Check(atlas.revision.version == "RF-03 watershed 8", "Review terrain revision.");
+            Check(atlas.revision.version == "RF-03 watershed 9", "Review terrain revision.");
             var w = atlas.world;
             Check(w.version.StartsWith("Refresh 1.2") && w.grid.SequenceEqual(new[] { 1025, 1025 })
                 && w.boundsXZ.SequenceEqual(new[] { -4096, -2304, 4096, 2304 })

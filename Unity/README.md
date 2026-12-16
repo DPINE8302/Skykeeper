@@ -5,7 +5,7 @@
 ## Open the study
 
 1. Check out [work/RF-03](https://github.com/DPINE8302/Skykeeper/tree/work/RF-03) with the [site register](../docs/data/blueprint.json) and [watershed revision](../terrain). Open this Unity folder in **6000.7.0f1**. The project uses URP 17.7.0 and Input System 6.7.0.
-2. Choose **Skykeeper → RF-03 → Build or refresh terrain study**. The command verifies the inputs, creates the study and reopens it for physics checks. It sets the generated scene first in this project's local build list. After the first run, open `Assets/Generated/Watershed8/Refresh.unity` directly.
+2. Choose **Skykeeper → RF-03 → Build or refresh terrain study**. The command verifies the inputs, creates the study and reopens it for physics checks. It sets the generated scene first in this project's local build list. After the first run, open `Assets/Generated/Watershed9/Refresh.unity` directly.
 3. Select **Sites** with Scene gizmos enabled to see planned connections. Yellow marks walking, cyan marks ship travel and magenta marks other modes. Expand the region and site to find each building's door transform. The local +Z axis points inward.
 4. Press **Play** and focus Game view. Use **← / →** to cycle through the atlas shots, **0** for the overview, **1** for the rim, **2** for the snowfield, **3** for the orchard, **4** for the falls, **WASD** to fly, **Q/E** for altitude and right drag to look around. Hold Shift for 420 m/s or Control for 3.6 m/s. Flight is the default. The underground shot R-B requires a chamber that has yet to be built.
 
@@ -14,6 +14,7 @@
 | Key | Terrain inspection |
 | --- | --- |
 | V | Cycle six regional views, starting with the ice-to-orchard overview. |
+| I | Inspect the east shoulder, mill landing, eastern spur, ice divide, south wall and west rim. |
 | J | Visit the inlet, orchard, rapids, mill junction and shallows. |
 | U | Hide the water and spray. Inspect the actual bed with 1 m depth contours. Sand gives way to teal and deep blue. Collision stays enabled. |
 | Y | Overlay the 512 m grid. Point at ground to read tile, X, Z, elevation and slope. Over a wet bed the readout also shows vertical depth. |
@@ -38,13 +39,16 @@ One metre per unit. +X east, +Z north, +Y up. Southwest origin (−4096, 0, −2
 
 ## Reproduce the checks
 
-Run from the repository root with UNITY pointing at the Editor executable. Use a graphics device for both commands and close any other Editor using this project.
+Run from the repository root with UNITY pointing at the Editor executable. Use a graphics device for these commands and close any other Editor using this project.
 
 ```sh
 "$UNITY" -batchmode -quit -projectPath "$PWD/Unity" -executeMethod Skykeeper.Editor.WorldStudy.Build -logFile -
+"$UNITY" -batchmode -quit -projectPath "$PWD/Unity" -executeMethod Skykeeper.Editor.GroundAudit.Run -logFile -
 "$UNITY" -batchmode -projectPath "$PWD/Unity" -executeMethod Skykeeper.Editor.StudySmoke.Run -logFile -
 ```
 
-**Validate saved study** reopens the scene, checks heights, holes, 39 sites, 96 anchors and 63 poses, then raycasts both banks, the centre and the deepest sample in each of 952 river sections. It writes `Library/RouteSurvey.csv` and `Library/WalkSurvey.csv`. The Play Mode command captures the landscape, street envelopes, clay, contours, grid and exposed bed under Library. It tests all 25 walks and both shoulders, checks 90 ground entrances three ways, rejects blocked spawns and verifies that hiding water still prevents a walk into the channel. It writes `Library/AccessSurvey.csv`. Compare all three surveys with [the RF-03 results](../worklanes/02-world-geography/README.md).
+**Validate saved study** reopens the scene, checks heights, holes, 39 sites, 96 anchors and 69 poses, then raycasts both banks, the centre and the deepest sample in each of 952 river sections. It writes `Library/RouteSurvey.csv` and `Library/WalkSurvey.csv`. The second command checks the saved collider at one-metre centres and on each side of every sector line. Its per-tile summary is `Library/GroundSurvey.csv`. Rim checks require a matching top vertex on the saved terrain for every cliff column, one strip per exposed cell edge, descending columns and non-degenerate faces. The rim below ground remains visual.
 
-For a matched shot use `Study-58.png` through `Study-62.png` and add 500 for the corresponding exposed bed. `Study-52.png` is the overview and `Study-525.png` the grid. These native frames stay local.
+The Play Mode command captures the landscape, street envelopes, clay, contours, grid and exposed bed under Library. It tests all 25 walks and both shoulders, checks 90 ground entrances three ways, rejects blocked spawns and verifies that hiding water still prevents a walk into the channel. It writes `Library/AccessSurvey.csv`. Compare all four surveys with [the RF-03 results](../worklanes/02-world-geography/README.md).
+
+For a matched shot use `Study-58.png` through `Study-62.png` and add 500 for the corresponding exposed bed. `Study-52.png` is the overview and `Study-525.png` the grid. Frames 63–68 cover the six local inspections. These native frames stay local.

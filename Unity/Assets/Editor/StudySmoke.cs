@@ -60,7 +60,7 @@ namespace Skykeeper.Editor
                     Capture(cam,step+200);
                     survey.SetMode(0);
                 }
-                if(step>=58)
+                if(step>=58 && step<=62)
                 {
                     survey.ExposeBed(true);
                     Atlas.Check(!survey.walk.water.GetComponent<MeshRenderer>().enabled &&

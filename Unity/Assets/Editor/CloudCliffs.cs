@@ -10,9 +10,10 @@ namespace Skykeeper.Editor
     // every vertical column, including the corner of each recessed bay.
     internal static class CloudCliffs
     {
+        internal const int Steps=13;
         public static void Build(bool[,] land,float[,] heights)
         {
-            const int steps=13;
+            const int steps=Steps;
             var columns=new Dictionary<int,int>();
             var points=new List<Vector3>();
             var faces=new List<int>();
@@ -44,7 +45,7 @@ namespace Skykeeper.Editor
                     float taper=1-.055f*t*t;
 
                     Vector3 v=a+inward*Mathf.Clamp01(k*.4f)*Mathf.Clamp(run,-6,57);
-                    v.x*=taper;v.z*=taper;v.y=y+(k==0?.28f:0);
+                    v.x*=taper;v.z*=taper;v.y=y;
                     points.Add(v);
                     tints.Add(new Color(phase,breakage,seam,t));
                 }
@@ -70,9 +71,51 @@ namespace Skykeeper.Editor
                 if(!Inside(x-1,z)) Edge(x,z+1,x,z);
             }
             Check(columns.Count>0,"No shoreline");
+            // The top edge belongs to the terrain. Below it, follow the
+            // cyclic coastline in both directions. This removes the repeated
+            // rectangular teeth at diagonal shores without moving contacts.
+            int stride=steps+1;
+            var before=new int[columns.Count];
+            var after=new int[columns.Count];
+            for(int k=0;k<faces.Count;k+=6*steps)
+            {
+                int a=faces[k]/stride,b=faces[k+1]/stride;
+                after[a]=b;
+                before[b]=a;
+            }
+            var drift=new Vector3[columns.Count];
+            for(int row=1;row<=steps;row++)
+            for(int pass=0;pass<(row==1?6:12);pass++)
+            {
+                for(int i=0;i<columns.Count;i++)
+                {
+                    int a=before[i]*stride,b=after[i]*stride,j=i*stride;
+                    float left=(points[j]-points[a]).magnitude;
+                    float right=(points[j]-points[b]).magnitude;
+                    var centre=Vector3.Lerp(points[a+row],points[b+row],left/(left+right));
+                    var motion=(centre-points[j+row])*.44f;
+                    motion.y=0;
+                    drift[i]=motion;
+                }
+                for(int i=0;i<columns.Count;i++)points[i*stride+row]+=drift[i];
+            }
             var mesh=new Mesh{name="Cloud cliffs",indexFormat=IndexFormat.UInt32};
             mesh.SetVertices(points);mesh.SetColors(tints);mesh.SetTriangles(faces,0);
             mesh.RecalculateNormals();
+            // Share lighting along the rounded shoulder even where two
+            // orthogonal cell edges meet the same diagonal cliff.
+            var normals=mesh.normals;
+            for(int pass=0;pass<5;pass++)
+            for(int row=0;row<3;row++)
+            {
+                for(int i=0;i<columns.Count;i++)
+                {
+                    var adjacent=normals[before[i]*stride+row]+normals[after[i]*stride+row];
+                    drift[i]=(normals[i*stride+row]*2+adjacent).normalized;
+                }
+                for(int i=0;i<columns.Count;i++)normals[i*stride+row]=drift[i];
+            }
+            mesh.normals=normals;
             AssetDatabase.CreateAsset(mesh,WorldStudy.Output+"/CloudCliffs.asset");
             var cliff=new GameObject("Rim • exposed bedrock");
             cliff.AddComponent<MeshFilter>().sharedMesh=mesh;

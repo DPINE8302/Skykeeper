@@ -11,7 +11,7 @@ namespace Skykeeper.Editor
 {
     public static class WorldStudy
     {
-        public const string Output = "Assets/Generated/Watershed8";
+        public const string Output = "Assets/Generated/Watershed9";
         public const string ScenePath = Output + "/Refresh.unity";
 
         [MenuItem("Skykeeper/RF-03/Build or refresh terrain study")]
@@ -29,7 +29,7 @@ namespace Skykeeper.Editor
 
             var scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
             if (!AssetDatabase.IsValidFolder("Assets/Generated")) AssetDatabase.CreateFolder("Assets", "Generated");
-            if (!AssetDatabase.IsValidFolder(Output)) AssetDatabase.CreateFolder("Assets/Generated", "Watershed8");
+            if (!AssetDatabase.IsValidFolder(Output)) AssetDatabase.CreateFolder("Assets/Generated", "Watershed9");
             SetupPipeline();
             var terrain=surface.Create();
             Anchors(atlas);
@@ -199,6 +199,12 @@ namespace Skykeeper.Editor
             View("Lantern • rock steps",new Vector3(-1747,325,-1260),new Vector3(-1920,219,-976),54);
             View("Mill • confluence",new Vector3(-709,529,-483),new Vector3(-925,362,-238),52);
             View("Orchard • across the shallows",new Vector3(-2288,311,-909),new Vector3(-2254,293,-852),53);
+            View("East shoulder • sector crossing",new Vector3(1868,625,-603),new Vector3(1940,571,-512),49);
+            View("Mill • terrace behind the landing",new Vector3(-1078,466,7),new Vector3(-1150,425,60),50);
+            View("Eastern spur • above the river",new Vector3(1540,570,85),new Vector3(1660,484,214),46);
+            View("High ridge • ice divide",new Vector3(613,985,1200),new Vector3(706,894,1348),47);
+            View("Fracture • south wall",new Vector3(1196,472,-107),new Vector3(1158,288,-235),56);
+            View("West rim • over the cloud shelf",new Vector3(-3510,424,-1516),new Vector3(-3354,219,-1376),58);
             var camera = new GameObject("Review camera").AddComponent<Camera>();
             camera.tag = "MainCamera";
             camera.nearClipPlane = .1f;
@@ -224,7 +230,7 @@ namespace Skykeeper.Editor
         {
             var file=System.IO.Path.Combine(Application.dataPath,"../../terrain/river_sections.csv");
             int count=0;
-            float worst=0;
+            float worst=0,shore=0;
             foreach(string row in System.IO.File.ReadLines(file).Skip(1))
             {
                 string[] v=row.Split(',');
@@ -240,10 +246,11 @@ namespace Skykeeper.Editor
                 float centre=Depth(0);
                 Check(centre>.35f,"Check river bed "+count);
                 worst=Mathf.Max(worst,Mathf.Abs(centre-F(8)),Mathf.Abs(Depth(F(13))-F(12)));
-                Check(Mathf.Abs(Depth(F(9)))<.24f && Mathf.Abs(Depth(-F(10)))<.24f,"Review shore "+count);
+                shore=Mathf.Max(shore,Mathf.Abs(Depth(F(9))),Mathf.Abs(Depth(-F(10))));
+                Check(shore<.065f,"Review shore "+count);
                 count++;
             }
-            Debug.Log($"RF-03 river {count} sections, largest centre or pool depth error {worst:F3} m");
+            Debug.Log($"RF-03 river {count} sections, largest centre or pool depth error {worst:F3} m, bank error {shore:F3} m");
             Check(count==952 && worst<.065f,"Review river sections");
         }
 
@@ -257,6 +264,7 @@ namespace Skykeeper.Editor
             var t = Terrain.activeTerrain;
             Check(t && t.transform.position == Origin && t.terrainData.size == Size && t.terrainData.heightmapResolution == N, "Terrain transform");
             expected.CheckSaved(t.terrainData);
+            GroundAudit.Rim(t.terrainData);
             var collider = t.GetComponent<TerrainCollider>();
             Check(collider && collider.terrainData == t.terrainData, "Missing terrain collider");
             Physics.SyncTransforms();
@@ -306,10 +314,10 @@ namespace Skykeeper.Editor
                 surveyRows.Add(System.FormattableString.Invariant($"{path.id},{length:F1},{peak:F1},{length/1.5f:F1}"));
             }
             System.IO.File.WriteAllLines("Library/WalkSurvey.csv",surveyRows);
-            Check(cam.views.Length == 63 && cam.views.All(v => v), "Missing views");
+            Check(cam.views.Length == 69 && cam.views.All(v => v), "Missing views");
             Check(GameObject.Find("Sites").GetComponentsInChildren<Transform>().Length == 1+7+39+96, "Missing anchors");
             Check(EditorBuildSettings.scenes[0].path == ScenePath && EditorBuildSettings.scenes[0].enabled, "Scene disabled");
-            Debug.Log("RF-03 PASS • saved study, terrain, collider, 39 sites, 96 door anchors, 14 atlas views and 48 survey views.");
+            Debug.Log("RF-03 PASS • saved study, terrain, collider, 39 sites, 96 door anchors, 14 atlas views and 54 survey views.");
         }
     }
 }

@@ -68,7 +68,7 @@ def fit(h, w, pads, sites, paths):
     print('Street vertices',len(change),'largest cut/fill (m)',round(change.min(),2),round(change.max(),2))
 
 
-def courts(h, w, atlas):
+def courts(h, w, atlas, footprint=None):
     """Keep entrances on the plaza elevation up to their own site junction."""
     for door in atlas['production']['buildings']:
         if door['foundation'] in ('Pier deck','Cavern insert'):
@@ -90,6 +90,10 @@ def courts(h, w, atlas):
         x, z = (x-1024)*4-a[0], (z-1024)*2.25-a[1]
         t = np.clip(x*bearing[0]+z*bearing[1],0,length)
         d = np.hypot(x-t*bearing[0],z-t*bearing[1])
+        if footprint is not None:
+            # Include all corners touched by the probe at the bridge landing.
+            footprint[k] |= d<3.95
+            continue
         wet = (w[k]>h[k]) | (h[k]==0)
         setback = nd.distance_transform_edt(~wet,sampling=(2.25,4)) if wet.any() else 50.
         weight = (1-ramp((d-3.2)/12))*ramp((setback-1)/8)

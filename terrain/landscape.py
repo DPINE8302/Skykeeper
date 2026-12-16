@@ -6,6 +6,7 @@ import floodplain
 import country
 import streets
 import river
+import finish
 import trails
 import hashlib
 import json
@@ -197,6 +198,7 @@ streets.courts(h,water,atlas)
 adjusted,_=trails.plan(atlas, quantize(h), quantize(water))
 country.trim_routes(h,water,pads,atlas,adjusted)
 river.sculpt(xx,zz,h,water,pads)
+finish.sculpt(xx,zz,h,water,land,pads,atlas)
 water[~land] = 0
 assert np.all((h>=0)&(h<1600)), h.max()
 for name,route in [('trunk',trunk),('falls',falls),('mill',mill)]:
@@ -217,7 +219,7 @@ for key,p in sites.items():
 from scipy.ndimage import distance_transform_edt
 bank = 1-smooth(distance_transform_edt(water==0,sampling=(2.25,4))/28)
 cover = np.rint(255*np.stack([pads,smooth(np.log1p(area/150)/6),bank],axis=-1)).astype('u1')
-manifest = {'version':'RF-03 watershed 8','sha256':{}}
+manifest = {'version':'RF-03 watershed 9','sha256':{}}
 for name,values in [('Land.u8',land.astype('u1')),('Relief.raw',h),('Water.raw',water),('Ground.rgb',cover)]:
     if values.dtype != np.uint8: values = np.rint(values*65535/1600).astype('<u2')
     payload = values.tobytes()

@@ -155,6 +155,7 @@ namespace Skykeeper
             if (k.vKey.wasPressedThisFrame && views.Length>=58) Jump(current>=52 && current<57?current+1:52);
             if (k.nKey.wasPressedThisFrame && views.Length>=52) Jump(current>=41 && current<44?current+1:41);
             if (k.tKey.wasPressedThisFrame && views.Length>=52) Jump(current>=45 && current<51?current+1:45);
+            if (k.iKey.wasPressedThisFrame && views.Length>=69) Jump(current>=63 && current<68?current+1:63);
             if (k.jKey.wasPressedThisFrame && views.Length>=63) Jump(current>=58 && current<62?current+1:58);
             if (k.uKey.wasPressedThisFrame) ExposeBed(!exposed);
             if (k.gKey.wasPressedThisFrame) Jump(24);

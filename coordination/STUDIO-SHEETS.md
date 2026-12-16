@@ -25,3 +25,26 @@ The repository's Alise sheet refill runs every 15 minutes. It opens the next eli
 Each order checks off `Sheet QA reviewed` after a matched exterior and interior comparison for every row, followed by readable private delivery and clean reopen. Include individual renders in OneDrive and record their count. For approved public-safe previews, add each exact deployed relative file as `Render preview: building-queue/evidence/filename.webp` or use an existing `renders/` file; the selected order links only matching files present on the site. The public reference images do not count as 3D production renders. Update `Renders delivered`, `API calls`, `Reported cost USD`, `Cloud free GB` and `Storage check UTC` in the issue body. Use measured facts from the current session and storage check. Use Unknown where a provider did not expose metering. Totals add known values and show reported receipt coverage.
 
 During OneDrive outages preserve unverified source and the checkpoint, retry missing files after reconciliation and mark the owning issue blocked. At a stale session check, Alise recovers the same sheet from the verified checkpoint or explicitly transfers ownership after confirming the previous maker stopped. The scheduler does not double-claim or purge files. Keep the 15 GB reserve on the **shared** cloud workspace and coordinate projected peak scratch across all six makers before each starts. Keep pinned shared inputs until the final verified consumer releases them.
+
+## Art gate and metering
+
+Apply the [Director's studio art gate](STUDIO-ART-GATE.md) to every new building and landmark. Record `Art review: Revision requested`, `Art review: Revisit later` or `Art review: Accepted` in the owning order as appropriate. Acceptance needs independent visual evidence for the exact revision. A verified delivery remains recorded if its art is scheduled for a later pass. Keep moving on available sheets and preserve verified OneDrive versions.
+
+Keep one current metering block in the owning GitHub issue body. Update it at each checkpoint and handoff. Values are cumulative for that order, including earlier retries; never add checkpoint snapshots together. Use Unknown for unavailable metrics. Zero requires measurement.
+
+```text
+API calls: Unknown
+API responses: Unknown
+API errors: Unknown
+Input tokens: Unknown
+Output tokens: Unknown
+Agent working seconds: Unknown
+Work started UTC: Unknown
+Reported through UTC: Unknown
+Estimated API cost USD: Unknown
+Reported cost USD: Unknown
+```
+
+Use UTC `YYYY-MM-DDTHH:MM:SSZ` for the two timestamps. The dashboard calculates elapsed wall time between them. Agent time is independently reported active work, so it is not inferred from wall time. Count requests, returned responses and errors from the actual session log and post a public-safe summary of the outcomes in the issue thread. Keep raw requests, responses, account information and secret-bearing logs private. For an API estimate, document the actual model, unit rates, token categories and rate source in the issue. Use a distinct provider-reported cost field when available. The [existing Runtime & cost view](https://dpine8302.github.io/Skykeeper/#usage) shows only the known portions of active and completed order totals and coverage. The historical forecast remains a separate scenario.
+
+If one documented API rate schedule covers the entire order, the desk can compute an estimate when the issue also reports `Cached input tokens`, `Input USD per million`, `Cached input USD per million` when cached usage is nonzero, `Output USD per million`, and an HTTPS `API rate source`. Input tokens include cached input tokens. For mixed models, calculate the total separately from the actual per-model usage and put the documented result in `Estimated API cost USD`. This estimate covers token charges only. Meter other charges from the provider when available.

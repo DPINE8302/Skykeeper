@@ -27,19 +27,78 @@ def number(body, name, pattern):
         return None
 
 
+COUNT_PATTERN = r"[0-9]{1,12}"
+USD_PATTERN = r"[0-9]{1,7}(?:\.[0-9]{1,6})?"
+REPORT_FIELDS = {
+    "API calls": "apiCalls",
+    "API responses": "apiResponses",
+    "API errors": "apiErrors",
+    "Input tokens": "inputTokens",
+    "Output tokens": "outputTokens",
+    "Agent working seconds": "agentSeconds",
+    "Estimated API cost USD": "estimatedUSD",
+    "Reported cost USD": "costUSD",
+}
+TIME_FIELDS = ("Work started UTC", "Reported through UTC")
+FIRST_PASS_ART = {
+    "ST-01": "Revision requested", "ST-02": "Revision requested",
+    "ST-03": "Revision requested", "ST-04": "Revisit later",
+    "ST-05": "Revision requested", "ST-06": "Revisit later",
+}
+ART_STATES = {"Revision requested", "Revisit later", "Accepted"}
+
+
+def utc(value):
+    if not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z", value):
+        return None
+    try:
+        return datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+
+
 def receipt(body):
-    calls = number(body, "API calls", r"[0-9]{1,9}")
-    dollars = number(body, "Reported cost USD", r"[0-9]{1,7}(?:\.[0-9]{1,6})?")
+    values = {}
+    for label, key in REPORT_FIELDS.items():
+        value = number(body, label, USD_PATTERN if key.endswith("USD") else COUNT_PATTERN)
+        values[key] = None if value is None else str(value) if key.endswith("USD") else int(value)
+    if values["estimatedUSD"] is None and re.fullmatch(r"https://[^\s]+", field(body, "API rate source")):
+        cached = number(body, "Cached input tokens", COUNT_PATTERN)
+        in_rate = number(body, "Input USD per million", USD_PATTERN)
+        cached_rate = number(body, "Cached input USD per million", USD_PATTERN)
+        out_rate = number(body, "Output USD per million", USD_PATTERN)
+        inputs, outputs = values["inputTokens"], values["outputTokens"]
+        if (inputs is not None and outputs is not None and cached is not None and cached <= inputs
+                and in_rate is not None and out_rate is not None and (not cached or cached_rate is not None)):
+            cost = ((Decimal(inputs)-cached)*in_rate + cached*(cached_rate or Decimal(0)) +
+                    Decimal(outputs)*out_rate) / Decimal(1_000_000)
+            values["estimatedUSD"] = str(cost)
+    started, through = (utc(field(body, label)) for label in TIME_FIELDS)
+    if started and through and started <= through:
+        values["elapsedSeconds"] = int((through - started).total_seconds())
+    else:
+        values["elapsedSeconds"] = None
     renders = number(body, "Renders delivered", r"[0-9]{1,6}")
     free = number(body, "Cloud free GB", r"[0-9]{1,6}(?:\.[0-9]{1,3})?")
-    timestamp = field(body, "Storage check UTC")
-    if not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z", timestamp):
-        timestamp = None
-    return dict(apiCalls=int(calls) if calls is not None else None,
-                costUSD=str(dollars) if dollars is not None else None,
-                renders=int(renders) if renders is not None else None,
+    timestamp = utc(field(body, "Storage check UTC"))
+    return dict(values, renders=int(renders) if renders is not None else None,
                 freeGB=float(free) if free is not None else None,
-                storageCheck=timestamp)
+                storageCheck=timestamp.strftime("%Y-%m-%dT%H:%M:%SZ") if timestamp else None)
+
+
+def usage_totals(reports):
+    receipts = [order["telemetry"] for order in reports if "telemetry" in order]
+    completed = [order["telemetry"] for order in reports if order["state"] == STATES[3]]
+    totals = dict(renders=sum(t["renders"] or 0 for t in completed), handedOff=len(completed),
+                  ordersReported=len(receipts), coverage={})
+    for key in REPORT_FIELDS.values():
+        known = [t[key] for t in receipts if t[key] is not None]
+        totals["coverage"][key] = len(known)
+        totals[key] = str(sum(map(Decimal, known), Decimal(0))) if key.endswith("USD") else sum(known)
+    # Earliest dashboards consumed these coverage names.
+    totals["callsReported"] = totals["coverage"]["apiCalls"]
+    totals["costReported"] = totals["coverage"]["costUSD"]
+    return totals
 
 
 def preview_paths(body):
@@ -66,14 +125,17 @@ def publish_status(orders, issues, held):
         completed = [i["id"] for i in valid[key]["items"] if any(
             line.split(" ", 1)[0] == i["id"] for line in checked)]
         claimed = bool(owner and "Worker acknowledged this sheet" in checked)
+        facts = receipt(body)
         verified = bool(claimed and len(completed) == len(valid[key]["items"])
                         and "Sheet QA reviewed" in checked
                         and "Cloud receipt verified" in checked
-                        and (receipt(body)["renders"] or 0) >= len(valid[key]["items"]))
+                        and (facts["renders"] or 0) >= len(valid[key]["items"]))
         cleared = bool(verified and "Scratch cleared after readback" in checked)
         state = STATES[3] if cleared else STATES[2] if verified else STATES[1] if claimed else STATES[0]
+        art = field(body, "Art review")
+        art = art if art in ART_STATES else FIRST_PASS_ART.get(key)
         reports.setdefault(key, []).append(dict(issue=issue["number"], owner=owner,
-                                                state=state, complete=completed, telemetry=receipt(body),
+                                                state=state, art=art, complete=completed, telemetry=facts,
                                                 previews=preview_paths(body) if verified else [],
                                                 updated=issue.get("updated_at"), closed=issue.get("state") == "closed"))
     records = {}
@@ -89,14 +151,8 @@ def publish_status(orders, issues, held):
     stock = [e["telemetry"] for e in records.values() if "telemetry" in e]
     free = max((t for t in stock if t["storageCheck"] and t["freeGB"] is not None),
                key=lambda t: t["storageCheck"], default=None)
-    done = [e["telemetry"] for e in records.values() if e["state"] == STATES[3]]
     return dict(held=held, active=len(active), overlap=overlap, mastersDone=masters_done,
-                orders=records, updated=version, storage=free,
-                usage=dict(apiCalls=sum(t["apiCalls"] for t in done if t["apiCalls"] is not None),
-                           costUSD=str(sum((Decimal(t["costUSD"]) for t in done if t["costUSD"] is not None), Decimal(0))),
-                           renders=sum(t["renders"] or 0 for t in done),
-                           costReported=sum(t["costUSD"] is not None for t in done),
-                           callsReported=sum(t["apiCalls"] is not None for t in done), handedOff=len(done)))
+                orders=records, updated=version, storage=free, usage=usage_totals(records.values()))
 
 
 def gate_state(workspace_attested=False):

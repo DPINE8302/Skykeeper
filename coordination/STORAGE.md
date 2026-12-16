@@ -14,7 +14,7 @@ Alise is the only dispatcher per volume. Reserve all six makers together in a si
 
     python3 tools/storage_gate.py . --plan private-plan.json
 
-Example for two makers sharing one volume. Use actual upper bounds in bytes for every writer, including Alise's own transfers. Keep the plan private. Include existing writers' remaining writes in reserved_bytes. Include every blocked lane's pending recovery writes there too. Exclude already occupied bytes from future writes.
+Example for two makers sharing one volume. Use actual upper bounds in bytes for every writer, including Alise's own transfers. Keep the plan private. Include existing writers' remaining writes in reserved_bytes. Include any additional recovery overhead there too. The check reserves each blocked lane's readback separately. Exclude already occupied bytes from future writes.
 
     {"reserved_bytes":150000000,"lanes":[
       {"maker":"Finn","work_bytes":850000000,"readback_bytes":180000000,"pending_bytes":0},

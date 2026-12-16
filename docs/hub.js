@@ -2,7 +2,7 @@
  const $=id=>document.getElementById(id), local=location.origin==='http://127.0.0.1:8769'
  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';')
  const repo='https://github.com/DPINE8302/Skykeeper'
- const names={[-5]:'Runtime & cost',[-4]:'Renders & QA',[-3]:'Next work',0:'Overview',[-1]:'Inventory',[-2]:'Batches',9:'Director’s desk',7:'Discussion',8:'CORE review'}
+ const names={[-5]:'Runtime & cost',[-4]:'Renders & QA',[-3]:'Work queue',0:'Overview',[-1]:'Inventory',[-2]:'Batches',9:'Director’s desk',7:'Discussion',8:'CORE review'}
  const hints={ORDER:'Priority, deliverable, constraints, completion test and replaced order',ACK:'Call sign, session ID, branch, first proof and access gaps',UPDATE:'Part ID, measured result, evidence and next step',BLOCKED:'Impact, attempted fix and decision needed',HOLD:'Affected scope and conditions for resuming',HANDOFF:'Revision, PR, manifest, upload verification and defects',REVIEW:'Revision, independent test, decision and next owner'}
  const fmt=s=>new Date(s).toLocaleString([], {month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'})
  let jobs=[],data=null,selected=0,busy=false,stale=false,writing=false,tab='Tasks',pending=null
@@ -24,27 +24,24 @@
     <div class="hubLine"><span>${r.checks}/${r.tasks} tasks · ${pct(r.checks,r.tasks)}</span><span>${reports(r)} report${reports(r)===1?'':'s'}</span></div>
     <span class="hubWhen">${reportTime(r)}</span></div>`
  }
+ const studio=()=>progress?.studio
+ const sheetOrder=key=>studio()?.register?.orders.find(o=>o.key===key)
+ const sheetReport=key=>studio()?.orders?.[key]
+ const sheetKind={signature:'Master landmark',local:'Smaller landmarks',building:'Buildings'}
  function summary(){
    if(!progress)return ''
-   const rows=progress.lanes
-   const sum=f=>rows.reduce((a,r)=>a+f(r),0)
-   const metrics=[[sum(r=>count(r.parts)),sum(r=>r.parts.length),'Assigned IDs built'],[sum(r=>r.checks),sum(r=>r.tasks),'Tasks checked'],[sum(r=>+r.ack),6,'Acknowledged'],[sum(reports),0,'Progress reports'],[sum(r=>r.approved),sum(r=>r.parts.length),'Unity approved']]
-   return metrics.map(([a,b,k])=>`<div><span>${k}</span><b>${a}${b?'/'+b:''}</b><span>${b?pct(a,b):sum(r=>+(reports(r)>0))+' of 6 reporting'}</span>${b?bar(a,b):''}</div>`).join('')
- }
- function reviewSummary(){
-   if(!progress)return ''
-   const lanes=progress.lanes
-   const n=k=>lanes.reduce((a,r)=>a+r.reports[k],0)
-   return `<div class="hubReview"><h3>Reporting log</h3>
-    <p>${n('UPDATE')} updates · ${n('BLOCKED')} blocker reports · ${n('HANDOFF')} handoffs · ${count(lanes.map(r=>r.received))}/6 reporting reminders confirmed</p>
-    <div class="scroll"><table><thead><tr><th>Agent</th><th>Updates</th><th>Blockers</th><th>Handoffs</th><th>Latest report</th></tr></thead><tbody>
-    ${lanes.map((r,i)=>`<tr><td>${r.agent}</td><td>${r.reports.UPDATE}</td><td>${r.reports.BLOCKED}</td><td>${r.reports.HANDOFF}</td><td>${reportTime(r)}</td></tr>`).join('')}
-    </tbody></table></div>
-    <h3>World approvals</h3>
-    <div class="hubLine"><b>Catalogue assets</b><span>${progress.assets}/492 · ${pct(progress.assets,492)}</span></div>${bar(progress.assets,492)}
-    <div class="hubLine"><b>Buildings</b><span>${progress.buildings}/96 · ${pct(progress.buildings,96)}</span></div>${bar(progress.buildings,96)}
-    <p class="hubFine">Rooms approved · ${progress.rooms}/316 · ${pct(progress.rooms,316)}</p>
-    <details><summary>How progress is counted</summary><p>Built parts count checked asset IDs. Tasks include setup, tests and delivery. Each part and each task has equal weight within its own measure. Reports count named UPDATE, BLOCKED and HANDOFF comments in the agent’s own issue. ACK is separate. Independent approvals come from CORE’s ledger. These percentages measure quantities, not time remaining.</p></details></div>`
+   const current=studio(), orders=current?.register?.orders||[]
+   const handed=orders.filter(o=>sheetReport(o.key)?.state==='Handed off')
+   const built=progress.items.filter(i=>i.kind==='Asset'&&i.built).length
+   const total=(kind)=>orders.filter(o=>o.kind===kind).length
+   const metrics=[
+     [handed.length,orders.length,'Sheets handed off'],
+     [handed.filter(o=>o.kind==='signature').length,total('signature'),'Masters handed off'],
+     [current?.active,current?.register?.maxParallel||6,'Active makers'],
+     [built,progress.items.filter(i=>i.kind==='Asset').length,'Environment assets built'],
+     [progress.buildings,progress.items.filter(i=>i.kind==='Building').length,'Buildings approved in Unity']
+   ]
+   return metrics.map(([value,total,label])=>`<div><span>${label}</span><b>${value==null||!total?'—':value+'/'+total}</b>${value==null||!total?'':bar(value,total)}</div>`).join('')
  }
  const filters={kind:'',state:'',agent:'',batch:'',search:'',page:0}
  const kinds=['Asset','Building','Room']
@@ -52,54 +49,143 @@
    const item=progress.items.find(x=>x.id===id)
    return `<a href="#${item?.kind==='Asset'?'item-'+id:'house-'+id.split('-R')[0]}">${id}</a>`
  }
- function worldCards(){
-   if(!progress?.items)return ''
-   return `<div class=hubLine><h2>World production</h2>${go(-1,'Browse inventory →')}</div>
-    <div class=worldTotals>${kinds.map(k=>{
-     const all=progress.items.filter(it=>it.kind===k), built=all.filter(it=>it.built).length, ok=all.filter(it=>it.approved).length
-     return `<button data-kind="${k}"><small>${k}s</small><strong>${built} / ${all.length}</strong>${bar(built,all.length)}<span>${pct(built,all.length)} built · ${ok} approved</span></button>`
-    }).join('')}</div>`
+ const incoming=new URLSearchParams(location.search)
+ const queueFilter={mode:'sheets',stage:'',owner:'',search:'',key:incoming.get('sheet')||'',proposal:'SCALE'}
+ const jumpToDownloads=incoming.get('studio')==='references'
+ if(location.hash==='#alise'&&(queueFilter.key||jumpToDownloads)){
+   history.replaceState(null,'','#alise-next')
+   dispatchEvent(new HashChangeEvent('hashchange'))
  }
- const queueFilter={stage:'Pilot',owner:'',search:'',key:'SCALE'}
+ function sheetURL(key){
+   const url=new URL(location.href)
+   if(key)url.searchParams.set('sheet',key)
+   else url.searchParams.delete('sheet')
+   url.searchParams.delete('studio')
+   url.hash='alise-next'
+   return url.pathname+url.search+url.hash
+ }
+ function sheetDeskState(){
+   const c=studio(), storage=c?.storage
+   if(!c)return 'Sheet progress unavailable.'
+   if(c.held)return 'Studio on hold · Awaiting private workspace verification.'
+   if(c.overlap||c.active>(c.register?.maxParallel||6))return 'Resolve overlapping claims with Alise before refilling.'
+   if(storage?.freeGB<15)return 'Cloud space below 15 GB · Refill paused.'
+   const stalled=Object.entries(c.orders).filter(([,o])=>o.state==='In progress'&&
+     (o.closed||Date.now()-Date.parse(o.updated)>75*60*1000)).map(([key])=>key)
+   if(stalled.length)return 'Needs check-in · '+stalled.join(', ')
+   return c.mastersDone?'Landmark & building production':'Master landmark phase'
+ }
+ function sheetDownloads(){
+   const files=studio()?.register?.portfolio||[]
+   return files.length?`<details id=sheetDownloads><summary>Reference downloads</summary><div class=hubLinks>${files.map(f=>`<a href="${root}building-queue/${esc(f.path)}" download>${esc(f.label)}</a>`).join('')}</div></details>`:''
+ }
+ function sheetPrompt(x,r){
+   const base='https://dpine8302.github.io/Skykeeper/', site=i=>base+'#site-'+i.site
+   const scopes=x.items.map((i,n)=>[
+     `${n+1}. ${i.id} · ${i.name} · ${i.site}`,
+     i.dimensions?`Dimensions W/H/D ${i.dimensions.join(' / ')} m. Door X/Y/Z ${i.door.join(' / ')} m. Inward yaw ${i.yaw}°. Rooms ${i.rooms.join(', ')}.`:'',
+     i.reuse?`Reuse verified master ${i.reuse} and pin its delivered files.`:i.variantOf?`Proposed variant of ${i.variantOf}. Confirm fit with CORE.`:i.pair?`Coordinate with ${i.pair} and share verified geometry where applicable.`:'',
+     `Original art ${base}art/sites/Site-${i.site}.webp · Site ${site(i)}`,
+     i.blueprint?base+'#house-'+i.id:'',
+     i.design||'',i.interior||'',i.test||''
+   ].filter(Boolean).join('\n')).join('\n\n')
+   return `ORDER ${x.key} · ${x.title} · ${r?.owner||x.preferred||'Unassigned'} · Astra 6.3 Ultra
+Approved sheet ${base}building-queue/${x.art}
+Reference SHA-256 ${x.sha256}
+${base}?sheet=${x.key}#alise-next
+
+Read #9 and the owning order. Verify the release, shared disk, current session, model, tools, immutable reference and private workspace at claim. ACK on work/${x.key}. Keep this one sheet until handoff.
+
+${scopes}
+
+Compare the actual model's elevations, roof and furnished interior against the approved studio plate and original site. Fit to the Watershed 9 placement. Review construction, finishes, dimensions, clearance, moving parts and collision. Give an independent reviewer the exact candidate.
+
+Upload loose editable sources, exports, dependencies, materials, textures, renders and QA to private OneDrive. Verify fresh downloaded SHA-256 and native reopen. Record a durable receipt, actual API calls and reported USD cost or Unknown, renders and fresh shared free GB. Clear only verified redundant scratch, keeping shared assets in use and canonical sources. Handoff the complete sheet before taking the next. CORE records Unity approval.
+
+${repo}/blob/main/coordination/STUDIO-SHEETS.md`
+ }
+ function sheetDetail(x){
+   const r=sheetReport(x.key), owner=r?.owner||(x.preferred?'Proposed · '+x.preferred:'Unassigned')
+   const warning=studio()?.held&&r?.state!=='Handed off'?'On hold':r?.state||'Queued'
+   const intro=`<small>${esc(x.key)} · ${esc(x.region)} · ${esc(owner)}</small><h3>${esc(x.title)}</h3>
+   <div class=hubLine><b>${esc(warning)}</b><span>${r?.complete?.length||0}/${x.items.length} checked</span></div>
+   ${bar(r?.complete?.length||0,x.items.length)}
+   <a class=sheetReference href="${root}building-queue/${esc(x.art)}" target="_blank" rel="noopener"><img src="${root}building-queue/${esc(x.art)}" alt="${esc(x.title)} studio views"></a>
+   <ol class=sheetSubjects>${x.items.map(i=>`<li><a href="${esc(i.blueprint?.replace('../','')||'#site-'+i.site)}">${esc(i.id)} · ${esc(i.name)}</a>${i.reuse?' · Reuse '+esc(i.reuse):i.variantOf?' · Proposed variant':''}</li>`).join('')}</ol>
+   <div class=hubLinks><button type=button class=hubPrimary id=copyProposal>Copy prompt</button>${r?.issue?`<a href="${repo}/issues/${r.issue}">GitHub #${r.issue} ↗</a>`:''}</div>
+   <details><summary>Execution prompt</summary><pre id=sheetPrompt>${esc(sheetPrompt(x,r))}</pre></details>`
+   return intro
+ }
  function nextWork(){
-   if(!progress?.plan)return '<p>Loading the work plan…</p>'
-   const choose=(field,title,values)=>`<select data-queue="${field}" aria-label="${title}"><option value="">${title}</option>${[...new Set(values)].map(v=>`<option ${v===queueFilter[field]?'selected':''}>${esc(v)}</option>`).join('')}</select>`
-   return `<div class=hubLine><h2>Next work</h2><a href="https://dpine8302.github.io/Skykeeper/next-work.zip">Download all briefs ↓</a></div><p><a href="assembly.csv" download>Building and room schedule ↓</a> · <a href="${repo}/blob/main/coordination/ASSEMBLY.md">Shared asset workflow ↗</a></p>
-    <p>Proposals only. Finish the current handoff and recheck claims with Alise before assigning a new order. CORE reviews shared interfaces before rollout.</p>
-    <div class=hubFilters>${choose('stage','All stages',progress.plan.map(x=>x.stage))}${choose('owner','All leads',progress.plan.map(x=>x.owner))}
-    <input id=queueQuery type=search placeholder="Find L-02, a site or a test" aria-label="Search work plan" value="${esc(queueFilter.search)}"><button id=clearQueue>Reset</button></div>
-    <div id=nextChoices></div><div id=nextBrief></div>`
+   if(!progress?.plan)return '<p>Loading the work queue…</p>'
+   const proposals=queueFilter.mode==='planning'
+   const choices=(field,title,values)=>`<select data-queue="${field}" aria-label="${title}"><option value="">${title}</option>${values.map(([key,name])=>`<option value="${esc(key)}" ${queueFilter[field]===key?'selected':''}>${esc(name)}</option>`).join('')}</select>`
+   const scope=proposals?choices('stage','All stages',[...new Set(progress.plan.map(x=>x.stage))].map(v=>[v,v])):choices('stage','All sheet types',Object.entries(sheetKind))
+   return `<div class=hubLine><h2>Work queue</h2></div>
+    <div class=hubFilters>
+    <select data-queue="mode" aria-label="Work source"><option value="sheets" ${proposals?'':'selected'}>Production sheets</option><option value="planning" ${proposals?'selected':''}>Planning briefs</option></select>
+    ${scope}
+    <input id=queueQuery type=search placeholder="Search IDs, names or regions" aria-label="Search work queue" value="${esc(queueFilter.search)}"></div>
+    <div id=nextChoices></div><div id=nextBrief></div>
+    ${proposals?`<p><a href="${root}next-work.zip" download>Download planning briefs ↓</a></p>`:sheetDownloads()}`
  }
  function bindQueue(){
    if(!$('nextChoices'))return
+   const proposals=queueFilter.mode==='planning'
    function render(){
-     const matches=progress.plan.filter(x=>(!queueFilter.stage||x.stage===queueFilter.stage)&&(!queueFilter.owner||x.owner===queueFilter.owner)&&
-       [x.key,x.title,x.site,x.test,x.notes,...x.ids].join(' ').toLowerCase().includes(queueFilter.search.toLowerCase().trim()))
-     const current=matches.find(x=>x.key===queueFilter.key)||matches[0]
-     $('nextChoices').innerHTML=matches.length?`<label>${matches.length} briefs<select id=nextPick>${matches.map(x=>`<option value="${esc(x.key)}" ${current===x?'selected':''}>${esc(x.key+' · '+x.title+' · '+x.owner)}</option>`).join('')}</select></label>`:'<p>No matching proposals. Reset filters or check existing batches.</p>'
+     const query=queueFilter.search.toLowerCase().trim()
+     const matches=proposals?progress.plan.filter(x=>(!queueFilter.stage||x.stage===queueFilter.stage)&&
+       [x.key,x.title,x.site,x.owner,...x.ids].join(' ').toLowerCase().includes(query)):
+       (studio()?.register?.orders||[]).filter(x=>(!queueFilter.stage||x.kind===queueFilter.stage)&&
+       [x.key,x.title,x.region,sheetReport(x.key)?.owner,...x.items.map(i=>i.id+' '+i.name+' '+i.site)].join(' ').toLowerCase().includes(query))
+     const key=proposals?'proposal':'key'
+     const current=matches.find(x=>x.key===queueFilter[key])||matches[0]
+     $('nextChoices').innerHTML=matches.length?`<label>${matches.length} ${proposals?'briefs':'sheets'}<select id=nextPick>${matches.map(x=>`<option value="${esc(x.key)}" ${current===x?'selected':''}>${esc(x.key+' · '+x.title)}</option>`).join('')}</select></label>`:'<p>No matching work.</p>'
      const box=$('nextBrief')
      if(!current){box.innerHTML='';return}
-     $('nextPick').onchange=e=>{queueFilter.key=e.target.value;render()}
+     $('nextPick').onchange=e=>{
+       queueFilter[key]=e.target.value
+       if(!proposals)history.replaceState(null,'',sheetURL(e.target.value))
+       render()
+     }
      const x=current
-     const pending=x.passed?'Reviewed':x.needs.length?'Outstanding reviews · '+x.needs.join(', '):'No listed prerequisites. Check authorization and ownership.'
-     const scope=x.ids.map(id=>id+' · '+progress.items.find(it=>it.id===id).name)
-     const text=[x.stage+' · '+x.key+' · '+x.owner+' · '+x.title,'Proposed work only. Check #9 and existing claims before dispatch.','Before each batch, every 30 minutes and after interruptions, follow https://github.com/DPINE8302/Skykeeper/blob/main/coordination/ROUTINE.md · Confirm current, next and fallback IDs with Alise. Measure free space, checkpoint IDs and verify private OneDrive download, SHA-256 and reopen. Preserve originals. Resume missing work only. Report blockers and next action to Alise.',pending,x.notes,x.test,...scope.map(s=>'- [ ] '+s),'Record revision, measurements, renders or test recording, blockers and the next owner. CORE reviews in #8.'].join('\n')
+     if(!proposals){
+       box.innerHTML=sheetDetail(x)
+       $('copyProposal').onclick=async()=>{
+         try{await navigator.clipboard.writeText($('sheetPrompt').textContent);$('copyProposal').textContent='Copied'}
+         catch{$('sheetPrompt').parentElement.open=true;getSelection().selectAllChildren($('sheetPrompt'))}
+       }
+       return
+     }
+     const scope=x.ids.map(id=>id+' · '+(progress.items.find(it=>it.id===id)?.name||id))
+     const pending=x.passed?'Reviewed':x.needs.length?'Outstanding reviews · '+x.needs.join(', '):'Check ownership and authorization.'
+     const text=[x.stage+' · '+x.key+' · '+x.owner+' · '+x.title,'Planning brief. Check #9 and current claims before dispatch.',pending,x.notes,x.test,...scope.map(item=>'- [ ] '+item)].join('\n')
      box.innerHTML=`<small>${esc(x.stage)} · ${esc(x.owner)} · ${esc(x.key)}</small><h3>${esc(x.title)}</h3>
-       ${x.site?`<a href="#site-${x.site}"><img src="preview/sites/Site-${x.site}.webp" alt="Open site ${x.site}">View ${x.site} in the atlas →</a>`:''}
        <p>${esc(x.notes)}</p><p><b>Proof to collect</b><br>${esc(x.test)}</p>
-       ${scope.map((s,i)=>`<div>${itemLink(x.ids[i])} · ${esc(s.split(' · ').slice(1).join(' · '))}</div>`).join('')}
-       <p class=hubFine>${esc(pending)}</p><button class=hubPrimary id=copyProposal>Copy proposal</button> <a href="https://github.com/DPINE8302/Skykeeper/blob/main/coordination/ROUTINE.md">Shift checklist ↗</a> · <a href="#pipeline">Production guide →</a><pre hidden></pre>`
+       ${scope.map((item,i)=>`<div>${itemLink(x.ids[i])} · ${esc(item.split(' · ').slice(1).join(' · '))}</div>`).join('')}
+       <p class=hubFine>${esc(pending)}</p><button class=hubPrimary id=copyProposal>Copy prompt</button><pre hidden></pre>`
      $('copyProposal').onclick=async e=>{
-       const b=e.currentTarget
-       try{await navigator.clipboard.writeText(text);b.textContent='Copied'}
+       try{await navigator.clipboard.writeText(text);e.target.textContent='Copied'}
        catch{const pre=box.querySelector('pre');pre.hidden=false;pre.textContent=text;getSelection().selectAllChildren(pre)}
      }
    }
    $('queueQuery').oninput=e=>{queueFilter.search=e.target.value;render()}
-   for(const el of document.querySelectorAll('[data-queue]'))el.onchange=()=>{queueFilter[el.dataset.queue]=el.value;queueFilter.key='';render()}
-   $('clearQueue').onclick=()=>{Object.assign(queueFilter,{search:'',owner:'',stage:'',key:''});paint()}
+   for(const el of document.querySelectorAll('[data-queue]'))el.onchange=()=>{
+     queueFilter[el.dataset.queue]=el.value
+     if(el.dataset.queue==='mode'){
+       queueFilter.stage=''
+       history.replaceState(null,'',sheetURL())
+       paint()
+     }else render()
+   }
    render()
+   if(jumpToDownloads&&$('sheetDownloads')&&!downloadOpened){
+     downloadOpened=true
+     $('sheetDownloads').open=true
+     requestAnimationFrame(()=>$('sheetDownloads')?.scrollIntoView())
+   }
  }
+ let downloadOpened=false
 
  function register(n){
    if(!progress?.items)return '<p>Waiting for production records…</p>'
@@ -158,7 +244,15 @@
    if(!box?.isConnected || box!==$("renderDesk"))return
    if(local&&d&&$('hubCrew').lastElementChild)$('hubCrew').lastElementChild.querySelector('span span').textContent=d.miraAck?'Checked in':'Awaiting ACK'
    if(!d?.items?.some(i=>'render' in i)){box.textContent='Render snapshot unavailable. Try Refresh.';return}
-   const all=d.items.filter(i=>i.kind==='Asset'||i.agent), pics=all.filter(i=>i.render)
+   const plates=Object.entries(d.studio?.orders||{}).flatMap(([key,report])=>{
+     const sheet=d.studio.register?.orders.find(o=>o.key===key)
+     return (report.previews||[]).filter(path=>/^(?:building-queue\/evidence|renders)\/[A-Za-z0-9_-]{1,96}\.(png|webp|jpg)$/.test(path)).map(path=>({
+       id:key,name:sheet?.title||key,agent:report.owner,issue:report.issue,render:path,
+       sheetRender:true,visualQA:'PASS',built:true,batch:Number.MAX_SAFE_INTEGER
+     }))
+   })
+   const all=[...plates,...d.items.filter(i=>i.kind==='Asset'||i.agent)], pics=all.filter(i=>i.render)
+   const preview=(i,thumb)=>root+(i.sheetRender?i.render:'renders/'+i.render+(thumb?'-sm':'')+'.webp')
    const missing=i=>i.built&&!i.render
    const n=state=>pics.filter(i=>i.visualQA===state).length
    const assets=all.filter(i=>i.kind==='Asset')
@@ -178,10 +272,11 @@
    <dialog id=renderZoom><div class=hubLine><strong></strong><button>Close</button></div><img><p></p></dialog>`
    const zoom=$('renderZoom')
    zoom.querySelector('button').onclick=()=>zoom.close()
+   const escapedPreview=i=>esc(preview(i,true))
    function draw(){
      const items=all.filter(i=>(!gallery.owner||gallery.owner===i.agent)&&[i.id,i.name].join(' ').toLowerCase().includes(gallery.q.toLowerCase().trim())&&(gallery.view==='All records'||(gallery.view==='Renders'?i.render:gallery.view==='Built without image'?missing(i):i.visualQA===gallery.view))).sort((a,b)=>b.batch-a.batch)
      $('renderCount').textContent=items.length?items.length+' matches · latest batches first':'No matches. Try another filter.'
-     $('renderGrid').innerHTML=items.slice(0,gallery.limit).map((i,k)=>`<article>${i.render?`<button data-pic="${k}" aria-label="Inspect ${esc(i.name)}"><img loading=lazy alt="${esc(i.name)}" src="${root}renders/${i.render}-sm.webp"></button>`:''}
+     $('renderGrid').innerHTML=items.slice(0,gallery.limit).map((i,k)=>`<article>${i.render?`<button data-pic="${k}" aria-label="Inspect ${esc(i.name)}"><img loading=lazy alt="${esc(i.name)}" src="${escapedPreview(i)}"></button>`:''}
       <small>${esc(i.id)} · ${esc(i.agent||'Unassigned')}</small><strong>${esc(i.name)}</strong>
       <div>${esc(i.visualQA||'No render')} ${i.issue?` · <a href="${repo}/issues/${i.issue}">Order #${i.issue} ↗</a>`:''}</div></article>`).join('')
      $('renderMore').hidden=items.length<=gallery.limit
@@ -189,9 +284,9 @@
        const b=e.target.closest('[data-pic]')
        if(!b)return
        const i=items[b.dataset.pic],img=zoom.querySelector('img')
-       img.src=root+'renders/'+i.render+'.webp';img.alt=i.name
+       img.src=preview(i,false);img.alt=i.name
        zoom.querySelector('strong').textContent=i.id+' · '+i.name
-       zoom.querySelector('p').innerHTML=`<a href="${img.src}" target="_blank" rel="noopener">Full size ↗</a> · <a href="${repo}/issues/91" target="_blank" rel="noopener">Mira’s log ↗</a><br>${['PASS','FIX'].map(v=>`<button data-verdict="${v}">Copy ${v}</button>`).join(' ')}<br>Review key · ${i.render}`
+       zoom.querySelector('p').innerHTML=i.sheetRender?`<a href="${esc(img.src)}" target="_blank" rel="noopener">Full size ↗</a> · <a href="${repo}/issues/${i.issue}">Order #${i.issue} ↗</a>`:`<a href="${img.src}" target="_blank" rel="noopener">Full size ↗</a> · <a href="${repo}/issues/91" target="_blank" rel="noopener">Mira’s log ↗</a><br>${['PASS','FIX'].map(v=>`<button data-verdict="${v}">Copy ${v}</button>`).join(' ')}<br>Review key · ${i.render}`
        zoom.querySelectorAll('[data-verdict]').forEach(btn=>btn.onclick=async()=>{
          const text='MIRA '+btn.dataset.verdict+' '+i.id+' '+i.render
          try{await navigator.clipboard.writeText(text);btn.textContent='Copied'}catch{btn.textContent=text}
@@ -205,6 +300,13 @@
  }
  let scenario={}
  try{scenario=JSON.parse(localStorage.getItem('skyRunV1'))||{}}catch{}
+ function reportedUsage(){
+   const u=studio()?.usage, space=studio()?.storage
+   if(!u)return 'Sheet usage unavailable.'
+   const calls=u.callsReported?`${u.apiCalls} API calls (${u.callsReported}/${u.handedOff} receipts)`:'API calls awaiting receipts'
+   const cost=u.costReported?`$${u.costUSD} USD (${u.costReported}/${u.handedOff} receipts)`:'Cost awaiting receipts'
+   return `Reported sheet work · ${u.renders} renders · ${calls} · ${cost}${space?' · '+space.freeGB+' GB free reported':''}`
+ }
  function simulate(){
    const box=$('usageDesk'),s=progress?.simulation
    if(!s){box.textContent='Waiting for a GitHub runtime snapshot…';return}
@@ -222,7 +324,9 @@
    const pos=t=>span?100*(t-start)/(span*3600):0
    signals.forEach(t=>bins[Math.min(15,Math.floor(pos(t)*.16))]++)
    const clock=t=>stamp(t).slice(-5)
-   box.innerHTML=`<div class=hubLine><h2>Runtime & cost</h2><span class=simPill>Estimated · THB</span></div>
+   box.innerHTML=`<div class=hubLine><h2>Runtime & cost</h2></div>
+   <p>${reportedUsage()}</p>
+   <details class=runPanel><summary>Runtime estimates · THB</summary>
    <div class=runSub>Astra 6.3 Ultra · Six agents · ${stamp(progress.asOf)} Bangkok</div>
    <div id=runTotals></div>
    <section class=runPanel><div class=hubLine><h3>Parallel activity</h3><small>Bangkok · ${starts.length?clock(start)+' – '+clock(end):'—'}</small></div>
@@ -232,7 +336,7 @@
    <details class=runPanel id=pricing><summary>Rates & calculation</summary>
    <p>Time spans the first and latest GitHub signals for each maker, including gaps. Estimated tokens equal combined agent hours × tokens per hour. Prices are fictional.</p>
    <div class=runFields>${Object.entries(fields).map(([k,label])=>`<label>${label}<input type=number min=0 max="${k==='hours'?8760:1e9}" step=any data-rate="${k}" value="${val(k)}" required></label>`).join('')}</div>
-   <button id=runReset>Reset rates & shift</button></details>`
+   <button id=runReset>Reset rates & shift</button></details></details>`
    function draw(){
      const input=val('input'),output=val('output'),rate=(input*val('read')+output*val('write'))/1e6
      const h=s.hours,f=6*val('hours'),cost=h*rate,share=cost?100*h*input*val('read')/1e6/cost:0
@@ -269,6 +373,11 @@
  function route(){
    const hash=location.hash.slice(1)
    const n=/^thread-[1-9][0-9]{0,7}$/.test(hash)?Number(hash.slice(7)):Object.hasOwn(destinations,hash)?destinations[hash]:null
+   if(n!==-3&&new URLSearchParams(location.search).has('sheet')){
+     const url=new URL(location.href)
+     url.searchParams.delete('sheet')
+     history.replaceState(null,'',url.pathname+url.search+url.hash)
+   }
    $('alise').hidden=n===null
    document.querySelector('main').hidden=n!==null
    if(n===null)return
@@ -312,25 +421,25 @@
  function events(list){
    return list.length?list.sort((a,b)=>b.id-a.id).map(e=>`<article><small>${esc(e.author)} · ${fmt(e.time)} · <a href="${repo}/issues/${e.n}#issuecomment-${e.id}">#${e.n}</a></small><div class=hubMessage>${esc(e.text)}</div></article>`).join(''):'<p>No reports yet. The first acknowledgment should start with ACK and include the session ID.</p>'
  }
+ function activeSheet(owner){
+   const reports=studio()?.orders||{}
+   const entry=Object.entries(reports).find(([,r])=>r.owner===owner&&r.state!=='Handed off')
+   return entry&&sheetOrder(entry[0])?{order:sheetOrder(entry[0]),report:entry[1]}:null
+ }
  function overview(){
    const feed=data?Object.entries(data.rows).flatMap(([n,r])=>r.events.map(e=>({...e,n}))):[]
-   return `${worldCards()}<div class=hubLine><h2>Shift overview</h2><a href="#studio">All briefs →</a></div>
-    <p class=hubFine>Current roster · Each card opens that agent’s active order. <a href="https://github.com/DPINE8302/Skykeeper/issues/10">GitHub tracker ↗</a></p>
+   return `<div class=hubLine><h2>Shift overview</h2></div>
     <div class=hubCards>${jobs.map((j,i)=>{
-      const n=issue(i),r=row(n),s=status(n)
-      return go(n,`<img src="preview/${j.refs[0]}.jpg" alt=""><div><small>${lane(i+1)?.key||j.key} · ${crew(i)}</small><strong>${n<=6?j.name:'Batch '+order(n).batch+' · '+j.role}</strong>
-      <div class="hubLine"><span class="${['Blocked','On hold'].includes(s)?'caution':''}">${s}</span><span>${lane(i+1)?.ack?'ACK ✓':''}</span></div><small>${lane(i+1)?.currentReport?'Report · '+fmt(lane(i+1).currentReport*1000):lane(i+1)?.ack?'Acknowledged · Awaiting report':'Awaiting acknowledgment'}</small>${breakdown(i)}</div>`)
+      const n=issue(i),s=status(n),owner=crew(i),slot=activeSheet(owner)
+      if(slot){
+        const x=slot.order,r=slot.report
+        return `<button data-sheet="${esc(x.key)}"><img src="${root}building-queue/${esc(x.art)}" alt=""><div><small>${esc(owner)} · ${esc(x.key)}</small><strong>${esc(x.title)}</strong>
+        <div class=hubLine><span>${studio()?.held?'Reserved · On hold':esc(r.state)}</span><span>${r.complete.length}/${x.items.length}</span></div>${bar(r.complete.length,x.items.length)}</div></button>`
+      }
+      return go(n,`<img src="preview/${j.refs[0]}.jpg" alt=""><div><small>${esc(lane(i+1)?.key||j.key)} · ${esc(owner)}</small><strong>${esc(n<=6?j.name:j.role)}</strong>
+      <div class=hubLine><span class="${['Blocked','On hold'].includes(s)?'caution':''}">${esc(s)}</span><span>${lane(i+1)?.ack?'ACK ✓':''}</span></div>${breakdown(i)}</div>`)
     }).join('')}</div>
-    ${reviewSummary()}
-    ${data?`<h3>Team activity</h3>${events(feed.slice(0,15))}
-    <details><summary>Independent review · GitHub main</summary>
-    <p>Accepted assets　${esc(data.reviews.assets.join(', ')||'None')}</p>
-    <p>Buildings　${esc(data.reviews.houses.join(', ')||'None')}</p>
-    <p>Other signoffs　${esc(data.reviews.gates.join(', ')||'None')}</p>
-    <p>Recheck　${esc(data.reviews.stale.join(', ')||'None')}</p>
-    <p>Rooms　${esc(data.reviews.rooms?.join(', ')||'None')}</p></details>`:
-    '<h3>Working together</h3><p>Choose an agent to read their brief and inspect their parts. Open the local hub for live checklists and messages.</p>'}
-    <div class=hubLinks><a href="#pipeline">World plan</a><a href="#handoff">Downloads</a><a href="${repo}/blob/main/coordination/TEAM.md">Team guide ↗</a></div>`
+    ${data?`<details><summary>Team activity</summary>${events(feed.slice(0,15))}</details>`:''}`
  }
  function detail(n){
    if(n===-5)return '<div id=usageDesk></div>'
@@ -356,23 +465,19 @@
  function paint(){
    $('alise').classList.toggle('usageMode',selected===-5)
    const desk=$('shiftEvidence')
-   if(desk && progress){
-     desk.hidden=false
-     const cp=progress.checkpoint,rows=progress.lanes
-     const due=cp && Date.now()/1000-cp>=1800
-     const state=progress.held?'Production on hold':progress.held===false?'No hold label':'Awaiting desk status'
-     desk.innerHTML=`<div class="hubLine"><strong>${state}</strong><a href="${repo}/issues/9">Director’s desk ↗</a></div>
-       <div>${rows.filter(r=>r.ack).length}/6 acknowledged · ${rows.filter(r=>r.currentReport).length}/6 current orders with reports</div>
-       <small>Alise · ${cp?fmt(cp*1000)+(due?' · Checkpoint overdue':''):'Awaiting checkpoint'}</small>`
+   if(desk){
+     desk.hidden=selected!==0&&selected!==-3
+     if(!desk.hidden)desk.innerHTML=`<div class=hubLine><span>${esc(sheetDeskState())}</span><a href="${repo}/issues/9">Director’s desk ↗</a></div>`
    }
    $('hubCounts').innerHTML=selected===0?summary():''
-   $('hubNote').hidden=selected!==0
+   $('hubNote').hidden=selected!==0||!local
    const opts=(n,name)=>`<option value="${n}" ${selected===n?'selected':''}>${esc(name)}</option>`
    $('workspacePick').innerHTML='<optgroup label="Workspace">'+[0,-4,-5,-3,-1,-2,9,7,8].map(n=>opts(n,who(n))).join('')+'</optgroup><optgroup label="Agents">'+jobs.map((j,i)=>opts(issue(i),crew(i)+' · '+status(issue(i)))).join('')+'<option value="-4">Mira · QA</option>'+'</optgroup>'
    if(!$('workspacePick').querySelector('[selected]'))$('workspacePick').add(new Option('Order #'+selected,selected,true,true))
    $('workspacePick').onchange=e=>{if(!writing)location.hash=channelHash(+e.target.value)}
 
-   $('hubChannels').innerHTML=[0,-4,-5,-3,-1,-2,9,7,8].map(n=>go(n,who(n))).join('')
+   $('hubChannels').innerHTML=[0,-3,-1,-4,-5,-2].map(n=>go(n,who(n))).join('')+`<details><summary>Team threads</summary>${[9,7,8].map(n=>go(n,who(n))).join('')}</details>`
+   $('hubCrew').parentElement.classList.toggle('hubOverviewNav',selected===0)
    $('hubCrew').innerHTML=jobs.map((j,i)=>go(issue(i),`<span class=hubInitial>${crew(i)[0]}</span><span><strong>${crew(i)}</strong><span>${status(issue(i))}</span></span>`)).join('')
    $('hubCrew').innerHTML+=go(-4,`<span class=hubInitial>M</span><span><strong>Mira · QA</strong><span>${progress?.miraAck?'Checked in':local?'Review desk':'Awaiting ACK'}</span></span>`)
    $('hubDetail').innerHTML=selected?detail(selected):overview()
@@ -443,7 +548,13 @@
  $('alise').onclick=e=>{
    const b=e.target.closest('button')
    if(!b||writing)return
-   const {channel,tab:t,check,art}=b.dataset
+   const {channel,tab:t,check,art,sheet}=b.dataset
+   if(sheet&&sheetOrder(sheet)){
+     Object.assign(queueFilter,{mode:'sheets',stage:'',search:'',key:sheet})
+     history.pushState(null,'',sheetURL(sheet))
+     select(-3)
+     return
+   }
    if(channel==='-2'||channel==='-1'){filters.search='';filters.agent=filters.batch=filters.state=filters.kind='';filters.page=0}
    if(b.dataset.kind){filters.kind=b.dataset.kind;filters.page=0;filters.search='';filters.agent=filters.state=filters.batch='';location.hash='inventory';return}
    if(channel!==undefined){if(selected===+channel)select(+channel);else location.hash=channelHash(+channel)}

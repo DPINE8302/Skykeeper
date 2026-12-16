@@ -1,6 +1,6 @@
 import unittest
 
-from studio_queue import publish_status
+from studio_queue import hub_snapshot, publish_status
 
 ORDER = [{"key": "ST-01", "kind": "signature", "items": [{"id": "L4"}, {"id": "L6"}]}]
 BODY = ("Sheet: ST-01\nWorker: Theo\n- [x] Worker acknowledged this sheet\n"
@@ -37,6 +37,19 @@ class StudioQueueTests(unittest.TestCase):
         self.assertTrue(result["held"])
         self.assertEqual(result["orders"]["ST-01"]["issues"], [600, 601])
         self.assertFalse(result["mastersDone"])
+
+    def test_shared_hub_snapshot_uses_existing_issue_records(self):
+        issue = {
+            "number": 600, "author_association": "OWNER",
+            "labels": [{"name": "studio-sheet"}],
+            "body": BODY.replace("- [x] L6 Dock\n", ""),
+        }
+        desk = {"number":9,"labels":[{"name":"production-hold"}]}
+        out = hub_snapshot([issue, desk])
+        self.assertTrue(out["held"])
+        self.assertEqual(out["orders"]["ST-01"]["issue"], 600)
+        self.assertEqual(len(out["register"]["orders"]), 44)
+        self.assertEqual(len(out["register"]["portfolio"]), 9)
 
 
 class StudioDispatchTests(unittest.TestCase):

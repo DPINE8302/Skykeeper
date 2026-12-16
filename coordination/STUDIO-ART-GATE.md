@@ -1,0 +1,17 @@
+# Studio art gate · age, scale, and purpose
+Director revision · 2026-12-16 20:03 ICT · Applies to every building/landmark on the existing Alise sheet desk. Studio source or verified private delivery is not visual acceptance, nor Unity signoff.
+
+## Stone must look like stone
+- Work in metres. Separate distinct stones, mortar, dressed trim and raw rock. Use authentic layers: overall block-to-block hue and value, fine mineral/grain/tooled normal at the right scale, varied matte roughness, genuine joints and edge thickness. Use real bevel/split faces and chips selectively rather than relying on texture noise alone.
+- Make age follow cause: rain channels under eaves and ledges, old mortar, damp/lichen by water, worn thresholds and stair nosings, softer edges and soot where handled; sheltered carving stays sharper. Do not blanket the asset in moss or uniform dirt. Avoid toy gloss, near-white uniform smooth surfaces, painted-on cracks and obvious repeated moss.
+- Differentiate other materials: tonal fired tiles and plausible overlaps, end grain and joinery in wood, darker patina in recesses and burnished contact surfaces in worked bronze, real glass thickness with separate glazing and frame. No artificially glossy sheen or filters as a substitute.
+
+## Landmarks need visible scale and a reason to exist
+- Match the approved sheet silhouette, framing, roof, levels, scale and material hierarchy. Layer big masses, smaller structures and close-readable connections. Miter joints, true reveals, hardware, supports and believable input/output mechanisms. No terrain replacement; only documented detachable dressing/masks where needed.
+- Every building must be enterable. Show a furnished, player-eye route. Furnish by purpose and age: fixtures, wear and useful props explain who uses each station. Reuse suitable verified existing assets by pinned revision/hash, adapt to each room, and avoid stock cloning or empty filler. Check doors, circulation, stairs and egress.
+- Moonreach ST-05: the observation dome is glazing. Show toned blue/day glass in the exterior without losing sky transparency; in a night player-eye test the stars must be visible through the functioning roof from inside. Show actual glass pane/transmission and separate real opening proof; an opaque painted star ceiling, a white hole, or a lighting trick alone is not proof. Record URP material intent and ask CORE to verify performance, depth/sorting and actual runtime.
+
+## Evidence and disposition
+- Minimum independent visual review: matched exterior, real furnished player-eye view and a close-up where stone reads as stone. Add relevant cutaway and mechanism/door and clearance results. A native higher-detail master is not a performance claim. Separate Blender/import/embedded maps checks from CORE placement, Unity URP, colliders/navmesh, lightmaps, LOD and device performance.
+- Upgrade existing local ST-01/02/03/05 as separate v002 revisions; do not mark staged earlier revisions final. ST-03 v001 is a private recovery stage. ST-04 and ST-06 v001 already handed off and their checked work copies retired: queue art revisit later; don't redownload now. Finn continues ST-07 with this standard. Ordinary sheet work starts only after the agreed master handoff criteria.
+- On true completion upload loose native/exchange/material/QA and reports to existing private OneDrive; SHA readback and reopen before clearing only verified redundant scratch. Publish only actual approved-safe proof images and honest states on original `#alise`, never private sources.

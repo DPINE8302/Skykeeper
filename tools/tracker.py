@@ -6,6 +6,11 @@ from pathlib import Path
 def ratio(done,total):
     return f'{done}/{total} ({done/total:.1%})' if total else '—'
 
+def usage_value(value, dollars=False):
+    if value is None:
+        return '—'
+    return f'${value}' if dollars else f'{value:,}'
+
 def tracker(d):
     stamp=datetime.fromtimestamp(d['asOf'],timezone(timedelta(hours=7)))
     output=[f"**{stamp:%d %b %Y · %H:%M} Bangkok** · [Dashboard](https://dpine8302.github.io/Skykeeper/#alise) · [All 904 records CSV](https://dpine8302.github.io/Skykeeper/progress.csv) · [How to add orders](https://github.com/DPINE8302/Skykeeper/blob/main/coordination/HUB.md)",
@@ -14,9 +19,23 @@ def tracker(d):
         items=[it for it in d['items'] if it['kind']==kind]
         output.append(kind+'s | '+' | '.join(ratio(sum(bool(it[k]) for it in items),len(items)) for k in ('agent','built','approved')))
     output.extend(['','Agent | Focus | State | Current IDs built | Tasks | All reports | Current order report','---|---|---|---|---|---|---'])
-    if 'simulation' in d:
-        s=d['simulation']
-        output.insert(1,f"[Astra 6.3 Ultra · fictional API estimate](https://dpine8302.github.io/Skykeeper/#usage) · {s['hours']:.2f} agent-hours · {s['tokens']:,} tokens · ฿{s['thb']:,.2f} · First to latest maker reports including gaps, ฿135 per agent-hour. No billing data.")
+    if studio := d.get('studio'):
+        usage=studio['usage']
+        rows=['', '### [Studio runtime & cost](https://dpine8302.github.io/Skykeeper/#usage)',
+              f"{usage['ordersReported']} sheet orders · {usage['handedOff']} handed off · {usage['renders']} renders delivered.",
+              'Dash means unreported. Time is in seconds. Check each linked order for API outcomes.',
+              '', 'Sheet | Elapsed (s) | Agent (s) | Calls / responses / errors | Tokens in / out | Estimated USD | Reported USD',
+              '---|---:|---:|---|---|---:|---:']
+        for key, order in sorted(studio['orders'].items()):
+            if 'telemetry' not in order:
+                continue
+            t=order['telemetry']
+            columns=[usage_value(t['elapsedSeconds']),usage_value(t['agentSeconds']),
+                     ' / '.join(usage_value(t[k]) for k in ('apiCalls','apiResponses','apiErrors')),
+                     ' / '.join(usage_value(t[k]) for k in ('inputTokens','outputTokens')),
+                     usage_value(t['estimatedUSD'],True),usage_value(t['costUSD'],True)]
+            rows.append(f"[{key}](https://github.com/DPINE8302/Skykeeper/issues/{order['issue']}) | "+' | '.join(columns))
+        output[1:1]=rows
     cp=d.get("checkpoint")
     when=datetime.fromtimestamp(cp,stamp.tzinfo).strftime('%d %b %H:%M') if cp else 'No checkpoint'
     state='Production on hold' if d.get('held') else 'No hold label'

@@ -1,5 +1,6 @@
 """Read-only work preparation. Never issue assignments or claim branches."""
 import world
+from asset_reference import ASSETS,refs,register
 from collections import defaultdict
 
 ROLES={
@@ -120,7 +121,12 @@ def brief(packet,index):
             record=index[i]
             route='item-'+i if record['kind']=='Asset' else 'house-'+i.split('-RM-')[0]
             lines.append(f"- [ ] {i} · [{record['name']}]({url}#{route})")
+            if i in ASSETS:
+                a=ASSETS[i]
+                sheet,family,test=refs(a)
+                lines.append(f"  - [Style]({url}art/{sheet}) · [Family]({url}art/{family}) · {a['group']} / {a['site']} · {test}")
     lines+=['','## Proof and handoff',
+       '- [ ] Open both references for each asset. Identify the matching view or document a family-only reference. Compare actual renders, correct and retest. Follow [review instructions](https://github.com/DPINE8302/Skykeeper/blob/main/coordination/REFERENCE.md).',
        '- [ ] Confirm scope, owner, dependencies, actual source revision and recovery location. Preserve existing branches.',
        '- [ ] Review relevant art and measurements. Report missing interfaces before making shared changes.',
        '- [ ] Reproduce the test above. Record the version, environment, evidence, failures and next exact action.',
@@ -137,6 +143,7 @@ def archive(data,dest):
             path=x['stage'].replace(' ','-')+'/'+x['key']+'.md'
             z.writestr(path,brief(x,index))
             lines.append(f"| {x['stage']} | [{x['key']}]({path}) | {x['owner']} | {x['title']} | {len(x['needs'])} |")
+        z.writestr('asset-references.csv',register().encode('utf-8-sig'))
         z.writestr('START-HERE.md','\n'.join(lines)+'\n')
 if __name__=='__main__':
     import json,sys

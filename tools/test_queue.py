@@ -18,7 +18,7 @@ class Planning(unittest.TestCase):
         blob=io.BytesIO()
         queue_plan.archive(dict(plan=plan,items=self.items),blob)
         with zipfile.ZipFile(blob) as z:
-            self.assertEqual(len(z.namelist()),len(plan)+1)
+            self.assertEqual(len(z.namelist()),len(plan)+2)
             self.assertIsNone(z.testzip())
     def test_after_assets(self):
         for it in self.items:
@@ -29,4 +29,15 @@ class Planning(unittest.TestCase):
         self.assertEqual('SUPPORT',plan[-1]['key'])
         self.assertIn('RC',next(x for x in plan if x['key']=='RELEASE')['needs'])
         self.assertEqual(['SCALE'],next(x for x in plan if x['key']=='RF-01')['needs'])
+class ReferenceTests(unittest.TestCase):
+    def test_reference_images(self):
+        from asset_reference import ASSETS,refs,register
+        self.assertEqual(len(ASSETS),504)
+        self.assertEqual((world.root/'docs/asset-references.csv').read_text(encoding='utf-8-sig'),register())
+        images={f for a in ASSETS.values() for f in refs(a)[:2]}
+        self.assertEqual(len(images),25)
+        for name in images:
+            with (world.root/'docs/art'/name).open('rb') as f:
+                self.assertEqual(f.read(8),b'\x89PNG\r\n\x1a\n')
+        self.assertEqual(refs(ASSETS['CHR-07'])[:2],('Sheet-09.png','Family-13.png'))
 if __name__=='__main__':unittest.main()

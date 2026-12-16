@@ -1,5 +1,7 @@
 # Skykeeper production library
 
+**Environment production only.** [Win owns characters separately](https://github.com/DPINE8302/Skykeeper/issues/9#issuecomment-7759986133). Never assign, build, render, fit or review characters, clothing for characters, rigs or wearable equipment. Exclude CHR-01 through CHR-12 from all queues and signoffs. Ignore figures on mixed reference sheets. Preserve earlier files.
+
 For buildings and rooms, follow the [assembly plan](https://github.com/DPINE8302/Skykeeper/blob/main/coordination/ASSEMBLY.md). Keep verified shared inputs read-only through the last active use in a scheduled group. Transfer changed work immediately.
 
 **Cloud storage override** · Keep ≥15 GB free before starting jobs and ensure projected writes fit safely. Run the [workspace check](https://github.com/DPINE8302/Skykeeper/blob/main/coordination/STORAGE.md) before production writes. Offload each file immediately and remove verified agent-side copies. Keep only context, orders, instructions and references between tasks.

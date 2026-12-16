@@ -1,12 +1,14 @@
 # Cloud shift checklist
 
+**Environment production only.** [Win owns characters separately](https://github.com/DPINE8302/Skykeeper/issues/9#issuecomment-7759986133). Never assign, build, render, fit or review characters, clothing for characters, rigs or wearable equipment. Exclude CHR-01 through CHR-12 from all queues and signoffs. Ignore figures on mixed reference sheets. Preserve earlier files.
+
 For buildings and rooms, follow the [assembly plan](https://github.com/DPINE8302/Skykeeper/blob/main/coordination/ASSEMBLY.md). Keep verified shared inputs read-only through the last active use in a scheduled group. Transfer changed work immediately.
 
-Follow the [image and Unity review](https://github.com/DPINE8302/Skykeeper/blob/main/coordination/REFERENCE.md) for all 504 IDs. Open both actual images before modeling. Correct mismatches on that item while other makers continue.
+Follow the [image and Unity review](https://github.com/DPINE8302/Skykeeper/blob/main/coordination/REFERENCE.md) for all 492 IDs. Open both actual images before modeling. Correct mismatches on that item while other makers continue.
 
 **Check [#9](https://github.com/DPINE8302/Skykeeper/issues/9) before any work or refill.** The production-hold label or an unreleased director HOLD overrides all dispatch and restart instructions. Halt all sessions safely. Only checkpoint, private OneDrive verification, cleanup and recovery reporting may proceed. Follow the [stop order](https://github.com/DPINE8302/Skykeeper/issues/9#issuecomment-7758392079). Require both CORE RELEASE after verified recovery and removal of the label. Resume from verified work and inspect a first sample per lane before scaling.
 
-[Director reset](https://github.com/DPINE8302/Skykeeper/issues/9#issuecomment-7758250413) covers only the 12 issue revisions in coordination/world/reset508.json. Never reuse them. New orders and fresh branches required for all 24 rebuilds.
+[Director reset](https://github.com/DPINE8302/Skykeeper/issues/9#issuecomment-7758249213) covers only the 12 issue revisions in coordination/world/reset508.json. Never reuse them. New orders and fresh branches required for all 24 rebuilds.
 
 **Cloud storage override** · Keep ≥15 GB free before starting jobs and ensure projected writes fit safely. Run the [workspace check](https://github.com/DPINE8302/Skykeeper/blob/main/coordination/STORAGE.md) before production writes. Offload each file immediately and remove verified agent-side copies. Keep only context, orders, instructions and references between tasks.
 
@@ -23,7 +25,7 @@ Alise owns the shift. Each maker measures their own session. Start every batch h
 3. **Upload immediately.** Follow [the individual file procedure](ONEDRIVE.md) for every file and checkpoint. Verify fresh readback SHA-256, access, reopen and private receipt.
 4. **Release storage immediately.** Apply [the storage policy](STORAGE.md) to verified session copies after each file. Report actual before and after readings.
 5. **Resume precisely.** Reconcile last checkpoint with Git, the private manifest and running processes. Do not duplicate a live job. Restart only interrupted or missing renders and failed transfers. Reconcile checked IDs, gallery entries and verified archives separately. Continue independent work while dependent items queue for CORE in #8.
-6. **Refill immediately.** Maintain six maker sessions as described in [the dispatch instructions](cloud-lead.md). Reserve the next eligible task and a separate fallback before each handoff. Switch on a blocker without abandoning the current save or duplicating another claim. All 504 assets take priority, then buildings and rooms. Keep maker checks during production. Reserve a dedicated Mira slot for the final review phase. Check #91 before any session change.
+6. **Refill immediately.** Maintain six maker sessions as described in [the dispatch instructions](cloud-lead.md). Reserve the next eligible task and a separate fallback before each handoff. Switch on a blocker without abandoning the current save or duplicating another claim. All 492 assets take priority, then buildings and rooms. Keep maker checks during production. Reserve a dedicated Mira slot for the final review phase. Check #91 before any session change.
 
 ## Alise’s recurring report
 

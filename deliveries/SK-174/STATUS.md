@@ -1,3 +1,4 @@
 # SK-174 · Fern
 
-RUI-03 · RUI-04 · Authoring. Isolated bench studies; review pending.
+RUI-03 · RUI-04 · Candidate v001 built. Independent visual review and CORE acceptance pending. No world placement.
+

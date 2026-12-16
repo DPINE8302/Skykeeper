@@ -1,5 +1,8 @@
 # Skykeeper studio
 
+Before each batch, every 30 minutes and after interruptions, follow https://github.com/DPINE8302/Skykeeper/blob/main/coordination/ROUTINE.md · Measure free space, checkpoint IDs and verify private OneDrive download, SHA-256 and reopen. Preserve originals. Resume missing work only. Report blockers and next action to Alise.
+
+
 [Orders and shift handoff #9](https://github.com/DPINE8302/Skykeeper/issues/9) · [Design discussion #7](https://github.com/DPINE8302/Skykeeper/issues/7) · [Integration #8](https://github.com/DPINE8302/Skykeeper/issues/8) · [Launch desk](https://dpine8302.github.io/Skykeeper/#studio)
 
 The director is the project owner. CORE is the local Codex role. Alise is the ChatGPT cloud coordinator. Names identify responsibilities. A role has an active worker only after a real session checks in. There is no background listener. Launch one session per order. If the coordinator is offline the director can dispatch directly.

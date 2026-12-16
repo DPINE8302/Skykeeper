@@ -37,7 +37,7 @@ for i,(name,ids,pic,task) in enumerate(json.loads((src/'orders.json').read_text(
         assert (Path('docs/preview')/(pic+'.jpg')).is_file()
     thread=f'https://github.com/DPINE8302/Skykeeper/issues/{i}'
     text=f"""# Skykeeper Refresh 1.2 · {key} · {name}
-You are {person['agent']}, the cloud team's {person['role'].lower()}. Use this call sign and your actual session ID in reports. Read coordination/TEAM.md and your private GitHub issue before claiming. Follow the latest authorized order in that issue. Check off work there only after posting evidence. Report blockers to the cloud lead and hand completed work to CORE for review. Do not start another order on your own.
+You are {person['agent']}, the cloud team's {person['role'].lower()}. Use this call sign and your actual session ID in reports. Read coordination/TEAM.md and your public GitHub issue before claiming. Follow the latest authorized order in that issue. Check off work there only after posting evidence. Report blockers to the cloud lead and hand completed work to CORE for review. Do not start another order on your own.
 You own {ids} in this priority order. {task}
 
 Branch work/{key} · directory deliveries/{key}/ · issue {thread}

@@ -3,6 +3,9 @@ name: Studio work order
 about: Assign one scoped deliverable to a named agent
 title: "Batch NN · SK-NN · Call sign · Deliverable"
 ---
+
+Before each batch, every 30 minutes and after interruptions, follow https://github.com/DPINE8302/Skykeeper/blob/main/coordination/ROUTINE.md · Measure free space, checkpoint IDs and verify private OneDrive download, SHA-256 and reopen. Preserve originals. Resume missing work only. Report blockers and next action to Alise.
+
 ## Direction
 Issuer and UTC time
 

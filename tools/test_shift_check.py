@@ -18,3 +18,9 @@ class Shift(unittest.TestCase):
         self.assertFalse(due([],[],now))
         self.assertFalse(due([],[event(1,'UPDATE',121)],now))
         self.assertFalse(due([],[event(1,'UPDATE',1,'NONE')],now))
+    def test_stop_precedence(self):
+        from shift_check import reminder
+        msg=reminder(dict(labels=[dict(name='production-hold')]))
+        self.assertIn('HOLD',msg)
+        self.assertNotIn('Refill immediately',msg)
+        self.assertIn('Refill immediately',reminder(dict(labels=[])))

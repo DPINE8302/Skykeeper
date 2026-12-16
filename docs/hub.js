@@ -155,6 +155,7 @@
    const box=$('renderDesk')
    let d=progress
    if(local)try{d=await (await fetch(root+'progress.json',{cache:'no-store'})).json()}catch{d=null}
+   if(!box?.isConnected || box!==$("renderDesk"))return
    if(local&&d&&$('hubCrew').lastElementChild)$('hubCrew').lastElementChild.querySelector('span span').textContent=d.miraAck?'Checked in':'Awaiting ACK'
    if(!d?.items?.some(i=>'render' in i)){box.textContent='Render snapshot unavailable. Try Refresh.';return}
    const all=d.items.filter(i=>i.kind==='Asset'||i.agent), pics=all.filter(i=>i.render)

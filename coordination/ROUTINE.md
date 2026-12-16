@@ -1,5 +1,7 @@
 # Cloud shift checklist
 
+**Every delivery** follows https://github.com/DPINE8302/Skykeeper/blob/main/coordination/ONEDRIVE.md · Upload individually accessible files. ZIP-only work remains unverified. Check the private registry before dispatch and update it after readback.
+
 Alise owns the shift. Each maker measures their own session. Start every batch here, repeat every 30 minutes during production, and check again before large writes, after interruptions and before handoff. Read #9 and the assigned issue first. Never infer free space from another session.
 
 1. **Check capacity.** Measure free workspace space and estimate peak additional space for simultaneous renders, exports, ZIPs and downloaded verification copies. Reserve room for recovery. If capacity is uncertain or insufficient, pause affected large writes, stagger jobs, and continue independent safe tasks. Report blocked IDs and the next action immediately. Never lower delivery quality to fit.

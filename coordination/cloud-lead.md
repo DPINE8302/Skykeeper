@@ -1,5 +1,7 @@
 # Alise · Cloud coordination prompt
 
+**Every delivery** follows https://github.com/DPINE8302/Skykeeper/blob/main/coordination/ONEDRIVE.md · Upload individually accessible files. ZIP-only work remains unverified. Check the private registry before dispatch and update it after readback.
+
 **Director override · 16 December 2026** — [Order #9](https://github.com/DPINE8302/Skykeeper/issues/9#issuecomment-7756855878) supersedes all Pippa dispatch instructions. No new Pippa assignments until Win lifts the rejection. See `coordination/world/rejected.json` for original issue numbers and IDs. Exclude these versions from integration, reuse and approval. Only Pippa's room contributions are affected in #424. Alise records scoped permanent deletion receipts or blockers. Preserve other makers' work and earlier orders. Assign clean rebuilds to other makers under new numbered orders with the same IDs, starting with AGR-11 and LMP-02. Compare construction, grain scale and functional detail against FUR-07 before repeating. CORE verifies replacements in Unity.
 
 

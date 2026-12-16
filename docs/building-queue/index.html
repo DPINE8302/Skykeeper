@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Skykeeper's read-only image production queue and verified building progress.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'self'">
+<title>Building Queue · Skykeeper</title>
+<link rel="stylesheet" href="queue.css">
+<script src="queue.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#dashboard">Skip to queue</a>
+<header class="top"><div class="wrap masthead"><a href="../#atlas" class="wordmark">Skykeeper</a><span class="slash" aria-hidden="true">/</span><span class="mast-current">Building Queue</span><a class="back" href="../#atlas">Back to Hub <span aria-hidden="true">↗</span></a></div></header>
+<main id="dashboard" class="wrap">
+  <section class="hero" aria-labelledby="title">
+    <div class="hero-content"><p class="eyebrow">SKYKEEPER REFRESH · PRODUCTION DESK</p><h1 id="title">Building Queue</h1><p class="hero-desc">One image per order. Every building in that image is tracked separately and needs an enterable, furnished interior before verification.</p></div>
+    <div class="hold-card" aria-labelledby="phase-title"><p id="phase-title" class="eyebrow">PRODUCTION STATUS</p><p class="phase" id="phase" aria-live="polite">Hold</p><p id="phase-note">Awaiting Director Asset Sheet and workspace.</p><ul id="gates" class="gates"><li>Director Asset Sheet: awaiting</li><li>Workspace: awaiting</li><li>Director release: awaiting</li></ul></div>
+  </section>
+  <p id="snapshot" class="snapshot" role="status">Reading the published status snapshot…</p>
+  <noscript><p class="notice">JavaScript is off. The saved page remains on hold; <a href="status.json">open the raw status snapshot</a> for its latest published values.</p></noscript>
+  <section class="section" aria-labelledby="progress-title">
+    <div class="section-head"><div><p class="eyebrow">01 / VERIFIED OUTPUT</p><h2 id="progress-title">Production counts</h2></div><p>Planned scope and verified work are separate.</p></div>
+    <div id="counts" class="metrics" aria-live="polite">
+      <article class="metric"><p>Sheet images</p><strong>0</strong><small>Total unknown</small></article>
+      <article class="metric"><p>Buildings</p><strong>0</strong><small>Total unknown</small></article>
+      <article class="metric"><p>Rooms</p><strong>0</strong><small>Total unknown</small></article>
+      <article class="metric"><p>Renders</p><strong>0</strong><small>Verified only</small></article>
+    </div>
+    <aside class="landmark" aria-labelledby="landmark-title"><div class="landmark-icon" aria-hidden="true">✦</div><div><h3 id="landmark-title">Master landmarks</h3><p id="landmark-detail">7 intended · 0 verified. Separate from ordinary building and room totals.</p></div></aside>
+  </section>
+  <section class="section" aria-labelledby="slots-title">
+    <div class="section-head"><div><p class="eyebrow">02 / IMAGE SLOTS</p><h2 id="slots-title">Six production slots</h2></div><p>Slots are labels, not active agents.</p></div>
+    <ul id="slots" class="slots">
+      <li><strong>SLOT-01</strong><span>Not started</span><small>No image assigned</small></li><li><strong>SLOT-02</strong><span>Not started</span><small>No image assigned</small></li><li><strong>SLOT-03</strong><span>Not started</span><small>No image assigned</small></li>
+      <li><strong>SLOT-04</strong><span>Not started</span><small>No image assigned</small></li><li><strong>SLOT-05</strong><span>Not started</span><small>No image assigned</small></li><li><strong>SLOT-06</strong><span>Not started</span><small>No image assigned</small></li>
+    </ul>
+  </section>
+  <section class="section" aria-labelledby="queue-title">
+    <div class="section-head"><div><p class="eyebrow">03 / DIRECTOR IMAGE ORDERS</p><h2 id="queue-title">Image queue</h2></div><p>Rooms are checked within each building, not assigned as separate orders.</p></div>
+    <div id="filters" class="filters" aria-label="Filter image orders" hidden>
+      <button type="button" data-filter="all" aria-pressed="true">All images</button>
+      <button type="button" data-filter="BUILDINGS" aria-pressed="false">Building images</button>
+      <button type="button" data-filter="MASTER_LANDMARK" aria-pressed="false">Master landmarks</button>
+    </div>
+    <div id="queue-list" class="queue-list" aria-live="polite"><div class="empty"><h3>No images queued</h3><p>Image and building IDs will appear here after the Director Asset Sheet and workspace are ready.</p></div></div>
+  </section>
+  <section class="section oversight" aria-labelledby="checks-title">
+    <div class="section-head"><div><p class="eyebrow">04 / OVERSIGHT</p><h2 id="checks-title">QA, storage &amp; failures</h2></div><p>Last published checks, not live monitoring.</p></div>
+    <div class="health">
+      <article class="health-card"><h3>Quality review</h3><p id="qa-status">Not started</p><ul id="qa-flags" class="notes" hidden></ul><p class="muted">Checks include source match, entry, furnished rooms and verified delivery.</p></article>
+      <article class="health-card"><h3>Storage</h3><p id="storage-status">Not checked</p><p id="storage-detail" class="muted">No published storage measurement.</p></article>
+      <article class="health-card"><h3>Failures</h3><p id="failure-status">None recorded</p><ul id="failure-list" class="notes" hidden></ul><p class="muted">Only published failures are shown.</p></article>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="wrap"><p>Skykeeper · Read-only status snapshot</p><a href="status.json">View status JSON</a><a href="https://github.com/DPINE8302/Skykeeper/blob/main/coordination/building-queue/README.md">Queue runbook</a><a href="../#atlas">Back to Hub</a></div></footer>
+</body>
+</html>

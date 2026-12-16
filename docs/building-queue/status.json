@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "project": "Skykeeper",
+  "updatedAt": null,
+  "production": {
+    "state": "HOLD",
+    "note": "Awaiting Director Asset Sheet and workspace.",
+    "gates": {
+      "directorSheet": false,
+      "workspace": false,
+      "directorRelease": false
+    }
+  },
+  "counts": {
+    "assetSheet": {
+      "images": null,
+      "buildings": null,
+      "rooms": null
+    },
+    "verified": {
+      "images": 0,
+      "buildings": 0,
+      "rooms": 0,
+      "renders": 0
+    },
+    "separateMasterLandmarks": {
+      "intended": 7,
+      "verified": 0
+    }
+  },
+  "slots": [
+    {
+      "id": "SLOT-01",
+      "state": "NOT_STARTED",
+      "imageId": null,
+      "stage": "UNASSIGNED"
+    },
+    {
+      "id": "SLOT-02",
+      "state": "NOT_STARTED",
+      "imageId": null,
+      "stage": "UNASSIGNED"
+    },
+    {
+      "id": "SLOT-03",
+      "state": "NOT_STARTED",
+      "imageId": null,
+      "stage": "UNASSIGNED"
+    },
+    {
+      "id": "SLOT-04",
+      "state": "NOT_STARTED",
+      "imageId": null,
+      "stage": "UNASSIGNED"
+    },
+    {
+      "id": "SLOT-05",
+      "state": "NOT_STARTED",
+      "imageId": null,
+      "stage": "UNASSIGNED"
+    },
+    {
+      "id": "SLOT-06",
+      "state": "NOT_STARTED",
+      "imageId": null,
+      "stage": "UNASSIGNED"
+    }
+  ],
+  "queue": [],
+  "qa": {
+    "state": "NOT_STARTED",
+    "flags": []
+  },
+  "storage": {
+    "state": "NOT_CHECKED",
+    "freeBytes": null,
+    "targetFreeBytes": null
+  },
+  "failures": []
+}

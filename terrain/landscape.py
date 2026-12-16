@@ -1,5 +1,6 @@
 """RF-03. Rebuild the watershed proposal using metre coordinates and the gameplay anchors."""
 import landforms
+import coast
 import hashlib
 import json
 from pathlib import Path
@@ -36,13 +37,8 @@ def sample(field, px, pz):
     return nd.map_coordinates(field, [(np.atleast_1d(pz)+2304)*(field.shape[0]-1)/4608, (np.atleast_1d(px)+4096)*(field.shape[1]-1)/8192], order=1)
 
 
-# Use the old coast only as a loose extent. Do not import the painted height or river shapes.
-mask = np.fromfile(DATA/'Land.u8', np.uint8).reshape(n, n)
 large, medium, small, fine = [noise(s) for s in (290, 95, 32, 12)]
-land = nd.gaussian_filter(mask.astype(float), (11, 6)) + .07*small + .025*fine > .48
-labels, _ = nd.label(land)
-land = nd.binary_fill_holes(labels == labels[n//2, n//2])
-distance = nd.distance_transform_edt(land, sampling=(4.5, 8))
+land,distance = coast.margin(x,z,large,medium,small,fine)
 
 # Establish the connected country before the rupture. Broad passes between towns,
 # high ridges around the eastern snowfields, lower saddles at the two lake outlets.
@@ -67,7 +63,9 @@ h = coarse(np.c_[x[::8,::8].ravel(), z[::8,::8].ravel()]).reshape(129,129)
 h = nd.zoom(h, n/129, order=3)
 h = landforms.ranges(x,z,h,large,medium,small,fine)
 h = nd.gaussian_filter(h,(1.18,.7))
-h -= 53*(1-smooth(distance/160))
+# Spurs taper into cloud cliffs. Hold the low river outlets above the lip.
+apron=smooth((distance-12)/(164+np.clip(medium*51,-63,86)))
+h -= (43+np.maximum(0,h-330)*.31+11*small)*(1-apron)
 h = np.maximum(h,95)
 # A physically small, deep break near the aqueduct. Taper both ends into intact rock.
 axis = CubicSpline([480,690,895,1020,1260,1450,1610,1780,2010],
@@ -190,6 +188,7 @@ h = landforms.shelves(x,z,h,water,sites,large,medium,small)
 # a channel must never stop in mid-air, even on the diagonal of a bend.
 fringe = (water>0) & ~nd.binary_erosion(water>0,structure=np.ones((3,3)))
 h[fringe] = np.maximum(h[fringe], water[fringe]+.4)
+assert not np.any((water>0)&(~land)), "Coast crosses water"
 h[~land] = 0
 water[~land] = 0
 print('Fault footprint before grading',round(scar.sum()*36/1e6,3),round(100*scar.sum()/land.sum(),3))
@@ -212,7 +211,7 @@ for key,p in sites.items():
 from scipy.ndimage import distance_transform_edt
 bank = 1-smooth(distance_transform_edt(water==0,sampling=(2.25,4))/28)
 cover = np.rint(255*np.stack([pads,smooth(np.log1p(area/150)/6),bank],axis=-1)).astype('u1')
-manifest = {'version':'RF-03 watershed 3','sha256':{}}
+manifest = {'version':'RF-03 watershed 4','sha256':{}}
 for name,values in [('Land.u8',land.astype('u1')),('Relief.raw',h),('Water.raw',water),('Ground.rgb',cover)]:
     if values.dtype != np.uint8: values = np.rint(values*65535/1600).astype('<u2')
     payload = values.tobytes()

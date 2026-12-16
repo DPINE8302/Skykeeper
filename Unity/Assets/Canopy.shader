@@ -21,6 +21,7 @@ Shader "Skykeeper/Canopy"
             }
             float4 frag(V i):SV_Target
             {
+                clip(length(i.pos-_WorldSpaceCameraPos)-85);
                 float u=abs(i.uv.x),v=i.uv.y;
                 float seed=i.tint.z;
                 float edge=field(i.uv*float2(14,46)+41*seed);
@@ -32,7 +33,7 @@ Shader "Skykeeper/Canopy"
                 float trunk=.054*(1-v);
                 clip(max(width,trunk)-u);
                 float light=(.49+.51*v)*(.61+.6*edge+.4*branch+.46*fleck);
-                float3 pine=lerp(float3(.024,.087,.038),float3(.145,.221,.033),i.tint.y);
+                float3 pine=lerp(float3(.014,.049,.019),float3(.102,.154,.019),i.tint.y);
                 float3 c=lerp(float3(.066,.036,.021),pine,step(trunk,width))*light*i.tint.x;
                 return float4(air(c,i.pos),1);
             }

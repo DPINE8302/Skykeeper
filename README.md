@@ -2,7 +2,7 @@
 
 **[Try the RF-03 Unity terrain](Unity/README.md)** · [Gorge and watershed review](worklanes/02-world-geography/README.md) · [22 trail profiles](worklanes/02-world-geography/WalkSurvey.csv) · [96 building sites](terrain/parcels.csv)
 
-Watershed 3 connects the high snowfields, stepped capital and lower fields. Press G during Play Mode for Blue Arch and Tab for bare terrain or foundation outlines. The web atlas retains the earlier relief for comparison.
+Watershed 4 connects the high snowfields, stepped capital and lower fields. Press M in Play Mode for the island outline, H for the lighthouse headland, G for Blue Arch and Tab for bare terrain or foundation outlines. The web atlas retains the earlier relief for comparison.
 
 [All batches and world totals · #10](https://github.com/DPINE8302/Skykeeper/issues/10) · [Inventory and orders](https://dpine8302.github.io/Skykeeper/#alise) · [Download inventory CSV](https://dpine8302.github.io/Skykeeper/progress.csv)
 

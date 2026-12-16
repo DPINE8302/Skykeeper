@@ -5,13 +5,15 @@
 ## Open the study
 
 1. Check out [work/RF-03](https://github.com/DPINE8302/Skykeeper/tree/work/RF-03) with the [site register](../docs/data/blueprint.json) and [watershed revision](../terrain). Open this Unity folder in **6000.7.0f1**. The project uses URP 17.7.0 and Input System 6.7.0.
-2. Choose **Skykeeper → RF-03 → Build or refresh terrain study**. The command verifies the inputs, creates the study and reopens it for physics checks. It sets the generated scene first in this project's local build list. After the first run, open `Assets/Generated/Watershed3/Refresh.unity` directly.
+2. Choose **Skykeeper → RF-03 → Build or refresh terrain study**. The command verifies the inputs, creates the study and reopens it for physics checks. It sets the generated scene first in this project's local build list. After the first run, open `Assets/Generated/Watershed4/Refresh.unity` directly.
 3. Select **Sites** with Scene gizmos enabled to see planned connections. Yellow marks walking, cyan marks ship travel and magenta marks other modes. Expand the region and site to find each building's door transform. The local +Z axis points inward.
 4. Press **Play** and focus Game view. Use **← / →** to cycle through the atlas shots, **0** for the overview, **1** for the rim, **2** for the snowfield, **3** for the orchard, **4** for the falls, **WASD** to fly, **Q/E** for altitude and right drag to look around. Hold Shift for 420 m/s or Control for 3.6 m/s. This is a free camera. The underground shot R-B requires a chamber that has yet to be built.
 
-**G** มองย้อนแสงตามแนวเหว · **5** ลานเมืองหลวง · **6** ระดับสายตาในเมือง · **7** สวน · **8** สันเขา · **9** ที่ราบลุ่มและต้นน้ำ
+**M** ดูขอบเกาะจากด้านบน · **H** แหลมประภาคาร · **G** มองย้อนแสงตามแนวเหว · **5** ลานเมืองหลวง · **6** ระดับสายตาในเมือง · **7** สวน · **8** สันเขา · **9** ที่ราบลุ่มและต้นน้ำ
 
 **Tab** cycles landscape, neutral ground and 10 m contours with building outlines, doorways and walking guides. **P** enters or leaves the guided camera at eye height 1.65 m. Press **W/S** to follow or reverse at 1.5 m/s, Shift for 8 m/s, and **[ / ]** to switch routes. Look around while paused. Use the number keys to return to flight. The guided camera follows terrain height. It does not test capsule clearance or third-person movement.
+
+The terrain, water and rim generate in the Editor. Enter Play Mode for the tree and ground-cover tiles. The near layer is limited to a 9 × 9 neighbourhood of 24 m tiles, seeded in world space. It loads up to three tiles per frame in normal use. The inspection command can synchronously populate a view for testing. Distant trees retain a cheaper representation. Check transitions during flight and after large jumps.
 
 ## GitHub workflow
 
@@ -29,9 +31,3 @@ Run from the repository root with UNITY pointing at the Editor executable. Use a
 ```
 
 **Validate saved study** reopens the saved scene. It compares heights and holes with the verified relief and land grids, probes collider elevations, checks the review poses and writes `Library/RouteSurvey.csv`. The second command enters Play Mode, cycles poses, captures survey, clay and contour views under Library, probes all 22 guided walks and exits. Check the log and inspect the frames. See [results and open work](../worklanes/02-world-geography/README.md).
-
-Append `-rf03Tour` to the Play Mode command for an optional 16-second camera pass after the checks. It writes 384 JPEGs to `Unity/Library/RF03Tour`. Encode from the repository root with the command below. Capture timing uses a fixed 24 fps step. This measures visual continuity only.
-
-```sh
-ffmpeg -framerate 24 -i Unity/Library/RF03Tour/%04d.jpg -frames:v 384 -c:v libx264 -preset fast -pix_fmt yuv420p -crf 16 -movflags +faststart Unity/Library/Watershed3.mp4
-```

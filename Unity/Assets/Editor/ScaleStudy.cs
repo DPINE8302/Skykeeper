@@ -73,6 +73,16 @@ namespace Skykeeper.Editor
             var leaves=new Material(Shader.Find("Skykeeper/Canopy"));
             AssetDatabase.CreateAsset(leaves,WorldStudy.Output+"/Canopy.mat");
             thicket.material=leaves;
+            var field=trees.AddComponent<FieldDetail>();
+            var floor=new Material(Shader.Find("Skykeeper/Understory"));
+            floor.SetTexture("_Twig",Soils.Map("fir_tree_01_twig_diff"));
+            floor.SetTexture("_Cut",Soils.Map("fir_tree_01_twig_alpha",true));
+            floor.SetTexture("_Bark",Soils.Map("fir_tree_01_bark_diff"));
+            floor.SetTexture("_Land",Terrain.activeTerrain.materialTemplate.GetTexture("_Catchment"));
+            AssetDatabase.CreateAsset(floor,WorldStudy.Output+"/Understory.mat");
+            field.ground=floor;
+            thicket.field=field;
+            camera.field=field;
             camera.trees=trees;
         }
     }

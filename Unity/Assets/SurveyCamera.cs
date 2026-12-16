@@ -54,6 +54,7 @@ namespace Skykeeper
 
         int mode;
         public GameObject plots, trees;
+        public FieldDetail field;
         void OnDisable() => Shader.SetGlobalFloat("_SurveyMode",0);
         public void SetMode(int value)
         {
@@ -87,6 +88,8 @@ namespace Skykeeper
             if (k.digit7Key.wasPressedThisFrame) Jump(21);
             if (k.digit8Key.wasPressedThisFrame) Jump(22);
             if (k.digit9Key.wasPressedThisFrame) Jump(23);
+            if (k.mKey.wasPressedThisFrame) Jump(25);
+            if (k.hKey.wasPressedThisFrame) Jump(26);
             if (k.gKey.wasPressedThisFrame) Jump(24);
             if (k.tabKey.wasPressedThisFrame) SetMode((mode+1)%3);
             if (k.rightArrowKey.wasPressedThisFrame) Jump(current + 1);

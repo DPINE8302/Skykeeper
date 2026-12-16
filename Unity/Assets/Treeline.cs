@@ -8,6 +8,7 @@ namespace Skykeeper
     public sealed class Treeline : MonoBehaviour
     {
         public Material material;
+        public FieldDetail field;
         readonly List<Mesh> chunks=new List<Mesh>();
         Texture2D canopyLight;
         void OnDestroy()
@@ -81,6 +82,7 @@ namespace Skykeeper
                     float light=(.52f+mask.a*.48f)*(.67f+.65f*Unit());
                     var origin=new Vector3(x,y-1.15f,z);
                     float phase=Unit()*6.28f;
+                    if(field)field.Register(origin,height,radius,phase,orchard);
                     // Three vertical fans share a silhouette function in the fragment shader.
                     float seed=Unit();
                     for(int j=0;j<3;j++)

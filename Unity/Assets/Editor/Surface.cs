@@ -67,6 +67,7 @@ namespace Skykeeper.Editor
             Asset(data, "Continent.asset");
             var mask = new Texture2D(N, N, TextureFormat.RGBA32, true, true) { wrapMode = TextureWrapMode.Clamp };
             var pixels = new Color32[N*N];
+            var openings=new byte[N*N];
             // Terrain self-shadow from the west sun, plus local openness.
             // The packed map stays linear. Pad, drainage, bank, incident light.
             int[] offsets = { 1,2,3,5,8,12,18,27,40,60,90,130,190,275,400 };
@@ -83,6 +84,17 @@ namespace Skykeeper.Editor
                     float obstruction = (heights[sz,sx]-heights[z,x])*1600f/(4.09f*k);
                     shadow = Mathf.Min(shadow,Mathf.Clamp01((.563f-obstruction)/.19f));
                 }
+                // Local concavity at two scales. Compare opposite samples to
+                // avoid darkening a whole hillside solely because of its grade.
+                float curvature=0;
+                for(int reach=2;reach<=16;reach*=8)
+                {
+                    int north=Mathf.RoundToInt(reach*4/2.25f);
+                    if(x<reach || x+reach>=N || z<north || z+north>=N)continue;
+                    float mean=(heights[z,x-reach]+heights[z,x+reach]+heights[z-north,x]+heights[z+north,x])*.25f;
+                    curvature+=(mean-heights[z,x])*400/reach;
+                }
+                openings[i]=(byte)(255*Mathf.Clamp01(.87f-.64f*curvature));
                 pixels[i] = new Color32(ground[i*3],ground[i*3+1],ground[i*3+2],(byte)(255*shadow));
             }
             mask.SetPixels32(pixels);
@@ -95,8 +107,13 @@ namespace Skykeeper.Editor
             terrain.basemapDistance = 15000;
             terrain.drawInstanced = false;
             var stone = new Material(Shader.Find("Skykeeper/Bedrock"));
+            var openness=new Texture2D(N,N,TextureFormat.R8,true,true){wrapMode=TextureWrapMode.Clamp};
+            openness.SetPixelData(openings,0);
+            openness.Apply();
+            stone.SetTexture("_SkyView",Asset(openness,"SkyView.asset"));
             stone.SetTexture("_Catchment",mask);
             terrain.materialTemplate = Asset(stone, "Terrain.mat");
+            CloudCliffs.Build(solid,heights);
             CreateWater(mask);
             return terrain;
         }

@@ -1,9 +1,9 @@
 {
-  "version": "RF-03 watershed 3",
+  "version": "RF-03 watershed 4",
   "sha256": {
-    "Land.u8": "66b012f1501d06e5df8d2a43e064bbe43345d2bdc9825e96a1735e39aaf39170",
-    "Relief.raw": "aa6883e34ccfc4c5b0c9edef74ff1799a7719d789f09bfc208957c32eb50efc6",
+    "Land.u8": "f154592138c70eeeb212ecd98a0211b219ff349996d0a5559ea0222d70634761",
+    "Relief.raw": "e10d5f5781f5cca2a51a44decbce05a11c31e83de01ef766da4f476a075f5462",
     "Water.raw": "70e2fd52f05752c686c442679d682c5f583d8ce340bd2564c6f2fa37455f6bfb",
-    "Ground.rgb": "c1919f8a9d57049bf81882aabdad43411f726ef61ddad75eea0e213917b7877e"
+    "Ground.rgb": "2ae0880185896be0c9ac0bc9cd05e5fdf6bdf137a6164201163f93676d2e90a6"
   }
 }

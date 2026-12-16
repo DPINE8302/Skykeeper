@@ -11,7 +11,7 @@ namespace Skykeeper.Editor
 {
     public static class WorldStudy
     {
-        public const string Output = "Assets/Generated/Watershed3";
+        public const string Output = "Assets/Generated/Watershed4";
         public const string ScenePath = Output + "/Refresh.unity";
 
         [MenuItem("Skykeeper/RF-03/Build or refresh terrain study")]
@@ -29,7 +29,7 @@ namespace Skykeeper.Editor
 
             var scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
             if (!AssetDatabase.IsValidFolder("Assets/Generated")) AssetDatabase.CreateFolder("Assets", "Generated");
-            if (!AssetDatabase.IsValidFolder(Output)) AssetDatabase.CreateFolder("Assets/Generated", "Watershed3");
+            if (!AssetDatabase.IsValidFolder(Output)) AssetDatabase.CreateFolder("Assets/Generated", "Watershed4");
             SetupPipeline();
             Outcrops.Place(surface.Create(),atlas);
             Anchors(atlas);
@@ -135,6 +135,8 @@ namespace Skykeeper.Editor
             View("Ridgeline • pass", new Vector3(-1260,881,880), new Vector3(640,840,1510), 49);
             View("Valley • approach", new Vector3(-3100,1120,-2170), new Vector3(-1040,478,-230), 51);
             View("Gorge • westward",new Vector3(1750,456,-281),new Vector3(1340,298,-198),60);
+            View("Landform • plan",new Vector3(0,6900,-1),new Vector3(0,0,0),46);
+            View("Headland • lighthouse",new Vector3(-3875,477,-1520),new Vector3(-3220,330,-905),56);
             var camera = new GameObject("Review camera").AddComponent<Camera>();
             camera.tag = "MainCamera";
             camera.nearClipPlane = .1f;
@@ -149,6 +151,7 @@ namespace Skykeeper.Editor
             survey.trails=JsonUtility.FromJson<TrailFile>(System.IO.File.ReadAllText(file)).trails
                 .OrderBy(t=>t.id.StartsWith("K")?0:1).ThenBy(t=>t.id).ToArray();
             survey.Jump(0);
+            Soils.Assign(Terrain.activeTerrain,survey);
             ScaleStudy.Install(a,survey);
         }
 
@@ -209,10 +212,10 @@ namespace Skykeeper.Editor
                 surveyRows.Add(System.FormattableString.Invariant($"{path.id},{length:F1},{peak:F1},{length/1.5f:F1}"));
             }
             System.IO.File.WriteAllLines("Library/WalkSurvey.csv",surveyRows);
-            Check(cam.views.Length == 25 && cam.views.All(v => v), "Missing views");
+            Check(cam.views.Length == 27 && cam.views.All(v => v), "Missing views");
             Check(GameObject.Find("Sites").GetComponentsInChildren<Transform>().Length == 1+7+39+96, "Missing anchors");
             Check(EditorBuildSettings.scenes[0].path == ScenePath && EditorBuildSettings.scenes[0].enabled, "Scene disabled");
-            Debug.Log("RF-03 PASS • saved study, terrain, collider, 39 sites, 96 door anchors, 14 atlas views and 10 survey views.");
+            Debug.Log("RF-03 PASS • saved study, terrain, collider, 39 sites, 96 door anchors, 14 atlas views and 12 survey views.");
         }
     }
 }

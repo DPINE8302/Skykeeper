@@ -1,4 +1,4 @@
-# RF-03 watershed 3
+# RF-03 watershed 4
 
 [Open the Unity study](../Unity) · [Survey and limits](../worklanes/02-world-geography)
 
@@ -7,18 +7,30 @@ The Unity generator reads the four committed grids directly. To change geography
 ```sh
 python3 -B terrain/landscape.py
 python3 -B terrain/trails.py
+python3 -B terrain/check_coast.py
 ```
 
 The second command runs the parcel audit in check.py and exports the dry-route search. Review revision.json and all four grids together. Regenerate the Unity study and refresh both survey CSVs after changing any input. Keep the Refresh 1.2 atlas unchanged.
+
+## Outline and relief
+
+The [coastal spline](coast.py) follows the western harbour, north ridge, eastern buttresses, south lake and lighthouse cape. The three bands of coves and rocky recesses taper into the cloud banks. [Check the grid](check_coast.py) after each outline edit. The script reconstructs solid cells from four neighbours, rejects disconnected ground and holes, then measures margins for water, trail vertices and sites. The cliff skirt follows the same grid edges. It is visual and provides no walkable surface beyond the contour.
+
+The highlands use a cropped [USGS 3DEP 1/3 arc-second elevation model](https://data.usgs.gov/datacatalog/data/USGS%3A3a81321b-c153-416f-98b7-cc8e5f0e17c3) from the Sierra Nevada. Source tile [n37w119](https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/13/TIFF/current/n37w119/USGS_13_n37w119.tif), 2026-06-11 object, columns 6884–8419, rows 3533–5580. Sierra.u16 is the public-domain 1536 × 2048 sample in decimetres, little-endian. Its SHA-256 is `f9fbc6526927e4170064376fec5bfa7173d3c7e56f35d9f98c732a225b6c20c0`. The optional [source refresh](source_highlands.py) uses Rasterio and network access. The current tile can change. Normal builds use the committed window offline.
+
+The relief function subtracts local and regional averages, rotates the remaining rock ribs and blends them above 690 m. Heights, spacing and alignment are adjusted for the game's summit and valley limits. The river floor and coastal edge stay protected.
 
 ## Scale and drainage
 
 The first pass works at 8 × 4.5 m spacing. The ridges descend into a glacial trough with hanging valleys, inspired by the [geology of Yosemite](https://www.nps.gov/yose/learn/nature/geology.htm). The river widens into the lower valley with asymmetric banks following the [USGS meander description](https://www.usgs.gov/educational-resources/find-feature-meander).
 
-[Priority-Flood](https://arxiv.org/abs/1511.04463) routes across depressions. Eight neighbours use metre distances. A [stream-power approximation](https://landlab.readthedocs.io/en/latest/generated/api/landlab.components.erosion_deposition.shared_stream_power.html) scales incision with the square root of contributing area times slope. Fourteen erosion passes include slope transport. Broadening the cuts avoids incising a single pixel at a time. Coefficients are art controls. At the final routing pass 16.81 km² contributed to water and 7.88 km² to the coast. There were still 13,890 dry grid samples with more than 10 cm of depression fill. These numbers precede site grading. A rainfall event and water balance remain unmodelled.
+[Priority-Flood](https://arxiv.org/abs/1511.04463) routes across depressions. Eight neighbours use metre distances. A [stream-power approximation](https://landlab.readthedocs.io/en/latest/generated/api/landlab.components.erosion_deposition.shared_stream_power.html) scales incision with the square root of contributing area times slope. Fourteen erosion passes include slope transport. Broadening the cuts avoids incising a single pixel at a time. Coefficients are art controls. At the final routing pass 15.88 km² contributed to water and 6.93 km² to the coast. There were still 8,941 dry grid samples with more than 10 cm of depression fill. These numbers precede site grading. A rainfall event and water balance remain unmodelled.
 
 The export refines the surface to 2049² at 4 × 2.25 m spacing. X increases eastward and rows run south to north. Relief and water use little-endian unsigned 16-bit elevations spanning 0–1600 m. Zero water means dry. Land is one byte per vertex. Ground stores three bytes per vertex for site reservations, runoff concentration and bank proximity. Each manifest entry is SHA-256 of the raw bytes.
 
 ## Materials
 
 The study uses [Poly Haven CC0 assets](https://polyhaven.com/license). [Rock Face 02](https://polyhaven.com/a/rock_face_02) supplies the exposed beds. Two pieces of [Rock Moss Set 01](https://polyhaven.com/a/rock_moss_set_01) break up the shore. The mesh subsets use little-endian vertex and index counts, eight floats per vertex for position, normal and UV, then 32-bit indices. [Rock Boulder Dry](https://polyhaven.com/a/rock_boulder_dry) and [Aerial Grass Rock](https://polyhaven.com/a/aerial_grass_rock) supply tiled colour and tangent-space normal detail. Source files for the study are in [Outcrops](../Unity/Assets/Outcrops).
+
+
+The [Field](../Unity/Assets/Field) subset adds [Cliff Side](https://polyhaven.com/a/cliff_side), [Forest Ground 01](https://polyhaven.com/a/forrest_ground_01), [Grass Path 2](https://polyhaven.com/a/grass_path_2) and [Stony Dirt Path](https://polyhaven.com/a/stony_dirt_path) colour, normal, occlusion and roughness maps. [Fir Tree 01](https://polyhaven.com/a/fir_tree_01) provides twig, opacity and bark maps for the nearby procedural tree geometry. All five are from the same CC0 collection.

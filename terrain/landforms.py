@@ -46,8 +46,8 @@ def ranges(x,z,h,large,medium,small,fine):
         ridges = np.maximum(ridges,uplift)+.12*np.minimum(ridges,uplift)
     # Groove the flanks roughly down-dip. Smaller ribs inherit the long fold.
     rough = ramp((h+ridges-495)/540)
-    ribs = np.abs(np.sin(.023*x+.011*z+large*1.8+medium*.6+small*.15))
-    h = h + ridges + (ribs-.55)*(6+rough*46) + medium*(3+rough*17)+small*(1.1+rough*6)+fine*(.24+rough*1.7)
+    ribs = np.clip(np.abs(.51*medium+.20*small+.32*large),0,1)
+    h = h + ridges + (ribs-.45)*(3+rough*11) + medium*(3+rough*17)+small*(1.1+rough*6)+fine*(.24+rough*1.7)
     # Interlocking buttresses with different dips. Use the upper envelope of
     # tilted planes with a displaced base to keep a crisp crest, not stacked mounds.
     summits = [(555,1715,1280,1.10,1.43,.45),(1310,1685,1320,1.22,1.56,-.85),
@@ -64,8 +64,8 @@ def ranges(x,z,h,large,medium,small,fine):
         h[a]=np.maximum(h[a],roof)
     # Broken cross joints on the high peaks, interrupted and tilted by the spurs.
     alpine=ramp((h-735)/390)
-    ridge=np.abs(np.sin(.034*x-.025*z+medium*.93+small*.23))
-    h+=alpine*(19*(ridge-.62)+6*small+2*fine)
+    ridge=np.abs(.45*medium-.35*small)
+    h+=alpine*(6*(ridge-.42)+6*small+2*fine)
     return np.minimum(h,1580)
 
 
@@ -137,6 +137,25 @@ def shelves(x,z,h,water,sites,large,medium,small):
     return h
 
 
+def highlands(y,x,z,water,mask):
+    """Transfer two scales of measured relief into the alpine part of the game."""
+    dem=np.fromfile(ROOT/'Sierra.u16','<u2').reshape(2048,1536).astype('f')*.1
+    # Remove regional tilt, then weight the fine spurs more strongly than
+    # the large cirques. Orient the eastern escarpment towards the lowlands.
+    local=nd.gaussian_filter(dem,(7,9))
+    relief=.38*(dem-local)+.24*(local-nd.gaussian_filter(local,(36,45)))
+    ix=1024+(x-1760)*.30
+    iz=768+(1500-z)*.385+(ix-1024)*.48
+    detail=nd.map_coordinates(relief,[ix,iz],order=1,mode='reflect')
+    wet=nd.distance_transform_edt(water==0,sampling=(2.25,4))
+    coast=nd.distance_transform_edt(mask,sampling=(2.25,4))
+    blend=(.19*ramp((y-690)/75)+.81*ramp((y-750)/188))*ramp((wet-16)/87)*ramp(coast/58)
+    # Smoothly compress only the uppermost crags into the 1600 m Unity range.
+    proposed=y+detail*1.12
+    proposed=np.minimum(proposed,1470)+116*np.tanh(np.maximum(proposed-1470,0)/116)
+    return y+blend*(proposed-y)
+
+
 def finish(x,z,h,land,water,area,buildings,sites):
     # Carry the coarse drainage solution into a 4 m by 2.25 m terrain.
     n = 2049
@@ -163,6 +182,7 @@ def finish(x,z,h,land,water,area,buildings,sites):
     variation = nd.zoom(rng.normal(size=(58,88)),(n/58,n/88),order=3,output=np.float32)
     strata = shift*(.04+.49*limestone)*ramp(.67+variation*.44)
     fine += (strata+fracture*.95+(fissures-.5)*(1.8+2.4*ramp((fine-710)/290)))*rock*ramp(nd.distance_transform_edt(w==0,sampling=(2.25,4))/12)
+    fine = highlands(fine,xx,zz,w,mask).astype(np.float32)
     fine = np.maximum(1,fine)
     fine[~mask]=0
     pads = np.zeros_like(fine)

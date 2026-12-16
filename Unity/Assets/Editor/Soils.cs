@@ -53,6 +53,32 @@ namespace Skykeeper.Editor
                     values[index]=(byte)Mathf.Min(values[index],Mathf.RoundToInt(255*d/8));
                 }
             }
+            // Merge the short threshold approaches into the tread map.
+            // Keep the deck gap at the mill visible for bridge placement.
+            var atlas=Atlas.Read();
+            foreach(var door in atlas.production.buildings)
+            {
+                if(door.foundation=="Pier deck" || door.foundation=="Cavern insert") continue;
+                var site=atlas.world.sites[door.site];
+                var a=new Vector2(door.doorXZ[0],door.doorXZ[1]);
+                var delta=new Vector2(site.x,site.z)-a;
+                if(door.site=="C3")delta=delta.normalized*10;
+                var b=a+delta;
+                int left=Mathf.FloorToInt((Mathf.Min(a.x,b.x)+4096)/2)-5;
+                int right=Mathf.CeilToInt((Mathf.Max(a.x,b.x)+4096)/2)+5;
+                int bottom=Mathf.FloorToInt((Mathf.Min(a.y,b.y)+2304)/2)-5;
+                int top=Mathf.CeilToInt((Mathf.Max(a.y,b.y)+2304)/2)+5;
+                for(int row=bottom;row<=top;row++)
+                for(int col=left;col<=right;col++)
+                {
+                    var q=new Vector2(col*2+1-4096,row*2+1-2304)-a;
+                    float u=Mathf.Clamp01(Vector2.Dot(q,delta)/delta.sqrMagnitude);
+                    float d=(q-u*delta).magnitude;
+                    if(door.site!="C3")d=Mathf.Min(d,(q-delta).magnitude-3.5f);
+                    int index=row*width+col;
+                    values[index]=(byte)Mathf.Min(values[index],Mathf.RoundToInt(255*Mathf.Max(0,d)/8));
+                }
+            }
             var path=new Texture2D(width,rows,TextureFormat.R8,true,true){wrapMode=TextureWrapMode.Clamp};
             path.SetPixelData(values,0);
             path.Apply();

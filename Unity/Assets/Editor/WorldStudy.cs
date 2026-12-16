@@ -11,7 +11,7 @@ namespace Skykeeper.Editor
 {
     public static class WorldStudy
     {
-        public const string Output = "Assets/Generated/Watershed6";
+        public const string Output = "Assets/Generated/Watershed7";
         public const string ScenePath = Output + "/Refresh.unity";
 
         [MenuItem("Skykeeper/RF-03/Build or refresh terrain study")]
@@ -29,7 +29,7 @@ namespace Skykeeper.Editor
 
             var scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
             if (!AssetDatabase.IsValidFolder("Assets/Generated")) AssetDatabase.CreateFolder("Assets", "Generated");
-            if (!AssetDatabase.IsValidFolder(Output)) AssetDatabase.CreateFolder("Assets/Generated", "Watershed6");
+            if (!AssetDatabase.IsValidFolder(Output)) AssetDatabase.CreateFolder("Assets/Generated", "Watershed7");
             SetupPipeline();
             var terrain=surface.Create();
             Anchors(atlas);
@@ -44,6 +44,7 @@ namespace Skykeeper.Editor
             RenderSettings.sun = sun;
             var sky = new Material(Shader.Find("Skykeeper/Horizon"));
             AssetDatabase.CreateAsset(sky,Output+"/Horizon.mat");
+            sky.SetTexture("_CloudNoise", CloudNoise());
             RenderSettings.skybox = sky;
             RenderSettings.ambientMode = AmbientMode.Trilight;
             RenderSettings.ambientSkyColor = new Color(.65f,.76f,.89f);
@@ -55,6 +56,21 @@ namespace Skykeeper.Editor
             entries.Insert(0, new EditorBuildSettingsScene(ScenePath, true));
             EditorBuildSettings.scenes = entries.ToArray();
             Validate();
+        }
+
+        // Seamless noise lookup for the cloud bank. Trilinear interpolation
+        // replaces repeated hash evaluations along the view and light rays.
+        static Texture3D CloudNoise()
+        {
+            const int n=64;
+            var tex=new Texture3D(n,n,n,TextureFormat.R8,false)
+                {filterMode=FilterMode.Bilinear,wrapMode=TextureWrapMode.Repeat};
+            var bytes=new byte[n*n*n];
+            new System.Random(606).NextBytes(bytes);
+            tex.SetPixelData(bytes,0);
+            tex.Apply(false,true);
+            AssetDatabase.CreateAsset(tex,Output+"/CloudNoise.asset");
+            return tex;
         }
 
         static void SetupPipeline()
@@ -160,10 +176,28 @@ namespace Skykeeper.Editor
             View("Crown • river approaches",new Vector3(-165,877,-921),new Vector3(626,451,134),54);
             View("Ice • source bowl",new Vector3(2190,1340,1040),new Vector3(2480,1020,1656),57);
             AtEye("Observatory • upper path",1432,-914,1925,-1065,-.032f);
+            // Repeatable review at pedestrian scale from mountain to street.
+            AtEye("Ice • west shore",2410,1630,2578,1690,.13f);
+            AtEye("Ice • outflow",2552,1650,2320,1532,.035f);
+            AtEye("Crown • upper saddle",1548,948,2380,1450,.155f);
+            AtEye("Sunspire • ridge walk",-1080,1486,-918,1592,.103f);
+            AtEye("Crown • rising street",1338,846,1456,944,.12f);
+            AtEye("Crown • departure",1640,904,1608,808,-.072f);
+            AtEye("Bell • from the arcade",-3144,560,-2936,632,.024f);
+            AtEye("Cloudwood • mill road",-950,320,-1016,424,.085f);
+            AtEye("Orchard • square",-2552,-480,-2424,-600,-.04f);
+            AtEye("Observatory • library street",1244,-778,1336,-808,-.048f);
+            AtEye("Rift • aqueduct walk",506,228,672,256,.054f);
+            View("The Divide • ice to orchard",new Vector3(-1010,7030,-9480),new Vector3(-215,443,-18),24.6f);
+            View("Sunspire • high plateau",new Vector3(-2320,1000,640),new Vector3(-710,660,1510),44);
+            View("Lantern • over the sea of clouds",new Vector3(-4250,616,-1754),new Vector3(-2250,392,-812),41);
+            View("Crown • meltwater terraces",new Vector3(100,1020,-680),new Vector3(1595,633,754),47);
+            View("Moonreach • southern divide",new Vector3(84,721,-2020),new Vector3(1486,522,-948),43);
+            View("The Divide • looking upstream",new Vector3(-3602,1772,-3040),new Vector3(280,472,146),43);
             var camera = new GameObject("Review camera").AddComponent<Camera>();
             camera.tag = "MainCamera";
             camera.nearClipPlane = .1f;
-            camera.farClipPlane = 16000;
+            camera.farClipPlane = 19000;
             camera.clearFlags = CameraClearFlags.Skybox;
             camera.backgroundColor = new Color(.59f,.77f,.90f);
             camera.GetUniversalAdditionalCameraData().renderPostProcessing = false;
@@ -173,7 +207,7 @@ namespace Skykeeper.Editor
             string file = System.IO.Path.Combine(Application.dataPath,"../../terrain/trails.json");
             survey.trails=JsonUtility.FromJson<TrailFile>(System.IO.File.ReadAllText(file)).trails
                 .OrderBy(t=>t.id.StartsWith("K")?0:1).ThenBy(t=>t.id).ToArray();
-            survey.Jump(0);
+            survey.Jump(52);
             Soils.Assign(Terrain.activeTerrain,survey);
             ScaleStudy.Install(a,survey);
         }
@@ -236,10 +270,10 @@ namespace Skykeeper.Editor
                 surveyRows.Add(System.FormattableString.Invariant($"{path.id},{length:F1},{peak:F1},{length/1.5f:F1}"));
             }
             System.IO.File.WriteAllLines("Library/WalkSurvey.csv",surveyRows);
-            Check(cam.views.Length == 41 && cam.views.All(v => v), "Missing views");
+            Check(cam.views.Length == 58 && cam.views.All(v => v), "Missing views");
             Check(GameObject.Find("Sites").GetComponentsInChildren<Transform>().Length == 1+7+39+96, "Missing anchors");
             Check(EditorBuildSettings.scenes[0].path == ScenePath && EditorBuildSettings.scenes[0].enabled, "Scene disabled");
-            Debug.Log("RF-03 PASS • saved study, terrain, collider, 39 sites, 96 door anchors, 14 atlas views and 26 survey views.");
+            Debug.Log("RF-03 PASS • saved study, terrain, collider, 39 sites, 96 door anchors, 14 atlas views and 43 survey views.");
         }
     }
 }

@@ -31,15 +31,16 @@ float3 air(float3 color,float3 p)
     float3 delta=p-_WorldSpaceCameraPos;
     float horizon=1-saturate(abs(normalize(delta).y));
     float low=1-smoothstep(200,950,p.y);
-    float optical=length(delta)*(.000009+.000076*horizon*horizon+.00002*low);
+    float oblique=1-smoothstep(1500,3850,_WorldSpaceCameraPos.y);
+    float optical=length(delta)*(.000004+.000058*horizon*horizon+.000012*low)*lerp(.29,1,oblique);
     float warm=saturate(dot(normalize(delta),SunDir));
-    float3 scatter=lerp(float3(.295,.464,.72),float3(.99,.755,.51),warm*warm);
+    float3 scatter=lerp(float3(.23,.374,.69),float3(.99,.755,.51),warm*warm);
     return lerp(color,scatter,1-exp(-optical));
 }
 float3 skyColor(float3 d)
 {
     float sun=saturate(dot(d,SunDir));
-    float3 sky=lerp(float3(.93,.805,.71),float3(.105,.358,.715),pow(saturate(d.y*1.64),.58));
+    float3 sky=lerp(float3(.96,.763,.647),float3(.054,.295,.795),pow(saturate(d.y*1.64),.58));
     sky+=float3(1,.74,.44)*(.37*pow(sun,12)+.75*pow(sun,340)+smoothstep(.99991,.99996,sun));
     return sky;
 }

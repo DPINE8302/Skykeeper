@@ -171,12 +171,15 @@ namespace Skykeeper.Editor
                 var q=Atlas.Vertex(k%n,k/n,w);
                 if(q.x>480 && q.x<2090 && q.z<0 && q.z>-480)continue;
                 float dh=Y(q.x,q.z)-w;
-                if(dh<-.5f || dh>1.75f)continue;
+                bool cascade=w>575 && w<1006 && q.z>570;
+                if(dh < (cascade?-2.6f:-.5f) || dh>1.75f)continue;
                 float cluster=Mathf.PerlinNoise(423+q.x/61,607+q.z/61);
                 float scatter= Mathf.Abs(w-402)<.02f || Mathf.Abs(w-364)<.02f ? .115f : .026f;
+                if(cascade)scatter=.15f;
+                if(w>=1006)scatter=.14f;
                 if(cluster<.46f || R(0,1)>scatter)continue;
                 float axis=R(-.57f,.57f)+.35f;
-                float size=R(1.3f,4.7f);
+                float size=cascade?R(3,11):R(1.3f,4.7f);
                 int num=rng.Next(2,6);
                 for(int j=0;j<num;j++)
                 {
@@ -188,7 +191,7 @@ namespace Skykeeper.Editor
                     if(path.GetPixelBilinear(u,v).r*8<3.5f+width ||
                         control.GetPixelBilinear(u,v).r>.03f)continue;
                     float y=Y(x,z);
-                    if(y<w-width*.35f || y>w+4 || data.GetInterpolatedNormal(u,v).y<.86f)continue;
+                    if(y<w-width*.35f || y>w+4 || data.GetInterpolatedNormal(u,v).y<(cascade?.71f:.86f))continue;
                     var centre=new Vector3(x,y-width*.09f,z);
                     if(System.Array.Exists(starts,s=>(s.position-centre).sqrMagnitude<49))continue;
                     Add(chips[rng.Next(2)],scree,centre,

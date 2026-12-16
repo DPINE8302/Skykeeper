@@ -151,7 +151,7 @@ namespace Skykeeper
                 float u=.5f+x/8192,v=.5f+z/4608;
                 if(u<0 || u>1 || v<0 || v>1)continue;
                 float y=terrain.GetInterpolatedHeight(u,v);
-                if(y<100 || y>960)continue;
+                if(y<100 || y>1200)continue;
                 float grade=terrain.GetInterpolatedNormal(u,v).y;
                 if(grade<.69f)continue;
                 float distance=trails.GetPixelBilinear(u,v).r*8;
@@ -160,11 +160,12 @@ namespace Skykeeper
                 var p=new Vector3(x,y-.044f,z);
                 float angle=R(0,6.283f);
                 float clump=Mathf.PerlinNoise(622+x*.082f,357+z*.082f);
-                if(R(0,1)<.024f+site.b*Mathf.Max(0,clump-.37f)*.43f)
+                bool moraine=y>920 && site.b>.02f;
+                if(R(0,1)<.024f+site.b*Mathf.Max(0,clump-.37f)*(moraine?.74f:.43f))
                 {
-                    float r=R(.045f,.143f)*(distance<1.6f?.45f:1+site.b*.92f);
-                    p.y+=.034f;
-                    var peak=p+Vector3.up*r*R(.24f,.71f)+Radial(angle)*.19f*r;
+                    float r=R(.045f,moraine?.2f:.143f)*(distance<1.6f?.45f:1+site.b*.92f);
+                    p.y+=moraine?.012f:.034f;
+                    var peak=p+Vector3.up*r*R(.24f,moraine?.53f:.71f)+Radial(angle)*.19f*r;
                     var axis=Radial(angle+1.57f);
                     Vector3 Rim(int j)
                     {
@@ -174,12 +175,13 @@ namespace Skykeeper
                     float l=R(.44f,1.2f);
                     for(int j=0;j<5;j++)
                     {
-                        var rock=new Color(.24f*l,.212f*l,.17f*l,1);
+                        var rock=moraine?new Color(.18f*l,.194f*l,.22f*l,1):new Color(.24f*l,.212f*l,.17f*l,1);
                         int k=verts.Count;
                         var a=Rim(j);
                         var b=Rim((j+1)%5);
                         V(peak,rock,.5f,1);
-                        V(peak+a*.55f,rock,.2f,.8f); V(peak+b*.55f,rock,.8f,.8f);
+                        V(peak+a*.55f-Vector3.up*r*.09f,rock,.2f,.8f);
+                        V(peak+b*.55f-Vector3.up*r*.09f,rock,.8f,.8f);
                         V(p+a,rock,0,0); V(p+b,rock,1,0);
                         Tri(k,k+1,k+2); Tri(k+1,k+3,k+2); Tri(k+2,k+3,k+4);
                     }

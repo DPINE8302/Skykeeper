@@ -53,7 +53,7 @@ Shader "Skykeeper/Bedrock"
             TEXTURE2D(_Silt);
             TEXTURE2D(_SiltN);
             TEXTURE2D(_SiltARM);
-            float _ForestActive;
+            float _ForestActive, _SurveyGrid;
             TEXTURE2D(_CanopyLight); SAMPLER(sampler_CanopyLight);
             TEXTURE2D(_Bed); SAMPLER(sampler_Bed);
             TEXTURE2D(_BedN); TEXTURE2D(_Turf); TEXTURE2D(_TurfN);
@@ -80,7 +80,8 @@ Shader "Skykeeper/Bedrock"
                 float footprint=max(length(ddx(p)),length(ddy(p)));
                 float nearDetail=1-smoothstep(.35,5,footprint);
                 float relief=1-saturate(n.y);
-                float rock=smoothstep(.089,.27,relief);
+                float crag=smoothstep(640,920,p.y);
+                float rock=smoothstep(.089-.039*crag,.27-.079*crag,relief);
                 n=normalize(lerp(n,face,.24*rock+.06));
                 float2 q=p.xz;
                 float broad=fbm(q*.005);
@@ -99,25 +100,41 @@ Shader "Skykeeper/Bedrock"
                 stone=lerp(stone,lerp(float3(.093,.113,.161),float3(.396,.39,.38),patch),1-sediment);
                 stone*=1-.22*split*sediment-.28*joint;
                 float green=saturate(.25+1.32*broad-.85*patch+info.g*.34);
-                float3 grass=lerp(float3(.26,.239,.053),float3(.038,.115,.028),green);
+                float3 grass=lerp(float3(.374,.401,.057),float3(.029,.158,.022),green);
                 float wood=smoothstep(.42,.65,broad*.5+patch*.58+info.g*.12)*(1-info.r);
-                grass=lerp(grass,float3(.014,.078,.048),wood*.88);
+                grass=lerp(grass,float3(.009,.058,.027),wood*.97);
                 // Cultivated flats use the river terrace and the gentle side of the valley.
-                float farm=smoothstep(1400,2250,-p.x)*smoothstep(140,560,-p.z)*(1-smoothstep(.009,.038,relief));
+                float farm=smoothstep(1210,2030,-p.x)*smoothstep(135,538,-p.z)*(1-smoothstep(.018,.052,relief));
                 farm*=(1-smoothstep(.005,.16,info.b))*(1-smoothstep(.09,.62,info.r));
                 float2 fieldUV=float2(.945*p.x+.328*p.z,-.328*p.x+.945*p.z)/float2(124,62);
                 fieldUV+=float2(.76*broad,.24*broad+.29*sin(fieldUV.x*.83));
                 fieldUV.x+=hash21(float2(floor(fieldUV.y),23))*1.65;
                 float harvest=hash21(floor(fieldUV));
-                float3 crop=lerp(float3(.18,.25,.038),float3(.76,.465,.083),harvest);
+                float3 crop=lerp(float3(.13,.249,.027),float3(.98,.599,.071),harvest);
                 float2 boundary=abs(frac(fieldUV)-.5);
-                crop*=1-.33*smoothstep(.453,.497,max(boundary.x,boundary.y));
+                float furrow=sin(6.28318*(fieldUV.y*13+fieldUV.x*2));
+                crop*=1-.43*smoothstep(.434,.487,max(boundary.x,boundary.y));
+                crop*=1+.136*furrow*(1-smoothstep(2,7,footprint));
+                float row=1-smoothstep(.11,.26,abs(frac(fieldUV.y*8)-.5));
+                float groves=row*(1-smoothstep(.31,.48,harvest))*(1-smoothstep(6,13,footprint));
+                crop=lerp(crop,float3(.022,.084,.014),groves*.81);
                 grass=lerp(grass,crop,farm*.92);
-                grass=lerp(grass,float3(.62,.399,.097),smoothstep(495,690,p.y)*(1-smoothstep(715,900,p.y))*.54);
+                float gold=smoothstep(527,668,p.y)*(1-smoothstep(740,838,p.y));
+                float plateau=smoothstep(803,1276,p.z)*(1-smoothstep(-622,58,p.x));
+                grass=lerp(grass,float3(.78,.45,.048)*(.83+.43*patch),gold*(.17+.8*plateau));
                 grass=lerp(grass,float3(.265,.185,.105),info.r*.32);
                 float3 base=lerp(grass,stone,rock);
                 base=lerp(base,float3(.315,.269,.13),info.b*(1-rock)*.42);
-                float snow=smoothstep(810,1060,p.y+(patch-.5)*175+(broad-.5)*154-relief*354);
+                // Accumulation follows the cold lee side and the hollows of the
+                // actual height field. Scoured ribs break up the snow line.
+                float lee=.55*n.z+.45*n.x;
+                float drift=(.79-op)*124+lee*58+(patch-.5)*116+(broad-.5)*107;
+                float glacier=smoothstep(1050,2130,p.x)*smoothstep(358,1020,p.z);
+                float frost=smoothstep(338,838,p.x)*smoothstep(1070,1603,p.z);
+                float iceRun=glacier*(1-smoothstep(55,345,abs(p.x-1960-.51*(p.z-634)+89*(patch-.5))));
+                float snow=smoothstep(806,1006,p.y+drift-relief*297+glacier*131+frost*64+iceRun*142);
+                snow=max(snow,glacier*info.b*smoothstep(685,825,p.y));
+                snow*=1-.33*info.b*(1-smoothstep(1000,1026,p.y));
                 base=lerp(base,float3(.855,.909,.99),snow);
                 base*=(.53+.83*patch)*(.67+.66*grain);
                 float close=1-smoothstep(15,130,distance(p,_WorldSpaceCameraPos));
@@ -141,14 +158,16 @@ Shader "Skykeeper/Bedrock"
                 // Expose rock ribs where winter cover breaks across the steep headwall.
                 float rib=fbm(float2(.014*p.x-.022*p.z,.004*strata)+patch*.71);
                 float alpine=smoothstep(690,970,p.y)*rock;
-                float exposure=smoothstep(.29,.68,relief+.61*(rib-.5)+.15*(grain-.5));
+                float cut=fbm(float2(.067*p.x+.041*p.z,.017*p.y)+float2(1.86*scar,.62*patch));
+                float exposure=smoothstep(.159,.419,relief+.42*(rib-.5)+.22*(cut-.5)+.14*(grain-.5)+.18*(op-.78));
                 snow*=1-alpine*exposure;
                 float stoneWeight=rock*(1-snow*.89);
                 float3 bare=lerp(base,stoneMap*float3(1.02,.96,.85),.73);
                 float3 turfTint=lerp(clamp(.38+turf*4,.34,1.67),1,saturate(snow+footprint*.15));
                 base=lerp(base*turfTint,bare,stoneWeight*.83);
-                base=lerp(base,stoneMap*float3(.68,.73,.83)*(.45+rib),alpine*.9);
-                base=lerp(base,float3(.74,.804,.92)*(.82+rib*.29),snow);
+                base=lerp(base,stoneMap*float3(.47,.55,.76)*(.34+rib),alpine*.94);
+                base=lerp(base,float3(.677,.775,.995)*(.72+rib*.31+.13*grain+.13*(op-.6)),snow);
+                base=lerp(base,base*float3(.59,.89,1.14),glacier*info.b*snow);
                 base*=1+alpine*(rib-.51)*.65;
                 // Surface texture density follows physical metres on each plane.
                 // Use the same path-distance field for the tread and grass clearance.
@@ -174,7 +193,12 @@ Shader "Skykeeper/Bedrock"
                 float dry=smoothstep(.06,.28,relief);
                 float coverage=(1-dry)*(1-snow);
                 float nearGrass=1-smoothstep(25,178,length(p-_WorldSpaceCameraPos));
-                base=lerp(base,ground*scatter.r,coverage*max(.91*nearGrass,.72*pathWeight));
+                base=lerp(base,ground*scatter.r*float3(1.12,1.21,1.03),coverage*max(.83*nearGrass,.72*pathWeight));
+                // Resolve crossings and parallel plots in a flight view without
+                // painting tracks through trees or across the river.
+                float highView=smoothstep(410,1709,length(p-_WorldSpaceCameraPos));
+                float avenue=1-smoothstep(2.1,7.4,trail);
+                base=lerp(base,float3(.72,.49,.219),highView*avenue*coverage*.76);
                 // Dipping beds at cliff scale and fractured stone at hand scale.
                 float3 planes=(p+float3(0,.125*p.x-.075*p.z,0))/float3(51,33,51);
                 float bandWarp=fbm(float2(.003*p.x+.006*p.z,.007*p.y)+broad*.7);
@@ -189,12 +213,22 @@ Shader "Skykeeper/Bedrock"
                 float2 ra=w.x*a1+w.z*a2+w.y*float2(1,.8);
                 float3 cleavage=w.x*float3(0,r1.y,r1.x)+w.z*float3(r2,0);
                 float tint=dot(slab,float3(.23,.61,.16));
-                float3 bedColor=lerp(float3(1.22,1.01,.8),float3(.68,.78,.93),alpine);
+                float3 bedColor=lerp(float3(1.22,1.01,.8),float3(.52,.64,.76),alpine);
                 float3 bed=bedColor*tint*1.55*ra.x*(.45+patch);
                 base=lerp(base,bed,stoneWeight*(.18+.47*(1-alpine)));
                 float facets=fbm(float2(.032*p.x-.014*p.z,.009*p.y+.011*p.z)+2*scar);
                 float flake=abs(frac(1.8*facets+bandWarp*.8)-.5);
-                base*=1+alpine*(1-snow)*(.98*(scar-.54)+.67*(facets-.5)-.26*(1-smoothstep(.012,.064,flake)));
+                base*=max(.29,1+alpine*(1-snow)*(1.06*(scar-.54)+.82*(facets-.5)-.31*(1-smoothstep(.012,.064,flake))));
+                // Dampen the gutter below each drainage divide. The catchment
+                // map stores contributing area, not a decorative noise mask.
+                float drainage=smoothstep(.12,.65,info.g)*smoothstep(510,820,p.y);
+                base*=1-.36*drainage*(1-.62*snow);
+                float snowGrain=field(q*.86+3*patch)*.41+field(q*3.5)*.27+micro*.32;
+                base*=1+snow*close*(snowGrain-.5)*.36;
+                float fracture=abs(frac(band*.34+.76*scar+.52*cut)-.5);
+                float cracks=1-smoothstep(.012,.078,fracture);
+                float ledges=1-smoothstep(.06,.18,abs(frac(band*.48)-.5));
+                base*=1-alpine*(1-snow)*(.29*cracks+.16*ledges+.09);
                 float3 microN=lerp(float3(floorN.x,0,floorN.y),cleavage*.81+bump*.55,dry);
                 float roughness=lerp(scatter.g,ra.y,rock);
                 if(_SurveyMode>.5) base=float3(.53,.50,.46);
@@ -205,9 +239,22 @@ Shader "Skykeeper/Bedrock"
                 float sun=saturate(dot(n,SunDir))*info.a*shadow;
                 float3 halfDir=normalize(SunDir+normalize(_WorldSpaceCameraPos-p));
                 float glint=pow(saturate(dot(n,halfDir)),lerp(92,7,roughness))*sun;
-                float3 ambient=float3(.157,.215,.308)*(.59+.41*n.y)*(.33+.77*op);
-                float3 lit=base*(ambient+float3(1.91,1.56,1.17)*sun);
-                if(_SurveyMode<.5)lit+=glint*(.014+.065*info.b);
+                float3 ambient=float3(.159,.252,.482)*(.58+.42*n.y)*(.18+.99*op);
+                float3 lit=base*(ambient+float3(2.29,1.94,1.36)*sun);
+                if(_SurveyMode<.5)
+                {
+                    // Light catches south-facing limestone ledges at altitude.
+                    lit+=rock*(1-snow)*saturate(.68+op*.42)*pow(saturate(dot(n,SunDir)),2)
+                        *float3(.151,.089,.044)*info.a;
+                    float flight=smoothstep(364,1960,length(p-_WorldSpaceCameraPos));
+                    lit*=1+flight*(.33*(op-.7)+.18*(patch-.48));
+                    lit=lerp(lit,lit*float3(1.13,1.064,1.02),flight);
+                    lit+=glint*(.014+.065*info.b);
+                    // Compress the sunlit snow shoulder before the framebuffer clips.
+                    float peak=max(lit.r,max(lit.g,lit.b));
+                    float roll=.69+.31*(1-exp(-max(0,peak-.69)/.31));
+                    lit*=min(1,roll/max(.001,peak));
+                }
 
                 if(_SurveyMode>1.5)
                 {
@@ -216,6 +263,14 @@ Shader "Skykeeper/Bedrock"
                     float isoline=(1-smoothstep(.0,interval,contour))*(1-smoothstep(.12,.5,interval));
                     lit=lerp(lit,float3(.14,.095,.055),isoline*.7);
                     lit=lerp(lit,float3(.04,.48,.48),smoothstep(.95,.99,info.r)*.69);
+                }
+                if(_SurveyGrid>.5)
+                {
+                    float2 tile=(p.xz+float2(4096,2304))/512;
+                    float2 edge=abs(frac(tile+.5)-.5)/max(fwidth(tile),.00001);
+                    float d=min(edge.x,edge.y);
+                    lit=lerp(lit,float3(.009,.021,.029),.68*(1-smoothstep(.68,1.48,d)));
+                    lit=lerp(lit,float3(1,.91,.58),.92*(1-smoothstep(.17,.87,d)));
                 }
                 return float4(air(lit,p),1);
             }

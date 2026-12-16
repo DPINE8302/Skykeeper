@@ -46,19 +46,28 @@ namespace Skykeeper.Editor
                 // Render overview, orchard and rift. Exercise all 14 authored poses.
                 survey.Jump(step);
                 if (step == 0 || step == 1 || step == 13 || step >= 15) Capture(cam, step);
-                if (step==20 || step==21 || (step>=27 && step<=30) || step==32 || step==33 || step==35 || step==37 || step==40)
+                if (step==20 || step==21 || (step>=27 && step<=30) || step==32 || step==33 || step==35 || step==37 || step==40 || (step>=41 && step<=51))
                 {
                     Atlas.Check(survey.walk.Enter(cam.transform.position),"Start "+step);
-                    if(step==20 || step==21) Capture(cam,step+400);
+                    if(step==20 || step==21 || step>=43) Capture(cam,step+400);
                     survey.walk.Leave();
                 }
-                if (step == 0 || step == 17 || step == 19 || step == 15 || step == 24 || step == 31 || step == 34 || step == 39)
+                if (step == 0 || step == 17 || step == 19 || step == 15 || step == 24 || step == 31 || step == 34 || step == 39 || step == 52)
                 {
                     survey.SetMode(1);
                     Capture(cam,step+100);
                     survey.SetMode(2);
                     Capture(cam,step+200);
                     survey.SetMode(0);
+                }
+                if(step==25)
+                {
+                    Atlas.Check(SurveyCamera.Sector(new Vector3(-4096,0,-2304))=="Tile A9" &&
+                        SurveyCamera.Sector(new Vector3(4095,0,2303))=="Tile P1" &&
+                        SurveyCamera.Sector(new Vector3(704,575,536))=="Tile J4","Tile coordinates");
+                    survey.Grid(true);
+                    Capture(cam,525);
+                    survey.Grid(false);
                 }
                 if (++step < survey.views.Length) return;
                 for(int j=0;j<survey.trails.Length;j++)
@@ -109,7 +118,7 @@ namespace Skykeeper.Editor
                 }
             }
             Debug.Log($"RF-03 crossing {count} samples, worst side rise over 1.5 m = {worst:F3} m");
-            Atlas.Check(worst<.41f,"Trail edge exceeds 41 cm rise");
+            Atlas.Check(worst<.39f,"Trail edge exceeds 39 cm rise");
             Atlas.Check(!walk.Enter(new Vector3(-2240,0,-865)),"Spawn in river");
             Atlas.Check(!walk.Enter(new Vector3(-4092,0,-2300)),"Spawn outside island");
             Atlas.Check(walk.Enter(survey.views[27].position) && !walk.Move(Vector3.back*60),
@@ -117,11 +126,35 @@ namespace Skykeeper.Editor
             Atlas.Check(walk.Dry(walk.transform.position,out var bank) &&
                 Mathf.Abs(bank.y+FootSurvey.Eye-walk.transform.position.y)<.01f,"Lost bank contact");
             int entries=0;
-            foreach(var b in Atlas.Read().production.buildings)
+            var atlas=Atlas.Read();
+            var spurs=new System.Collections.Generic.List<string>{"building,site,origin,run_m,peak_degrees"};
+            foreach(var b in atlas.production.buildings)
             {
                 if(b.foundation=="Pier deck" || b.foundation=="Cavern insert") continue;
                 var rot=Quaternion.Euler(0,b.yawIn,0);
                 var door=new Vector3(b.doorXZ[0],b.y,b.doorXZ[1]);
+                var site=atlas.world.sites[b.site];
+                Vector3 approach=site.Position-door;
+                approach.y=0;
+                if(b.site=="C3") approach=approach.normalized*10;
+                var origin=door+approach;
+                Atlas.Check(walk.Enter(origin),"Court spawn "+b.id);
+                var leg=door+approach.normalized*.55f-origin;
+                leg.y=0;
+                int samples=Mathf.CeilToInt(leg.magnitude/.42f);
+                float peak=0;
+                for(int j=0;j<samples;j++)
+                {
+                    float before=walk.transform.position.y;
+                    Atlas.Check(walk.Move(leg/samples),"Court obstruction "+b.id);
+                    float dy=Mathf.Abs(walk.transform.position.y-before);
+                    peak=Mathf.Max(peak,Mathf.Rad2Deg*Mathf.Atan2(dy,leg.magnitude/samples));
+                }
+                Atlas.Check(peak<5f,"Steep entrance "+b.id);
+                Atlas.Check(Vector3.Distance(walk.transform.position,door+approach.normalized*.55f+
+                    Vector3.up*FootSurvey.Eye)<.18f,"Door contact "+b.id);
+                string source=b.site=="C3"?"bridge landing":"site";
+                spurs.Add(FormattableString.Invariant($"{b.id},{b.site},{source},{leg.magnitude:F1},{peak:F2}"));
                 for(int j=-1;j<=1;j++)
                 {
                     var start=door+rot*new Vector3(.65f*j,0,-4);
@@ -131,6 +164,7 @@ namespace Skykeeper.Editor
                 entries++;
             }
             Atlas.Check(entries==90,"Ground plot count");
+            File.WriteAllLines("Library/AccessSurvey.csv",spurs);
             Debug.Log("RF-03 reached "+entries+" ground entrances");
             walk.Leave();
         }

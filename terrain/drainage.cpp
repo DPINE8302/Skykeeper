@@ -11,13 +11,21 @@
 using namespace std;
 
 int main() {
-    constexpr int n=1025, size=n*n;
+    // The second solve operates on the final Unity grid. It measures
+    // contributing area after grading for the narrow tributary cuts.
+#ifdef FINE_GRID
+    constexpr int n=2049, passes=0;
+#else
+    constexpr int n=1025, passes=14;
+#endif
+    constexpr int size=n*n;
+    constexpr double dx=8192./(n-1), dz=4608./(n-1);
     using Grid=vector<double>;
     Grid h(size), mask(size), stage(size), mobility(size), area(size), route(size), delta(size);
     for(auto p : {&h,&mask,&stage,&mobility})
         if(fread(p->data(),8,size,stdin)!=size) return 2;
     const int dirs[]={1,-1,n,-n,n+1,n-1,-n+1,-n-1};
-    const double step[]={8,8,4.5,4.5,hypot(8.,4.5),hypot(8.,4.5),hypot(8.,4.5),hypot(8.,4.5)};
+    const double step[]={dx,dx,dz,dz,hypot(dx,dz),hypot(dx,dz),hypot(dx,dz),hypot(dx,dz)};
     vector<int> order, receivers(size), outlets;
     vector<char> visited(size);
     for(int i=0;i<size;++i) if(mask[i]){
@@ -27,7 +35,6 @@ int main() {
         if(outlet) outlets.push_back(i);
     }
     using Node=pair<double,int>;
-    constexpr int passes=14;
     for(int pass=0;pass<=passes;++pass){
         priority_queue<Node,vector<Node>,greater<Node>> heap;
         fill(visited.begin(),visited.end(),0);
@@ -41,7 +48,7 @@ int main() {
         while(!heap.empty()){
             auto [z,i]=heap.top(); heap.pop();
             order.push_back(i);
-            area[i]=36.;
+            area[i]=dx*dz;
             for(int d:dirs){
                 int j=i+d;
                 if(!mask[j] || visited[j]) continue;
@@ -89,7 +96,7 @@ int main() {
             double transfer=.14*min(mobility[i],mobility[dest])*excess;
             delta[i]-=transfer; delta[dest]+=transfer;
         }
-        if(sinks || captured+exported!=order.size()*36.) return 4;
+        if(sinks || captured+exported!=order.size()*dx*dz) return 4;
         int filled=0;
         for(int i:order){
             if(!stage[i] && route[i]>h[i]+.1) filled++;
@@ -97,7 +104,7 @@ int main() {
         }
         if(pass==0 || pass==passes)
             fprintf(stderr,"pass %d | land %.4f km2 | delivered to water %.4f km2 | coast %.4f km2 | dry cells ponding >10cm %d\n",
-                pass,order.size()*36.e-6,captured/1e6,exported/1e6,filled);
+                pass,order.size()*dx*dz*1e-6,captured/1e6,exported/1e6,filled);
     }
     for(auto p:{&h,&area,&route}) if(fwrite(p->data(),8,size,stdout)!=size) return 5;
 }

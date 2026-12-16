@@ -57,7 +57,47 @@ namespace Skykeeper
         int mode;
         public GameObject plots, trees;
         public FieldDetail field;
-        void OnDisable() => Shader.SetGlobalFloat("_SurveyMode",0);
+        bool grid;
+        GUIStyle readout;
+
+        public static string Sector(Vector3 point)
+        {
+            int column=Mathf.FloorToInt((point.x+4096)/512);
+            int row=Mathf.FloorToInt((point.z+2304)/512);
+            if(column<0 || column>=16 || row<0 || row>=9) return "Outside";
+            return "Tile "+(char)('A'+column)+(9-row);
+        }
+
+        public void Grid(bool visible)
+        {
+            grid=visible;
+            Shader.SetGlobalFloat("_SurveyGrid",visible?1:0);
+        }
+
+        void OnDisable()
+        {
+            Grid(false);
+            Shader.SetGlobalFloat("_SurveyMode",0);
+        }
+
+        void OnGUI()
+        {
+            if(!grid || !walk || !walk.land || Event.current.type!=EventType.Repaint)return;
+            var cam=GetComponent<Camera>();
+            var cursor=Mouse.current!=null ? Mouse.current.position.ReadValue() :
+                new Vector2(Screen.width*.5f,Screen.height*.5f);
+            if(!walk.land.Raycast(cam.ScreenPointToRay(cursor),out var hit,21000))return;
+            var p=hit.point;
+            float grade=Vector3.Angle(Vector3.up,hit.normal);
+            if(readout==null)
+            {
+                readout=new GUIStyle(GUI.skin.box) {alignment=TextAnchor.MiddleLeft,fontSize=14};
+                readout.normal.textColor=Color.white;
+                readout.padding=new RectOffset(12,12,6,6);
+            }
+            GUI.Box(new Rect(16,Screen.height-58,Mathf.Min(458,Screen.width-32),40),
+                $"{Sector(p)}     X {p.x:F1}    Z {p.z:F1}    Elev. {p.y:F1} m    {grade:F1}°",readout);
+        }
         public void SetMode(int value)
         {
             mode = value;
@@ -95,7 +135,11 @@ namespace Skykeeper
             if (k.hKey.wasPressedThisFrame) Jump(26);
             if (k.rKey.wasPressedThisFrame) Jump(current==27?28:current==28?29:current==29?30:27);
             if (k.lKey.wasPressedThisFrame && views.Length>=41) Jump(current>=31 && current<40?current+1:31);
+            if (k.vKey.wasPressedThisFrame && views.Length>=58) Jump(current>=52 && current<57?current+1:52);
+            if (k.nKey.wasPressedThisFrame && views.Length>=52) Jump(current>=41 && current<44?current+1:41);
+            if (k.tKey.wasPressedThisFrame && views.Length>=52) Jump(current>=45 && current<51?current+1:45);
             if (k.gKey.wasPressedThisFrame) Jump(24);
+            if (k.yKey.wasPressedThisFrame) Grid(!grid);
             if (k.tabKey.wasPressedThisFrame) SetMode((mode+1)%3);
             if (k.rightArrowKey.wasPressedThisFrame) Jump(current + 1);
             if (k.leftArrowKey.wasPressedThisFrame) Jump(current - 1);

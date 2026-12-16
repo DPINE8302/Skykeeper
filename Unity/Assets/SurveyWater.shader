@@ -61,17 +61,35 @@ Shader "Skykeeper/Survey Water"
                     reflection=lerp(reflection,bank*(.59+.74*light),reflected*.89);
                 }
                 float current=fbm(uv*.037+t*.027);
-                float3 bed=lerp(float3(.11,.31,.206),float3(.008,.103,.095),smoothstep(.0,5,i.depth+current*2.4));
+                float3 bed=lerp(float3(.11,.31,.206),float3(.005,.166,.176),smoothstep(.0,5,i.depth+current*2.4));
                 bed=lerp(float3(.21,.24,.125),bed,smoothstep(0,1.42,i.depth+wave.x*.47));
                 float3 lake=lerp(bed*(.44+.6*light)*(.67+current*.61),reflection,fresnel);
                 lake+=float3(1,.92,.75)*light*pow(saturate(dot(SunDir,r)),230)*2;
-                float drop=smoothstep(.05,.54,1-normalize(i.n).y);
+                // Break the fast upper reach into shallow riffles and chutes.
+                float fall=1-saturate(normalize(i.n).y);
+                float drop=smoothstep(.015,.22,fall);
+                float fast=drop*smoothstep(510,752,p.y);
+                float turbulence=fbm(float2(.22*p.x,.094*p.z+.43*t)+wave*1.75);
+                float white=fast*smoothstep(.32,.78,turbulence+current*.27+.13*wave.x);
+                lake=lerp(lake,float3(.26,.46,.49)*(.49+.63*light),fast*.72);
                 float2 streak=float2(p.x*.7,sqrt(max(0,438-p.y)/4.905)-t);
                 if(p.x>1404 && p.x<1455 && p.z< -163 && p.z> -190 && p.y>166)discard;
                 float3 veil=lerp(float3(.042,.086,.106),float3(.37,.48,.50),fbm(streak*2));
                 float splash=1-smoothstep(10,44,length(uv-float2(1429,-216))+wave.x*24);
-                float foam=smoothstep(.42,.88,current+wave.y+.19)*splash;
-                float3 color=lerp(lerp(lake,veil,drop),float3(.65,.8,.87),foam);
+                float foam=max(white,smoothstep(.42,.88,current+wave.y+.19)*splash);
+                float3 color=lerp(lerp(lake,veil,drop*(1-fast)),float3(.65,.8,.87),foam);
+                float plan=smoothstep(1200,3400,_WorldSpaceCameraPos.y);
+                float glacial=smoothstep(567,865,p.y);
+                float rapids=smoothstep(.001,.04,fall);
+                float shoal=1-smoothstep(0,10,i.depth+4*(current-.5));
+                float3 deep=lerp(float3(.005,.067,.208),float3(.009,.384,.403),shoal);
+                float wind=fbm(uv*float2(.009,.048)+.68*current);
+                deep*=.73+.57*wind;
+                float glints=smoothstep(.68,.84,wind+.2*(current-.51));
+                deep+=float3(.31,.39,.36)*glints;
+                deep+=.12*(1-smoothstep(.2,1.6,i.depth))*float3(.63,1,.86);
+                deep=lerp(deep,float3(.21,.665,.87),glacial*.77+rapids*.19);
+                color=lerp(color,deep*(.51+.65*light)+foam*.56,plan*.82);
                 return half4(air(color,p),1);
             }
             ENDHLSL

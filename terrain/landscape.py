@@ -3,6 +3,8 @@ import landforms
 import coast
 import floodplain
 import country
+import streets
+import trails
 import hashlib
 import json
 from pathlib import Path
@@ -88,9 +90,11 @@ water = np.zeros_like(h)
 # X, Z, water elevation, half-width. The trunk passes west of the broken lip.
 # A short distributary falls beside the blue arch. Its pool drains underground.
 trunk = [
-    (2490,1630,1008,15),(2462,1590,1008,14),(2412,1510,965,15),(2428,1410,897,17),
-    (2360,1280,814,18),(2260,1190,754,19),(2280,1050,696,18),
-    (2190,913,649,21),(2040,805,607,21),(2050,661,582,20),
+    (2490,1630,1008,15),(2462,1590,1008,10),(2439,1552,989,8),
+    (2412,1510,965,12),(2425,1460,929,9),(2428,1410,897,10),
+    (2390,1353,866,14),(2360,1280,814,8),(2307,1253,784,11),
+    (2260,1190,754,14),(2284,1113,714,10),(2280,1050,696,16),
+    (2190,913,649,12),(2040,805,607,19),(2050,661,582,20),
     (1980,550,551,21),(1825,459,526,22),(1790,301,498,21),
     (1680,180,475,23),(1460,125,461,24),(1330,145,455,22),
     (1210,100,449,24),(1030,155,442,22),(863,155,436,23),
@@ -209,7 +213,16 @@ h[fringe]=np.maximum(h[fringe],water[fringe]+.16)
 groups,_=nd.label(water>h,structure=np.ones((3,3)))
 small_pool=(groups>0)&(np.bincount(groups.ravel())[groups]<100)
 h[small_pool]=water[small_pool]+.16
-country.shape(xx,zz,h,water,land,pads,sites)
+area=country.shape(xx,zz,h,water,land,pads,sites)
+# Search a preliminary network on the same quantized samples Unity will read.
+# The final search runs independently on the saved, graded terrain.
+def quantize(field):
+    return np.rint(field*65535/1600).astype('<u2')*(1600/65535)
+proposed,_=trails.plan(atlas, quantize(h), quantize(water))
+streets.fit(h,water,pads,sites,proposed)
+streets.courts(h,water,atlas)
+adjusted,_=trails.plan(atlas, quantize(h), quantize(water))
+country.trim_routes(h,water,pads,atlas,adjusted)
 water[~land] = 0
 assert np.all((h>=0)&(h<1600)), h.max()
 for name,route in [('trunk',trunk),('falls',falls),('mill',mill)]:
@@ -230,7 +243,7 @@ for key,p in sites.items():
 from scipy.ndimage import distance_transform_edt
 bank = 1-smooth(distance_transform_edt(water==0,sampling=(2.25,4))/28)
 cover = np.rint(255*np.stack([pads,smooth(np.log1p(area/150)/6),bank],axis=-1)).astype('u1')
-manifest = {'version':'RF-03 watershed 6','sha256':{}}
+manifest = {'version':'RF-03 watershed 7','sha256':{}}
 for name,values in [('Land.u8',land.astype('u1')),('Relief.raw',h),('Water.raw',water),('Ground.rgb',cover)]:
     if values.dtype != np.uint8: values = np.rint(values*65535/1600).astype('<u2')
     payload = values.tobytes()

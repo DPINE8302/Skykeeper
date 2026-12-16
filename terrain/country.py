@@ -1,5 +1,6 @@
 """Shape both sides of every watershed and the divides between them."""
 import os
+from contextlib import contextmanager
 from pathlib import Path
 import subprocess
 import tempfile
@@ -35,11 +36,23 @@ def shape(x,z,h,w,land,pads,sites):
         weight=(1-ramp((distance-6)/15))*(w[k]==0)*(pads[k]<.91)
         h[k]+=weight*(site['y']-h[k])
         pads[k]=np.maximum(pads[k],.67*weight)
+    with grader() as exe:
+        return sculpt(exe,x,z,h,w,land,pads)
+
+
+def trim_routes(h, w, pads, atlas, paths):
+    from streets import trim
+    with grader() as exe:
+        trim(exe, h, w, pads, atlas, paths)
+
+
+@contextmanager
+def grader():
     with tempfile.TemporaryDirectory(dir=ROOT) as folder:
         exe=str(Path(folder)/'grade')
         subprocess.run(['clang++','-std=c++17','-O3',str(ROOT/'grade.cpp'),'-o',exe],
                        env={**os.environ,'TMPDIR':folder},check=True)
-        sculpt(exe,x,z,h,w,land,pads)
+        yield exe
 
 
 def sculpt(exe,x,z,h,w,land,pads):
@@ -217,3 +230,6 @@ def sculpt(exe,x,z,h,w,land,pads):
     join*=1-slot*ramp((edge-12)/14)
     join*=ramp(nd.distance_transform_edt(abs(pads-.67)>.0001,sampling=STEP)/11)
     h+=join*(graded-h)
+
+    from uplands import ease
+    return ease(exe, x, z, h, w, land, pads, slot)

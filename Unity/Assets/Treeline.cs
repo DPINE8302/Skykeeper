@@ -75,9 +75,10 @@ namespace Skykeeper
                     float clump=Mathf.PerlinNoise(117+x/145,80+z/145)*.65f+Mathf.PerlinNoise(120+x/39,30+z/39)*.35f;
                     float density=Mathf.Clamp01((clump-.45f)*4.8f+mask.g*.5f)*Mathf.Clamp01((819-y)/105);
                     bool orchard=x < -1840 && z < -310;
-                    if(orchard) density*=.145f;
+                    float riparian=orchard ? Mathf.Clamp01(mask.b*4)*Mathf.Clamp01(6*(clump-.36f)) : 0;
+                    if(orchard) density=Mathf.Lerp(.145f*density,.92f,riparian);
                     if(Unit()>density) continue;
-                    float height=(orchard?4:7)+Unit()*(orchard?5:12);
+                    float height=(orchard?4+3*riparian:7)+Unit()*(orchard?5+6*riparian:12);
                     float radius=height*(orchard?.33f:.13f+Unit()*.085f);
                     float light=(.52f+mask.a*.48f)*(.67f+.65f*Unit());
                     var origin=new Vector3(x,y-1.15f,z);

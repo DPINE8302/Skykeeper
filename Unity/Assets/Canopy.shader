@@ -28,12 +28,16 @@ Shader "Skykeeper/Canopy"
                 float fleck=field(i.uv*float2(42,93)+27*seed);
                 float branch=frac((v+.19*u*u)*(10+6*seed)+edge*.4);
                 float w=pow(saturate(1-v),.72)*(.84+.17*seed)*smoothstep(.12,.29,v);
-                w=lerp(w,.72*sqrt(saturate(1-pow(abs(v-.64)*2.79,2))),i.tint.y);
+                // Off-axis boughs break up the crowns on the distant bank.
+                float clump=field(i.uv*float2(3.5,7.2)+19*seed);
+                float top=(v-.61-.08*seed-.12*(clump-.5))*(2.51+.53*seed);
+                float crown=(.66+.23*seed+.47*(clump-.5))*sqrt(saturate(1-top*top));
+                w=lerp(w,crown,i.tint.y);
                 float width=w*(.65+.37*branch+.34*(edge-.5)+.29*(fleck-.5));
                 float trunk=.054*(1-v);
                 clip(max(width,trunk)-u);
                 float light=(.49+.51*v)*(.61+.6*edge+.4*branch+.46*fleck);
-                float3 pine=lerp(float3(.014,.049,.019),float3(.102,.154,.019),i.tint.y);
+                float3 pine=lerp(float3(.014,.049,.019),lerp(float3(.023,.076,.027),float3(.12,.166,.027),clump*clump+.21*seed),i.tint.y);
                 float3 c=lerp(float3(.066,.036,.021),pine,step(trunk,width))*light*i.tint.x;
                 return float4(air(c,i.pos),1);
             }

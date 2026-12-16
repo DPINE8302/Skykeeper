@@ -10,8 +10,8 @@ L-08,L3,Stone plinth,319,319.0,319.0,319.0,0,grade
 L-09,L3,Stone plinth,319,319.0,319.0,319.0,0,grade
 L-10,L3,Stepped terrace,319,319.0,319.0,319.0,0,grade
 L-11,L4,Stone plinth,355,355.01,355.01,355.01,0,grade
-L-12,L5,Pier deck,164,158.9,163.95,163.55,838,pier
-L-13,L5,Pier deck,164,163.55,163.55,163.55,0,pier
+L-12,L5,Pier deck,164,160.09,163.55,163.55,66,pier
+L-13,L5,Pier deck,164,163.31,163.55,163.37,0,pier
 L-14,L6,Stone plinth,321,321.0,321.0,321.0,0,grade
 L-15,L6,Stone plinth,321,321.0,321.0,321.0,0,grade
 L-16,L6,Stone plinth,321,321.0,321.0,321.0,0,grade
@@ -90,8 +90,8 @@ K-17,K5,Stepped terrace,628,627.99,627.99,627.99,0,grade
 R-01,R4,Cliff gallery,191,190.99,190.99,190.99,0,grade
 R-02,R2,Stone plinth,504,504.01,504.01,504.01,0,grade
 R-03,R6,Stone plinth,524,524.01,524.01,524.01,0,grade
-R-04,R5,Cavern insert,180,490.47,497.45,495.4,0,underground
+R-04,R5,Cavern insert,180,490.45,497.45,495.4,0,underground
 R-05,R1,Stone plinth,493,493.0,493.0,493.0,0,grade
 R-06,R2,Stone plinth,504,504.01,504.01,504.01,0,grade
 R-07,R4,Cliff gallery,191,190.99,190.99,190.99,0,grade
-R-08,R5,Cavern insert,180,481.8,485.49,485.47,0,underground
+R-08,R5,Cavern insert,180,481.77,485.5,485.47,0,underground

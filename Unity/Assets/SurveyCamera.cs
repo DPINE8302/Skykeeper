@@ -6,6 +6,7 @@ namespace Skykeeper
     [RequireComponent(typeof(Camera))]
     public sealed class SurveyCamera : MonoBehaviour
     {
+        public FootSurvey walk;
         public Transform[] views;
         public float[] fieldsOfView;
         [System.Serializable] public class Trail
@@ -21,6 +22,7 @@ namespace Skykeeper
 
         public void Follow(int index)
         {
+            if(walk) walk.Leave();
             selected=(index+trails.Length)%trails.Length;
             var pts=trails[selected].points;
             cumulative=new float[pts.Length];
@@ -66,6 +68,7 @@ namespace Skykeeper
 
         public void Jump(int index)
         {
+            if(walk) walk.Leave();
             selected=-1;
             current = (index + views.Length) % views.Length;
             var view = views[current];
@@ -90,6 +93,7 @@ namespace Skykeeper
             if (k.digit9Key.wasPressedThisFrame) Jump(23);
             if (k.mKey.wasPressedThisFrame) Jump(25);
             if (k.hKey.wasPressedThisFrame) Jump(26);
+            if (k.rKey.wasPressedThisFrame) Jump(current==27?28:current==28?29:current==29?30:27);
             if (k.gKey.wasPressedThisFrame) Jump(24);
             if (k.tabKey.wasPressedThisFrame) SetMode((mode+1)%3);
             if (k.rightArrowKey.wasPressedThisFrame) Jump(current + 1);
@@ -100,6 +104,23 @@ namespace Skykeeper
                 if (k.rightBracketKey.wasPressedThisFrame) Follow(selected+1);
                 if (k.leftBracketKey.wasPressedThisFrame) Follow(selected<0 ? -1 : selected-1);
             }
+            if(walk && k.bKey.wasPressedThisFrame && !walk.Active) walk.ToggleVolumes();
+            if(walk && k.fKey.wasPressedThisFrame)
+            {
+                if(walk.Active) walk.Leave();
+                else
+                {
+                    selected=-1;
+                    if(!walk.Enter(transform.position))
+                    {
+                        Jump(21);
+                        walk.Enter(transform.position);
+                    }
+                    GetComponent<Camera>().fieldOfView=62;
+                    var e=transform.eulerAngles;
+                    transform.rotation=Quaternion.Euler(Mathf.Clamp(Mathf.DeltaAngle(0,e.x),-18,18),e.y,0);
+                }
+            }
             var mouse = Mouse.current;
             if (mouse != null && mouse.rightButton.isPressed)
             {
@@ -108,6 +129,13 @@ namespace Skykeeper
                 transform.rotation = Quaternion.Euler(Mathf.Clamp(Mathf.DeltaAngle(0, e.x) - delta.y, -89, 89), e.y + delta.x, 0);
             }
             int Axis(Key positive, Key negative) => (k[positive].isPressed ? 1 : 0) - (k[negative].isPressed ? 1 : 0);
+            if(walk && walk.Active)
+            {
+                var input=new Vector3(Axis(Key.D,Key.A),0,Axis(Key.W,Key.S));
+                var direction=Quaternion.Euler(0,transform.eulerAngles.y,0)*input.normalized;
+                walk.Move(direction*((k.shiftKey.isPressed?3f:1.5f)*Mathf.Min(Time.unscaledDeltaTime,.12f)));
+                return;
+            }
             if (selected>=0)
             {
                 int move=Axis(Key.W,Key.S);

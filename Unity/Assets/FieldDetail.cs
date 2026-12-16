@@ -116,7 +116,7 @@ namespace Skykeeper
                 V(p+up*h*.95f+a*.12f,bark,i/8f,4);V(p+up*h*.95f+b*.12f,bark,(i+1)/8f,4);
                 Tri(k,k+1,k+2);Tri(k+2,k+1,k+3);
             }
-            float bottom=tree.orchard?.48f:R(.18f,.34f);
+            float bottom=tree.orchard?.37f+.12f*Mathf.Sin(phase):R(.18f,.34f);
             for(int i=0;i<112;i++)
             {
                 float u=i/112f;
@@ -127,7 +127,7 @@ namespace Skykeeper
                 var start=p+up*level*h;
                 var tip=start+span*(d+up*R(-.31f,.46f));
                 var light=R(.63f,1.28f)*(.38f+.75f*level)*(.83f-.27f*d.x);
-                var tint=tree.orchard?new Color(light*1.34f,light*1.43f,light*.54f,3):
+                var tint=tree.orchard?new Color(light*1.09f,light*1.28f,light*.64f,3):
                     new Color(light*.47f,light*.88f,light*.82f,3);
                 Sheet(start,tip,side*.055f,side*.008f,bark,0,0,.29f,1);
                 for(int j=0;j<5;j++)
@@ -161,23 +161,32 @@ namespace Skykeeper
                 float angle=R(0,6.283f);
                 if(R(0,1)<.038f+.095f*site.b)
                 {
-                    float r=R(.055f,.18f)*(distance<1.6f?.45f:1+site.b*2);
+                    float r=R(.055f,.18f)*(distance<1.6f?.45f:1+site.b*.92f);
                     p.y+=.034f;
-                    var peak=p+Vector3.up*r*R(.31f,.95f);
+                    var peak=p+Vector3.up*r*R(.24f,.71f)+Radial(angle)*.19f*r;
+                    var axis=Radial(angle+1.57f);
+                    Vector3 Rim(int j)
+                    {
+                        var v=Radial(angle+j*1.256637f);
+                        return r*(v-.34f*axis*Vector3.Dot(v,axis))*(.86f+.13f*Mathf.Sin(3*j+angle));
+                    }
                     float l=R(.44f,1.2f);
                     for(int j=0;j<5;j++)
                     {
                         var rock=new Color(.24f*l,.212f*l,.17f*l,1);
                         int k=verts.Count;
+                        var a=Rim(j);
+                        var b=Rim((j+1)%5);
                         V(peak,rock,.5f,1);
-                        V(p+r*Radial(angle+j*1.256637f),rock,0,0);
-                        V(p+r*Radial(angle+(j+1)*1.256637f),rock,1,0);
-                        Tri(k,k+1,k+2);
+                        V(peak+a*.55f,rock,.2f,.8f); V(peak+b*.55f,rock,.8f,.8f);
+                        V(p+a,rock,0,0); V(p+b,rock,1,0);
+                        Tri(k,k+1,k+2); Tri(k+1,k+3,k+2); Tri(k+2,k+3,k+4);
                     }
                 }
                 if(distance<1.08f+patch*.7f || y>820 || patch<.26f || site.b>.995f)continue;
                 float height=R(.28f,.82f)*patch*(1.27f-.41f*site.r);
-                bool grain=x< -1840 && z< -310;
+                bool grain=x< -1840 && z< -310 && grade>.972f && site.b<.045f && site.r<.12f;
+                height*=1-.68f*site.r;
                 if(grain)height*=1.52f;
                 float light=R(.66f,1.19f);
                 var leaf=Color.Lerp(new Color(.07f,.165f,.022f),new Color(.48f,.30f,.046f),

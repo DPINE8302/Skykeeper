@@ -1,7 +1,7 @@
 from,to,mode,chord_m,planned_seconds,max_surface_grade_deg,missing_samples,eye_line_blocked
 L6,L1,walk,588.0,163.3,0.0,0,False
 L1,L2,walk,287.3,79.8,2.7,0,False
-L2,L3,walk,175.5,48.8,3.6,0,False
+L2,L3,walk,175.5,48.8,8.6,0,False
 L3,L4,walk,1029.7,286.0,15.3,0,False
 L4,L6,walk,251.5,69.9,12.8,0,True
 L6,B5,ship,1443.6,65.6,47.7,27,True
@@ -22,7 +22,7 @@ S2,S3,walk,188.7,52.4,11.1,0,True
 S3,S4,walk,232.6,64.6,15.8,0,True
 S4,S5,walk,359.5,99.9,10.9,0,True
 S5,C6,glide,1573.9,121.1,42.4,0,True
-C6,M5,ship,2094.3,95.2,52.5,0,True
+C6,M5,ship,2094.3,95.2,52.9,0,True
 M5,M1,walk,603.5,167.6,19.3,0,True
 M1,M2,walk,560.8,155.8,19.4,0,True
 M2,M3,walk,425.8,118.3,24.4,0,True

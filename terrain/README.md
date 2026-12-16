@@ -1,4 +1,4 @@
-# RF-03 watershed 4
+# RF-03 watershed 5
 
 [Open the Unity study](../Unity) · [Survey and limits](../worklanes/02-world-geography)
 
@@ -8,6 +8,7 @@ The Unity generator reads the four committed grids directly. To change geography
 python3 -B terrain/landscape.py
 python3 -B terrain/trails.py
 python3 -B terrain/check_coast.py
+python3 -B terrain/check_banks.py
 ```
 
 The second command runs the parcel audit in check.py and exports the dry-route search. Review revision.json and all four grids together. Regenerate the Unity study and refresh both survey CSVs after changing any input. Keep the Refresh 1.2 atlas unchanged.
@@ -24,9 +25,15 @@ The relief function subtracts local and regional averages, rotates the remaining
 
 The first pass works at 8 × 4.5 m spacing. The ridges descend into a glacial trough with hanging valleys, inspired by the [geology of Yosemite](https://www.nps.gov/yose/learn/nature/geology.htm). The river widens into the lower valley with asymmetric banks following the [USGS meander description](https://www.usgs.gov/educational-resources/find-feature-meander).
 
-[Priority-Flood](https://arxiv.org/abs/1511.04463) routes across depressions. Eight neighbours use metre distances. A [stream-power approximation](https://landlab.readthedocs.io/en/latest/generated/api/landlab.components.erosion_deposition.shared_stream_power.html) scales incision with the square root of contributing area times slope. Fourteen erosion passes include slope transport. Broadening the cuts avoids incising a single pixel at a time. Coefficients are art controls. At the final routing pass 15.88 km² contributed to water and 6.93 km² to the coast. There were still 8,941 dry grid samples with more than 10 cm of depression fill. These numbers precede site grading. A rainfall event and water balance remain unmodelled.
+[Priority-Flood](https://arxiv.org/abs/1511.04463) routes across depressions. Eight neighbours use metre distances. A [stream-power approximation](https://landlab.readthedocs.io/en/latest/generated/api/landlab.components.erosion_deposition.shared_stream_power.html) scales incision with the square root of contributing area times slope. Fourteen erosion passes include slope transport. Broadening the cuts avoids incising a single pixel at a time. Coefficients are art controls. At the final routing pass 15.89 km² contributed to water and 6.91 km² to the coast. There were still 9,215 dry grid samples with more than 10 cm of depression fill. These numbers precede site grading. A rainfall event and water balance remain unmodelled.
 
 The export refines the surface to 2049² at 4 × 2.25 m spacing. X increases eastward and rows run south to north. Relief and water use little-endian unsigned 16-bit elevations spanning 0–1600 m. Zero water means dry. Land is one byte per vertex. Ground stores three bytes per vertex for site reservations, runoff concentration and bank proximity. Each manifest entry is SHA-256 of the raw bytes.
+
+## Orchard section
+
+The main channel passes south of the L2 plots. The [grading pass](floodplain.py) follows the water level along the bend. It limits elevation changes along and across the grid, keeps the streets and foundation pads, and blends shallow gravel into a bench and the older river terrace. The rapids descend to the separate landing. The mill and trunk share a level at their junction. The mid-valley shoulders carry a reduced, filtered component of the same measured relief as the high peaks.
+
+[Bank checks](check_banks.py) use the serialized terrain and water, with grid gradients in metres. The orchard window is X −2590 to −2010 and Z −960 to −620. The downstream window is X −2050 to −1550 and Z −1350 to −755. Each sample band extends from the nearest wet vertex. Pass an earlier terrain directory as the first argument for comparison. These grid slopes are distinct from the longitudinal walk angles measured by Unity.
 
 ## Materials
 

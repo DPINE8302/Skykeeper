@@ -1,6 +1,7 @@
 """RF-03. Rebuild the watershed proposal using metre coordinates and the gameplay anchors."""
 import landforms
 import coast
+import floodplain
 import hashlib
 import json
 from pathlib import Path
@@ -97,10 +98,10 @@ trunk = [
     (-214,-261,386,25),(-403,-267,380,27),(-601,-326,371,25),
     (-875,-279,359,23),(-1060,-391,344,25),(-1320,-406,333,23),
     (-1540,-533,324,22),(-1785,-491,319,23),(-1980,-600,314,20),
-    (-2190,-551,311,20),(-2340,-664,308,18),(-2460,-702,304,21),
-    (-2510,-763,301,20),(-2430,-857,293,22),(-2240,-841,284,21),
-    (-2050,-897,265,19),(-1950,-1003,217,20),(-1810,-1070,175,21),
-    (-1700,-1166,162,24),(-1660,-1280,154,25),(-1780,-1380,149,26),
+    (-2190,-551,311,20),(-2335,-689,308,18),(-2455,-735,305,19),
+    (-2504,-788,303,20),(-2430,-876,300,22),(-2240,-865,294,21),
+    (-2125,-890,280,19),(-2050,-927,260,19),(-1996,-964,241,20),(-1950,-1003,221,21),(-1810,-1070,178,22),
+    (-1742,-1121,162,21),(-1700,-1166,160,24),(-1660,-1280,154,25),(-1780,-1380,149,26),
     (-1960,-1430,146,28),(-2080,-1510,144,26)]
 falls = [(1460,125,461,11),(1454,73,459,11),(1417,0,454,11),(1433,-85,449,11),
          (1429,-144,444,12),(1429,-162,438,12),(1429,-187,164,13),(1429,-240,154,18)]
@@ -117,6 +118,11 @@ def channel(controls, valley):
     u = np.linspace(0,s[-1],int(s[-1])+1)
     center = CubicSpline(s,a[:,:2])(u)
     level, radius = PchipInterpolator(s,a[:,2:])(u).T
+    # Meet the mill on a shared water plane instead of sampling the slanted
+    # main-channel surface in reverse across the last metres of the tributary.
+    if controls is trunk:
+        junction=s[controls.index((-875,-279,359,23))]
+        level=359+(level-359)*smooth((np.abs(u-junction)-18)/45)
     assert np.all(np.diff(level) <= 1e-7)
     d, idx = cKDTree(center).query(np.c_[x.ravel(),z.ravel()],distance_upper_bound=valley+60)
     d, idx = d.reshape(h.shape), np.minimum(idx.reshape(h.shape),len(u)-1)
@@ -193,6 +199,8 @@ h[~land] = 0
 water[~land] = 0
 print('Fault footprint before grading',round(scar.sum()*36/1e6,3),round(100*scar.sum()/land.sum(),3))
 h,land,water,pads,area = landforms.finish(x,z,h,land,water,area,atlas['production']['buildings'],sites)
+zz,xx=np.mgrid[-2304:2304:2049j,-4096:4096:2049j].astype('f')
+floodplain.shape(xx,zz,h,water,land,pads)
 water[~land] = 0
 assert np.all((h>=0)&(h<1600)), h.max()
 for name,route in [('trunk',trunk),('falls',falls),('mill',mill)]:
@@ -203,6 +211,8 @@ for name,route in [('trunk',trunk),('falls',falls),('mill',mill)]:
     print(name,'minimum bed clearance',round(depth.min(),2),'m, dry points',int((depth<=0).sum()), 'at',px[depth.argmin()],pz[depth.argmin()])
     assert np.all(depth > 0), name
     # Quantization and interpolation near confluences allow a few centimetres.
+    at=np.argmax(np.diff(sample(water,px,pz)))
+    print(name, "max step",np.diff(sample(water,px,pz))[at],px[at],pz[at])
     assert np.max(np.diff(sample(water,px,pz))) < .1, name
 for key,p in sites.items():
     m=sample(h,p['x'],p['z'])[0]
@@ -211,7 +221,7 @@ for key,p in sites.items():
 from scipy.ndimage import distance_transform_edt
 bank = 1-smooth(distance_transform_edt(water==0,sampling=(2.25,4))/28)
 cover = np.rint(255*np.stack([pads,smooth(np.log1p(area/150)/6),bank],axis=-1)).astype('u1')
-manifest = {'version':'RF-03 watershed 4','sha256':{}}
+manifest = {'version':'RF-03 watershed 5','sha256':{}}
 for name,values in [('Land.u8',land.astype('u1')),('Relief.raw',h),('Water.raw',water),('Ground.rgb',cover)]:
     if values.dtype != np.uint8: values = np.rint(values*65535/1600).astype('<u2')
     payload = values.tobytes()

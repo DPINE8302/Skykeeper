@@ -46,7 +46,13 @@ namespace Skykeeper.Editor
                 // Render overview, orchard and rift. Exercise all 14 authored poses.
                 survey.Jump(step);
                 if (step == 0 || step == 1 || step == 13 || step >= 15) Capture(cam, step);
-                if (step == 0 || step == 19 || step == 15 || step == 24)
+                if (step==20 || step==21 || step>=27)
+                {
+                    Atlas.Check(survey.walk.Enter(cam.transform.position),"Start "+step);
+                    if(step==20 || step==21) Capture(cam,step+400);
+                    survey.walk.Leave();
+                }
+                if (step == 0 || step == 17 || step == 19 || step == 15 || step == 24)
                 {
                     survey.SetMode(1);
                     Capture(cam,step+100);
@@ -62,11 +68,71 @@ namespace Skykeeper.Editor
                     Atlas.Check(Mathf.Abs(cam.transform.position.y-Terrain.activeTerrain.SampleHeight(cam.transform.position)-1.65f)<.01f,"Eye height");
                     if (j==0) Capture(cam,300);
                 }
+                FootChecks(survey);
                 survey.Jump(0);
                 Debug.Log("RF-03 Play Mode PASS • " + SystemInfo.graphicsDeviceType);
                 Finish(0);
             }
             catch (Exception e) { Debug.LogException(e); Finish(1); }
+        }
+
+        static void FootChecks(SurveyCamera survey)
+        {
+            var walk=survey.walk;
+            int count=0;
+            float worst=0;
+            foreach(var trail in survey.trails)
+            {
+                var points=trail.points;
+                Atlas.Check(walk.Enter(points[0]),"Spawn "+trail.id);
+                for(int i=1;i<points.Length;i++)
+                {
+                    Vector3 delta=points[i]-walk.transform.position;
+                    delta.y=0;
+                    Atlas.Check(walk.Move(delta),"Obstruction "+trail.id+" at "+walk.transform.position);
+                    var offset=walk.transform.position-points[i];
+                    offset.y=0;
+                    Atlas.Check(offset.magnitude<.01f,"Drift "+trail.id);
+                    Vector3 side=Vector3.Cross(delta.normalized,Vector3.up);
+                    for(int k=0;k<4;k++)
+                    {
+                        var p=Vector3.Lerp(points[i-1],points[i],k*.25f);
+                        Atlas.Check(walk.Dry(p,out var centre),"Wet path "+trail.id);
+                        for(int edge=-1;edge<=1;edge+=2)
+                        {
+                            var q=p+edge*1.5f*side;
+                            Atlas.Check(walk.Dry(q,out var margin) && walk.Clear(margin),"Shoulder "+trail.id+" "+q);
+                            worst=Mathf.Max(worst,Mathf.Abs(centre.y-margin.y));
+                        }
+                        count++;
+                    }
+                }
+            }
+            Debug.Log($"RF-03 crossing {count} samples, worst side rise over 1.5 m = {worst:F3} m");
+            Atlas.Check(worst<.41f,"Trail edge exceeds 41 cm rise");
+            Atlas.Check(!walk.Enter(new Vector3(-2240,0,-865)),"Spawn in river");
+            Atlas.Check(!walk.Enter(new Vector3(-4092,0,-2300)),"Spawn outside island");
+            Atlas.Check(walk.Enter(survey.views[27].position) && !walk.Move(Vector3.back*60),
+                "Walked across water");
+            Atlas.Check(walk.Dry(walk.transform.position,out var bank) &&
+                Mathf.Abs(bank.y+FootSurvey.Eye-walk.transform.position.y)<.01f,"Lost bank contact");
+            int entries=0;
+            foreach(var b in Atlas.Read().production.buildings)
+            {
+                if(b.foundation=="Pier deck" || b.foundation=="Cavern insert") continue;
+                var rot=Quaternion.Euler(0,b.yawIn,0);
+                var door=new Vector3(b.doorXZ[0],b.y,b.doorXZ[1]);
+                for(int j=-1;j<=1;j++)
+                {
+                    var start=door+rot*new Vector3(.65f*j,0,-4);
+                    Atlas.Check(walk.Enter(start) && walk.Move(rot*Vector3.forward*3.45f),"Approach "+b.id);
+                    Atlas.Check(!walk.Move(rot*Vector3.forward),"Missing blocker "+b.id);
+                }
+                entries++;
+            }
+            Atlas.Check(entries==90,"Ground plot count");
+            Debug.Log("RF-03 reached "+entries+" ground entrances");
+            walk.Leave();
         }
 
         static void Finish(int result)

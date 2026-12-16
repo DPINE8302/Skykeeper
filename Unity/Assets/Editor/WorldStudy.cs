@@ -11,7 +11,7 @@ namespace Skykeeper.Editor
 {
     public static class WorldStudy
     {
-        public const string Output = "Assets/Generated/Watershed4";
+        public const string Output = "Assets/Generated/Watershed5";
         public const string ScenePath = Output + "/Refresh.unity";
 
         [MenuItem("Skykeeper/RF-03/Build or refresh terrain study")]
@@ -29,7 +29,7 @@ namespace Skykeeper.Editor
 
             var scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
             if (!AssetDatabase.IsValidFolder("Assets/Generated")) AssetDatabase.CreateFolder("Assets", "Generated");
-            if (!AssetDatabase.IsValidFolder(Output)) AssetDatabase.CreateFolder("Assets/Generated", "Watershed4");
+            if (!AssetDatabase.IsValidFolder(Output)) AssetDatabase.CreateFolder("Assets/Generated", "Watershed5");
             SetupPipeline();
             Outcrops.Place(surface.Create(),atlas);
             Anchors(atlas);
@@ -130,13 +130,25 @@ namespace Skykeeper.Editor
             View("Orchard • river bend", new Vector3(-2980,610,-1180), new Vector3(-2220,300,-640), 49);
             View("Falls • inside gorge", new Vector3(1660,229,-300), new Vector3(1340,298,-198), 60);
             View("Crown • first terrace", new Vector3(410,720,324), new Vector3(1190,668,731), 46);
-            View("Crown • on foot", new Vector3(704,576.65f,536), new Vector3(1100,621,740), 57);
-            View("Orchard • on foot", new Vector3(-2424,315.65f,-600), new Vector3(-2330,309,-702), 55);
+            AtEye("Crown • on foot",689,525,731,554,.079f,68);
+            AtEye("Orchard • on foot",-2458,-600,-2414,-603,-.035f,64);
             View("Ridgeline • pass", new Vector3(-1260,881,880), new Vector3(640,840,1510), 49);
             View("Valley • approach", new Vector3(-3100,1120,-2170), new Vector3(-1040,478,-230), 51);
             View("Gorge • westward",new Vector3(1750,456,-281),new Vector3(1340,298,-198),60);
             View("Landform • plan",new Vector3(0,6900,-1),new Vector3(0,0,0),46);
             View("Headland • lighthouse",new Vector3(-3875,477,-1520),new Vector3(-3220,330,-905),56);
+            // Use actual contact elevation for the bank checks on both sides.
+            void AtEye(string label,float x,float z,float tx,float tz,float pitch,float fov=62)
+            {
+                var eye=new Vector3(x,0,z);
+                eye.y=Terrain.activeTerrain.SampleHeight(eye)+1.65f;
+                var direction=new Vector3(tx-x,0,tz-z).normalized;
+                View(label,eye,eye+direction+Vector3.up*pitch,fov);
+            }
+            AtEye("Orchard • north bank",-2240,-810,-2180,-890,-.11f);
+            AtEye("Orchard • south bank",-2250,-913,-2250,-823,-.12f);
+            AtEye("Twin arches • village edge",-2424,-659,-2390,-716,-.09f);
+            AtEye("Orchard • long bend",-2356,-918,-2080,-798,-.024f,65);
             var camera = new GameObject("Review camera").AddComponent<Camera>();
             camera.tag = "MainCamera";
             camera.nearClipPlane = .1f;
@@ -212,10 +224,10 @@ namespace Skykeeper.Editor
                 surveyRows.Add(System.FormattableString.Invariant($"{path.id},{length:F1},{peak:F1},{length/1.5f:F1}"));
             }
             System.IO.File.WriteAllLines("Library/WalkSurvey.csv",surveyRows);
-            Check(cam.views.Length == 27 && cam.views.All(v => v), "Missing views");
+            Check(cam.views.Length == 31 && cam.views.All(v => v), "Missing views");
             Check(GameObject.Find("Sites").GetComponentsInChildren<Transform>().Length == 1+7+39+96, "Missing anchors");
             Check(EditorBuildSettings.scenes[0].path == ScenePath && EditorBuildSettings.scenes[0].enabled, "Scene disabled");
-            Debug.Log("RF-03 PASS • saved study, terrain, collider, 39 sites, 96 door anchors, 14 atlas views and 12 survey views.");
+            Debug.Log("RF-03 PASS • saved study, terrain, collider, 39 sites, 96 door anchors, 14 atlas views and 16 survey views.");
         }
     }
 }

@@ -10,6 +10,35 @@ namespace Skykeeper.Editor
     {
         public static void Install(Atlas atlas, SurveyCamera camera)
         {
+            var walk=camera.gameObject.AddComponent<FootSurvey>();
+            camera.walk=walk;
+            walk.land=Terrain.activeTerrain.GetComponent<TerrainCollider>();
+            var water=GameObject.Find("Water • level guide");
+            walk.water=water.AddComponent<MeshCollider>();
+            walk.water.sharedMesh=water.GetComponent<MeshFilter>().sharedMesh;
+            water.layer=4; // Water
+            walk.volumes=new GameObject("Survey • ground floor clearance");
+            Material Finish(string name,Color tint)
+            {
+                var m=new Material(Shader.Find("Universal Render Pipeline/Lit"));
+                m.SetColor("_BaseColor",tint);
+                m.SetFloat("_Smoothness",.07f);
+                AssetDatabase.CreateAsset(m,WorldStudy.Output+"/"+name+".mat");
+                return m;
+            }
+            var plaster=Finish("Envelope",new Color(.81f,.76f,.64f));
+            var threshold=Finish("Entrance",new Color(.22f,.24f,.26f));
+            void Volume(string id,Vector3 location,Quaternion rotation,Vector3 size,Material finish)
+            {
+                var box=GameObject.CreatePrimitive(PrimitiveType.Cube);
+                box.name=id;
+                box.transform.SetParent(walk.volumes.transform);
+                box.transform.SetPositionAndRotation(location,rotation);
+                box.transform.localScale=size;
+                box.layer=FootSurvey.VolumeLayer;
+                box.GetComponent<MeshRenderer>().sharedMaterial=finish;
+                box.GetComponent<BoxCollider>().enabled=finish==plaster;
+            }
             var plots = new GameObject("Survey • footprint, eaves and clear door");
             var vertices = new List<Vector3>();
             var triangles = new List<int>();
@@ -41,10 +70,18 @@ namespace Skykeeper.Editor
                     Bar(a,next,.18f); Bar(a,a+high,.12f); Bar(a+high,next+high,.105f);
                 }
                 var door=new Vector3(b.doorXZ[0],b.y,b.doorXZ[1])-rot*Vector3.forward*.24f;
+                if(b.foundation!="Pier deck" && b.foundation!="Cavern insert")
+                {
+                    Volume(b.id,center+Vector3.up*(b.wallHeight/2-.24f),rot,
+                        new Vector3(b.width,b.wallHeight+.20f,b.depth),plaster);
+                    Volume(b.id+" threshold",door+rot*Vector3.forward*.20f+Vector3.up*1.2f,
+                        rot,new Vector3(1.5f,2.4f,.10f),threshold);
+                }
                 Vector3 l=door-rot*Vector3.right*.8f,r=door+rot*Vector3.right*.8f;
                 var lintel=Vector3.up*2.45f;
                 Bar(l,l+lintel,.05f); Bar(r,r+lintel,.05f); Bar(l+lintel,r+lintel,.05f);
             }
+            walk.volumes.SetActive(false);
             foreach(var trail in camera.trails)
             {
                 var pts=trail.points;

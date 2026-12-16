@@ -10,11 +10,11 @@ namespace Skykeeper.Editor
     {
         readonly float[,] heights = new float[N,N];
         readonly bool[,] solid = new bool[N-1,N-1];
-        readonly byte[] water, ground;
+        readonly byte[] raw, water, ground;
 
         public Surface(Atlas atlas)
         {
-            var raw = atlas.Raster("Relief.raw", 2);
+            raw = atlas.Raster("Relief.raw", 2);
             var land = atlas.Raster("Land.u8", 1);
             water = atlas.Raster("Water.raw", 2);
             ground = atlas.Raster("Ground.rgb", 3);
@@ -155,6 +155,10 @@ namespace Skykeeper.Editor
             Check(shader && shader.isSupported, "Survey water shader unavailable");
             var mat = new Material(shader);
             mat.SetTexture("_Catchment",mask);
+            var banks=new Texture2D(N,N,TextureFormat.R16,false,true){wrapMode=TextureWrapMode.Clamp};
+            banks.LoadRawTextureData(raw);
+            banks.Apply(false,true);
+            mat.SetTexture("_SurfaceHeight",Asset(banks,"BankHeight.asset"));
             go.AddComponent<MeshRenderer>().sharedMaterial = Asset(mat, "Water.mat");
             CreatePlume(mask);
             Debug.Log($"RF-03 water guide {indices.Count/3} triangles.");

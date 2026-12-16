@@ -62,6 +62,39 @@ def ranges(x,z,h,large,medium,small,fine):
         v=dz*np.cos(angle)-dx*np.sin(angle)+small[a]*4
         roof=top-np.maximum(abs(u)*kx,abs(v)*kz)-.28*abs(u-.54*v)
         h[a]=np.maximum(h[a],roof)
+    # Descending lateral ridges project in front of the main peaks. Each
+    # changes grade at its own saddle, shoulder and apron, before river incision.
+    ribs=[
+        (238,[(575,1710,1190),(410,1540,1034),(365,1320,879),(222,1135,842),(105,841,582)]),
+        (191,[(597,1620,1090),(685,1410,922),(606,1260,900),(519,1090,742),(351,921,634)]),
+        (261,[(1268,1660,1212),(1010,1532,1085),(886,1380,1008),(739,1195,809),(570,988,650)]),
+        (177,[(1260,1640,1218),(1284,1470,1000),(1140,1292,919),(1045,1170,884),(919,973,622)]),
+        (236,[(1765,1490,1428),(1530,1380,1150),(1480,1242,949),(1267,1162,853),(1196,968,643)]),
+        (192,[(1790,1450,1340),(1806,1240,1086),(1711,1118,945),(1806,959,837),(1753,776,600)]),
+        (275,[(2910,1600,1318),(2730,1310,1130),(2793,1140,1008),(2585,922,899),(2440,763,683)]),
+        (210,[(3105,930,1060),(2875,766,951),(2720,699,806),(2566,544,786),(2390,394,575)]),
+        (254,[(-703,680,663),(-821,510,597),(-642,276,532),(-535,92,478),(-705,-130,411)]),
+        # The middle valley shows the sequence from the floodplain. Carry
+        # out two lateral spurs, a low saddle and an offset foreground rib.
+        (218,[(-731,-922,599),(-934,-1025,518),(-1060,-985,482),(-1242,-1060,403),(-1578,-1018,219)]),
+        (178,[(-842,-815,536),(-960,-740,476),(-1114,-690,452),(-1227,-589,399),(-1405,-516,330)]),
+        (174,[(-959,-977,498),(-1119,-908,458),(-1259,-914,438),(-1361,-830,418),(-1576,-762,342)]),
+        (221,[(-691,-942,628),(-848,-809,553),(-1124,-840,496),(-1288,-682,385),(-1451,-590,331)])]
+    for width,knots in ribs:
+        k=np.array(knots)
+        i0,j0=np.maximum(0,((k[:,:2].min(0)-width-100+[4096,2304])/[8,4.5]).astype(int))
+        i1,j1=((k[:,:2].max(0)+width+100+[4096,2304])/[8,4.5]).astype(int)
+        sub=np.s_[j0:j1,i0:i1]
+        # The lower envelope falls away in scree below a narrower crest.
+        q=np.r_[0,np.cumsum(np.linalg.norm(np.diff(k[:,:2],axis=0),axis=1))]
+        t=np.arange(0,q[-1],3.)
+        axis=CubicSpline(q,k[:,:2])(t)
+        d,ids=cKDTree(axis).query(np.c_[x[sub].ravel(),(z[sub]+9*medium[sub]+3*small[sub]).ravel()])
+        d=d.reshape(x[sub].shape)
+        cap=np.interp(t,q,k[:,2])[ids].reshape(d.shape)
+        cap-=d*.65+.38*np.maximum(0,d-width*.34)
+        lip=cap+7*medium[sub]+2*small[sub]
+        h[sub]+=np.maximum(0,lip-h[sub])*(1-ramp((d-width*.48)/(width*.52)))
     # Broken cross joints on the high peaks, interrupted and tilted by the spurs.
     alpine=ramp((h-735)/390)
     ridge=np.abs(.45*medium-.35*small)
@@ -150,6 +183,16 @@ def highlands(y,x,z,water,mask):
     wet=nd.distance_transform_edt(water==0,sampling=(2.25,4))
     coast=nd.distance_transform_edt(mask,sampling=(2.25,4))
     blend=(.19*ramp((y-690)/75)+.81*ramp((y-750)/188))*ramp((wet-16)/87)*ramp(coast/58)
+    # Down-valley, preserve a gentler version of the long measured spurs.
+    # Keep agricultural flats, plaza floors and the glacial lip intact.
+    dz,dx=np.gradient(y,2.25,4)
+    exposed=ramp((np.hypot(dx,dz)-.16)/.37)
+    flank=exposed*ramp((y-345)/126)*(1-ramp((y-775)/125))
+    flank*=ramp((wet-39)/90)*ramp(coast/80)
+    # Protect the river settlements and the graded ascent to the capital.
+    flank*=np.maximum(ramp((-x-240)/520)*ramp((-z-240)/320),ramp((y-672)/128))
+    subdued=nd.gaussian_filter(detail,(2.9,1.63))
+    y=y+flank*(.28*subdued+.08*detail)
     # Smoothly compress only the uppermost crags into the 1600 m Unity range.
     proposed=y+detail*1.12
     proposed=np.minimum(proposed,1470)+116*np.tanh(np.maximum(proposed-1470,0)/116)

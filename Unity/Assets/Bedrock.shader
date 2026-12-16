@@ -103,12 +103,15 @@ Shader "Skykeeper/Bedrock"
                 float wood=smoothstep(.42,.65,broad*.5+patch*.58+info.g*.12)*(1-info.r);
                 grass=lerp(grass,float3(.014,.078,.048),wood*.88);
                 // Cultivated flats use the river terrace and the gentle side of the valley.
-                float farm=smoothstep(1400,2250,-p.x)*smoothstep(140,560,-p.z)*(1-smoothstep(.01,.052,relief));
-                float2 fieldUV=float2(.945*p.x+.328*p.z,-.328*p.x+.945*p.z)/float2(124,62)+.32*broad;
+                float farm=smoothstep(1400,2250,-p.x)*smoothstep(140,560,-p.z)*(1-smoothstep(.009,.038,relief));
+                farm*=(1-smoothstep(.005,.16,info.b))*(1-smoothstep(.09,.62,info.r));
+                float2 fieldUV=float2(.945*p.x+.328*p.z,-.328*p.x+.945*p.z)/float2(124,62);
+                fieldUV+=float2(.76*broad,.24*broad+.29*sin(fieldUV.x*.83));
+                fieldUV.x+=hash21(float2(floor(fieldUV.y),23))*1.65;
                 float harvest=hash21(floor(fieldUV));
                 float3 crop=lerp(float3(.18,.25,.038),float3(.76,.465,.083),harvest);
                 float2 boundary=abs(frac(fieldUV)-.5);
-                crop*=1-.47*smoothstep(.453,.497,max(boundary.x,boundary.y));
+                crop*=1-.33*smoothstep(.453,.497,max(boundary.x,boundary.y));
                 grass=lerp(grass,crop,farm*.92);
                 grass=lerp(grass,float3(.62,.399,.097),smoothstep(495,690,p.y)*(1-smoothstep(715,900,p.y))*.54);
                 grass=lerp(grass,float3(.265,.185,.105),info.r*.32);

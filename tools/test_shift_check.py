@@ -24,3 +24,7 @@ class Shift(unittest.TestCase):
         self.assertIn('HOLD',msg)
         self.assertNotIn('Refill immediately',msg)
         self.assertIn('Refill immediately',reminder(dict(labels=[])))
+    def test_hold_persists_through_silence_and_partial_reports(self):
+        self.assertTrue(due([],[],now,hold=True))
+        self.assertTrue(due([event(1,HEADER,1)],[],now,hold=True))
+        self.assertTrue(due([event(1,MARK,14,'NONE','github-actions[bot]')],[],now,hold=True))

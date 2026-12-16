@@ -106,7 +106,7 @@
    const batches=[...new Set(progress.orders.map(o=>o.batch))].reverse()
    return `<div class=hubLine><h2>${n===-1?'Production inventory':'Batch history'}</h2><a href="https://dpine8302.github.io/Skykeeper/progress.csv" download>Published CSV ↓</a></div>
      <p>${n===-1?'Select an ID to open its blueprint.':'Each batch keeps its own checklist history. Choose an order for its report and signoffs.'}</p>
-     <div class=hubFilters>${n===-1?options('kind','All types',kinds)+options('state','All states',['Unassigned','Assigned','Built','Not built','Approved','Pending approval','Blocked']):''}
+     <div class=hubFilters>${n===-1?options('kind','All types',kinds)+options('state','All states',['Unassigned','Assigned','Built','Not built','Approved','Pending approval','Blocked','Rejected']):''}
        ${options('agent','All agents',jobs.map(j=>j.agent))}${options('batch','All batches',batches)}
        <input id=registerSearch type=search aria-label="Search records" placeholder="Search ID, name or site" value="${esc(filters.search)}"><button id=resetRegister>Reset</button></div>
      <div id=regResults></div>`
@@ -129,7 +129,7 @@
        return
      }
      const list=progress.items.filter(it=>match(it)&&(!filters.kind||filters.kind===it.kind)&&(!filters.batch||String(it.batch)===filters.batch)&&
-       (!filters.state||({'Assigned':!!it.issue,'Unassigned':!it.issue,'Built':it.built,'Not built':!it.built,'Approved':it.approved,'Pending approval':it.built&&!it.approved,'Blocked':it.state==='Blocked'})[filters.state])&&
+       (!filters.state||({'Assigned':!!it.issue,'Unassigned':!it.issue,'Built':it.built,'Not built':!it.built,'Approved':it.approved,'Pending approval':it.built&&!it.approved,'Rejected':it.state==='Rejected','Blocked':it.state==='Blocked'})[filters.state])&&
        [it.id,it.name,it.site,it.agent].join(' ').toLowerCase().includes(query))
      const pages=Math.max(1,Math.ceil(list.length/20))
      filters.page=Math.min(filters.page,pages-1)
@@ -137,7 +137,7 @@
      $('regResults').innerHTML=`<p>${list.length} records · ${list.filter(it=>it.built).length} built · ${list.filter(it=>it.approved).length} approved</p>
        <div class=hubLine><button id=prevReg ${page?'':'disabled'}>Previous</button>Page ${page+1} / ${pages}<button id=nextReg ${page+1<pages?'':'disabled'}>Next</button></div>
        <div class=scroll><table><thead><tr><th>ID</th><th>Name</th><th>Site</th><th>Agent / Batch</th><th>Production</th><th>Review</th></tr></thead><tbody>
-       ${list.slice(page*20,page*20+20).map(it=>`<tr class=inventoryRow><td>${itemLink(it.id)}</td><td>${esc(it.name)}</td><td>${esc(it.site)}</td><td>${it.issue?go(it.issue,it.agent+' / '+it.batch):'—'}</td><td>${it.state}</td><td>${it.approved?'Approved':'Pending'}</td></tr>`).join('')}</tbody></table></div>`
+       ${list.slice(page*20,page*20+20).map(it=>`<tr class=inventoryRow><td>${itemLink(it.id)}</td><td>${esc(it.name)}</td><td>${esc(it.site)}</td><td>${it.issue?go(it.issue,it.agent+' / '+(it.batch??'Rooms')):'—'}</td><td>${it.state}</td><td>${it.approved?'Approved':'Pending'}</td></tr>`).join('')}</tbody></table></div>`
      $('prevReg').onclick=()=>{filters.page--;refresh()}
      $('nextReg').onclick=()=>{filters.page++;refresh()}
    }

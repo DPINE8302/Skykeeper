@@ -47,3 +47,20 @@ class Counts(unittest.TestCase):
         self.assertFalse(index['L-02-RM-02']['built'])
         self.assertNotIn('private',json.dumps(result))
 if __name__=='__main__':unittest.main()
+
+class DirectorHold(unittest.TestCase):
+    def test_clean_replacement(self):
+        rows={n:dict(labels=[],closed=False,tasks=[],events=[]) for n in range(1,7)}
+        def add(n,agent,batch):
+            rows[n]=dict(title=f'SK-{n} {agent} Batch {batch}',labels=[],closed=True,
+                         tasks=[dict(text='AGR-11',done=True)],events=[])
+        def item(key):
+            data=summarize(rows,dict(assets=[],houses=[]),'2026-12-16T01:00:00Z')
+            return next(i for i in data['items'] if i['id']==key)
+        add(317,'Pippa',30)
+        self.assertEqual(item('AGR-11')['state'],'Rejected')
+        self.assertFalse(item('AGR-11')['built'])
+        self.assertNotEqual(item('B-04')['state'],'Rejected')
+        self.assertEqual(item('B-04-RM-01')['state'],'Rejected')
+        add(520,'Theo',20)
+        self.assertEqual(item('AGR-11')['state'],'Built')

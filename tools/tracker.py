@@ -37,6 +37,9 @@ def tracker(d):
     queue=d['plan']
     output+=['','### Next work · proposed only','[Live queue](https://dpine8302.github.io/Skykeeper/#alise-next) · [Download briefs](https://dpine8302.github.io/Skykeeper/next-work.zip)','','Lead | Next unassigned study | IDs','---|---|---']
     for lane in d['lanes']:
+        if lane['agent']=='Pippa':
+            output.append('Replacement maker | Clean rebuild under new orders | See #9')
+            continue
         x=next((x for x in queue if x['owner']==lane['agent'] and x['stage']=='Parts'),None)
         if not x:x=next(x for x in queue if x['key']=='QA-'+lane['agent'].upper())
         output.append(f"{x['owner']} | {x['title']} | {', '.join(x['ids']) or x['key']}")

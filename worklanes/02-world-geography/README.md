@@ -1,21 +1,22 @@
-# RF-03 · A connected continent with a local gorge
+# RF-03 · Watershed 3
 
-CORE · Mac · [Unity setup and controls](../../Unity/README.md) · [work/RF-03](https://github.com/DPINE8302/Skykeeper/tree/work/RF-03) · terrain review pending
+CORE · Mac · [Unity setup](../../Unity/README.md) · [work/RF-03](https://github.com/DPINE8302/Skykeeper/tree/work/RF-03) · [draft review](https://github.com/DPINE8302/Skykeeper/pull/577)
 
-**ฉบับทดลอง** ใช้แผ่นดินต่อเนื่องทั้งหกภูมิภาค เก็บหุบเหวไว้ใกล้ Blue Arch แม่น้ำหลักจากภูเขาหิมะไหลอ้อมปากเหวลงไปทางสวน ลำน้ำสาขาแยกลงน้ำตก กด 0 ดูทั้งโลก และ 1–4 ดูริมเหว ต้นน้ำ สวน และน้ำตก
+แผ่นดินทั้งหกภูมิภาคยังเชื่อมกันอยู่ ลอง **9** จากที่ราบเกษตรไปทางภูเขา **5** ดูระดับเมืองหลวง **G** มองผ่านหุบเหว และ **4** มองจากด้านล่าง กด **Tab** เพื่อดูรูปทรงและแนวอาคาร กด **P** ตามด้วย **W** เพื่อเดินตามแนวสำรวจที่ความสูงสายตา 1.65 เมตร
 
-## Design for review
+## What to judge
 
-The pre-Fracture landscape sets the scale. From the southwest the lighthouse and orchard lead into an inhabited valley. The main channel descends from a snowfield tarn at 1,008 m past the capital, bends west of the break and reaches the lower orchard basin at 144 m. The Cloudwood mill stream joins it downhill. A side channel splits at 461 m and drops to a 154 m plunge pool beside the future arch. Underground discharge is a design assumption. The two town lakes retain their independent levels of 364 m and 402 m.
+The eastern snowfield feeds a 1,008 m tarn. The main channel passes the Crown and turns west around the break. The mill tributary joins it before the lower agricultural valley and 144 m terminal basin. The two town lakes retain their separate levels of 364 m and 402 m. A small branch leaves the main channel at 461 m, falls from a 438 m lip and reaches a 154 m pool. Underground discharge is a design assumption. Both ends of the break taper into land. The fault operation lowered 0.273 km² by more than 10 m, or 1.104% of the land grid before channel and foundation work.
 
-Both ends of the gorge close within the land. Its direct displacement over 10 m covers 0.28 km², about 1.13% of land samples. This measures the fault operation before channels and site grading. The undercroft still requires an independent mesh. Keep the surface above R5 intact.
+Along the Crown route the five sites are at 575, 589, 620, 654 and 628 m. K4 is the summit. K5 sits on the lower departure terrace. K1 to K5 totals 1,311.6 m along the proposed paths, about 14.6 minutes at 1.5 m/s. Review whether the switchbacks and view reveals earn that length. The [recipe](../../terrain) describes the elevation, drainage and material sources. Only the study uses this terrain. The public atlas retains the original Refresh 1.2 relief and all shared IDs.
 
-The [RF-03 grids and recipe](../../terrain) supersede the atlas relief and water **for this study only**. The original 1.2 site IDs, door transforms and camera references survive. The old atlas and public site remain available for comparison. Coordinate changes with integration before promoting this layout.
+## Tests and evidence
 
-## Evidence and limits
+- Rebuilt the four 2049² rasters, [parcels](../../terrain/parcels.csv), trail geometry and [walking survey](../../terrain/walking.csv) from a separate input folder. The manifests and exported tables matched. At 2 m intervals all three channel centrelines remained wet. Minimum bed clearances were 2.70 m on the trunk, 3.72 m on the falls branch and 2.35 m on the mill stream. Uphill differences remain below a 10 cm numerical tolerance.
+- The parcel audit samples rotated footprints on a half-metre grid and tests the door elevation. 90 plots met the ±0.16 m floor target and stayed dry. Four pier decks and two chamber inserts need separate geometry. Review retaining walls where grading is largest, especially R-01, B-19 and C-09.
+- [Unity reproduction commands](../../Unity/README.md) cover Unity 6000.7.0f1, URP 17.7.0 and Metal. Checked source hashes, saved heights, cutouts, terrain collision, 39 sites, 96 anchors and 25 camera poses. Play Mode visits all 22 dry trails at eye height and records selected captures locally. No standalone app was created.
+- [40 straight chords](RouteSurvey.csv) measure the original site connections. [22 terrain-following profiles](WalkSurvey.csv) measure the proposed walk lines against the Unity terrain collider at intervals up to 0.5 m. K3–K4 reaches the highest grade at 13.6°. Seven walking connections still need a bridge or deck. The direct R3–R4 stair chord reaches 85.2° and needs a designed stair route.
 
-- Unity 6000.7.0f1, URP 17.7.0, macOS Metal. Rebuilt from staged sources, reopened the scene, compared heights and cutouts, probed ground under all 39 sites and checked off-land collision at the southwest corner. Counted 96 door anchors. Play Mode cycled the overview, 14 atlas poses and 4 survey views. No standalone app.
-- The generator samples each channel centre every 2 m. All three stayed above the bed. The proposed profiles descend monotonically. This is a survey mesh with visual water motion. Flooding, buoyancy and discharge remain untested.
-- [40 measurements](RouteSurvey.csv) sample straight lines at up to 2 m spacing. Seconds equal straight distance divided by planning speed. Grade is the maximum along the surface. Missing samples are gaps in the ground. A blocked eye line means terrain rises above the direct segment between anchors plus 1.65 m. Structures and vegetation are absent.
-- L1–L2 reaches 17.8° and L3–L4 reaches 24.5°. Check the lighthouse sightline from the orchard using the actual tower height. R3–R4 reaches 84.4° and needs the planned switchback. R4 is at 191 m. R5 reserves a chamber at 180 m under surface terrain near 487 m. R-B is a future interior pose.
-- Next review the river banks, town approaches, C3 bridge and R4 landing at player scale. Test the stair route and door clearance after reviewed meshes arrive. RF-01/02 flight and vessel handling, traversable paths, cliff undersides, production dressing and Mac performance remain open. No building, environment asset or character acceptance changes.
+## Open work
+
+Terrain-only raycasts do not test final character movement. The gorge rock layer is visual. Review contact, collision, overhangs and LOD before production. Tree silhouettes show scale. Plume strands use a 9.81 m/s² ballistic fall. Spray, foam, field boundaries, tree shadows and reflections are approximations. Check the headwater banks, repeated rock forms, waterfall lip and distant vegetation at gameplay speed. Check performance on target hardware. R5 needs a separate undercroft and R-B remains underground. Flight, vessels, bridges, stairs, cave, lift, building clearance and production dressing remain open. No asset approval or cross-lane integration is implied.

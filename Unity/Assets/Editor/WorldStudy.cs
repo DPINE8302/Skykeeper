@@ -11,7 +11,7 @@ namespace Skykeeper.Editor
 {
     public static class WorldStudy
     {
-        public const string Output = "Assets/Generated";
+        public const string Output = "Assets/Generated/Watershed3";
         public const string ScenePath = Output + "/Refresh.unity";
 
         [MenuItem("Skykeeper/RF-03/Build or refresh terrain study")]
@@ -28,17 +28,22 @@ namespace Skykeeper.Editor
             }
 
             var scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
-            if (!AssetDatabase.IsValidFolder(Output)) AssetDatabase.CreateFolder("Assets", "Generated");
+            if (!AssetDatabase.IsValidFolder("Assets/Generated")) AssetDatabase.CreateFolder("Assets", "Generated");
+            if (!AssetDatabase.IsValidFolder(Output)) AssetDatabase.CreateFolder("Assets/Generated", "Watershed3");
             SetupPipeline();
-            surface.Create();
+            Outcrops.Place(surface.Create(),atlas);
             Anchors(atlas);
             SetupCamera(atlas);
             var sun = new GameObject("Afternoon").AddComponent<Light>();
             sun.type = LightType.Directional;
-            sun.transform.rotation = Quaternion.Euler(39,-42,0);
+            sun.shadows = LightShadows.Soft;
+            sun.transform.rotation = Quaternion.Euler(25,102,0);
             sun.color = new Color(1,.945f,.84f);
             sun.intensity = 1.29f;
             RenderSettings.sun = sun;
+            var sky = new Material(Shader.Find("Skykeeper/Horizon"));
+            AssetDatabase.CreateAsset(sky,Output+"/Horizon.mat");
+            RenderSettings.skybox = sky;
             RenderSettings.ambientMode = AmbientMode.Trilight;
             RenderSettings.ambientSkyColor = new Color(.65f,.76f,.89f);
             RenderSettings.ambientEquatorColor = new Color(.56f,.59f,.65f);
@@ -100,10 +105,11 @@ namespace Skykeeper.Editor
 
         static Vector3 XYZ(float[] v) => new Vector3(v[0], v[1], v[2]);
 
+        [System.Serializable] class TrailFile { public SurveyCamera.Trail[] trails = null; }
         static void SetupCamera(Atlas a)
         {
             var root = Point("Review poses", Vector3.zero);
-            var overview = Point("Overview", new Vector3(0,4310,-3850), root);
+            var overview = Point("Overview", new Vector3(-165,3560,-4760), root);
             overview.LookAt(Vector3.up*400);
             var fovs = new List<float> { 53 };
             foreach (var shot in a.world.cameras)
@@ -119,21 +125,31 @@ namespace Skykeeper.Editor
                 pose.LookAt(target);
                 fovs.Add(fov);
             }
-            View("Gorge • south rim", new Vector3(1360,516,-396), new Vector3(1450,316,-184), 63);
-            View("Headwaters • east", new Vector3(1710,1260,1090), new Vector3(2450,950,1580), 55);
+            View("Gorge • south rim", new Vector3(1255,535,-329), new Vector3(1450,331,-215), 61);
+            View("Headwaters • east", new Vector3(2090,1530,600), new Vector3(2380,999,1440), 55);
             View("Orchard • river bend", new Vector3(-2980,610,-1180), new Vector3(-2220,300,-640), 49);
-            View("Falls • inside gorge", new Vector3(1300,290,-249), new Vector3(1440,302,-180), 70);
+            View("Falls • inside gorge", new Vector3(1660,229,-300), new Vector3(1340,298,-198), 60);
+            View("Crown • first terrace", new Vector3(410,720,324), new Vector3(1190,668,731), 46);
+            View("Crown • on foot", new Vector3(704,576.65f,536), new Vector3(1100,621,740), 57);
+            View("Orchard • on foot", new Vector3(-2424,315.65f,-600), new Vector3(-2330,309,-702), 55);
+            View("Ridgeline • pass", new Vector3(-1260,881,880), new Vector3(640,840,1510), 49);
+            View("Valley • approach", new Vector3(-3100,1120,-2170), new Vector3(-1040,478,-230), 51);
+            View("Gorge • westward",new Vector3(1750,456,-281),new Vector3(1340,298,-198),60);
             var camera = new GameObject("Review camera").AddComponent<Camera>();
             camera.tag = "MainCamera";
             camera.nearClipPlane = .1f;
             camera.farClipPlane = 16000;
-            camera.clearFlags = CameraClearFlags.SolidColor;
+            camera.clearFlags = CameraClearFlags.Skybox;
             camera.backgroundColor = new Color(.59f,.77f,.90f);
             camera.GetUniversalAdditionalCameraData().renderPostProcessing = false;
             var survey = camera.gameObject.AddComponent<SurveyCamera>();
             survey.views = root.Cast<Transform>().ToArray();
             survey.fieldsOfView = fovs.ToArray();
+            string file = System.IO.Path.Combine(Application.dataPath,"../../terrain/trails.json");
+            survey.trails=JsonUtility.FromJson<TrailFile>(System.IO.File.ReadAllText(file)).trails
+                .OrderBy(t=>t.id.StartsWith("K")?0:1).ThenBy(t=>t.id).ToArray();
             survey.Jump(0);
+            ScaleStudy.Install(a,survey);
         }
 
         [MenuItem("Skykeeper/RF-03/Validate saved study")]
@@ -164,10 +180,39 @@ namespace Skykeeper.Editor
             Check(guide && guide.starts.Length == atlas.world.legs.Length, "Missing route guide");
             RouteSurvey.Measure(guide, collider, atlas);
             var cam = Camera.main.GetComponent<SurveyCamera>();
-            Check(cam.views.Length == 19 && cam.views.All(v => v), "Missing views");
+            Check(cam.trails.Length==22 && cam.trails.Select(path=>path.id).Distinct().Count()==22, "Review changed trail coverage");
+            var surveyRows = new List<string>{"leg,metres,peak_degrees,seconds_at_1_5mps"};
+            foreach(var path in cam.trails)
+            {
+                float length=0, peak=0;
+                Vector3 last=path.points[0];
+                last.y=t.SampleHeight(last);
+                for(int j=1;j<path.points.Length;j++)
+                {
+                    Vector3 a=path.points[j-1],b=path.points[j];
+                    int samples=Mathf.CeilToInt(Vector3.Distance(a,b)*2);
+                    Check(samples>0 && samples<20,"Invalid path sample in "+path.id);
+                    for(int k=1;k<=samples;k++)
+                    {
+                        Vector3 p=Vector3.Lerp(a,b,k/(float)samples);
+                        var ray=new Ray(new Vector3(p.x,1800,p.z),Vector3.down);
+                        Check(collider.Raycast(ray,out var hit,2000),"Trail hole "+path.id);
+                        float planar=Vector3.Distance(a,b)/samples;
+                        float angle=Mathf.Atan2(Mathf.Abs(last.y-hit.point.y),planar)*Mathf.Rad2Deg;
+                        length+=Vector3.Distance(last,hit.point);
+                        peak=Mathf.Max(peak,angle);
+                        last=hit.point;
+                    }
+                }
+                Check(peak<16f,"Review slope on "+path.id);
+                Debug.Log($"RF-03 walk {path.id}: {length:F1} m / {peak:F1} degrees");
+                surveyRows.Add(System.FormattableString.Invariant($"{path.id},{length:F1},{peak:F1},{length/1.5f:F1}"));
+            }
+            System.IO.File.WriteAllLines("Library/WalkSurvey.csv",surveyRows);
+            Check(cam.views.Length == 25 && cam.views.All(v => v), "Missing views");
             Check(GameObject.Find("Sites").GetComponentsInChildren<Transform>().Length == 1+7+39+96, "Missing anchors");
             Check(EditorBuildSettings.scenes[0].path == ScenePath && EditorBuildSettings.scenes[0].enabled, "Scene disabled");
-            Debug.Log("RF-03 PASS • saved study, terrain, collider, 39 sites, 96 door anchors, 14 atlas views and 4 survey views.");
+            Debug.Log("RF-03 PASS • saved study, terrain, collider, 39 sites, 96 door anchors, 14 atlas views and 10 survey views.");
         }
     }
 }

@@ -1,58 +1,49 @@
 Shader "Skykeeper/Survey Water"
 {
+    Properties { _Catchment("Light",2D)="white"{} }
     SubShader
     {
         Tags { "RenderPipeline"="UniversalPipeline" "RenderType"="Opaque" "Queue"="Geometry" }
         Pass
         {
             HLSLPROGRAM
-            #pragma vertex Vert
-            #pragma fragment Frag
-            #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Core.hlsl"
-
-            struct Input { float3 positionOS : POSITION; float3 normalOS : NORMAL; };
-            struct Varyings { float4 positionCS : SV_POSITION; float3 world : TEXCOORD0; float3 normal : TEXCOORD1; };
-            Varyings Vert(Input v)
+            #pragma vertex vert
+            #pragma fragment frag
+            #include "Valley.hlsl"
+            TEXTURE2D(_Catchment); SAMPLER(sampler_Catchment);
+            struct Input { float3 pos:POSITION;float3 n:NORMAL;float2 depth:TEXCOORD0; };
+            struct V { float4 clipPos:SV_POSITION;float3 p:TEXCOORD0;float3 n:TEXCOORD1;float depth:TEXCOORD2; };
+            V vert(Input v)
             {
-                Varyings o;
-                o.world = TransformObjectToWorld(v.positionOS);
-                o.positionCS = TransformWorldToHClip(o.world);
-                o.normal = TransformObjectToWorldNormal(v.normalOS);
+                V o; o.p=TransformObjectToWorld(v.pos);o.depth=v.depth.x;
+                o.clipPos=TransformWorldToHClip(o.p);o.n=TransformObjectToWorldNormal(v.n);
                 return o;
             }
-            float Hash(float2 p)
+            half4 frag(V i):SV_Target
             {
-                float3 q = frac(p.xyx * float3(.1031,.1030,.0973));
-                q += dot(q, q.yzx + 33.33);
-                return frac((q.x+q.y)*q.z);
-            }
-            float Noise(float2 p)
-            {
-                float2 i = floor(p), f = frac(p);
-                f = f*f*(3-2*f);
-                return lerp(lerp(Hash(i),Hash(i+float2(1,0)),f.x),
-                            lerp(Hash(i+float2(0,1)),Hash(i+1),f.x),f.y);
-            }
-            half4 Frag(Varyings i) : SV_Target
-            {
-                float3 p = i.world;
-                float slope = 1-saturate(normalize(i.normal).y);
-                float drop = smoothstep(.14,.76,slope);
-                float t = _Time.y;
-                float2 uv = p.xz;
-                float3 deep = float3(.009,.128,.175);
-                float3 shallow = float3(.046,.385,.396);
-                float current = .7*Noise(uv*.008 + t*.004)+.3*Noise(uv*.025 + t*.012);
-                float detail = 1-smoothstep(250,1800,distance(p,_WorldSpaceCameraPos));
-                float wave = lerp(.5,Noise(uv*float2(.32,.84)+float2(t*.16,t*.21)),detail);
-                float3 lake = lerp(deep, shallow, current*.62 + wave*.17);
-                float2 thread = float2(p.x*.75+p.z*.09,(p.y+22*t)*.043);
-                float foam = .58*Noise(thread)+.42*Noise(thread*2.4);
-                float3 cascade = lerp(float3(.16,.49,.59),float3(.95,1,1),smoothstep(.15,.8,foam));
-                float splash = (1-smoothstep(6,36,length(uv-float2(1429,-209))))*smoothstep(.2,.82,wave);
-                float3 color = lerp(lake,cascade,drop);
-                color = lerp(color,float3(.79,.96,1),saturate(splash+.36*smoothstep(.83,1,wave)));
-                return half4(color,1);
+                float3 p=i.p;
+                float2 uv=p.xz;
+                float light=SAMPLE_TEXTURE2D(_Catchment,sampler_Catchment,uv/float2(8192,4608)+.5).a;
+                float3 view=normalize(_WorldSpaceCameraPos-p);
+                float t=_Time.y;
+                float2 wave=float2(fbm(uv*float2(.19,.44)+t*.46),fbm(uv.yx*float2(.53,.18)-t*.34))-.51;
+                wave*=1-smoothstep(320,1800,length(_WorldSpaceCameraPos-p));
+                float3 n=normalize(i.n+float3(wave.x,0,wave.y)*.36);
+                float3 r=reflect(-view,n);
+                float fresnel=.027+.82*pow(1-saturate(dot(view,n)),5);
+                float3 reflection=skyColor(r)*(.1+.73*light);
+                float current=fbm(uv*.037+t*.027);
+                float3 bed=lerp(float3(.11,.31,.206),float3(.008,.103,.095),smoothstep(.0,5,i.depth+current*2.4));
+                float3 lake=lerp(bed*(.44+.6*light)*(.67+current*.61),reflection,fresnel);
+                lake+=float3(1,.92,.75)*light*pow(saturate(dot(SunDir,r)),230)*2;
+                float drop=smoothstep(.05,.54,1-normalize(i.n).y);
+                float2 streak=float2(p.x*.7,sqrt(max(0,438-p.y)/4.905)-t);
+                if(p.x>1404 && p.x<1455 && p.z< -163 && p.z> -190 && p.y>166)discard;
+                float3 veil=lerp(float3(.042,.086,.106),float3(.37,.48,.50),fbm(streak*2));
+                float splash=1-smoothstep(10,44,length(uv-float2(1429,-216))+wave.x*24);
+                float foam=smoothstep(.42,.88,current+wave.y+.19)*splash;
+                float3 color=lerp(lerp(lake,veil,drop),float3(.65,.8,.87),foam);
+                return half4(air(color,p),1);
             }
             ENDHLSL
         }

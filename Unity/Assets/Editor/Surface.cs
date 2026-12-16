@@ -10,13 +10,14 @@ namespace Skykeeper.Editor
     {
         readonly float[,] heights = new float[N,N];
         readonly bool[,] solid = new bool[N-1,N-1];
-        readonly byte[] water;
+        readonly byte[] water, ground;
 
         public Surface(Atlas atlas)
         {
             var raw = atlas.Raster("Relief.raw", 2);
             var land = atlas.Raster("Land.u8", 1);
             water = atlas.Raster("Water.raw", 2);
+            ground = atlas.Raster("Ground.rgb", 3);
             int cells = 0;
             for (int z = 0; z < N; z++)
             for (int x = 0; x < N; x++)
@@ -30,13 +31,13 @@ namespace Skykeeper.Editor
             foreach (var pair in atlas.world.sites)
             {
                 var s = pair.Value;
-                int x = Mathf.RoundToInt((s.x-Origin.x)/8);
-                int z = Mathf.RoundToInt((s.z-Origin.z)/4.5f);
+                int x = Mathf.RoundToInt((s.x-Origin.x)/4);
+                int z = Mathf.RoundToInt((s.z-Origin.z)/2.25f);
                 Check(solid[z,x], "Missing land at " + pair.Key);
                 if (s.layer == "ground")
                     Check(Mathf.Abs(heights[z,x]*Size.y-s.y) < 2f, "Check approach " + pair.Key);
             }
-            Debug.Log($"RF-03 verified three SHA-256 values, {cells} solid cells and {(N-1)*(N-1)-cells} cutouts.");
+            Debug.Log($"RF-03 verified four SHA-256 values, {cells} solid cells and {(N-1)*(N-1)-cells} cutouts.");
         }
 
         static T Asset<T>(T value, string file) where T : Object
@@ -64,59 +65,54 @@ namespace Skykeeper.Editor
             data.SetHeights(0, 0, heights);
             data.SetHoles(0, 0, solid);
             Asset(data, "Continent.asset");
-            // A single survey tint texture in map coordinates. No production textures.
-            var map = new Texture2D(N, N, TextureFormat.RGBA32, true) { wrapMode = TextureWrapMode.Clamp };
-            var colors = new Color32[N*N];
-            for (int z = 0; z < N; z++)
-            for (int x = 0; x < N; x++)
+            var mask = new Texture2D(N, N, TextureFormat.RGBA32, true, true) { wrapMode = TextureWrapMode.Clamp };
+            var pixels = new Color32[N*N];
+            // Terrain self-shadow from the west sun, plus local openness.
+            // The packed map stays linear. Pad, drainage, bank, incident light.
+            int[] offsets = { 1,2,3,5,8,12,18,27,40,60,90,130,190,275,400 };
+            for(int z=0; z<N; ++z)
+            for(int x=0; x<N; ++x)
             {
-                float m = heights[z,x]*Size.y;
-                float dx = (heights[z,Mathf.Min(x+1,N-1)] - heights[z,Mathf.Max(x-1,0)])*Size.y/16;
-                float dz = (heights[Mathf.Min(z+1,N-1),x] - heights[Mathf.Max(z-1,0),x])*Size.y/9;
-                float east = x*8 - 4096, north = z*4.5f - 2304;
-                float patch = Mathf.PerlinNoise(x*.031f,z*.021f)*.7f + Mathf.PerlinNoise(x*.13f,z*.088f)*.3f;
-                float forest = Mathf.SmoothStep(0f, 1f, Mathf.InverseLerp(.31f,.63f,patch));
-                var c = Color.Lerp(new Color(.64f,.72f,.32f), new Color(.12f,.36f,.23f), forest);
-                float orchard = Mathf.Clamp01((-east-1300)/950) * Mathf.Clamp01((-north+120)/600);
-                c = Color.Lerp(c, new Color(.91f,.72f,.3f), orchard*(1-forest)*.95f);
-                c = Color.Lerp(c, new Color(.81f,.65f,.38f), Mathf.InverseLerp(530,755,m));
-                c = Color.Lerp(c, new Color(.48f,.44f,.4f), Mathf.InverseLerp(.31f,.94f,Mathf.Sqrt(dx*dx+dz*dz)));
-                c = Color.Lerp(c, new Color(.94f,.97f,1), Mathf.InverseLerp(850+80*patch,1080,m));
-                c *= .85f+.32f*patch;
-                c.a = .08f; // URP reads terrain smoothness from diffuse alpha.
-                colors[z*N+x] = c;
+                int i = z*N+x;
+                if (heights[z,x] <= 0) continue;
+                float shadow = 1f;
+                foreach (int k in offsets)
+                {
+                    int sx=x-k, sz=z+(int)(k*.378f+.5f);
+                    if(sx<0 || sz>=N) break;
+                    float obstruction = (heights[sz,sx]-heights[z,x])*1600f/(4.09f*k);
+                    shadow = Mathf.Min(shadow,Mathf.Clamp01((.563f-obstruction)/.19f));
+                }
+                pixels[i] = new Color32(ground[i*3],ground[i*3+1],ground[i*3+2],(byte)(255*shadow));
             }
-            map.SetPixels32(colors);
-            map.Apply();
-            var layer = new TerrainLayer { diffuseTexture = Asset(map, "SurveyTint.asset"),
-                tileSize = new Vector2(Size.x,Size.z), smoothness = 0 };
-            data.terrainLayers = new[] { Asset(layer, "Survey.terrainlayer") };
-            var weights = new float[32,32,1];
-            data.alphamapResolution = 32;
-            for (int z = 0; z < 32; z++)
-            for (int x = 0; x < 32; x++) weights[z,x,0] = 1;
-            data.SetAlphamaps(0,0,weights);
-            EditorUtility.SetDirty(data);
+            mask.SetPixels32(pixels);
+            mask.Apply();
+            Asset(mask,"Catchment.asset");
             var terrain = Terrain.CreateTerrainGameObject(data).GetComponent<Terrain>();
             terrain.name = "Refresh 1.2 • Terrain";
             terrain.transform.position = Origin;
             terrain.heightmapPixelError = 1;
             terrain.basemapDistance = 15000;
-            terrain.materialTemplate = Asset(new Material(Shader.Find("Universal Render Pipeline/Terrain/Lit")), "Terrain.mat");
-            CreateWater();
+            terrain.drawInstanced = false;
+            var stone = new Material(Shader.Find("Skykeeper/Bedrock"));
+            stone.SetTexture("_Catchment",mask);
+            terrain.materialTemplate = Asset(stone, "Terrain.mat");
+            CreateWater(mask);
             return terrain;
         }
 
-        void CreateWater()
+        void CreateWater(Texture mask)
         {
             var vertices = new List<Vector3>();
             var indices = new List<int>();
+            var depth = new List<Vector2>();
             var vertexIndex = new int[N*N];
             for (int i = 0; i < N*N; i++)
             {
                 float level = Height(water, i);
                 if (level == 0) continue;
                 vertices.Add(Vertex(i%N, i/N, level*Size.y));
+                depth.Add(new Vector2((level-heights[i/N,i%N])*Size.y, 0));
                 vertexIndex[i] = vertices.Count;
             }
             // No triangles across a dry sample. This is a water-level guide.
@@ -133,6 +129,7 @@ namespace Skykeeper.Editor
             Check(indices.Count > 0, "Empty water guide");
             var mesh = new Mesh { indexFormat = IndexFormat.UInt32 };
             mesh.SetVertices(vertices);
+            mesh.SetUVs(0,depth);
             mesh.SetTriangles(indices, 0);
             mesh.RecalculateNormals();
             var go = new GameObject("Water • level guide");
@@ -140,8 +137,58 @@ namespace Skykeeper.Editor
             var shader = Shader.Find("Skykeeper/Survey Water");
             Check(shader && shader.isSupported, "Survey water shader unavailable");
             var mat = new Material(shader);
+            mat.SetTexture("_Catchment",mask);
             go.AddComponent<MeshRenderer>().sharedMaterial = Asset(mat, "Water.mat");
+            CreatePlume(mask);
             Debug.Log($"RF-03 water guide {indices.Count/3} triangles.");
+        }
+
+        // Horizontal launch from the last surveyed ledge. Strands share the
+        // gravitational acceleration, with different initial speeds and drift.
+        static void CreatePlume(Texture mask)
+        {
+            var v=new List<Vector3>();
+            var uv=new List<Vector2>();
+            var tri=new List<int>();
+            var rng=new System.Random(217);
+            float R(float a,float b)=>Mathf.Lerp(a,b,(float)rng.NextDouble());
+            for(int i=0;i<42;i++)
+            {
+                float lane=R(-11,11),speed=R(5.85f,9.45f),width=R(.42f,2.4f);
+                for(int j=0;j<=76;j++)
+                {
+                    float t=j*.1f;
+                    int k=v.Count;
+                    float dx=width*(1+.21f*t);
+                    var p=new Vector3(1429+lane*(1+.005f*t*t),438-4.905f*t*t,-162-speed*t);
+                    v.Add(p-Vector3.right*dx);
+                    v.Add(p+Vector3.right*dx);
+                    uv.Add(new Vector2(-1,t));uv.Add(new Vector2(1,t));
+                    if(j==0) continue;
+                    tri.Add(k-2);tri.Add(k);tri.Add(k+1);
+                    tri.Add(k-2);tri.Add(k+1);tri.Add(k-1);
+                }
+            }
+            // Camera-facing spray clusters are marked by a UV offset.
+            for(int i=0;i<33;i++)
+            {
+                int k=v.Count;
+                var pivot=new Vector3(1429+R(-19,19),R(157,188),-220+R(-18,12));
+                for(int j=0;j<4;j++)
+                {
+                    v.Add(pivot);
+                    uv.Add(new Vector2(4+j%2*2-1,j/2*2-1));
+                }
+                tri.Add(k);tri.Add(k+1);tri.Add(k+2);
+                tri.Add(k+1);tri.Add(k+3);tri.Add(k+2);
+            }
+            var mesh=new Mesh();
+            mesh.SetVertices(v);mesh.SetUVs(0,uv);mesh.SetTriangles(tri,0);
+            var go=new GameObject("Wind and spray");
+            go.AddComponent<MeshFilter>().sharedMesh=Asset(mesh,"Plume.asset");
+            var mat=new Material(Shader.Find("Skykeeper/Plume"));
+            mat.SetTexture("_Catchment",mask);
+            go.AddComponent<MeshRenderer>().sharedMaterial=Asset(mat,"Plume.mat");
         }
     }
 }

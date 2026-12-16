@@ -8,10 +8,64 @@ namespace Skykeeper
     {
         public Transform[] views;
         public float[] fieldsOfView;
+        [System.Serializable] public class Trail
+        {
+            public string id;
+            public Vector3[] points;
+        }
+        public Trail[] trails;
+        int selected=-1;
+        float travelled;
+        float[] cumulative;
         int current;
+
+        public void Follow(int index)
+        {
+            selected=(index+trails.Length)%trails.Length;
+            var pts=trails[selected].points;
+            cumulative=new float[pts.Length];
+            for (int j=1;j<pts.Length;j++) cumulative[j]=cumulative[j-1]+Vector3.Distance(pts[j],pts[j-1]);
+            GetComponent<Camera>().fieldOfView=58;
+            travelled=0;
+            Along(0,true);
+            Debug.Log("RF-03 trail "+trails[selected].id);
+        }
+
+        Vector3 At(float d)
+        {
+            var pts=trails[selected].points;
+            int i=System.Array.BinarySearch(cumulative,d);
+            if(i<0)i=~i;
+            i=Mathf.Clamp(i,1,pts.Length-1);
+            var p=Vector3.Lerp(pts[i-1],pts[i],Mathf.InverseLerp(cumulative[i-1],cumulative[i],d));
+            p.y=Terrain.activeTerrain.SampleHeight(p)+1.65f;
+            return p;
+        }
+
+        public void Along(float metres,bool snap=false)
+        {
+            travelled=Mathf.Clamp(travelled+metres,0,cumulative[cumulative.Length-1]);
+            transform.position=At(travelled);
+            var forward=At(travelled+16)-At(travelled-4);
+            if (forward.sqrMagnitude<.01f) return;
+            var target=Quaternion.LookRotation(forward);
+            transform.rotation=snap?target:Quaternion.Slerp(transform.rotation,target,1-Mathf.Exp(-4*Time.unscaledDeltaTime));
+        }
+
+        int mode;
+        public GameObject plots, trees;
+        void OnDisable() => Shader.SetGlobalFloat("_SurveyMode",0);
+        public void SetMode(int value)
+        {
+            mode = value;
+            if (plots) plots.SetActive(mode == 2);
+            if (trees) trees.SetActive(mode == 0);
+            Shader.SetGlobalFloat("_SurveyMode", mode);
+        }
 
         public void Jump(int index)
         {
+            selected=-1;
             current = (index + views.Length) % views.Length;
             var view = views[current];
             transform.SetPositionAndRotation(view.position, view.rotation);
@@ -28,8 +82,21 @@ namespace Skykeeper
             if (k.digit2Key.wasPressedThisFrame) Jump(16);
             if (k.digit3Key.wasPressedThisFrame) Jump(17);
             if (k.digit4Key.wasPressedThisFrame) Jump(18);
+            if (k.digit5Key.wasPressedThisFrame) Jump(19);
+            if (k.digit6Key.wasPressedThisFrame) Jump(20);
+            if (k.digit7Key.wasPressedThisFrame) Jump(21);
+            if (k.digit8Key.wasPressedThisFrame) Jump(22);
+            if (k.digit9Key.wasPressedThisFrame) Jump(23);
+            if (k.gKey.wasPressedThisFrame) Jump(24);
+            if (k.tabKey.wasPressedThisFrame) SetMode((mode+1)%3);
             if (k.rightArrowKey.wasPressedThisFrame) Jump(current + 1);
             if (k.leftArrowKey.wasPressedThisFrame) Jump(current - 1);
+            if (trails!=null && trails.Length>0)
+            {
+                if (k.pKey.wasPressedThisFrame) { if(selected<0) Follow(0); else selected=-1; }
+                if (k.rightBracketKey.wasPressedThisFrame) Follow(selected+1);
+                if (k.leftBracketKey.wasPressedThisFrame) Follow(selected<0 ? -1 : selected-1);
+            }
             var mouse = Mouse.current;
             if (mouse != null && mouse.rightButton.isPressed)
             {
@@ -38,6 +105,12 @@ namespace Skykeeper
                 transform.rotation = Quaternion.Euler(Mathf.Clamp(Mathf.DeltaAngle(0, e.x) - delta.y, -89, 89), e.y + delta.x, 0);
             }
             int Axis(Key positive, Key negative) => (k[positive].isPressed ? 1 : 0) - (k[negative].isPressed ? 1 : 0);
+            if (selected>=0)
+            {
+                int move=Axis(Key.W,Key.S);
+                if (move!=0) Along(move*(k.shiftKey.isPressed?8:1.5f)*Time.unscaledDeltaTime);
+                return;
+            }
             var movement = transform.forward * Axis(Key.W, Key.S) + transform.right * Axis(Key.D, Key.A)
                 + Vector3.up * Axis(Key.E, Key.Q);
             float speed = k.shiftKey.isPressed ? 420 : k.ctrlKey.isPressed ? 3.6f : 48;

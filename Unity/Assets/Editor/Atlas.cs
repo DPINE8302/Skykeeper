@@ -19,7 +19,7 @@ namespace Skykeeper.Editor
             public Vector3 Position => new Vector3(x, y, z);
         }
         public class Shot { public string id, anchor; public float[] lens, aim; public float verticalFov; }
-        public class Door { public string id, site; public float[] doorXZ; public float y, yawIn; }
+        public class Door { public string id, site; public float[] doorXZ, centre; public float y, yawIn, width, depth, wallHeight; }
         public class Leg { public string start, end, mode; public float speed; }
         public class World
         {
@@ -37,11 +37,11 @@ namespace Skykeeper.Editor
         public Revision revision;
         public Plan production;
 
-        public const int N = 1025;
+        public const int N = 2049;
         public static readonly Vector3 Origin = new Vector3(-4096, 0, -2304);
         public static readonly Vector3 Size = new Vector3(8192, 1600, 4608);
         public static Vector3 Vertex(int x, int z, float elevation) =>
-            Origin + new Vector3(x * 8f, elevation, z * 4.5f);
+            Origin + new Vector3(x * 4f, elevation, z * 2.25f);
 
         public static void Check(bool valid, string message)
         {
@@ -58,9 +58,9 @@ namespace Skykeeper.Editor
             var atlas = (Atlas)reader.ReadObject(input);
             using var revision = File.OpenRead(PathFor("revision.json"));
             atlas.revision = (Revision)new DataContractJsonSerializer(typeof(Revision), settings).ReadObject(revision);
-            Check(atlas.revision.version == "RF-03 watershed 2", "Review terrain revision.");
+            Check(atlas.revision.version == "RF-03 watershed 3", "Review terrain revision.");
             var w = atlas.world;
-            Check(w.version.StartsWith("Refresh 1.2") && w.grid.SequenceEqual(new[] { N, N })
+            Check(w.version.StartsWith("Refresh 1.2") && w.grid.SequenceEqual(new[] { 1025, 1025 })
                 && w.boundsXZ.SequenceEqual(new[] { -4096, -2304, 4096, 2304 })
                 && w.sizeXYZ.SequenceEqual(new[] { 8192, 1600, 4608 }), "Review the new atlas dimensions or version.");
             var ids = w.regions.SelectMany(r => r.ids).ToArray();

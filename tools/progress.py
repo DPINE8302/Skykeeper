@@ -9,13 +9,34 @@ JOBS=json.loads((Path(__file__).resolve().parents[1]/'docs/briefs/index.json').r
 def minute(value):
     return int(datetime.fromisoformat(value.replace('Z','+00:00')).timestamp()//60)*60
 
-def report(text):
+def report(text,key=None,agent=None):
     line=text.strip().split('\n',1)[0].lstrip('*# >')
-    tag=re.match(r'(ACK|BLOCKED|HANDOFF|UPDATE|HOLD|ORDER)\b',line,re.I)
-    if not tag:return '',None
-    name=re.sub(r'^[^A-Za-z]+','',line[tag.end():])
-    owner=next((j['agent'] for j in JOBS if re.match(j['agent']+r'\b',name,re.I)),None)
-    return tag[1].upper(),owner
+    flags=re.I
+    tag=r'(ACK|BLOCKED|HANDOFF|UPDATE|HOLD|ORDER)\b'
+    lead=re.match(tag,line,flags)
+    if lead and lead[1].upper() in ('HOLD','ORDER'):return lead[1].upper(),None
+    if key and agent:
+        sep=r'[\s·:—–*|,-]+'
+        who=re.escape(agent)
+        order=re.escape(key)+r'\b'
+        if re.match(r'SK-\d+\s+candidate stills ready\b',line,flags):
+            return ('UPDATE',agent) if re.match(order,line,flags) else ('',None)
+        named=re.match(who+sep+tag,line,flags)
+        if named:lead=named
+        if re.match(who+sep+order+sep+r'acknowledged\b',line,flags):return 'ACK',agent
+        if not lead:return '',None
+        rest=line[lead.end():].lstrip(' ·:—–*|,-')
+        if re.match(r'SK-\d+\b',rest,flags):
+            if not re.match(order,rest,flags):return '',None
+            rest=rest[len(key):].lstrip(' ·:—–*|,-')
+            if any(a!=agent and re.match(a+r'\b',rest,flags) for a in AGENTS):return '',None
+            return lead[1].upper(),agent
+        if named:return lead[1].upper(),agent
+        if re.match(who+sep+r'SK-\d+\b',rest,flags) and not re.match(who+sep+order,rest,flags):return '',None
+    if not lead:return '',None
+    name=re.sub(r'^[^A-Za-z]+','',line[lead.end():])
+    owner=next((a for a in AGENTS if re.match(a+r'\b',name,flags)),None)
+    return lead[1].upper(),owner
 
 AGENTS=[j['agent'] for j in JOBS]
 CATALOG={a['id']:('Asset',a['name'],a['site']) for a in world.p['assets']}
@@ -66,7 +87,7 @@ def summarize(rows,reviews,time):
         latest=''
         received=False
         for event in sorted(r['events'],key=lambda e:e['id']):
-            kind,owner=report(event['text'])
+            kind,owner=report(event['text'],key,agent)
             if kind in ('ORDER','HOLD'):
                 ack=False
                 latest=kind
@@ -107,8 +128,7 @@ def summarize(rows,reviews,time):
     for agent in AGENTS:
         group=[o for o in orders if o['agent']==agent]
         active=[o for o in group if o['state'] not in ('Closed','Reviewed')]
-        working=[o for o in active if o['state'] in ('Building','Acknowledged','Blocked','On hold')]
-        focus=(working or active or group)[-1]
+        focus=(active or group)[-1]
         own=[dict(id=k,built=done,approved=k in approved) for k,(o,done) in current.items() if o['agent']==agent]
         events=signals[agent]
         lanes.append(dict(focus,signals=sorted(events),firstSignal=min(events,default=0),lastSignal=max(events,default=0),parts=[it['built'] for it in own],ids=[it['id'] for it in own],

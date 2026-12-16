@@ -1,4 +1,4 @@
-<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Skykeeper · Master blueprint · 1.2</title>
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><link rel="icon" href="preview/Continent.png.jpg"><title>Skykeeper · Watershed 9</title>
 <script>
 const appearance = matchMedia('(prefers-color-scheme: dark)')
 let themeChoice
@@ -20,7 +20,7 @@ appearance.addEventListener('change',applyTheme)
 nav{gap:clamp(10px,1.5vw,25px)}nav a:first-child{display:flex;align-items:center;gap:10px}nav a:first-child span{font:11px system-ui;letter-spacing:1px;color:#add1ce}nav button{padding:6px 12px;white-space:nowrap}nav a:hover,.jump a:hover{color:white}.jump{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;margin:18px 0 22px}.jump a{text-decoration:none;font-size:14px}.jump a b{font:23px Georgia;color:var(--g);margin-right:5px}.jump a:last-child{margin-left:auto}.chapter{font:italic 17px Georgia;color:#d6e5dc}#atlas{padding-top:32px}#atlas h1{margin-bottom:10px}#desk .box a,#detail a{display:inline-block;margin-right:12px}#desk .box h3{margin:5px 0 12px}#findBox{max-width:760px;margin:10vh auto;padding:24px;border-radius:6px}#finder{display:flex;align-items:center;gap:8px}#needle{flex:1;min-width:0;border:1px solid #4e6c70;padding:14px;background:#122f3a;color:white;font-size:17px}#matches{max-height:53vh;overflow:auto;margin-top:10px}#matches button{display:flex;width:100%;gap:12px;text-align:left;align-items:center;padding:13px;justify-content:space-between}#matches button span{font-size:12px;opacity:.85}#matches button+button{margin-top:4px}#matches button:focus{background:#f2d59b;color:#102333}#handoff{background:#14313c;padding:clamp(14px,2.5vw,36px);margin-top:22px}#handoff button.primary{background:var(--g);color:#182b34;font-weight:600}#handoff button:disabled{opacity:.6}#desk{padding-top:34px}.crumbs{display:flex;gap:15px;font-size:14px;flex-wrap:wrap;margin:14px 0}.crumbs button{padding:5px 9px}#desk table{min-width:710px}#roles table{min-width:670px}.hero aside{align-self:start}.hero aside p{font-size:15px}#roleGrid{margin:20px 0}#roleGrid a{white-space:nowrap}#production,#towns,#tech,#catalog{scroll-margin-top:10px}
 @media(max-width:820px){nav a:first-child{margin:0}nav{gap:14px}.jump a:last-child{margin:0}nav a:first-child span{display:none}nav button{position:sticky;left:0}#findBox{padding:12px}.jump{gap:6px 15px}#atlas h1{font-size:38px}}
 </style>
-<link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="hub.css?v=ring3"><link rel=stylesheet href="unified.css?v=desk4"><nav aria-label="Main"><a href="#atlas" class=wordmark>Skykeeper</a><div id=primary></div><button id=openFind>Find &nbsp; ⌘ K</button><button id="theme" aria-label="Switch appearance"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path class="moon" d="M21 13A9 9 0 1 1 11 3a7.5 7.5 0 0 0 10 10Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></g></svg></button><button id=more aria-expanded=false aria-controls=sections>Menu</button><div id=sections></div></nav>
+<link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="hub.css?v=ring3"><link rel=stylesheet href="unified.css?v=desk4"><link rel="stylesheet" href="watershed.css?v=w9"><nav aria-label="Main"><a href="#atlas" class=wordmark>Skykeeper</a><div id=primary></div><button id=openFind>Find &nbsp; ⌘ K</button><button id="theme" aria-label="Switch appearance"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path class="moon" d="M21 13A9 9 0 1 1 11 3a7.5 7.5 0 0 0 10 10Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></g></svg></button><button id=more aria-expanded=false aria-controls=sections>Menu</button><div id=sections></div></nav>
 <script>
 applyTheme()
 document.getElementById('theme').onclick=()=>{
@@ -42,10 +42,12 @@ document.getElementById('theme').onclick=()=>{
 </div></div></div>
 <dialog id="hubConfirm"><h3 id="confirmTitle"></h3><pre id="confirmBody"></pre><div class="hubLine"><button id="cancelHub">Cancel</button><button class="hubPrimary" id="sendHub">Confirm</button></div></dialog>
 
-<main><div id=localLinks></div><p id=loading role=status>Loading atlas and terrain…</p><section id="atlas"><small>Refresh Edition · World atlas 1.2</small>
-<h1>The Wounded Continent</h1><p>Follow the river from Crown Everlight through the rift to Lantern’s fields.</p>
-<div class="row"><button class=on onclick="mode(0)" id=m0>Map</button><button onclick="mode(1)" id=m1>Elevation</button><button onclick="mode(2)" id=m2>Contours</button><button onclick="mode(3)" id=m3>Water</button><label><input type=checkbox id=route> Route</label><label><input type=checkbox id=all> All sites</label><label><input type=checkbox id=hide> Hide pins</label><select class=tag id=pick aria-label="Jump to site"></select></div>
-<div class=hero><div><div id=map><canvas id=paper width=1800 height=1013></canvas><div id=pins></div></div><div id=read>Move over the map to inspect the proposed terrain. Select a site to see its views.</div><div id=legend class=thin></div></div><aside id=detail></aside></div>
+<main><div id=localLinks></div><p id=loading role=status>Loading atlas and terrain…</p><section id="atlas"><small>Current terrain · Watershed 9</small>
+<div class="ws-lead"><div><h1>The Wounded Continent</h1><p>Trace the meltwater from the Crown past the Fracture to Lantern’s fields.</p></div>
+<a href="#terrain" class="ws-enter"><img src="watershed/w9/52.webp" width="1600" height="900" alt=""><span>Watershed 9<b>Explore Unity views →</b></span></a></div>
+<div class="ws-shortcuts"><a href="#slopes">Compare slopes</a><a href="#river">952 river sections</a><a href="#tiles">144 tiles</a><a href="#survey">Survey data</a></div>
+<div class="row"><button class=on onclick="mode(1)" id=m1>Elevation</button><button onclick="mode(2)" id=m2>Contours</button><button onclick="mode(3)" id=m3>Water</button><button onclick="mode(0)" id=m0>Artwork</button><label><input type=checkbox id=route> Route</label><label><input type=checkbox id=all> All sites</label><label><input type=checkbox id=hide> Hide pins</label><select class=tag id=pick aria-label="Jump to site"></select></div>
+<div class=hero><div><div id=map><canvas id=paper width=1800 height=1013></canvas><div id=pins></div></div><div id=read>Point or tap to read Watershed 9 elevations. Select a site to see its views.</div><div id=legend class=thin></div></div><aside id=detail></aside></div>
 <div class=jump><a href="#desk"><b>39</b> sites</a><a href="#towns"><b>96</b> buildings</a><a href="#production"><b>25</b> artist sheets</a><a href="#catalog"><b>492</b> parts</a><a href="#materials"><b>42</b> materials</a><a href="#handoff">Developer pack ↓</a></div><details class=mapNotes><summary>Reading the plan</summary><p class=thin>The illustration governs the regional arrangement. Pins register proposed sites to its visible features. The drawing compresses depth and exaggerates monuments. All metric values, routes, shot positions and encounter designs are working proposals.</p></details>
 </section>
 <style>
@@ -103,12 +105,12 @@ document.getElementById('theme').onclick=()=>{
 <p><b>Review standard</b> · Use Sky for atmosphere and flight, Journey for framing and pacing, Jusant for vertical route studies and Kena as an aspirational finish. Keep the designs original. Approve visuals from Unity URP on macOS first. PC support is a later target. Judge gameplay from live input and use frame captures for performance decisions.</p></details>
 <h3>District directory</h3><p>Start at a location, follow its route and open any door in its register. The same IDs appear in the plan, scene reference and export files.</p><div class=scroll id=districtIndex></div>
 <h3>Work areas</h3><p>These responsibilities are proposed. No worker assignment is implied. The six production labels below identify disciplines in the existing asset records. One integration owner reviews shared changes.</p><div class=grid id=roleGrid></div>
-<div id=handoff><small>Offline handoff &nbsp; / &nbsp; Edition 1.2</small><h3>Take the work into production</h3>
-<p>Share the site link for interactive review. For authoring, choose a ZIP below. Both include the terrain, coordinates, shot list, route, material and asset schedules, all 96 building shells, and editable vector plans. The full pack also includes 44 original PNGs. Stay online while the browser collects the artwork (123 MiB).</p>
+<div id=handoff><small>Developer downloads &nbsp; / &nbsp; Watershed 9</small><h3>Take the work into production</h3>
+<p><a href="#survey">Open the latest Watershed 9 export and surveys →</a> Both ZIP files include the four current terrain grids, survey reports, coordinates, shot list, route, material and asset schedules, all 96 building shells, and editable vector plans. The full pack also includes the original reference paintings. Keep the tab open while it collects the artwork.</p>
 <div class=row><button class=primary id=allkit>Full developer pack ↓</button><button id=compact>Data and geometry only ↓</button><button id=masterjson>Combined JSON ↓</button></div><div role=status id=progress class=ax></div>
 <p class=thin><b>Checked at plan level</b> · 96 distinct floor and entrance arrangements, 316 rooms and 39 atlas points. The 492 entries describe intended parts. The 25 art sheets illustrate families. The shells have open doorways and no furnishings. Verify terrain clearance, collisions, camera movement and performance in Unity.</p>
 <div class=crumbs><a href="#tech">Individual terrain exports</a><a href="#production">Separate registers</a><a href="#assembly">Coordinate and mesh rules</a><a href="#roles">Review ownership</a></div></div></section>
-<section id=production><small>Production library &nbsp; / &nbsp; Revision 1.2</small><h2>From region to room</h2>
+<section id=production><small>Production library &nbsp; / &nbsp; Watershed 9</small><h2>From region to room</h2>
 <p>Start with a visual family. Open the district to choose a parcel, inspect the door and download its shell. The parts register and the building schedule use separate IDs. Each row is a design request. Meshes, materials and scripts still require production.</p>
 <div class=row><button id=fulljson>↓ Production JSON</button><button id=partsCSV>↓ Asset CSV</button><button id=buildCSV>↓ Building CSV</button><button id=matCSV>↓ Material CSV</button><button id=allobj>↓ All 96 shells · OBJ</button><a href="#assembly">Assembly instructions →</a></div>
 <div class=studio><div id=boardhero></div><div><small id=boardcode></small><h3 id=boardtitle></h3><p id=boardtxt></p><button id=saveboard>↓ Full sheet</button> <button id=linked>Open district</button><p class=thin>Read each row left to right. Object scale resets per vignette. Match hue and silhouette here, then fit against the plan and the player. Use the original player views for the saffron jacket, teal sash and charcoal trousers. Keep the split sun for civic and optical functions.</p><a href="#places">Original environment views →</a></div></div><div class=folio id=folio></div><div id=families style="scroll-margin-top:80px;margin-top:52px"><small>14 illustrated studies · 41 families</small><h2>Model families</h2><div class=studio><div id=familypic></div><div><select id=platePick aria-label="Choose a model family"></select><h3 id=familyName></h3><p>These studies show the visual vocabulary for three related kits at a time. Use the family buttons below to open their numbered briefs. The illustrations vary in order and include optional forms. Match an asset by function and ID, never by its position on the sheet.</p><div class=row id=familynav></div><button id=savefamily>↓ Save study</button><p class=thin>Keep only the forms listed in the register. Ignore decorative symbols, devices or extra characters that fall outside the regional design. Use the landmark shapes and hues. Character work belongs to Win separately.</p></div></div></div>
@@ -139,8 +141,93 @@ for each opening and street door:
     connect room centres with navigation links only after clearance testing</pre>
 <p>Local OBJ exports put the front left at zero. District and world OBJ exports use absolute X, Y and Z with Y up, in metres. Import as numerical XYZ and verify the door position before axis conversion. Each named object is a greybox with no roof, UVs, materials or runtime components. The kit quantities describe the floor and outer shell plus feature allowances. Add roof cuts, corner overlaps, partitions, fixtures and dressing in the art pass.</p></details>
 <details><summary>Production sequence and remaining acceptance tests</summary><p><b>First pass</b> · IRIS builds the common bay, door, stair and roof junction. ATLAS checks approaches and grade at L1, B1 and R4. FORGE supplies door state, triggers, device pivots and recovery. AETHER tests stone, brass and water in direct light and shade. MUSE places optional clues away from mandatory controls. CORE tests streaming with the door open.</p><p><b>Second pass</b> · Check every door both ways in Play Mode. Include a paused reload inside, a moving camera, backtracking, furnishing collisions and regional unload. Check deck supports, undersides, lift volumes and cable clearance. Compare each elevation to both reference angles. Give all placement changes a revision number.</p><p><b>Content boundary</b> · The register covers proposed visual production parts. Author animation clips, effects timing, interaction code, score, ambience, text, UI, localization, accessible input prompts and platform QA as separate work orders. The asset count excludes those tasks. Triangle values are starting LOD budgets, subject to profiling.</p></details></section>
-<section id=terrain><small>01 &nbsp; / &nbsp; Geography</small><h2>From ice to orchard</h2>
-<div class=grid><div><h3>The former watershed</h3><p>Before the Fracture the northeast glacier fed a continuous valley. A failed attempt to hold daylight at Everlight opened a deep internal rift across that valley. Keep unbroken ground around both ends. Roads may fail where the land survives.</p><p>The upper river drops beside the blue arch. A proposed subterranean drain carries water away from the plunge pool. Separate hillslope springs feed the lower farmland. Keep the two lakes in their own basins.</p></div><div><h3>Vertical section</h3><p>Select a transect. The horizontal axis measures plan distance. The vertical scale is exaggerated. Gold dots mark the proposed walking surface at each named end. A buried dot marks a second level.</p><select id=sectionPick aria-label="Terrain profile"><option>K4 → R4 · Capital to arch</option><option>R2 → R5 · Rim to chamber</option><option>S4 → L4 · Plateau to lighthouse</option><option>B3 → M3 · Lake to lake</option></select></div></div>
+<section id="terrain" class="ws" hidden>
+<small>Watershed 9 &nbsp; / &nbsp; Unity Play Mode</small>
+<div class="ws-row"><h2 id="frameName">The Divide</h2>
+<div class="ws-controls"><button id="framePrev" aria-label="Previous view">←</button><select id="framePick" aria-label="Unity viewpoint"></select><button id="frameNext" aria-label="Next view">→</button></div></div>
+<div class="ws-split">
+<div><div class="ws-image"><a id="frameLink" target="_blank" rel="noopener"><img width="1600" height="900" id="frameImage" alt="Unity terrain"></a><span id="frameTag"></span></div>
+<div class="ws-row ws-note"><span id="frameNumber"></span><a id="frameSave" download>Save full view ↓</a></div></div>
+<aside><h3>Terrain layers</h3><div id="frameModes" class="ws-buttons"></div>
+<p id="frameNote"></p><a id="frameCut" hidden>Inspect this river section →</a>
+<div class="ws-thumbs" id="frameChoices"></div>
+</aside></div>
+<p class="thin">These views come from the Unity terrain study. The blocks mark future buildings. Select a view to open it at 1600 × 900.</p>
+<h3>Art direction</h3><p>Five original paintings guide the landscape, from the cloud cliffs to the icefields.</p>
+<div class="ws-art">
+<a href="art/Regions.png" target="_blank" rel="noopener"><img loading="lazy" src="preview/Regions.png.jpg" alt="">Six destinations</a>
+<a href="watershed/cloud-cliffs.png" target="_blank" rel="noopener"><img loading="lazy" src="watershed/cloud-cliffs.webp" alt="">Cloud cliffs</a>
+<a href="art/Arrival.png" target="_blank" rel="noopener"><img loading="lazy" src="preview/Arrival.png.jpg" alt="">Orchard approach</a>
+<a href="art/Journey.png" target="_blank" rel="noopener"><img loading="lazy" src="preview/Journey.png.jpg" alt="">Journey</a>
+<a href="art/01-Golden-Age.png" target="_blank" rel="noopener"><img loading="lazy" src="preview/01-Golden-Age.png.jpg" alt="">The former watershed</a>
+</div></section>
+
+<section id="slopes" class="ws" hidden>
+<small>Watershed 9 &nbsp; / &nbsp; 5,046,352 terrain faces</small>
+<div class="ws-row"><h2>Compare slopes</h2>
+<div class="ws-buttons" id="slopeModes"><button data-mode="9">Watershed 9</button><button data-mode="split">Split</button><button data-mode="8">Watershed 8</button></div></div>
+<div class="ws-split">
+<div>
+<div id="slopeStage"><canvas id="slopeMap" width="2048" height="1152" aria-label="Steepest ground face in each cell. Use Tiles for sector measurements."></canvas>
+<span id="slopeDot"></span><span id="slopeLabel"></span></div>
+<input id="slopeSplit" type="range" min="0" max="100" value="50" aria-label="Move comparison divider" hidden>
+<div class="ws-row ws-note"><div id="slopeKey"></div><div class="ws-buttons"><button id="slopeZoom" aria-pressed="false">8× detail</button><button id="slopeGrid" aria-pressed="true">Grid</button></div></div>
+<div class="ws-row ws-point"><span id="slopeRead" aria-live="polite"></span><a id="slopeTile">Inspect tile →</a></div>
+</div>
+<aside><h3 id="slopeVersion">Watershed 9</h3>
+<div class="ws-numbers" id="slopeNumbers"></div>
+<p>Tap a point to pin the steeper face of that cell. Choose 8× detail to inspect it up close. Split puts Watershed 8 on the left and 9 on the right.</p>
+<a href="#terrain-63">See the eastern shoulder →</a><br><a href="#terrain-67">Inspect the gorge →</a></aside></div>
+<h3>Where the cliffs remain</h3>
+<p>Outside the Fracture, all 988 cells that exceeded 60° now fall below that threshold. In the gorge, spreading the folds across a wider wall raised the count above 60° from 15,116 to 18,885. The steepest face there reaches 86.98°. The marked walks avoid those walls.</p>
+<div class="ws-links"><a href="watershed/faces.csv" download>Faces by tile ↓</a><a href="watershed/GroundSurvey.csv" download>Ground checks ↓</a><a href="#survey">All surveys →</a></div>
+</section>
+
+<section id="river" class="ws" hidden>
+<small>Watershed 9 &nbsp; / &nbsp; 952 cross sections</small>
+<div class="ws-row"><h2>From ice to orchard</h2>
+<div class="ws-controls"><button id="cutPrev" aria-label="Previous section">←</button><select id="cutPick" aria-label="River reach"></select><button id="cutNext" aria-label="Next section">→</button></div></div>
+<div class="ws-split">
+<div><div class="ws-plot">
+<div class="ws-row"><strong id="cutWhere"></strong><a id="cutTile"></a></div>
+<div class="ws-numbers" id="cutStats"></div>
+<svg id="cutChart" viewBox="0 0 960 282" role="img" aria-label="Riverbed and water surface in metres, facing downstream"></svg>
+<div class="ws-row"><span id="cutDeep"></span><span id="cutXZ"></span></div>
+</div>
+<input type="range" min="0" max="951" value="653" id="cutRange" aria-label="Position along the river survey">
+<div class="ws-row ws-note"><span>Ice basin → inlet</span><span>Mill stream · falls branch</span></div></div>
+<aside><h3>Along the river</h3>
+<div id="cutLocator"><canvas width="768" height="432" id="cutPlan" aria-label="Selected river section on the continent"></canvas><span id="cutDot"></span></div>
+<p>Tap the map or drag the slider to follow the channel. The view faces downstream, with 14 m of ground beyond each bank. The vertical scale changes with the cut.</p>
+<a id="cutView">View in Unity →</a></aside></div>
+<p>Each section samples the same triangles as the Unity terrain. Water levels follow the authored channel. Foam and ripples are visual effects.</p>
+<div class="ws-links"><a href="watershed/river_sections.csv" download>All sections ↓</a><a href="#terrain-559">See the exposed bed →</a><a href="#terrain-58">Explore the branching inlet →</a></div>
+</section>
+
+<section id="tiles" class="ws" hidden>
+<small>Watershed 9 &nbsp; / &nbsp; 16 × 9 grid</small>
+<div class="ws-row"><h2>Tile register</h2><select id="tilePick" aria-label="Choose tile"></select></div>
+<div class="ws-split">
+<div><div class="ws-grid"><canvas id="tilePlan" width="1536" height="864" aria-hidden="true"></canvas><div id="tileGrid"></div></div>
+<div class="ws-row ws-note"><span>North up · 512 m squares · 121 land tiles</span><a href="#terrain-525">Open Unity grid →</a></div></div>
+<aside id="tileData" aria-live="polite"></aside></div>
+<div class="ws-links"><a href="watershed/tiles.csv" download>144 tiles ↓</a><a href="watershed/parcels.csv" download>96 building sites ↓</a><a href="#slopes">Check slopes →</a></div>
+</section>
+
+<section id="survey" class="ws" hidden>
+<small>RF-03 &nbsp; / &nbsp; Unity 6000.7.0f1 · Metal</small>
+<h2>Watershed 9 surveys</h2>
+<div class="ws-numbers ws-total"><div><b>22.71 km²</b>Continuous land</div><div><b>22,708,484</b>Metre centres checked</div><div><b>180,508</b>Border probes</div><div><b>1.19 mm</b>Largest ground error</div></div>
+<p>The saved Unity collider returned a contact at every sampled land point. All 13,016 exposed edges meet a cliff strip. The metre checks sample terrain with 4 × 2.25 m spacing. Visual quality and walkability off the tested paths still need review.</p>
+<div id="wsFiles"></div>
+<h3>Walking and access</h3>
+<p>Across 25 walks totalling 11.91 km, the steepest measured grade was 12.7°. The survey checked three approaches to each of 90 ground entrances. Seven links still need bridges or decks. Four piers, two underground sites and the R3–R4 stair alignment need separate geometry.</p>
+<details><summary>See all 25 tested walks</summary><div id="wsWalks" class="scroll"></div></details>
+<h3>Current Unity project</h3>
+<p>The study uses the original site IDs and a 2049 × 2049 height grid. The Unity project generates the scene from the four source grids. Use the <a href="#tech">current Unity files</a> or get a <a href="#handoff">developer pack</a>.</p>
+<div id="wsSources" class="ws-links"></div><div id="wsGrids" class="ws-links"></div>
+<h3>Cross-island profiles</h3>
+<div class=grid><div><h3>The former watershed</h3><p>Before the Fracture the northeast glacier fed a continuous valley. A failed attempt to hold daylight at Everlight opened a deep internal rift across that valley. Keep unbroken ground around both ends. Roads may fail where the land survives.</p><p>The upper river drops beside the blue arch. A proposed subterranean drain carries water away from the plunge pool. The main channel now bends west into the farmland. Both town lakes have separate basins.</p></div><div><h3>Vertical section</h3><p>Select a transect. The horizontal axis measures plan distance. The vertical scale is exaggerated. Gold dots mark the proposed walking surface at each named end. A buried dot marks a second level.</p><select id=sectionPick aria-label="Terrain profile"><option>K4 → R4 · Capital to arch</option><option>R2 → R5 · Rim to chamber</option><option>S4 → L4 · Plateau to lighthouse</option><option>B3 → M3 · Lake to lake</option></select></div></div>
 <canvas width=1300 height=250 id=profile></canvas><p class=thin id=profileText></p>
 <div class=three><div class=box><small>Surface</small><p>Fit the orchard and quay routes first. Keep open sightlines to the lighthouse and bell. Let forests occupy the wetter central slopes. Keep the exposed mirror plateau free of tall canopy.</p></div><div class=box><small>Cliff</small><p>Change from high meadow to fractured limestone at the lip. Use broken aqueduct spans as scale cues. Wrap the path behind buttresses to earn each reveal of the arch. Add mesh ledges and catch platforms.</p></div><div class=box><small>Below</small><p>Carry the lapis arch into a covered gallery. Turn away from the falls toward the reflector. The lower route returns by inclined lift behind the cliff. Keep overhead terrain intact above the chamber.</p></div></div></section>
 <section id=places><small>02 &nbsp; / &nbsp; Location register</small><h2>Six approaches and the descent</h2><p>Open any image for the full-resolution original. Each shot lists a proposed lens position and look target in Unity X, Y, Z metres. Frame the landmarks first, then tune the camera in a playable scene.</p><div class=row id=pairs></div></section><div id=regions></div>
@@ -154,12 +241,12 @@ for each opening and street door:
 <h3>Route ledger</h3><p id=timing></p><details><summary>Open movement estimates and grade changes</summary><div id=legs class=scroll></div></details>
 <div class=grid><div><h3>Controls to prototype</h3><p>WASD or left stick moves and steers. Mouse or right stick orbits. Space or south button jumps, then deploys the glider. E or west button operates, boards or releases. At a device, move horizontally to turn and vertically to tilt. Esc or Menu pauses.</p></div><div><h3>Camera and sound</h3><p>Begin at 52° vertical field of view. Keep the player offset from the target. Ease toward wider framing during flight. Offer reduced motion, remapping, hold toggles, captions and high-contrast cues. Pair light changes with motion and sound. Keep the central motif recognizable across six arrangements.</p></div></div>
 <details><summary>Earlier visual references · opening, story and Golden Age</summary><div class=grid id=early></div></details></section>
-<section id=tech><small>04 &nbsp; / &nbsp; Unity URP</small><h2>Terrain and scene data</h2><p>Use the exports for an isolated scale study. Keep the original illustration as the visual reference. The procedural relief is a first interpretation of that painting and has no measured survey data.</p>
+<section id=tech><small>04 &nbsp; / &nbsp; Unity URP</small><h2>Terrain and scene data</h2><p><a href="#survey">Watershed 9 · Unity source, current grids and survey downloads →</a></p><h3>Watershed 9</h3><p>Use these four grids together for terrain, water and placement. The original paintings guide art direction. The current Unity survey determines ground heights.</p>
 <div class=row id=downloads></div>
-<div class=grid><div><h3>Coordinate contract</h3><p>One unit equals one metre. +X east, +Z north, +Y up. The origin is the centre of the padded terrain at its base. The southwest corner sits at (−4096, 0, −2304). Place a 1025 × 1025 terrain there with size (8192, 1600, 4608). Samples are 8 m apart east–west and 4.5 m north–south.</p><p>The image is a nominal 8000 m wide overlay anchored northwest, with spare space east and south. For normalized picture coordinates (u, v) measured from top left, X = 8000u − 4096 and Z = 2304 − 8000v × 941/1672. The data file uses the same plane in units of 8 m. Lens positions are free camera proposals, not a calibrated projection.</p></div>
-<div><h3>Three raster layers</h3><p><b>Relief.raw</b> · Headerless 16-bit little-endian elevations. First row south, first column west. Decode as sample × 1600 / 65535. Outside ground is zero. Mask edges before judging slopes.</p><p><b>Land.u8</b> · One byte per vertex, 1 on land. For a temporary cutout keep a cell only if all four corners are land. Add rock skirts and an underside for flight. A vertex mask needs conversion to a cell grid.</p><p><b>Water.raw</b> · Same encoding as relief. Zero is dry. Lake levels are 364 m at Bellwake and 402 m at Moonreach. Water strips guide placement. Sculpt channels, local irrigation, falls and underground drainage separately. This is not a flow simulation.</p></div></div>
+<div class=grid><div><h3>Coordinate contract</h3><p>One unit equals one metre. +X east, +Z north, +Y up. The origin is the centre of the padded terrain at its base. The southwest corner sits at (−4096, 0, −2304). Place a 2049 × 2049 terrain there with size (8192, 1600, 4608). Samples are 4 m apart east–west and 2.25 m north–south.</p><p>The image is a nominal 8000 m wide overlay anchored northwest, with spare space east and south. For normalized picture coordinates (u, v) measured from top left, X = 8000u − 4096 and Z = 2304 − 8000v × 941/1672. The data file uses the same plane in units of 8 m. Lens positions are free camera proposals, not a calibrated projection.</p></div>
+<div><h3>Four raster layers</h3><p><b>Relief.raw</b> · Headerless 16-bit little-endian elevations. First row south, first column west. Decode as sample × 1600 / 65535. Outside ground is zero. Mask edges before judging slopes.</p><p><b>Land.u8</b> · One byte per vertex, 1 on land. For a temporary cutout keep a cell only if all four corners are land. Add rock skirts and an underside for flight. A vertex mask needs conversion to a cell grid.</p><p><b>Water.raw</b> · Same encoding as relief. Use quads with four nonzero stages and clip the parts below ground. Bellwake sits at 364 m and Moonreach at 402 m. The surface is fixed.</p><p><b>Ground.rgb</b> · Three bytes per vertex for parcel, drainage and bank weights.</p></div></div>
 <details open><summary>Unity C# example · load into a new empty TerrainData</summary><pre>static void LoadStudy(UnityEngine.TerrainData td, byte[] raw) {
-    const int n = 1025;
+    const int n = 2049;
     if (raw.Length != 2*n*n) throw new System.ArgumentException("Unexpected grid");
     td.heightmapResolution = n;
     td.size = new UnityEngine.Vector3(8192, 1600, 4608);
@@ -171,13 +258,13 @@ for each opening and street door:
         }
     td.SetHeights(0,0,h);
 }</pre></details>
-<p>For a north check, sample the Sunspire prism site at X −816, Z +1672. Expect about 723 m. At the lighthouse expect 355 m. Use a separate mesh and colliders at R4–R5. Cut only the entrance where required. The chamber floor sits at Y 180 m, about 199 m below the terrain at R5.</p>
+<p>For a north check, sample the Sunspire prism site at X −816, Z +1672. Expect about 723 m. At the lighthouse expect 355 m. Use a separate mesh and colliders at R4–R5. Cut only the entrance where required. The chamber floor sits at Y 180 m, about 309 m below the terrain at R5.</p>
 <details><summary>Checksums and reference sources</summary><pre id=hashes></pre><p>Unity 6 documentation covers <a href="https://docs.unity3d.com/6000.0/Documentation/Manual/terrain-Heightmaps.html">RAW terrain import</a>, <a href="https://docs.unity3d.com/6000.0/Documentation/ScriptReference/TerrainData.SetHeights.html">normalized height arrays</a> and <a href="https://docs.unity3d.com/6000.0/Documentation/Manual/terrain-PaintHoles.html">cave openings</a>. Confirm the project version and URP package before integration. Natural references include <a href="https://www.nps.gov/yose/learn/nature/geology.htm">Yosemite’s glacial valleys</a> and <a href="https://www.bled.si/en/what-to-see-do/attractions/1/lake-bled/">Lake Bled’s basin</a>.</p></details></section>
 <section id=roles><small>05 &nbsp; / &nbsp; Production</small><h2>Who owns each decision</h2><p>Proposed responsibilities. The creative lead approves geography, story and visual changes. CORE integrates accepted work. Use separate branches and keep the shared site IDs stable across scenes, shots and saves.</p>
 <div class=scroll><table><tr><th>Owner</th><th>Scope</th><th>Evidence for review</th></tr>
 <tr><td>CORE</td><td>Integration, scene loading, save schema, Metal QA</td><td>Fresh boot, save reload, flight crossing and frame capture on target hardware.</td></tr><tr><td>ATLAS</td><td>Relief, shorelines, geology, traversal grades</td><td>One connected mainland, enclosed lakes, measured profiles and walkable paths.</td></tr><tr><td>AETHER</td><td>URP lighting, clouds, fog, water, optical effects</td><td>Same route under local lighting with GPU timings and readable goals.</td></tr><tr><td>IRIS</td><td>Wanderer, architecture, ship and prop kits</td><td>Scale sheet, silhouettes, pivots and tested collision proxies.</td></tr><tr><td>FORGE</td><td>Movement, camera, puzzles and recovery</td><td>Uncut input-driven traversal, failed jump recovery and repeatable puzzle reset.</td></tr><tr><td>MUSE</td><td>Story clues, camera beats, animation, music</td><td>Timed discovery sequence with audio transitions, captions and control handoff.</td></tr></table></div>
 <div class=three><div><h3>01 · Prove the opening</h3><p>In an isolated Unity URP scene, steer out of the storm. Record input through the reveal, check comfort during camera handoff and log target Mac frame times. Treat L4 as a provisional bearing.</p></div><div><h3>02 · Prove travel</h3><p>Keep a coarse continental mesh visible. Load nearby districts additively and preload the destination before flight. Keep the previous district until the next collider and spawn are ready. Test berth recall, aborted glides and save reloads at the cave lift.</p></div><div><h3>03 · Prove the look</h3><p>After flight and water tests, block out L1–L4 and R2–R5. Check the canal and the full descent before detailing the orchard slice. Review engine captures beside L-A and L-B. Profile a 10-minute run on M5 Pro at recorded resolution and quality. Target 60 fps, about 16.67 ms per frame. Report CPU, GPU, peak memory and p95 frame time. No performance result is implied.</p></div></div>
 <p><b>Review rule</b> · Record the site ID, old and new XYZ, supporting playtest and affected shots for each adjustment. If paintings disagree, preserve the continent silhouette and regional order, then test the local composition in Unity. Approve the playable route before repeating its assets across the world.</p></section>
-<footer><a href="#atlas">↑ Return to the continent</a> &nbsp; · &nbsp; Skykeeper Refresh &nbsp; / &nbsp; Master blueprint 1.2</footer></main>
+<footer><a href="#atlas">↑ Return to the continent</a> &nbsp; · &nbsp; Skykeeper Refresh &nbsp; / &nbsp; <a href="#survey">Watershed 9</a></footer></main>
 <dialog id=viewer><div class=row><span id=imgtitle></span><button class=tag id=savepic>Save original</button><button onclick="el('viewer').close()">Close ×</button></div><img id=large alt="Full scene reference" onclick="el('viewer').close()"></dialog>
-<script src="navigation.js"></script><script src="hub.js?v=desk4"></script><script src="studio.js"></script><script src="world.js"></script><script src="load.js"></script></html>
+<script src="navigation.js?v=w9"></script><script src="hub.js?v=desk4"></script><script src="studio.js"></script><script src="world.js"></script><script src="relief.js?v=w9"></script><script src="watershed.js?v=w9"></script><script src="load.js?v=w9"></script></html>

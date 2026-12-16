@@ -5,11 +5,11 @@
 From the repository root:
 
 ```sh
-python3 coordination/building-queue/queue_guard.py validate-status docs/building-queue/status.json
+python3 coordination/building-queue/queue_guard.py validate-status docs/data/building-queue-status.json
 python3 -B -m unittest discover -s tools -p test_building_queue.py -v
 ```
 
-The checked Pages file is `docs/building-queue/status.json` and the existing Atlas workflow remains its only deployment route. Do not add a second endpoint or deployment. A parse/schema/transition failure exits with status 2, without updating any files.
+The checked Pages file is `docs/data/building-queue-status.json` and the existing Atlas workflow remains its only deployment route. Do not add a second endpoint or deployment. A parse/schema/transition failure exits with status 2, without updating any files.
 
 ## Standby and safe manual fallback
 

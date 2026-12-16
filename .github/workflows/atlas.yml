@@ -41,7 +41,7 @@ jobs:
       - name: Export studio sheet order status
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python3 tools/studio_queue.py > docs/building-queue/live.json
+        run: python3 tools/studio_queue.py > docs/data/studio-sheet-live.json
       - name: Collect individual stills without checking out maker code
         env:
           GH_TOKEN: ${{ github.token }}

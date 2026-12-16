@@ -1,6 +1,6 @@
 # Alise building and landmark sheet production
 
-Open the [live sheet desk](https://dpine8302.github.io/Skykeeper/building-queue/). The seven master landmarks each have their own full-resolution studio image and order. Across the remaining sheets there are 100 building rows and 32 smaller landmarks. Four building rows are proposed variants and require placement review. Seven building rows point back to the corresponding master and reuse its verified files.
+Open the [live sheet desk](https://dpine8302.github.io/Skykeeper/#alise). The seven master landmarks each have their own full-resolution studio image and order. Across the remaining sheets there are 100 building rows and 32 smaller landmarks. Four building rows are proposed variants and require placement review. Seven building rows point back to the corresponding master and reuse its verified files.
 
 ## Alise dispatch
 

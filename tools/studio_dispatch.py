@@ -7,7 +7,7 @@ import subprocess
 from studio_queue import ROOT, STATES, WORKERS, gate_state, publish_status, read_github
 
 REPO = "DPINE8302/Skykeeper"
-LIVE = "https://dpine8302.github.io/Skykeeper/building-queue/"
+LIVE = "https://dpine8302.github.io/Skykeeper/#alise"
 
 
 def next_claims(queue, status, now):
@@ -45,7 +45,7 @@ def next_claims(queue, status, now):
 def issue_payload(order, worker):
     bits = [
         f"Sheet: {order['key']}", f"Worker: {worker}", "",
-        LIVE + "#" + order["key"], "",
+        LIVE.replace("#alise", "?sheet="+order["key"]+"#alise"), "",
         "Reservation only while the Building Queue is on HOLD. After workspace readback and explicit production release, open the sheet desk and #9. ACK only after checking the active session, shared capacity, ownership and private OneDrive access.",
         "",
         "- [ ] Worker acknowledged this sheet",
@@ -76,7 +76,7 @@ if __name__ == "__main__":
     p.add_argument("--apply", action="store_true")
     p.add_argument("--seed", action="store_true")
     args = p.parse_args()
-    queue = json.loads((ROOT/"docs/building-queue/queue.json").read_text())
+    queue = json.loads((ROOT/"docs/data/studio-sheet-register.json").read_text())
     issues, held, workspace = read_github()
     status = publish_status(queue["orders"], issues, held or not gate_state(workspace))
     if args.seed:

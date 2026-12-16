@@ -101,7 +101,7 @@ def publish_status(orders, issues, held):
 
 def gate_state(workspace_attested=False):
     """Read the committed readiness ledger. Issue checkboxes cannot open its gates."""
-    intake = json.loads((ROOT / "docs/building-queue/status.json").read_text())["production"]
+    intake = json.loads((ROOT / "docs/data/building-queue-status.json").read_text())["production"]
     gates = intake["gates"]
     return bool(gates["directorSheet"] and gates["directorRelease"] and
                 (gates["workspace"] or workspace_attested))
@@ -121,6 +121,6 @@ def api(path, *flags):
 
 
 if __name__ == "__main__":
-    queue = json.loads((ROOT / "docs/building-queue/queue.json").read_text())
+    queue = json.loads((ROOT / "docs/data/studio-sheet-register.json").read_text())
     issues, held, workspace = read_github()
     print(json.dumps(publish_status(queue["orders"], issues, held or not gate_state(workspace)), separators=(",", ":")))

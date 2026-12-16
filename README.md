@@ -1,6 +1,6 @@
 # Skykeeper Refresh
 
-[Alise building queue and approved studio turnarounds](https://dpine8302.github.io/Skykeeper/building-queue/) · [Execution rules](coordination/STUDIO-SHEETS.md)
+[Alise production board](https://dpine8302.github.io/Skykeeper/#alise) · [Production and recovery runbook](coordination/building-queue/README.md) · The same board carries forward the existing asset inventory and adds the next building stage.
 
 **[World atlas](https://dpine8302.github.io/Skykeeper/#atlas)** · [Unity views](https://dpine8302.github.io/Skykeeper/#terrain) · [Compare slopes](https://dpine8302.github.io/Skykeeper/#slopes) · [River sections](https://dpine8302.github.io/Skykeeper/#river) · [Tiles](https://dpine8302.github.io/Skykeeper/#tiles) · [Surveys and source](https://dpine8302.github.io/Skykeeper/#survey)
 

@@ -683,7 +683,7 @@ def project_status(ledger):
     for slot in SLOTS:
         i, status, phase = owners.get(slot, (None, "NOT_STARTED" if state == "HOLD" else "IDLE", "UNASSIGNED"))
         slots.append({"id": slot, "state": status, "imageId": i, "stage": phase})
-    note = {"HOLD": "Awaiting Director Asset Sheet and workspace.", "READY": "Approved ledger is ready",
+    note = {"HOLD": "Awaiting the Director’s Building Sheet. Preparation continues in the existing Alise workspace.", "READY": "Approved ledger is ready",
             "ACTIVE": "Approved image work is recorded"}[state]
     out = {
         "schemaVersion": SCHEMA, "project": PROJECT, "updatedAt": ledger["updatedAt"],

@@ -24,9 +24,9 @@ Use only after the Director supplies the actual sheet/workspace and releases pro
 - Use a least-privilege authenticated GitHub session or the equivalent connected tool. Verify the repository and main revision before a write. The following public reads are safe and can be run in HOLD; they do not release a worker:
 
     gh api repos/DPINE8302/Skykeeper/git/ref/heads/main --jq '.object.sha'
-    gh api repos/DPINE8302/Skykeeper/contents/docs/building-queue/status.json --jq '.sha'
+    gh api repos/DPINE8302/Skykeeper/contents/docs/data/building-queue-status.json --jq '.sha'
     gh run list --repo DPINE8302/Skykeeper --workflow atlas.yml --limit 3
-    curl --fail --silent --show-error https://dpine8302.github.io/Skykeeper/building-queue/status.json
+    curl --fail --silent --show-error https://dpine8302.github.io/Skykeeper/data/building-queue-status.json
 
 - For an authorized issue, use the exact known number and revision. First GET repos/DPINE8302/Skykeeper/issues/NUMBER; mutate only after confirming it is the intended, active image record. Add/update a unique progress stage marker and verify by GET. Do not use the historical asset tracker issue as a worksheet. If no production issue has been authorized, only the sanitized status branch is appropriate.
 - Before any status refresh, validate the candidate with the repository's queue validator and tests, compare IDs against the official sheet revision, and inspect the public diff. Commit only sanitized status and approved stills. No forced write to main; use a branch and review, check the accepted deployment's head SHA, and open the exact live page and evidence links.
@@ -35,7 +35,7 @@ Use only after the Director supplies the actual sheet/workspace and releases pro
 ## Local, non-mutating command line
 Run from the repository root. Keep all examples or real private ledgers outside Git. Displaying a projection does NOT publish it or start an agent.
 
-    python3 coordination/building-queue/queue_guard.py validate-status docs/building-queue/status.json
+    python3 coordination/building-queue/queue_guard.py validate-status docs/data/building-queue-status.json
     python3 coordination/building-queue/queue_guard.py hold-preview
     python3 coordination/building-queue/queue_guard.py validate-ledger /private/local-ledger.json
     python3 coordination/building-queue/queue_guard.py simulate /private/local-ledger.json /private/event.json --project-status

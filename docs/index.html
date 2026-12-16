@@ -20,7 +20,7 @@ appearance.addEventListener('change',applyTheme)
 nav{gap:clamp(10px,1.5vw,25px)}nav a:first-child{display:flex;align-items:center;gap:10px}nav a:first-child span{font:11px system-ui;letter-spacing:1px;color:#add1ce}nav button{padding:6px 12px;white-space:nowrap}nav a:hover,.jump a:hover{color:white}.jump{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;margin:18px 0 22px}.jump a{text-decoration:none;font-size:14px}.jump a b{font:23px Georgia;color:var(--g);margin-right:5px}.jump a:last-child{margin-left:auto}.chapter{font:italic 17px Georgia;color:#d6e5dc}#atlas{padding-top:32px}#atlas h1{margin-bottom:10px}#desk .box a,#detail a{display:inline-block;margin-right:12px}#desk .box h3{margin:5px 0 12px}#findBox{max-width:760px;margin:10vh auto;padding:24px;border-radius:6px}#finder{display:flex;align-items:center;gap:8px}#needle{flex:1;min-width:0;border:1px solid #4e6c70;padding:14px;background:#122f3a;color:white;font-size:17px}#matches{max-height:53vh;overflow:auto;margin-top:10px}#matches button{display:flex;width:100%;gap:12px;text-align:left;align-items:center;padding:13px;justify-content:space-between}#matches button span{font-size:12px;opacity:.85}#matches button+button{margin-top:4px}#matches button:focus{background:#f2d59b;color:#102333}#handoff{background:#14313c;padding:clamp(14px,2.5vw,36px);margin-top:22px}#handoff button.primary{background:var(--g);color:#182b34;font-weight:600}#handoff button:disabled{opacity:.6}#desk{padding-top:34px}.crumbs{display:flex;gap:15px;font-size:14px;flex-wrap:wrap;margin:14px 0}.crumbs button{padding:5px 9px}#desk table{min-width:710px}#roles table{min-width:670px}.hero aside{align-self:start}.hero aside p{font-size:15px}#roleGrid{margin:20px 0}#roleGrid a{white-space:nowrap}#production,#towns,#tech,#catalog{scroll-margin-top:10px}
 @media(max-width:820px){nav a:first-child{margin:0}nav{gap:14px}.jump a:last-child{margin:0}nav a:first-child span{display:none}nav button{position:sticky;left:0}#findBox{padding:12px}.jump{gap:6px 15px}#atlas h1{font-size:38px}}
 </style>
-<link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="hub.css?v=ring3"><link rel=stylesheet href="unified.css?v=desk4"><link rel="stylesheet" href="watershed.css?v=w9"><nav aria-label="Main"><a href="#atlas" class=wordmark>Skykeeper</a><div id=primary></div><button id=openFind>Find &nbsp; ⌘ K</button><button id="theme" aria-label="Switch appearance"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path class="moon" d="M21 13A9 9 0 1 1 11 3a7.5 7.5 0 0 0 10 10Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></g></svg></button><button id=more aria-expanded=false aria-controls=sections>Menu</button><div id=sections></div></nav>
+<link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="hub.css?v=ring3"><link rel=stylesheet href="unified.css?v=desk4"><link rel="stylesheet" href="watershed.css?v=w9"><link rel="stylesheet" href="building-queue-panel.css"><nav aria-label="Main"><a href="#atlas" class=wordmark>Skykeeper</a><div id=primary></div><button id=openFind>Find &nbsp; ⌘ K</button><button id="theme" aria-label="Switch appearance"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path class="moon" d="M21 13A9 9 0 1 1 11 3a7.5 7.5 0 0 0 10 10Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></g></svg></button><button id=more aria-expanded=false aria-controls=sections>Menu</button><div id=sections></div></nav>
 <script>
 applyTheme()
 document.getElementById('theme').onclick=()=>{
@@ -33,6 +33,50 @@ document.getElementById('theme').onclick=()=>{
 <div id="alise" hidden>
 <div class="hubhead"><div><h1>Alise</h1></div><div><span id="syncInfo" role="status"></span> <button id="syncTeam">Refresh</button></div></div>
 <select aria-label="Workspace or agent" id=workspacePick></select><div id="hubNote"></div><div id="shiftEvidence" hidden></div><div id="hubCounts"></div>
+<section id="bq-overview" aria-labelledby="bq-title" hidden>
+<section class="bq-hero" aria-labelledby="bq-title">
+    <div class="bq-hero-content"><p class="bq-eyebrow">ALISE · BUILDING PRODUCTION</p><h2 id="bq-title">Building Queue</h2><p class="bq-hero-desc">One image per order. Every building in that image is tracked separately and needs an enterable, furnished interior before verification.</p></div>
+    <div class="bq-hold-card" aria-labelledby="bq-phase-title"><p id="bq-phase-title" class="bq-eyebrow">PRODUCTION STATUS</p><p class="bq-phase" id="bq-phase" aria-live="polite">Hold</p><p id="bq-phase-note">Awaiting the Director’s Building Sheet. Preparation continues in the existing Alise workspace.</p><ul id="bq-gates" class="bq-gates"><li>Director Asset Sheet: awaiting</li><li>Existing workspace access: awaiting verification</li><li>Director release: awaiting</li></ul></div>
+  </section>
+  <p id="bq-snapshot" class="bq-snapshot" role="status">Preparation snapshot · No production update published.</p>
+  <noscript><p class="bq-notice">JavaScript is off. The saved page remains on hold; <a href="data/building-queue-status.json">open the raw status snapshot</a> for its latest published values.</p></noscript>
+  <section class="bq-section" aria-labelledby="bq-progress-title">
+    <div class="bq-section-head"><div><p class="bq-eyebrow">01 / VERIFIED OUTPUT</p><h3 id="bq-progress-title">Production counts</h3></div><p>Planned scope and verified work are separate.</p></div>
+    <div id="bq-counts" class="bq-metrics" aria-live="polite">
+      <article class="bq-metric"><p>Sheet images</p><strong>0</strong><small>Total unknown</small></article>
+      <article class="bq-metric"><p>Buildings</p><strong>0</strong><small>Total unknown</small></article>
+      <article class="bq-metric"><p>Rooms</p><strong>0</strong><small>Total unknown</small></article>
+      <article class="bq-metric"><p>Renders</p><strong>0</strong><small>Verified only</small></article>
+    </div>
+    <aside class="bq-landmark" aria-labelledby="bq-landmark-title"><div class="bq-landmark-icon" aria-hidden="true">✦</div><div><h4 id="bq-landmark-title">Master landmarks</h4><p id="bq-landmark-detail">7 intended · 0 verified. Separate from ordinary building and room totals.</p></div></aside>
+  </section>
+  <section class="bq-section" aria-labelledby="bq-slots-title">
+    <div class="bq-section-head"><div><p class="bq-eyebrow">02 / IMAGE SLOTS</p><h3 id="bq-slots-title">Six production slots</h3></div><p>These slot labels do not start agents.</p></div>
+    <ul id="bq-slots" class="bq-slots">
+      <li><strong>SLOT-01</strong><span>Not started</span><small>No image assigned</small></li><li><strong>SLOT-02</strong><span>Not started</span><small>No image assigned</small></li><li><strong>SLOT-03</strong><span>Not started</span><small>No image assigned</small></li>
+      <li><strong>SLOT-04</strong><span>Not started</span><small>No image assigned</small></li><li><strong>SLOT-05</strong><span>Not started</span><small>No image assigned</small></li><li><strong>SLOT-06</strong><span>Not started</span><small>No image assigned</small></li>
+    </ul>
+  </section>
+  <section class="bq-section" aria-labelledby="bq-queue-title">
+    <div class="bq-section-head"><div><p class="bq-eyebrow">03 / DIRECTOR IMAGE ORDERS</p><h3 id="bq-queue-title">Image queue</h3></div><p>Rooms are checked within each building, not assigned as separate orders.</p></div>
+    <div id="bq-filters" class="bq-filters" aria-label="Filter image orders" hidden>
+      <button type="button" data-filter="all" aria-pressed="true">All images</button>
+      <button type="button" data-filter="BUILDINGS" aria-pressed="false">Building images</button>
+      <button type="button" data-filter="MASTER_LANDMARK" aria-pressed="false">Master landmarks</button>
+    </div>
+    <div id="bq-queue-list" class="bq-queue-list" aria-live="polite"><div class="bq-empty"><h4>No images queued</h4><p>Image and building IDs will appear after the Director submits the Building Sheet and releases the queue.</p></div></div>
+  </section>
+  <section class="bq-section bq-oversight" aria-labelledby="bq-checks-title">
+    <div class="bq-section-head"><div><p class="bq-eyebrow">04 / OVERSIGHT</p><h3 id="bq-checks-title">QA, storage &amp; failures</h3></div><p>Last published checks, not live monitoring.</p></div>
+    <div class="bq-health">
+      <article class="bq-health-card"><h4>Quality review</h4><p id="bq-qa-status">Not started</p><ul id="bq-qa-flags" class="bq-notes" hidden></ul><p class="bq-muted">Checks include source match, entry, furnished rooms and verified delivery.</p></article>
+      <article class="bq-health-card"><h4>Storage</h4><p id="bq-storage-status">Not checked</p><p id="bq-storage-detail" class="bq-muted">No published storage measurement.</p></article>
+      <article class="bq-health-card"><h4>Failures</h4><p id="bq-failure-status">None recorded</p><ul id="bq-failure-list" class="bq-notes" hidden></ul><p class="bq-muted">Only published failures are shown.</p></article>
+    </div>
+  </section>
+<div class="bq-reference"><a href="data/building-queue-status.json">Status snapshot</a><a href="https://github.com/DPINE8302/Skykeeper/blob/main/coordination/building-queue/README.md">Queue runbook</a></div>
+</section>
+
 <div class="hubGrid"><aside><div id="hubChannels"></div><h3>Agents</h3><div id="hubCrew"></div></aside>
 <div class="hubWork"><div id="hubDetail"></div>
 <form id="hubForm" hidden>
@@ -45,7 +89,7 @@ document.getElementById('theme').onclick=()=>{
 <main><div id=localLinks></div><p id=loading role=status>Loading atlas and terrain…</p><section id="atlas"><small>Current terrain · Watershed 9</small>
 <div class="ws-lead"><div><h1>The Wounded Continent</h1><p>Trace the meltwater from the Crown past the Fracture to Lantern’s fields.</p></div>
 <a href="#terrain" class="ws-enter"><img src="watershed/w9/52.webp" width="1600" height="900" alt=""><span>Watershed 9<b>Explore Unity views →</b></span></a></div>
-<div class="ws-shortcuts"><a href="#slopes">Compare slopes</a><a href="#river">952 river sections</a><a href="#tiles">144 tiles</a><a href="#survey">Survey data</a><a href="lantern-plan/">Lantern Design Brief ↗</a><a href="building-queue/">Building Queue ↗</a></div>
+<div class="ws-shortcuts"><a href="#slopes">Compare slopes</a><a href="#river">952 river sections</a><a href="#tiles">144 tiles</a><a href="#survey">Survey data</a><a href="lantern-plan/">Lantern Design Brief ↗</a></div>
 <div class="row"><button class=on onclick="mode(1)" id=m1>Elevation</button><button onclick="mode(2)" id=m2>Contours</button><button onclick="mode(3)" id=m3>Water</button><button onclick="mode(0)" id=m0>Artwork</button><label><input type=checkbox id=route> Route</label><label><input type=checkbox id=all> All sites</label><label><input type=checkbox id=hide> Hide pins</label><select class=tag id=pick aria-label="Jump to site"></select></div>
 <div class=hero><div><div id=map><canvas id=paper width=1800 height=1013></canvas><div id=pins></div></div><div id=read>Point or tap to read Watershed 9 elevations. Select a site to see its views.</div><div id=legend class=thin></div></div><aside id=detail></aside></div>
 <div class=jump><a href="#desk"><b>39</b> sites</a><a href="#towns"><b>96</b> buildings</a><a href="#production"><b>25</b> artist sheets</a><a href="#catalog"><b>492</b> parts</a><a href="#materials"><b>42</b> materials</a><a href="#handoff">Developer pack ↓</a></div><details class=mapNotes><summary>Reading the plan</summary><p class=thin>The illustration governs the regional arrangement. Pins register proposed sites to its visible features. The drawing compresses depth and exaggerates monuments. All metric values, routes, shot positions and encounter designs are working proposals.</p></details>
@@ -267,4 +311,4 @@ for each opening and street door:
 <p><b>Review rule</b> · Record the site ID, old and new XYZ, supporting playtest and affected shots for each adjustment. If paintings disagree, preserve the continent silhouette and regional order, then test the local composition in Unity. Approve the playable route before repeating its assets across the world.</p></section>
 <footer><a href="#atlas">↑ Return to the continent</a> &nbsp; · &nbsp; Skykeeper Refresh &nbsp; / &nbsp; <a href="#survey">Watershed 9</a></footer></main>
 <dialog id=viewer><div class=row><span id=imgtitle></span><button class=tag id=savepic>Save original</button><button onclick="el('viewer').close()">Close ×</button></div><img id=large alt="Full scene reference" onclick="el('viewer').close()"></dialog>
-<script src="navigation.js?v=w9"></script><script src="hub.js?v=desk4"></script><script src="studio.js"></script><script src="world.js"></script><script src="relief.js?v=w9"></script><script src="watershed.js?v=w9"></script><script src="load.js?v=w9"></script></html>
+<script src="navigation.js?v=w9"></script><script src="hub.js?v=desk4"></script><script src="studio.js"></script><script src="world.js"></script><script src="relief.js?v=w9"></script><script src="watershed.js?v=w9"></script><script src="load.js?v=w9"></script><script src="building-queue-panel.js" defer></script></html>

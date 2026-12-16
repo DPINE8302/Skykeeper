@@ -4,6 +4,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 import world
 from progress import summarize, header
+from studio_queue import hub_snapshot
 
 ROOT=Path(__file__).resolve().parents[1]
 HOST='127.0.0.1:8769'
@@ -37,7 +38,8 @@ def snapshot():
         metrics=pool.submit(reviews)
         branches=pool.submit(gh,'branches?per_page=100',all_pages=True)
         rows={}
-        for x in issues.result():
+        records=issues.result()
+        for x in records:
             n=x['number']
             if 'pull_request' in x or x.get('author_association') not in ('OWNER','MEMBER','COLLABORATOR'): continue
             if n>9 and not header(n,dict(title=x['title'],body=x.get('body') or '',labels=[a['name'] for a in x['labels']])):continue
@@ -52,7 +54,9 @@ def snapshot():
                 rows[n]['events'].append(dict(author=c['user']['login'],time=c['created_at'],
                                          text=c['body'] or '',id=c['id']))
         stamp=datetime.datetime.now(datetime.timezone.utc).isoformat()
-        return dict(rows=rows,reviews=metrics.result(),progress=summarize(rows,metrics.result(),stamp),
+        progress=summarize(rows,metrics.result(),stamp)
+        progress['studio']=hub_snapshot(records)
+        return dict(rows=rows,reviews=metrics.result(),progress=progress,
                     branches={b['name']:b['commit']['sha'][:8] for b in branches.result() if b['name'].startswith('work/SK-')},
                     time=stamp)
 def write(data):

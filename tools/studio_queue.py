@@ -107,6 +107,16 @@ def gate_state(workspace_attested=False):
                 (gates["workspace"] or workspace_attested))
 
 
+def hub_snapshot(issues):
+    """Use the same GitHub snapshot as the rest of Alise."""
+    source = json.loads((ROOT / "docs/data/studio-sheet-register.json").read_text())
+    desk = next((i for i in issues if i.get("number") == 9), {})
+    flags = {label["name"] for label in desk.get("labels", [])}
+    held = "production-hold" in flags or not gate_state("studio-workspace-verified" in flags)
+    reports = [i for i in issues if any(label["name"] == "studio-sheet" for label in i.get("labels", []))]
+    return dict(publish_status(source["orders"], reports, held), register=source)
+
+
 def read_github():
     repo = "repos/DPINE8302/Skykeeper"
     desk = api(repo + "/issues/9")

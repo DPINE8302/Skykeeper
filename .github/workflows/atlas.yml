@@ -38,10 +38,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 tools/progress.py > docs/progress.json
-      - name: Export studio sheet order status
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: python3 tools/studio_queue.py > docs/data/studio-sheet-live.json
+      - name: Export compatibility sheet status
+        run: python3 -c 'import json; d=json.load(open("docs/progress.json"))["studio"]; d.pop("register"); print(json.dumps(d))' > docs/data/studio-sheet-live.json
       - name: Collect individual stills without checking out maker code
         env:
           GH_TOKEN: ${{ github.token }}

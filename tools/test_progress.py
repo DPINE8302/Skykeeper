@@ -74,7 +74,8 @@ class DirectorHold(unittest.TestCase):
         self.assertEqual(d['lanes'][2]['agent'],'Aster')
         self.assertEqual(d['retired'][0]['agent'],'Pippa')
         self.assertFalse(d['lanes'][2]['ack'])
-        self.assertEqual(next(i for i in d['items'] if i['id']=='AGR-11')['issue'],483)
+        from progress import RESET
+        self.assertEqual(next(i for i in d['items'] if i['id']=='AGR-11')['issue'],max(n for n,ids in RESET.items() if 'AGR-11' in ids))
 
     def test_reset_all_makers(self):
         from progress import RESET
@@ -89,7 +90,7 @@ class DirectorHold(unittest.TestCase):
         for n,ids in RESET.items():
             if n==546:continue
             for k in ids:
-                self.assertEqual((current[k]['issue'],current[k]['state'],current[k]['built']),(n,'Rejected',False))
+                self.assertEqual((current[k]['issue'],current[k]['state'],current[k]['built']),(max(m for m,parts in RESET.items() if k in parts),'Rejected',False))
         rows[600]=dict(title='SK-600 Batch 55 Kai',labels=[],closed=False,tasks=[dict(text='ARC-02',done=False)],events=[])
         self.assertEqual(items()['ARC-02']['issue'],600)
 

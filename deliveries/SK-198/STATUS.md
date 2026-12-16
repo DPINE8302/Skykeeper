@@ -1,3 +1,3 @@
 # SK-198 · Fern
 
-WAT-09 · WAT-12 · Detached static studies in progress. Independent visual and CORE review pending.
+WAT-09 · WAT-12 · Static art candidates built. Independent QA pending Phase 3. No site placement.

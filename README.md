@@ -1,5 +1,7 @@
 # Skykeeper Refresh
 
+[Building Sheet queue](https://dpine8302.github.io/Skykeeper/building-queue/) · [Production and recovery runbook](coordination/building-queue/README.md) · The new image queue is separate from the previous asset inventory.
+
 **[World atlas](https://dpine8302.github.io/Skykeeper/#atlas)** · [Unity views](https://dpine8302.github.io/Skykeeper/#terrain) · [Compare slopes](https://dpine8302.github.io/Skykeeper/#slopes) · [River sections](https://dpine8302.github.io/Skykeeper/#river) · [Tiles](https://dpine8302.github.io/Skykeeper/#tiles) · [Surveys and source](https://dpine8302.github.io/Skykeeper/#survey)
 
 **Use the latest published terrain for all placement and map work.** The atlas currently uses RF-03 Watershed 9. [How to update the terrain review](coordination/terrain-atlas.md) · [Unity study](https://github.com/DPINE8302/Skykeeper/tree/b93fbf3c78ab791d1440f6a33e4d54b570c986fb/Unity) · [Integration status](https://github.com/DPINE8302/Skykeeper/pull/577)

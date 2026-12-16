@@ -1,6 +1,6 @@
 # Skykeeper production library
 
-**Cloud storage override** · Keep ≥90% free including projected writes. Run the [workspace check](https://github.com/DPINE8302/Skykeeper/blob/main/coordination/STORAGE.md) before production writes. Offload each file immediately and remove verified agent-side copies. Keep only context, orders, instructions and references between tasks.
+**Cloud storage override** · Keep ≥15 GB free before starting jobs and ensure projected writes fit safely. Run the [workspace check](https://github.com/DPINE8302/Skykeeper/blob/main/coordination/STORAGE.md) before production writes. Offload each file immediately and remove verified agent-side copies. Keep only context, orders, instructions and references between tasks.
 
 Alise owns the private OneDrive library and is the sole index publisher. Makers own their claimed revisions. CORE owns Unity integration. This policy supersedes ZIP-only instructions. GitHub tracks orders and approved public previews. Keep production data, private URLs and receipts in OneDrive. Use the authorized cloud browser only. Never sync a local mirror.
 

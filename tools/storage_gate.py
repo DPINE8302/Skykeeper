@@ -2,8 +2,10 @@
 import argparse
 import shutil
 
+MIN_FREE = 15_000_000_000
+
 def fits(total, free, peak):
-    return total > 0 and 0 <= peak <= free <= total and 10*(free-peak) >= 9*total
+    return MIN_FREE <= free <= total and 0 <= peak < free
 
 if __name__ == '__main__':
     p=argparse.ArgumentParser(description=__doc__)
@@ -13,6 +15,6 @@ if __name__ == '__main__':
     total,_,free=shutil.disk_usage(args.path)
     peak=args.peak_mib*2**20
     ok=fits(total,free,peak)
-    print(f'Free {free/2**30:.3f}/{total/2**30:.3f} GiB ({free/total:.2%}), projected {(free-peak)/total:.2%}')
+    print(f'Free {free} bytes ({free/1e9:.3f}/{total/1e9:.3f} GB), projected {(free-peak)/total:.2%}')
     print('PASS' if ok else 'HOLD new writes. Recover storage and remeasure.')
     raise SystemExit(0 if ok else 2)

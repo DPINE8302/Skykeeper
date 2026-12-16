@@ -1,6 +1,6 @@
 ;(()=>{
  const groups=[
-  ['World',{atlas:'Atlas',places:'Scenes',terrain:'Terrain',play:'Story'}],
+  ['World',{atlas:'Atlas',terrain:'Unity views',slopes:'Slopes',river:'River',tiles:'Tiles',survey:'Surveys',places:'Scenes',play:'Story'}],
   ['Library',{towns:'Buildings',production:'Art sheets',catalog:'Parts',materials:'Materials',assembly:'Assembly'}],
   ['Production',{pipeline:'World plan',orders:'Gameplay',studio:'3D Studio',desk:'Team guide',roles:'Roles',tech:'Unity',handoff:'Downloads'}],
   ['Alise',{alise:'Overview',renders:'Renders & QA',usage:'Runtime & cost','alise-next':'Next work',inventory:'Inventory',batches:'Batches'}]
@@ -13,7 +13,7 @@
  function navigate(){
    const hash=location.hash.slice(1)||'atlas'
    const target=byId(hash)
-   const route={__proto__:null,site:'atlas',district:'towns',house:'towns',item:'catalog',plate:'production',kit:'production',SK:'studio',thread:'alise'}[hash.split('-')[0]]
+   const route={__proto__:null,site:'atlas',terrain:'terrain',tiles:'tiles',slopes:'slopes',river:'river',district:'towns',house:'towns',item:'catalog',plate:'production',kit:'production',SK:'studio',thread:'alise'}[hash.split('-')[0]]
    const key=groups.some(([,pages])=>Object.hasOwn(pages,hash))?hash:
      route||(/^[LBCSMKR]$/.test(hash)?'places':hash.startsWith('matMAT')?'materials':target?.closest('main>section')?.id||'atlas')
    const i=groups.findIndex(([,pages])=>Object.hasOwn(pages,key))

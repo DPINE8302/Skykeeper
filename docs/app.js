@@ -1,10 +1,10 @@
-const D=master.world,F={"01-Golden-Age.png": "art/01-Golden-Age.png", "01-Lantern-Isle-Overview.png": "art/01-Lantern-Isle-Overview.png", "01-Lantern-Isle-Player.png": "art/01-Lantern-Isle-Player.png", "02-Bellwake-Haven-Overview.png": "art/02-Bellwake-Haven-Overview.png", "02-Bellwake-Haven-Player.png": "art/02-Bellwake-Haven-Player.png", "03-Cloudwood-Overview.png": "art/03-Cloudwood-Overview.png", "03-Cloudwood-Player.png": "art/03-Cloudwood-Player.png", "04-Sunspire-Overview.png": "art/04-Sunspire-Overview.png", "04-Sunspire-Player.png": "art/04-Sunspire-Player.png", "05-Moonreach-Overview.png": "art/05-Moonreach-Overview.png", "05-Moonreach-Player.png": "art/05-Moonreach-Player.png", "06-The-Crown-Overview.png": "art/06-The-Crown-Overview.png", "06-The-Crown-Player.png": "art/06-The-Crown-Player.png", "Arrival.png": "art/Arrival.png", "Continent.png": "art/Continent.png", "Descent.png": "art/Descent.png", "Family-01.png": "art/Family-01.png", "Family-02.png": "art/Family-02.png", "Family-03.png": "art/Family-03.png", "Family-04.png": "art/Family-04.png", "Family-05.png": "art/Family-05.png", "Family-06.png": "art/Family-06.png", "Family-07.png": "art/Family-07.png", "Family-08.png": "art/Family-08.png", "Family-09.png": "art/Family-09.png", "Family-10.png": "art/Family-10.png", "Family-11.png": "art/Family-11.png", "Family-12.png": "art/Family-12.png", "Family-13.png": "art/Family-13.png", "Family-14.png": "art/Family-14.png", "Journey.png": "art/Journey.png", "Regions.png": "art/Regions.png", "Ruins.png": "art/Ruins.png", "Sheet-01.png": "art/Sheet-01.png", "Sheet-02.png": "art/Sheet-02.png", "Sheet-03.png": "art/Sheet-03.png", "Sheet-04.png": "art/Sheet-04.png", "Sheet-05.png": "art/Sheet-05.png", "Sheet-06.png": "art/Sheet-06.png", "Sheet-07.png": "art/Sheet-07.png", "Sheet-08.png": "art/Sheet-08.png", "Sheet-09.png": "art/Sheet-09.png", "Sheet-10.png": "art/Sheet-10.png", "Sheet-11.png": "art/Sheet-11.png"},el=id=>document.getElementById(id),P=D.sites,R=D.regions,files=terrain
-function bytes(k){return files[k]}
+const D=master.world,F={"01-Golden-Age.png": "art/01-Golden-Age.png", "01-Lantern-Isle-Overview.png": "art/01-Lantern-Isle-Overview.png", "01-Lantern-Isle-Player.png": "art/01-Lantern-Isle-Player.png", "02-Bellwake-Haven-Overview.png": "art/02-Bellwake-Haven-Overview.png", "02-Bellwake-Haven-Player.png": "art/02-Bellwake-Haven-Player.png", "03-Cloudwood-Overview.png": "art/03-Cloudwood-Overview.png", "03-Cloudwood-Player.png": "art/03-Cloudwood-Player.png", "04-Sunspire-Overview.png": "art/04-Sunspire-Overview.png", "04-Sunspire-Player.png": "art/04-Sunspire-Player.png", "05-Moonreach-Overview.png": "art/05-Moonreach-Overview.png", "05-Moonreach-Player.png": "art/05-Moonreach-Player.png", "06-The-Crown-Overview.png": "art/06-The-Crown-Overview.png", "06-The-Crown-Player.png": "art/06-The-Crown-Player.png", "Arrival.png": "art/Arrival.png", "Continent.png": "art/Continent.png", "Descent.png": "art/Descent.png", "Family-01.png": "art/Family-01.png", "Family-02.png": "art/Family-02.png", "Family-03.png": "art/Family-03.png", "Family-04.png": "art/Family-04.png", "Family-05.png": "art/Family-05.png", "Family-06.png": "art/Family-06.png", "Family-07.png": "art/Family-07.png", "Family-08.png": "art/Family-08.png", "Family-09.png": "art/Family-09.png", "Family-10.png": "art/Family-10.png", "Family-11.png": "art/Family-11.png", "Family-12.png": "art/Family-12.png", "Family-13.png": "art/Family-13.png", "Family-14.png": "art/Family-14.png", "Journey.png": "art/Journey.png", "Regions.png": "art/Regions.png", "Ruins.png": "art/Ruins.png", "Sheet-01.png": "art/Sheet-01.png", "Sheet-02.png": "art/Sheet-02.png", "Sheet-03.png": "art/Sheet-03.png", "Sheet-04.png": "art/Sheet-04.png", "Sheet-05.png": "art/Sheet-05.png", "Sheet-06.png": "art/Sheet-06.png", "Sheet-07.png": "art/Sheet-07.png", "Sheet-08.png": "art/Sheet-08.png", "Sheet-09.png": "art/Sheet-09.png", "Sheet-10.png": "art/Sheet-10.png", "Sheet-11.png": "art/Sheet-11.png"},el=id=>document.getElementById(id),P=D.sites,R=D.regions
+
 function url(k){return 'preview/'+encodeURIComponent(k)+'.jpg'}
 function save(k,content){
  let a=document.createElement('a');a.download=k
- if(content==null&&F[k]){a.href=F[k];a.click();return}
- let link=URL.createObjectURL(new Blob([content??bytes(k)]));a.href=link;a.click();setTimeout(()=>URL.revokeObjectURL(link),30000)
+ if(content==null&&(F[k]||codes.includes(k))){a.href=F[k]||'data/'+k;a.click();return}
+ let link=URL.createObjectURL(new Blob([content]));a.href=link;a.click();setTimeout(()=>URL.revokeObjectURL(link),30000)
 }
 function enlarge(k, title=k, alt=title){
  el('large').src=F[k];el('large').alt=alt;el('imgtitle').textContent=title;el('savepic').onclick=()=>save(k);el('viewer').showModal()
@@ -44,7 +44,7 @@ const xyz=p=>[p.x,p.y,p.z].join(', '), anchors=['L2','B3','C5','S4','M3','K4','R
 el('pick').innerHTML=Object.entries(P).map(([id,p])=>`<option value="${id}">${id} · ${p.name}</option>`).join('')
 el('pick').onchange=e=>choose(e.target.value)
 el('pairs').innerHTML=R.map(r=>`<a href="#${r.key}">${r.name}</a>`).join(' &nbsp; ')
-el('regions').innerHTML=R.map((r,i)=>`<article id="${r.key}"><small>0${i+1} &nbsp; / &nbsp; ${r.place} &nbsp; · &nbsp; ${r.minutes?r.minutes+' min':'within the Crown chapter'}</small><h2>${r.name}</h2><div class=grid>${D.cameras.slice(2*i,2*i+2).map((c,j)=>`<figure>${pic(c.source)}<figcaption><b>${c.id} · ${(i===6?['Rim','Interior']:['Overview','Player'])[j]} · ${c.anchor}</b><br>XYZ (${c.lens.join(', ')}) → (${c.aim.join(', ')}) · ${c.verticalFov}° vertical</figcaption></figure>`).join('')}</div><div class=three>${['Player action','Discovery','Sound'].map((a,j)=>`<div class=box><small>${a}</small><p>${story[i][j]}</p></div>`).join('')}</div><div class=scroll>${table(['Map','Location','X, Y, Z · m','Surface Y','Placement'],r.ids.map(k=>[site(k),P[k].name,xyz(P[k]),P[k].surface,P[k].layer]))}</div><p class=thin><b>${story[i][3]}</b> &nbsp; · &nbsp; Select any site ID to return to its map position.</p></article>`).join('')
+el('regions').innerHTML=R.map((r,i)=>`<article id="${r.key}"><small>0${i+1} &nbsp; / &nbsp; ${r.place} &nbsp; · &nbsp; ${r.minutes?r.minutes+' min':'within the Crown chapter'}</small><h2>${r.name}</h2><div class=grid>${D.cameras.slice(2*i,2*i+2).map((c,j)=>`<figure>${pic(c.source)}<figcaption><b>${c.id} · ${(i===6?['Rim','Interior']:['Overview','Player'])[j]} · ${c.anchor}</b><br>XYZ (${c.lens.join(', ')}) → (${c.aim.join(', ')}) · ${c.verticalFov}° vertical</figcaption></figure>`).join('')}</div><div class=three>${['Player action','Discovery','Sound'].map((a,j)=>`<div class=box><small>${a}</small><p>${story[i][j]}</p></div>`).join('')}</div><div class=scroll>${table(['Map','Location','X, Y, Z · m','Ground Y · W9','Placement'],r.ids.map(k=>[site(k),P[k].name,xyz(P[k]),Relief.sample(P[k].x,P[k].z).toFixed(1),P[k].layer]))}</div><p class=thin><b>${story[i][3]}</b> &nbsp; · &nbsp; Select any site ID to return to its map position.</p></article>`).join('')
 function site(id){return `<a href="#atlas" onclick="choose('${id}',true)">${id}</a>`}
 el('early').innerHTML=['01-Golden-Age.png','Regions.png','Arrival.png','Journey.png'].map((k,i)=>`<figure>${pic(k)}<figcaption>${['Pre-Fracture geography · historical context','Original six-region board · visual language','Storm reveal · approach to L4','Story beats · skyship, glide, light and departure'][i]}</figcaption></figure>`).join('')
 const order=[['Storm',10],...R.slice(0,5).map(r=>[r.name,r.minutes]),['Rift + Crown',35],['Departure',10]]
@@ -55,52 +55,38 @@ el('legs').innerHTML=table(['From','To','Mode','Distance m','Rise m','m/s','Seco
 const codes=['Relief.raw','Land.u8','Water.raw']
 for(let k of ['World.json','Sites.csv',...codes,'Continent.png']){let b=document.createElement('button');b.textContent='↓ '+k;b.onclick=()=>save(k,k==='World.json'?JSON.stringify({...D,story,order},null,2):k==='Sites.csv'?['id,name,x,y,z,surface,layer,u,v',...Object.entries(P).map(([id,p])=>[id,p.name,p.x,p.y,p.z,p.surface,p.layer,p.u,p.v].join(','))].join('\n'):null);el('downloads').append(b)}
 el('hashes').textContent=Object.entries(D.sha256).map(([k,v])=>k+'   '+v).join('\n')
-const paper=el('paper'),ctx=paper.getContext('2d'),art=new Image(),H=new Uint16Array(bytes(codes[0]).buffer),W=new Uint16Array(bytes(codes[2]).buffer),land=bytes(codes[1]),unit=1600/65535,hh=1000*941/1672
+const paper=el('paper'),ctx=paper.getContext('2d'),art=new Image(),hh=1000*941/1672
 let layer=0,chosen='L2'
-const idx=(u,v)=>Math.round(1024-v*1024/576)*1025+Math.round(u)
-const colors=[[0,14,39,60],[160,35,102,108],[310,97,142,100],[460,172,169,108],[625,184,134,85],[850,140,127,133],[1100,215,227,236],[1600,255,255,255]]
-let layers={}
-function render(l){
- if(layers[l])return layers[l]
- let c=document.createElement('canvas');c.width=1001;c.height=1001;let g=c.getContext('2d'),im=g.createImageData(c.width,c.height)
- for(let j=0;j<c.height;j++)for(let i=0;i<c.width;i++){
- let q=(1024-j)*1025+i,t=(j*c.width+i)*4,h=H[q]*unit,rgb=[10,28,41]
- if(land[q]){
- let a=colors.findIndex(s=>s[0]>h),b=colors[a-1],f=(h-b[0])/(colors[a][0]-b[0])
- let shade=Math.max(.48,Math.min(1.36,1+((H[q+1]-H[q-1])+(H[q-1025]-H[q+1025]))*unit*.012))
- rgb=[1,2,3].map(z=>(b[z]+f*(colors[a][z]-b[z]))*shade)
- if(l===2){let step=Math.floor(h/50);if([q-1,q+1025].some(n=>Math.floor(H[n]*unit/50)!==step))rgb=step%4?[52,62,54]:[245,224,175]}
- if(l===3)rgb=[29,50,56].map(v=>v*shade+h*.043)
- if(W[q])rgb=[53,194,223]
- }
- im.data.set([...rgb,255],t)}
- g.putImageData(im,0,0);return layers[l]=c
-}
 function mode(n){layer=n;draw()}
 function draw(){
  for(let j=0;j<4;j++)el('m'+j).classList.toggle('on',layer===j)
  ctx.fillStyle='#091b29';ctx.fillRect(0,0,1800,1013)
- if(layer||art.naturalWidth)ctx.drawImage(layer?render(layer):art,0,0,1800,1013)
+ if(layer)Relief.plate(ctx,layer,0,0,1800,1013)
+ else if(art.naturalWidth)ctx.drawImage(art,0,0,1800,1013)
  ctx.save();ctx.scale(1.8,1013/hh)
  if(el('route').checked)for(let r of D.legs){
  let a=P[r.start],b=P[r.end];ctx.setLineDash(r.mode==='ship'?[7,4]:[]);ctx.beginPath();ctx.moveTo(a.u,a.v);ctx.lineTo(b.u,b.v);ctx.strokeStyle='#132330';ctx.lineWidth=4;ctx.stroke();ctx.strokeStyle=r.mode==='ship'?'#7ef0ff':'#ffdc8b';ctx.lineWidth=2;ctx.stroke()}
  ctx.restore()
  let all=el('all').checked
  el('pins').innerHTML=el('hide').checked?'':[...new Set([...(all?Object.keys(P):anchors).filter(k=>k!==chosen),chosen])].map(k=>{let p=P[k],i=anchors.indexOf(k);return `<button title="${p.name}" aria-label="${k} ${p.name}" class="pin ${k===chosen?'on':''}" style="left:${p.u/10}%;top:${p.v*100/hh}%;${all?'font:11px monospace;padding:2px 3px;':''}" onclick="choose('${k}')">${all||i<0?k:'0'+(i+1)+'<span> · '+R[i].name+'</span>'}</button>`}).join('')
- el('legend').innerHTML=['Regional markers · local approaches are approximate.','<span style="display:inline-block;background:linear-gradient(90deg,#23666c,#618e64,#b88655,#d7e3ec);width:32%;height:10px"></span> &nbsp; 160 / 310 / 625 / 1100 m','50 m contour interval · pale index lines at 200 m steps · steep faces merge at this scale.','Cyan · proposed lake and river surfaces. Local channels require separate meshes.'][layer]+(el('route').checked?' &nbsp; • &nbsp; Dashed cyan = ship · gold = other travel.':'')
+ el('legend').innerHTML=['Painted map · measurements use Watershed 9.','<span style="display:inline-block;background:linear-gradient(90deg,#23666c,#618e64,#b88655,#d7e3ec);width:32%;height:10px"></span> &nbsp; Watershed 9 · 160 / 310 / 625 / 1100 m','50 m contour interval · pale index lines at 200 m steps · steep faces merge at this scale.','Watershed 9 · bright shallows fade to deep blue. Point at water to read depth.'][layer]+(el('route').checked?' &nbsp; • &nbsp; Dashed cyan = ship · gold = other travel.':'')
 }
 function choose(id,reset=false){
  chosen=id;if(reset)el('all').checked=false;el('hide').checked=false;el('pick').value=id;let i=R.findIndex(r=>r.ids.includes(id)),r=R[i],p=P[id],c=D.cameras[2*i+(i===6&&id!=='R5'?0:1)]
  const description=window.siteArtwork[id]
  const detail=el('detail')
- detail.innerHTML=`<small>${id} &nbsp; / &nbsp; ${r.name}</small><h3>${p.name}</h3>${description?'':`<figure>${pic(c.source)}<figcaption>Regional view · ${c.id} at ${c.anchor}</figcaption></figure>`}<b class=key>X ${p.x} &nbsp; Y ${p.y} &nbsp; Z ${p.z}</b><p class=thin>${p.layer} · surface ${p.surface} m</p><p>${story[i][0]}</p><a href="#${r.key}">Compare views →</a><a href="#district-${r.key}-${id}">Site plan →</a>`
+ detail.innerHTML=`<small>${id} &nbsp; / &nbsp; ${r.name}</small><h3>${p.name}</h3>${description?'':`<figure>${pic(c.source)}<figcaption>Regional view · ${c.id} at ${c.anchor}</figcaption></figure>`}<b class=key>X ${p.x} &nbsp; Y ${p.y} &nbsp; Z ${p.z}</b><p class=thin>${p.layer} · W9 surface ${Relief.sample(p.x,p.z).toFixed(1)} m</p><p>${story[i][0]}</p><a href="#${r.key}">Compare views →</a><a href="#district-${r.key}-${id}">Site plan →</a><a href="#tiles-${Relief.tile(p.x,p.z)}">Tile ${Relief.tile(p.x,p.z)} →</a>`
  if(description)detail.querySelector('h3').after(siteFigure(id,p.name,description))
  draw()
 }
 for(let id of ['route','all','hide'])el(id).onchange=draw
-paper.onpointermove=e=>{let b=paper.getBoundingClientRect(),u=(e.clientX-b.left)/b.width*1000,v=(e.clientY-b.top)/b.height*hh,q=idx(u,v);el('read').textContent='X '+Math.round(u*8-4096)+'   Z '+Math.round(2304-v*8)+(land[q]?'   ·   terrain '+(H[q]*unit).toFixed(1)+' m'+(W[q]?'   ·   water '+(W[q]*unit).toFixed(1)+' m':''):'   ·   outside proposed land')}
+paper.onpointermove=paper.onclick=e=>{
+ const r=paper.getBoundingClientRect(), x=8000*(e.clientX-r.left)/r.width-4096, z=2304-hh*8*(e.clientY-r.top)/r.height
+ const h=Relief.sample(x,z), w=Relief.sample(x,z,true)
+ el('read').textContent='Tile '+Relief.tile(x,z)+' · X '+Math.round(x)+' · Z '+Math.round(z)+(h?' · ground '+h.toFixed(1)+' m'+(w>h?' · water '+w.toFixed(1)+' m · depth '+(w-h).toFixed(2)+' m':''):' · cloud sea')
+}
 function profile(){
- let [a,b]=[['K4','R4'],['R2','R5'],['S4','L4'],['B3','M3']][el('sectionPick').selectedIndex],s=P[a],t=P[b],c=el('profile').getContext('2d'),d=Math.hypot(t.x-s.x,t.z-s.z),ys=Array.from({length:601},(_,j)=>H[idx(s.u+(t.u-s.u)*j/600,s.v+(t.v-s.v)*j/600)]*unit),max=Math.ceil((Math.max(...ys,s.y,t.y)+30)/200)*200,Y=h=>218-190*h/max
+ let [a,b]=[['K4','R4'],['R2','R5'],['S4','L4'],['B3','M3']][el('sectionPick').selectedIndex],s=P[a],t=P[b],c=el('profile').getContext('2d'),d=Math.hypot(t.x-s.x,t.z-s.z),ys=Array.from({length:601},(_,j)=>Relief.sample(s.x+(t.x-s.x)*j/600,s.z+(t.z-s.z)*j/600)),max=Math.ceil((Math.max(...ys,s.y,t.y)+30)/200)*200,Y=h=>218-190*h/max
  c.fillStyle='#102936';c.fillRect(0,0,1300,250);c.fillStyle='#bbd5d9';c.font='16px monospace'
  for(let i=0;i<=4;i++){let y=Y(i*max/4);c.fillText(i*max/4+'m',8,y+5);c.fillRect(80,y,1170,.5)}
  c.beginPath();c.moveTo(80,218);ys.forEach((h,i)=>c.lineTo(80+i*1.95,Y(h)));c.lineTo(1250,218);c.fillStyle='#447773';c.fill()
@@ -112,7 +98,7 @@ function diagram(r,i){
  const shots=D.cameras.slice(i*2,i*2+2),xy=a=>[(a[0]+4096)/8,(2304-a[2])/8],dots=r.ids.map(k=>[P[k].u,P[k].v]),pts=dots.concat(shots.flatMap(s=>[xy(s.lens),xy(s.aim)])),us=pts.map(p=>p[0]),vs=pts.map(p=>p[1]),w=Math.max(130,Math.max(...us)-Math.min(...us)+50,(Math.max(...vs)-Math.min(...vs)+45)*2.4),x=(Math.max(...us)+Math.min(...us)-w)/2,y=(Math.max(...vs)+Math.min(...vs)-w/2.4)/2
  let c=document.createElement('canvas');c.width=1200;c.height=500
  let g=c.getContext('2d'),s=1200/w
- g.fillStyle='#112737';g.fillRect(0,0,1200,500);g.drawImage(render(1),-x*s,-y*s,1000*s,hh*s);g.fillStyle='#07162355';g.fillRect(0,0,1200,500)
+ g.fillStyle='#112737';g.fillRect(0,0,1200,500);Relief.plate(g,1,-x*s,-y*s,1000*s,hh*s);g.fillStyle='#07162355';g.fillRect(0,0,1200,500)
  function proj(p){return [(p[0]-x)*s,(p[1]-y)*s]}
  g.lineWidth=2;g.strokeStyle='#ffffff22'
  for(let a=0;a<1000;a+=31.25){g.beginPath();g.moveTo((a-x)*s,0);g.lineTo((a-x)*s,500);g.moveTo(0,(a-y)*s);g.lineTo(1200,(a-y)*s);g.stroke()}
@@ -179,7 +165,7 @@ function districtMap(i,list,active,lot,outputOnly=false){
  let out='',gs=lot?10:100
  for(let v=-4600;v<=4600;v+=gs){let [x,y]=pr([v,v]);if(x>0&&x<800)out+=path([[x,0],[x,510]],'#274553');if(y>0&&y<510)out+=path([[0,y],[800,y]],'#274553')}
  if(!lot){
- let bounds=el('paper'),c=document.createElement('canvas');c.width=800;c.height=510;let g=c.getContext('2d');let [x,y]=pr([-4096,2304]);g.drawImage(render(1),x,y,8000*scale,hh*8*scale)
+ let bounds=el('paper'),c=document.createElement('canvas');c.width=800;c.height=510;let g=c.getContext('2d');let [x,y]=pr([-4096,2304]);Relief.plate(g,1,x,y,8000*scale,hh*8*scale)
  out='<image width="800" height="510" opacity=".47" href="'+c.toDataURL()+'"/>'+out
  for(let r of [...D.legs,...T.optionalLinks])if(sites.includes(r.start)&&sites.includes(r.end))out+=path([pr(at(r.start)),pr(at(r.end))],['ship','lift','glide','cave'].includes(r.mode)?'#85ddfc':'#f9d58b',3)
  }
@@ -263,7 +249,7 @@ function building(b){
  el('buildingname').textContent=b.id+' · '+b.name;el('buildingnote').textContent=b.main+' — '+b.story+'.'
  el('hubname').textContent=b.site+' · '+P[b.site].name+' / '+group.length+' parcels'
  el('rooms').textContent='Gold marks the main room. Cyan dots mark 1.5 m openings. Entry faces the street. The plan rotates with the building.'
- el('buildingdetails').innerHTML=`<div class=three><div class=box><small>Street door · XYZ</small><h3>${b.doorXZ[0]}, ${b.y}, ${b.doorXZ[1]}</h3><p>Inward yaw ${b.yawIn}° · ${b.foundation}. Terrain Y ${b.terrain} m · ${b.gradeReview}. ${b.maxRelief===null?'Model a dedicated underground or cliff floor.':'Maximum sampled grade difference '+b.maxRelief+' m.'}</p></div><div class=box><small>Silhouette</small><h3>${b.roof}</h3><p>${b.layout} · ${b.front} · ${b.height} m target height. ${b.exteriorBays} exterior bays. ${b.width*b.depth} m² gross ground floor.</p></div><div class=box><small>Story feature · ${b.feature}</small><h3>${get(b.feature).name}</h3><p>${b.status}. Test prop placement, step height, moving parts and line of sight in Unity.</p></div></div><details><summary>Shell takeoff and feature allowance</summary>${table(['Part','Module','Quantity'],Object.entries(b.kit).map(([k,n])=>[k,get(k).name,n]).concat(b.dressing.map(k=>[k,get(k).name,'Optional dressing'])))}</details>`
+ el('buildingdetails').innerHTML=`<div class=three><div class=box><small>Street door · XYZ</small><h3>${b.doorXZ[0]}, ${b.y}, ${b.doorXZ[1]}</h3><p>Inward yaw ${b.yawIn}° · ${b.foundation}. Door ground ${Relief.sample(...b.doorXZ).toFixed(2)} m in Watershed 9. Blueprint 1.2 · ${b.gradeReview}. ${b.maxRelief===null?'Model a dedicated underground or cliff floor.':'Maximum sampled grade difference '+b.maxRelief+' m.'}</p></div><div class=box><small>Silhouette</small><h3>${b.roof}</h3><p>${b.layout} · ${b.front} · ${b.height} m target height. ${b.exteriorBays} exterior bays. ${b.width*b.depth} m² gross ground floor.</p></div><div class=box><small>Story feature · ${b.feature}</small><h3>${get(b.feature).name}</h3><p>${b.status}. Test prop placement, step height, moving parts and line of sight in Unity.</p></div></div><details><summary>Shell takeoff and feature allowance</summary>${table(['Part','Module','Quantity'],Object.entries(b.kit).map(([k,n])=>[k,get(k).name,n]).concat(b.dressing.map(k=>[k,get(k).name,'Optional dressing'])))}</details>`
  el('buildingdetails').insertAdjacentHTML('beforeend','<div class=crumbs>'+[...Object.keys(b.kit),...b.dressing].map(k=>'<a href="#item-'+k+'">'+k+' · '+get(k).name+'</a>').join('')+'</div>');btn('oneobj',()=>save(b.id+'.obj',shell(b,false)));btn('recipe',()=>download(b.id+'.json',b));btn('planSVG',()=>svgOut('floor',b.id));btn('plotSVG',()=>svgOut('lotmap',b.site));btn('focuspart',()=>{filterBy('',b.feature);location.hash='catalog'});el('mapback').href='#site-'+b.site
 }
 el('townnav').innerHTML=R.map(r=>'<button>'+r.name+'</button>').join('')
@@ -349,7 +335,7 @@ T.familyPlates.forEach((f,i)=>addRecord('Kit '+(i+1),f.families.join(' / '),'Fam
 function moveTo(id){el(id)?.scrollIntoView({block:'start'})}
 function visit(){
  let hash=location.hash.slice(1),[type,k,siteId]=hash.split('-'),key=hash.slice(type.length+1)
- if(type==='site'&&P[k]){choose(k,true);moveTo('atlas')}
+ if(type==='site'&&P[k]){choose(k,true);window.scrollTo(0,0)}
  else if(type==='district'&&reg.includes(k)&&k){town(reg.indexOf(k));let b=B.find(x=>x.site===siteId);if(b){building(b);moveTo('parcel')}else moveTo('towns')}
  else if(type==='house'){let b=B.find(x=>x.id===key);if(b){town(reg.indexOf(key[0]));building(b);moveTo('parcel')}}
  else if(type==='item'&&get(key)){filterBy('',key);moveTo('catalog')}
@@ -402,7 +388,7 @@ Use separate cave geometry. First test storm controls, then sailing and flight w
 ${full?'Original PNGs are in Art.':'This lightweight package omits PNG files. The master HTML retains the images.'}`)
  z.put('Skykeeper.json',JSON.stringify(bundle,null,2))
  for(let [n,l] of Object.entries({Assets:A,Buildings:B,Materials:M,Sites:Object.entries(P).map(([id,p])=>({id,...p})),Shots:D.cameras,Route:D.legs,Rooms:B.flatMap(b=>b.rooms.map((r,i)=>({building:b.id,room:i,site:b.site,...r}))) }))z.put('Schedules/'+n+'.csv',rows(l))
- for(let k of codes)z.put('Terrain/'+k,bytes(k))
+ for(let k of codes)z.put('Terrain/'+k,await getBinary('data/'+k))
  z.put('World.obj',B.map(b=>shell(b,true)).join(''))
  for(let b of B){z.put('Shells/'+b.id+'.obj',shell(b,false));z.put('Plans/'+b.id+'.svg',floor(b,true));z.put('Elevations/'+b.id+'.svg',elevation(b))}
  for(let a of A)z.put('Dimensions/'+a.id+'.svg',drawing(a))
@@ -415,4 +401,5 @@ ${full?'Original PNGs are in Art.':'This lightweight package omits PNG files. Th
 }
 btn('allkit',()=>pack(true));btn('compact',()=>pack(false))
 
+openWatershed(addRecord)
 })();

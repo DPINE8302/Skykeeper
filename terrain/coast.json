@@ -4,6 +4,6 @@
   "occupied_percent_of_bounds": 67.92,
   "nearest_site": "S3",
   "min_site_margin_m": 243.6,
-  "min_trail_vertex_margin_m": 243.4,
+  "min_trail_vertex_margin_m": 109.2,
   "min_water_grid_margin_m": 164.7
 }

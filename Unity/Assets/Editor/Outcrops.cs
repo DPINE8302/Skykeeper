@@ -4,8 +4,7 @@ using UnityEngine;
 
 namespace Skykeeper.Editor
 {
-    // Only the local rupture receives this close-range layer. Keep the survey
-    // collider stable and leave gallery foundations and the waterfall open.
+    // Fractured beds in the fault and smaller groups at exposed shorelines.
     internal static class Outcrops
     {
         const string Input="Assets/Outcrops/";
@@ -72,6 +71,7 @@ namespace Skykeeper.Editor
             var rng=new System.Random(5671);
             float R(float a,float b)=>Mathf.Lerp(a,b,(float)rng.NextDouble());
             float Y(float x,float z)=>data.GetInterpolatedHeight(.5f+x/8192,.5f+z/4608);
+            bool shore=false;
             void Add(Mesh mesh,Material mat,Vector3 p,Quaternion rot,Vector3 size)
             {
                 var scale=new Vector3(size.x/mesh.bounds.size.x,size.y/mesh.bounds.size.y,size.z/mesh.bounds.size.z);
@@ -89,7 +89,18 @@ namespace Skykeeper.Editor
                 part.transform.SetPositionAndRotation(p,rot);
                 part.transform.localScale=scale;
                 part.AddComponent<MeshFilter>().sharedMesh=mesh;
-                part.AddComponent<MeshRenderer>().sharedMaterial=mat;
+                var renderer=part.AddComponent<MeshRenderer>();
+                renderer.sharedMaterial=mat;
+                if(shore)
+                {
+                    part.layer=FootSurvey.VolumeLayer;
+                    var box=part.AddComponent<BoxCollider>();
+                    box.center=mesh.bounds.center;
+                    box.size=mesh.bounds.size*.87f;
+                    var group=part.AddComponent<LODGroup>();
+                    group.SetLODs(new[]{new LOD(.007f,new Renderer[]{renderer})});
+                    group.RecalculateBounds();
+                }
             }
             // Find crossings in horizontal sections instead of stretching a flat
             // wall down from the rim. At each crossing the back is buried.
@@ -144,6 +155,48 @@ namespace Skykeeper.Editor
                     Quaternion.Euler(R(-28,28),R(0,360),R(-24,24)),new Vector3(w,w*R(.45f,.84f),w*1.44f));
             }
             Debug.Log("RF-03 anchored outcrops and talus: "+root.childCount);
+            // Work from the actual waterline. Keep a clear route at the
+            // path edges and skip all occupied parcels and start poses.
+            shore=true;
+            root=new GameObject("Waterline • exposed stone").transform;
+            var starts=Camera.main.GetComponent<SurveyCamera>().views;
+            var path=(Texture2D)terrain.materialTemplate.GetTexture("_Walk");
+            var control=(Texture2D)mask;
+            var level=atlas.Raster("Water.raw",2);
+            const int n=Atlas.N;
+            for(int k=0;k<level.Length/2;k++)
+            {
+                float w=Atlas.Height(level,k)*1600;
+                if(w==0)continue;
+                var q=Atlas.Vertex(k%n,k/n,w);
+                if(q.x>480 && q.x<2090 && q.z<0 && q.z>-480)continue;
+                float dh=Y(q.x,q.z)-w;
+                if(dh<-.5f || dh>1.75f)continue;
+                float cluster=Mathf.PerlinNoise(423+q.x/61,607+q.z/61);
+                float scatter= Mathf.Abs(w-402)<.02f || Mathf.Abs(w-364)<.02f ? .115f : .026f;
+                if(cluster<.46f || R(0,1)>scatter)continue;
+                float axis=R(-.57f,.57f)+.35f;
+                float size=R(1.3f,4.7f);
+                int num=rng.Next(2,6);
+                for(int j=0;j<num;j++)
+                {
+                    float width=size*Mathf.Pow(.71f,j);
+                    float along=j==0?0:R(-2,2)*size;
+                    float x=q.x+along*Mathf.Cos(axis)+R(-1,1);
+                    float z=q.z+along*Mathf.Sin(axis)+R(-1,1);
+                    float u=.5f+x/8192,v=.5f+z/4608;
+                    if(path.GetPixelBilinear(u,v).r*8<3.5f+width ||
+                        control.GetPixelBilinear(u,v).r>.03f)continue;
+                    float y=Y(x,z);
+                    if(y<w-width*.35f || y>w+4 || data.GetInterpolatedNormal(u,v).y<.86f)continue;
+                    var centre=new Vector3(x,y-width*.09f,z);
+                    if(System.Array.Exists(starts,s=>(s.position-centre).sqrMagnitude<49))continue;
+                    Add(chips[rng.Next(2)],scree,centre,
+                        Quaternion.Euler(R(-22,22),-axis*Mathf.Rad2Deg+R(-24,24),R(-12,23)),
+                        new Vector3(width,width*R(.47f,.83f),width*R(.61f,1.12f)));
+                }
+            }
+            Debug.Log("RF-03 shoreline stones: "+root.childCount);
         }
     }
 }

@@ -46,13 +46,13 @@ namespace Skykeeper.Editor
                 // Render overview, orchard and rift. Exercise all 14 authored poses.
                 survey.Jump(step);
                 if (step == 0 || step == 1 || step == 13 || step >= 15) Capture(cam, step);
-                if (step==20 || step==21 || step>=27)
+                if (step==20 || step==21 || (step>=27 && step<=30) || step==32 || step==33 || step==35 || step==37 || step==40)
                 {
                     Atlas.Check(survey.walk.Enter(cam.transform.position),"Start "+step);
                     if(step==20 || step==21) Capture(cam,step+400);
                     survey.walk.Leave();
                 }
-                if (step == 0 || step == 17 || step == 19 || step == 15 || step == 24)
+                if (step == 0 || step == 17 || step == 19 || step == 15 || step == 24 || step == 31 || step == 34 || step == 39)
                 {
                     survey.SetMode(1);
                     Capture(cam,step+100);

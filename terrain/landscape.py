@@ -2,6 +2,7 @@
 import landforms
 import coast
 import floodplain
+import country
 import hashlib
 import json
 from pathlib import Path
@@ -87,15 +88,15 @@ water = np.zeros_like(h)
 # X, Z, water elevation, half-width. The trunk passes west of the broken lip.
 # A short distributary falls beside the blue arch. Its pool drains underground.
 trunk = [
-    (2490,1630,1008,15),(2440,1520,932,16),(2450,1410,865,17),
-    (2360,1280,783,18),(2260,1190,751,19),(2280,1050,694,18),
+    (2490,1630,1008,15),(2462,1590,1008,14),(2412,1510,965,15),(2428,1410,897,17),
+    (2360,1280,814,18),(2260,1190,754,19),(2280,1050,696,18),
     (2190,913,649,21),(2040,805,607,21),(2050,661,582,20),
     (1980,550,551,21),(1825,459,526,22),(1790,301,498,21),
     (1680,180,475,23),(1460,125,461,24),(1330,145,455,22),
     (1210,100,449,24),(1030,155,442,22),(863,155,436,23),
-    (702,93,430,22),(520,100,425,24),(390,26,420,23),
-    (192,35,413,24),(78,-61,406,24),(-112,-146,397,26),
-    (-214,-261,386,25),(-403,-267,380,27),(-601,-326,371,25),
+    (702,93,430,22),(520,61,425,24),(390,-43,420,23),
+    (207,-70,413,24),(53,-132,406,24),(-104,-195,397,26),
+    (-231,-317,386,25),(-413,-435,380,27),(-601,-460,371,25),
     (-875,-279,359,23),(-1060,-391,344,25),(-1320,-406,333,23),
     (-1540,-533,324,22),(-1785,-491,319,23),(-1980,-600,314,20),
     (-2190,-551,311,20),(-2335,-689,308,18),(-2455,-735,305,19),
@@ -107,7 +108,7 @@ falls = [(1460,125,461,11),(1454,73,459,11),(1417,0,454,11),(1433,-85,449,11),
          (1429,-144,444,12),(1429,-162,438,12),(1429,-187,164,13),(1429,-240,154,18)]
 # The forest mill has its own descending tributary.
 mill = [(-855,594,488,15),(-928,442,467,15),(-890,320,459,15),
-        (-895,223,443,15),(-1010,157,435,15),(-1136,96,424,15),(-1111,38,419,15),
+        (-862,215,446,15),(-993,138,436,15),(-1136,96,424,15),(-1111,38,419,15),
         (-1057,-58,409,15),(-1009,-148,382,15),(-875,-279,359,15)]
 
 
@@ -201,6 +202,14 @@ print('Fault footprint before grading',round(scar.sum()*36/1e6,3),round(100*scar
 h,land,water,pads,area = landforms.finish(x,z,h,land,water,area,atlas['production']['buildings'],sites)
 zz,xx=np.mgrid[-2304:2304:2049j,-4096:4096:2049j].astype('f')
 floodplain.shape(xx,zz,h,water,land,pads)
+# Resampling onto the final collider grid can leave tiny pools along a
+# diagonal. Keep only connected channels and bury every outer mesh edge.
+fringe=(water>0)&~nd.binary_erosion(water>0,structure=np.ones((3,3)))
+h[fringe]=np.maximum(h[fringe],water[fringe]+.16)
+groups,_=nd.label(water>h,structure=np.ones((3,3)))
+small_pool=(groups>0)&(np.bincount(groups.ravel())[groups]<100)
+h[small_pool]=water[small_pool]+.16
+country.shape(xx,zz,h,water,land,pads,sites)
 water[~land] = 0
 assert np.all((h>=0)&(h<1600)), h.max()
 for name,route in [('trunk',trunk),('falls',falls),('mill',mill)]:
@@ -221,7 +230,7 @@ for key,p in sites.items():
 from scipy.ndimage import distance_transform_edt
 bank = 1-smooth(distance_transform_edt(water==0,sampling=(2.25,4))/28)
 cover = np.rint(255*np.stack([pads,smooth(np.log1p(area/150)/6),bank],axis=-1)).astype('u1')
-manifest = {'version':'RF-03 watershed 5','sha256':{}}
+manifest = {'version':'RF-03 watershed 6','sha256':{}}
 for name,values in [('Land.u8',land.astype('u1')),('Relief.raw',h),('Water.raw',water),('Ground.rgb',cover)]:
     if values.dtype != np.uint8: values = np.rint(values*65535/1600).astype('<u2')
     payload = values.tobytes()

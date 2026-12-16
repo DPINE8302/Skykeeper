@@ -77,6 +77,8 @@ namespace Skykeeper
                     bool orchard=x < -1840 && z < -310;
                     float riparian=orchard ? Mathf.Clamp01(mask.b*4)*Mathf.Clamp01(6*(clump-.36f)) : 0;
                     if(orchard) density=Mathf.Lerp(.145f*density,.92f,riparian);
+                    if(!orchard && mask.b>.025f && y<690)
+                        density=Mathf.Max(density,Mathf.Clamp01((clump-.37f)*4.35f));
                     if(Unit()>density) continue;
                     float height=(orchard?4+3*riparian:7)+Unit()*(orchard?5+6*riparian:12);
                     float radius=height*(orchard?.33f:.13f+Unit()*.085f);

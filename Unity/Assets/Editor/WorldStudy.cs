@@ -11,7 +11,7 @@ namespace Skykeeper.Editor
 {
     public static class WorldStudy
     {
-        public const string Output = "Assets/Generated/Watershed5";
+        public const string Output = "Assets/Generated/Watershed6";
         public const string ScenePath = Output + "/Refresh.unity";
 
         [MenuItem("Skykeeper/RF-03/Build or refresh terrain study")]
@@ -29,11 +29,12 @@ namespace Skykeeper.Editor
 
             var scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
             if (!AssetDatabase.IsValidFolder("Assets/Generated")) AssetDatabase.CreateFolder("Assets", "Generated");
-            if (!AssetDatabase.IsValidFolder(Output)) AssetDatabase.CreateFolder("Assets/Generated", "Watershed5");
+            if (!AssetDatabase.IsValidFolder(Output)) AssetDatabase.CreateFolder("Assets/Generated", "Watershed6");
             SetupPipeline();
-            Outcrops.Place(surface.Create(),atlas);
+            var terrain=surface.Create();
             Anchors(atlas);
             SetupCamera(atlas);
+            Outcrops.Place(terrain,atlas);
             var sun = new GameObject("Afternoon").AddComponent<Light>();
             sun.type = LightType.Directional;
             sun.shadows = LightShadows.Soft;
@@ -149,6 +150,16 @@ namespace Skykeeper.Editor
             AtEye("Orchard • south bank",-2250,-913,-2250,-823,-.12f);
             AtEye("Twin arches • village edge",-2424,-659,-2390,-716,-.09f);
             AtEye("Orchard • long bend",-2356,-918,-2080,-798,-.024f,65);
+            View("Observatory • shore and uplands",new Vector3(732,823,-1813),new Vector3(1650,446,-1110),51);
+            AtEye("Observatory • western strand",1200,-1120,2114,-1023,.026f);
+            AtEye("Observatory • eastern strand",2092,-1140,1250,-1130,.014f);
+            View("Harbour • basin",new Vector3(-3500,778,-208),new Vector3(-2630,391,397),53);
+            AtEye("Harbour • working quay",-3028,260,-2260,405,.036f);
+            View("Mill • valley",new Vector3(-1600,714,-270),new Vector3(-1020,418,175),52);
+            AtEye("Mill • meadow",-943,217,-795,82,-.02f);
+            View("Crown • river approaches",new Vector3(-165,877,-921),new Vector3(626,451,134),54);
+            View("Ice • source bowl",new Vector3(2190,1340,1040),new Vector3(2480,1020,1656),57);
+            AtEye("Observatory • upper path",1432,-914,1925,-1065,-.032f);
             var camera = new GameObject("Review camera").AddComponent<Camera>();
             camera.tag = "MainCamera";
             camera.nearClipPlane = .1f;
@@ -195,7 +206,8 @@ namespace Skykeeper.Editor
             Check(guide && guide.starts.Length == atlas.world.legs.Length, "Missing route guide");
             RouteSurvey.Measure(guide, collider, atlas);
             var cam = Camera.main.GetComponent<SurveyCamera>();
-            Check(cam.trails.Length==22 && cam.trails.Select(path=>path.id).Distinct().Count()==22, "Review changed trail coverage");
+            Check(cam.trails.Length==25 && cam.trails.Select(path=>path.id).Distinct().Count()==25 &&
+                new[]{"Lake circuit","West approach","Dome approach"}.All(id=>cam.trails.Any(t=>t.id==id)), "Review changed trail coverage");
             var surveyRows = new List<string>{"leg,metres,peak_degrees,seconds_at_1_5mps"};
             foreach(var path in cam.trails)
             {
@@ -224,10 +236,10 @@ namespace Skykeeper.Editor
                 surveyRows.Add(System.FormattableString.Invariant($"{path.id},{length:F1},{peak:F1},{length/1.5f:F1}"));
             }
             System.IO.File.WriteAllLines("Library/WalkSurvey.csv",surveyRows);
-            Check(cam.views.Length == 31 && cam.views.All(v => v), "Missing views");
+            Check(cam.views.Length == 41 && cam.views.All(v => v), "Missing views");
             Check(GameObject.Find("Sites").GetComponentsInChildren<Transform>().Length == 1+7+39+96, "Missing anchors");
             Check(EditorBuildSettings.scenes[0].path == ScenePath && EditorBuildSettings.scenes[0].enabled, "Scene disabled");
-            Debug.Log("RF-03 PASS • saved study, terrain, collider, 39 sites, 96 door anchors, 14 atlas views and 16 survey views.");
+            Debug.Log("RF-03 PASS • saved study, terrain, collider, 39 sites, 96 door anchors, 14 atlas views and 26 survey views.");
         }
     }
 }

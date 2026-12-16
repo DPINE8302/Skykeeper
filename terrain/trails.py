@@ -28,11 +28,11 @@ def dry(x,z,margin=2.2):
     return valid
 
 
-def path(start,end):
+def path(start,end,padding=140):
     s,t=sites[start],sites[end]
     if s['layer']!='ground' or t['layer']!='ground':return 'deck or bridge'
     sx,sz,tx,tz=s['x'],s['z'],t['x'],t['z']
-    pad=326 if start=='C5' else 140
+    pad=326 if start=='C5' else padding
     z,x=np.mgrid[min(sz,tz)-pad:max(sz,tz)+pad+2:stride,min(sx,tx)-pad:max(sx,tx)+pad+2:stride]
     y=sample(h,x,z)
     row,col=x.shape
@@ -83,5 +83,29 @@ with open(root/'walking.csv','w') as out:
     f=csv.writer(out,lineterminator='\n')
     f.writerow(['from','to','status','plan_m','p95_degrees','max_degrees'])
     f.writerows(records)
-(root/'trails.json').write_text(json.dumps({'trails':trails},separators=(',',':'))+'\n')
+# A field walk for checking the two lake shores without the future decks.
+# These controls belong only to the review. Keep the shared site list intact.
 print(len(trails),'dry trail candidates from',len(records),'walk legs')
+controls=[(1200,-1120),(1432,-914),(1964,-850),(2132,-1000),(1884,-1288),(1236,-1440)]
+sites=sites.copy()
+for index,(x,z) in enumerate(controls):
+    sites['shore'+str(index)]=dict(x=x,z=z,layer='ground')
+loop=[]
+for i in range(len(controls)):
+    result=path('shore'+str(i),'shore'+str((i+1)%len(controls)),340)
+    assert isinstance(result,tuple),(i,result)
+    segment=trails.pop()['points']
+    loop.extend(segment[1:] if loop else segment)
+assert loop[0]==loop[-1]
+coords=np.array([(p['x'],p['z']) for p in loop])
+assert len(np.unique(coords,axis=0))==len(loop)-1,'Circuit doubles back'
+angle=np.unwrap(np.arctan2(coords[:,1]+1140,coords[:,0]-1620))
+assert abs(angle[-1]-angle[0]+2*np.pi)<.001,'Circuit must encircle Observatory lake'
+trails.append(dict(id='Lake circuit',points=loop))
+# Connect Wisteria walk and the upper terrace to the same circuit.
+# These surveys do not replace any of the bridge/deck legs in walking.csv.
+for origin,index,label in [('M1',0,'West approach'),('M4',1,'Dome approach')]:
+    result=path(origin,'shore'+str(index))
+    assert isinstance(result,tuple),(origin,result)
+    trails[-1]['id']=label
+(root/'trails.json').write_text(json.dumps({'trails':trails},separators=(',',':'))+'\n')

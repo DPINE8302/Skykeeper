@@ -60,7 +60,13 @@ def ranges(x,z,h,large,medium,small,fine):
         dx,dz=x[a]-cx,z[a]-cz
         u=dx*np.cos(angle)+dz*np.sin(angle)+medium[a]*9
         v=dz*np.cos(angle)-dx*np.sin(angle)+small[a]*4
-        roof=top-np.maximum(abs(u)*kx,abs(v)*kz)-.28*abs(u-.54*v)
+        # A long, offset divide and an eroded saddle on one flank. Let the
+        # range carry the silhouette instead of isolated square pyramids.
+        tangent=u+23*medium[a]+7*small[a]
+        normal=v+42*np.sin(tangent/134)+12*medium[a]+5*small[a]
+        roof=top-49-.63*np.abs(tangent)*kx-.70*np.abs(normal)*kz
+        roof-=.34*np.maximum(abs(normal)-62,0)+.27*np.maximum(abs(tangent)-185,0)
+        roof+=22*medium[a]+9*small[a]-38*np.exp(-((tangent-130)/62)**2)
         h[a]=np.maximum(h[a],roof)
     # Descending lateral ridges project in front of the main peaks. Each
     # changes grade at its own saddle, shoulder and apron, before river incision.
@@ -193,8 +199,15 @@ def highlands(y,x,z,water,mask):
     flank*=np.maximum(ramp((-x-240)/520)*ramp((-z-240)/320),ramp((y-672)/128))
     subdued=nd.gaussian_filter(detail,(2.9,1.63))
     y=y+flank*(.28*subdued+.08*detail)
+    # Restore broad amphitheatres and intervening arêtes, including the
+    # transition between the alpine belt and tree line. The local mean
+    # removes the source valley datum while retaining branching divides.
+    belt=local-nd.gaussian_filter(local,(80,94))
+    cirques=nd.map_coordinates(belt,[ix,iz],order=1,mode='reflect')
+    lift=ramp((y-595)/321)*ramp((wet-67)/195)*ramp(coast/68)
+    y=y+lift*np.clip(.61*cirques,-141,132)
     # Smoothly compress only the uppermost crags into the 1600 m Unity range.
-    proposed=y+detail*1.12
+    proposed=y+detail*.77
     proposed=np.minimum(proposed,1470)+116*np.tanh(np.maximum(proposed-1470,0)/116)
     return y+blend*(proposed-y)
 

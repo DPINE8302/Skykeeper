@@ -94,12 +94,18 @@ namespace Skykeeper
             if (k.mKey.wasPressedThisFrame) Jump(25);
             if (k.hKey.wasPressedThisFrame) Jump(26);
             if (k.rKey.wasPressedThisFrame) Jump(current==27?28:current==28?29:current==29?30:27);
+            if (k.lKey.wasPressedThisFrame && views.Length>=41) Jump(current>=31 && current<40?current+1:31);
             if (k.gKey.wasPressedThisFrame) Jump(24);
             if (k.tabKey.wasPressedThisFrame) SetMode((mode+1)%3);
             if (k.rightArrowKey.wasPressedThisFrame) Jump(current + 1);
             if (k.leftArrowKey.wasPressedThisFrame) Jump(current - 1);
             if (trails!=null && trails.Length>0)
             {
+                if(k.oKey.wasPressedThisFrame)
+                {
+                    int lake=System.Array.FindIndex(trails,t=>t.id=="Lake circuit");
+                    if(lake>=0) Follow(lake);
+                }
                 if (k.pKey.wasPressedThisFrame) { if(selected<0) Follow(0); else selected=-1; }
                 if (k.rightBracketKey.wasPressedThisFrame) Follow(selected+1);
                 if (k.leftBracketKey.wasPressedThisFrame) Follow(selected<0 ? -1 : selected-1);

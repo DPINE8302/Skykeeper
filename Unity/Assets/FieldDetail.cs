@@ -159,9 +159,10 @@ namespace Skykeeper
                 float patch=Mathf.PerlinNoise(315+x*.17f,824+z*.17f);
                 var p=new Vector3(x,y-.044f,z);
                 float angle=R(0,6.283f);
-                if(R(0,1)<.038f+.095f*site.b)
+                float clump=Mathf.PerlinNoise(622+x*.082f,357+z*.082f);
+                if(R(0,1)<.024f+site.b*Mathf.Max(0,clump-.37f)*.43f)
                 {
-                    float r=R(.055f,.18f)*(distance<1.6f?.45f:1+site.b*.92f);
+                    float r=R(.045f,.143f)*(distance<1.6f?.45f:1+site.b*.92f);
                     p.y+=.034f;
                     var peak=p+Vector3.up*r*R(.24f,.71f)+Radial(angle)*.19f*r;
                     var axis=Radial(angle+1.57f);
@@ -183,7 +184,8 @@ namespace Skykeeper
                         Tri(k,k+1,k+2); Tri(k+1,k+3,k+2); Tri(k+2,k+3,k+4);
                     }
                 }
-                if(distance<1.08f+patch*.7f || y>820 || patch<.26f || site.b>.995f)continue;
+                bool rushes=site.b>.68f && clump>.59f && grade>.966f;
+                if(distance<1.08f+patch*.7f || y>820 || patch<.26f || (site.b>.995f && !rushes))continue;
                 float height=R(.28f,.82f)*patch*(1.27f-.41f*site.r);
                 bool grain=x< -1840 && z< -310 && grade>.972f && site.b<.045f && site.r<.12f;
                 height*=1-.68f*site.r;
@@ -191,13 +193,18 @@ namespace Skykeeper
                 float light=R(.66f,1.19f);
                 var leaf=Color.Lerp(new Color(.07f,.165f,.022f),new Color(.48f,.30f,.046f),
                     Mathf.Clamp01((grain?.7f:.15f)+R(-.22f,.29f)+.65f*(.56f-patch)))*light;
+                if(rushes)
+                {
+                    height*=1.96f;
+                    leaf=Color.Lerp(new Color(.05f,.15f,.034f),new Color(.31f,.30f,.07f),patch)*light;
+                }
                 leaf.a=0;
                 for(int j=0;j<8;j++)
                 {
                     var d=Radial(angle+j*2.4f);
                     var a=p+d*R(.02f,.136f);
                     var w=Vector3.Cross(d,Vector3.up)*R(.009f,.023f);
-                    var tip=a+(d*R(.1f,.67f)+Vector3.up*R(.64f,1.35f))*height;
+                    var tip=a+(d*R(.1f,rushes?.24f:.67f)+Vector3.up*R(.64f,1.35f))*height;
                     int k=verts.Count;
                     V(a-w,leaf,0,0);V(a+w,leaf,1,0);V(tip,leaf,.5f,1);Tri(k,k+1,k+2);
                 }

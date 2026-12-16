@@ -1,30 +1,30 @@
 from,to,status,plan_m,p95_degrees,max_degrees
-L6,L1,survey,631.0,0.5,1.3
-L1,L2,survey,306.5,2.1,2.4
-L2,L3,survey,177.7,3.2,6.3
-L3,L4,survey,1108.1,12.3,12.5
-L4,L6,survey,253.6,12.3,12.5
+L6,L1,survey,631.0,0.8,2.2
+L1,L2,survey,306.5,2.1,3.1
+L2,L3,survey,177.7,3.2,6.2
+L3,L4,survey,1103.4,7.7,11.8
+L4,L6,survey,253.6,12.3,13.1
 B5,B1,deck or bridge,,,
-B1,B2,survey,192.4,6.8,8.0
+B1,B2,survey,190.0,3.4,4.2
 B2,B4,survey,136.3,7.1,8.6
-B4,B3,survey,254.4,1.9,2.8
-B3,B6,survey,893.8,2.1,2.3
-C1,C2,survey,263.0,8.5,8.5
+B4,B3,survey,254.4,3.4,6.3
+B3,B6,survey,890.5,2.4,5.1
+C1,C2,survey,263.0,8.5,9.7
 C2,C3,deck or bridge,,,
 C3,C4,deck or bridge,,,
-C4,C5,survey,226.5,11.6,12.2
-C5,C6,survey,1351.3,5.6,8.1
-S1,S2,survey,279.8,9.4,10.7
+C4,C5,survey,238.1,12.8,13.1
+C5,C6,survey,1304.5,8.2,13.6
+S1,S2,survey,279.8,10.0,13.0
 S2,S3,survey,193.7,10.6,11.0
-S3,S4,survey,245.0,11.2,13.2
-S4,S5,survey,364.6,10.1,10.6
+S3,S4,survey,246.2,11.4,13.1
+S4,S5,survey,365.8,10.2,10.8
 M5,M1,deck or bridge,,,
 M1,M2,deck or bridge,,,
 M2,M3,deck or bridge,,,
 M3,M4,survey,199.2,3.7,5.3
 M4,M5,deck or bridge,,,
-R1,R2,survey,371.1,2.6,2.8
-K1,K2,survey,244.5,5.4,5.6
+R1,R2,survey,371.1,4.9,5.8
+K1,K2,survey,244.5,5.5,5.6
 K2,K3,survey,365.0,7.1,7.4
-K3,K4,survey,311.5,9.9,13.2
-K4,K5,survey,383.8,7.5,8.9
+K3,K4,survey,311.5,10.0,13.2
+K4,K5,survey,324.7,12.5,13.4

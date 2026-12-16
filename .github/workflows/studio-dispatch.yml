@@ -1,0 +1,29 @@
+name: Alise sheet refill
+on:
+  schedule:
+    - cron: '12,27,42,57 * * * *'
+  workflow_dispatch:
+permissions:
+  actions: write
+  contents: read
+  issues: write
+concurrency:
+  group: studio-sheet-refill
+  cancel-in-progress: false
+jobs:
+  reserve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Reserve next eligible sheets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          result="$(python3 tools/studio_dispatch.py --apply)"
+          printf '%s\n' "$result"
+          if [[ "$result" == *"https://github.com/"* ]]; then
+            gh workflow run atlas.yml --ref main
+          fi

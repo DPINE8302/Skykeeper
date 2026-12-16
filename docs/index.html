@@ -33,48 +33,27 @@ document.getElementById('theme').onclick=()=>{
 <div id="alise" hidden>
 <div class="hubhead"><div><h1>Alise</h1></div><div><span id="syncInfo" role="status"></span> <button id="syncTeam">Refresh</button></div></div>
 <select aria-label="Workspace or agent" id=workspacePick></select><div id="hubNote"></div><div id="shiftEvidence" hidden></div><div id="hubCounts"></div>
-<section id="bq-overview" aria-labelledby="bq-title" hidden>
-<section class="bq-hero" aria-labelledby="bq-title">
-    <div class="bq-hero-content"><p class="bq-eyebrow">ALISE · BUILDING PRODUCTION</p><h2 id="bq-title">Building Queue</h2><p class="bq-hero-desc">One image per order. Every building in that image is tracked separately and needs an enterable, furnished interior before verification.</p></div>
-    <div class="bq-hold-card" aria-labelledby="bq-phase-title"><p id="bq-phase-title" class="bq-eyebrow">PRODUCTION STATUS</p><p class="bq-phase" id="bq-phase" aria-live="polite">Hold</p><p id="bq-phase-note">Awaiting the Director’s Building Sheet. Preparation continues in the existing Alise workspace.</p><ul id="bq-gates" class="bq-gates"><li>Director Asset Sheet: awaiting</li><li>Existing workspace access: awaiting verification</li><li>Director release: awaiting</li></ul></div>
-  </section>
-  <p id="bq-snapshot" class="bq-snapshot" role="status">Preparation snapshot · No production update published.</p>
-  <noscript><p class="bq-notice">JavaScript is off. The saved page remains on hold; <a href="data/building-queue-status.json">open the raw status snapshot</a> for its latest published values.</p></noscript>
-  <section class="bq-section" aria-labelledby="bq-progress-title">
-    <div class="bq-section-head"><div><p class="bq-eyebrow">01 / VERIFIED OUTPUT</p><h3 id="bq-progress-title">Production counts</h3></div><p>Planned scope and verified work are separate.</p></div>
-    <div id="bq-counts" class="bq-metrics" aria-live="polite">
-      <article class="bq-metric"><p>Sheet images</p><strong>0</strong><small>Total unknown</small></article>
-      <article class="bq-metric"><p>Buildings</p><strong>0</strong><small>Total unknown</small></article>
-      <article class="bq-metric"><p>Rooms</p><strong>0</strong><small>Total unknown</small></article>
-      <article class="bq-metric"><p>Renders</p><strong>0</strong><small>Verified only</small></article>
+<section id="bq-overview" class="sq" aria-labelledby="sq-title" hidden>
+<header class="sq-hero"><div><small>Watershed 9 · Environment production</small><h2 id="sq-title">Building &amp; landmark queue</h2><p>One maker per sheet. Finish every row, verify the OneDrive readback and release the scratch before taking the next image.</p></div><a href="?studio=references#alise">Studio reference downloads ↗</a></header>
+<dl class="totals"><div><dt>Master landmarks</dt><dd>7</dd></div><div><dt>Smaller landmarks</dt><dd>32</dd></div><div><dt>Building rows</dt><dd>100</dd></div><div><dt>Image orders</dt><dd>44</dd></div><div><dt>Active makers</dt><dd id="sq-active">— / 6</dd></div></dl>
+  <section id="sq-queue" class="sq-inner" aria-labelledby="sq-queue-title">
+    <div class="heading"><div><p class="kicker">PRODUCTION ORDERS</p><h2 id="sq-queue-title">Open a sheet</h2></div><button type="button" id="sq-refresh">Refresh GitHub status</button></div>
+    <p id="sq-phase" role="status">Loading order status…</p>
+    <dl class="telemetry" aria-label="Reported production telemetry">
+      <div><dt>Cloud space free</dt><dd id="sq-storage">Awaiting report</dd></div>
+      <div><dt>Render files delivered</dt><dd id="sq-renders">—</dd></div>
+      <div><dt>API calls reported</dt><dd id="sq-calls">—</dd></div>
+      <div><dt>Cost reported</dt><dd id="sq-cost">—</dd></div>
+    </dl>
+    <p id="sq-recovery" class="recovery" hidden></p>
+    <div class="filters">
+      <label>Scope<select id="sq-kind"><option value="">All sheets</option><option value="signature">Master landmarks</option><option value="local">Smaller landmarks</option><option value="building">Buildings</option></select></label>
+      <label>Region<select id="sq-region"><option value="">All regions</option></select></label>
+      <label class="query">Find an ID or name<input type="search" id="sq-query" placeholder="ST-01, L-02, Lighthouse…" autocomplete="off"></label>
     </div>
-    <aside class="bq-landmark" aria-labelledby="bq-landmark-title"><div class="bq-landmark-icon" aria-hidden="true">✦</div><div><h4 id="bq-landmark-title">Master landmarks</h4><p id="bq-landmark-detail">7 intended · 0 verified. Separate from ordinary building and room totals.</p></div></aside>
+    <div class="desk"><aside aria-label="Sheet orders"><p id="sq-results" aria-live="polite"></p><div id="sq-list"></div></aside><article class="detail" id="sq-detail" aria-label="Selected sheet"></article></div>
   </section>
-  <section class="bq-section" aria-labelledby="bq-slots-title">
-    <div class="bq-section-head"><div><p class="bq-eyebrow">02 / IMAGE SLOTS</p><h3 id="bq-slots-title">Six production slots</h3></div><p>These slot labels do not start agents.</p></div>
-    <ul id="bq-slots" class="bq-slots">
-      <li><strong>SLOT-01</strong><span>Not started</span><small>No image assigned</small></li><li><strong>SLOT-02</strong><span>Not started</span><small>No image assigned</small></li><li><strong>SLOT-03</strong><span>Not started</span><small>No image assigned</small></li>
-      <li><strong>SLOT-04</strong><span>Not started</span><small>No image assigned</small></li><li><strong>SLOT-05</strong><span>Not started</span><small>No image assigned</small></li><li><strong>SLOT-06</strong><span>Not started</span><small>No image assigned</small></li>
-    </ul>
-  </section>
-  <section class="bq-section" aria-labelledby="bq-queue-title">
-    <div class="bq-section-head"><div><p class="bq-eyebrow">03 / DIRECTOR IMAGE ORDERS</p><h3 id="bq-queue-title">Image queue</h3></div><p>Rooms are checked within each building, not assigned as separate orders.</p></div>
-    <div id="bq-filters" class="bq-filters" aria-label="Filter image orders" hidden>
-      <button type="button" data-filter="all" aria-pressed="true">All images</button>
-      <button type="button" data-filter="BUILDINGS" aria-pressed="false">Building images</button>
-      <button type="button" data-filter="MASTER_LANDMARK" aria-pressed="false">Master landmarks</button>
-    </div>
-    <div id="bq-queue-list" class="bq-queue-list" aria-live="polite"><div class="bq-empty"><h4>No images queued</h4><p>Image and building IDs will appear after the Director submits the Building Sheet and releases the queue.</p></div></div>
-  </section>
-  <section class="bq-section bq-oversight" aria-labelledby="bq-checks-title">
-    <div class="bq-section-head"><div><p class="bq-eyebrow">04 / OVERSIGHT</p><h3 id="bq-checks-title">QA, storage &amp; failures</h3></div><p>Last published checks, not live monitoring.</p></div>
-    <div class="bq-health">
-      <article class="bq-health-card"><h4>Quality review</h4><p id="bq-qa-status">Not started</p><ul id="bq-qa-flags" class="bq-notes" hidden></ul><p class="bq-muted">Checks include source match, entry, furnished rooms and verified delivery.</p></article>
-      <article class="bq-health-card"><h4>Storage</h4><p id="bq-storage-status">Not checked</p><p id="bq-storage-detail" class="bq-muted">No published storage measurement.</p></article>
-      <article class="bq-health-card"><h4>Failures</h4><p id="bq-failure-status">None recorded</p><ul id="bq-failure-list" class="bq-notes" hidden></ul><p class="bq-muted">Only published failures are shown.</p></article>
-    </div>
-  </section>
-<div class="bq-reference"><a href="data/building-queue-status.json">Status snapshot</a><a href="https://github.com/DPINE8302/Skykeeper/blob/main/coordination/building-queue/README.md">Queue runbook</a></div>
+  <section id="sq-references" aria-labelledby="sq-references-title"><p class="kicker">APPROVED STUDIO ART</p><h2 id="sq-references-title">Full-resolution downloads</h2><div id="sq-downloads"></div></section>
 </section>
 
 <div class="hubGrid"><aside><div id="hubChannels"></div><h3>Agents</h3><div id="hubCrew"></div></aside>

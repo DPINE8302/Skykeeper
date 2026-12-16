@@ -8,6 +8,9 @@ from pathlib import Path
 JOBS=json.loads((Path(__file__).resolve().parents[1]/'docs/briefs/index.json').read_text())
 REJECTED={k:int(n) for n,ids in json.loads((Path(__file__).resolve().parents[1]/'coordination/world/rejected.json').read_text()).items() for k in ids}
 
+RESET={int(n):ids for n,ids in json.loads((Path(__file__).resolve().parents[1]/'coordination/world/reset508.json').read_text()).items()}
+REJECTED.update({k:n for n,ids in RESET.items() for k in ids})
+
 def minute(value):
     return int(datetime.fromisoformat(value.replace('Z','+00:00')).timestamp()//60)*60
 
@@ -109,11 +112,11 @@ def summarize(rows,reviews,time):
                'In review' if 'review' in labels or latest=='HANDOFF' else
                'Building' if 'building' in labels or latest=='UPDATE' else
                'Acknowledged' if ack else 'Queued' if batch>1 else 'Awaiting ACK')
-        if agent=='Pippa' and n>=317:
+        if n in RESET or (agent=='Pippa' and n>=317):
             state='Rejected'
             done=[False]*len(ids)
         orders.append(dict(issue=n,agent=agent,key=key,batch=batch,ids=ids,unknown=unknown,
-                           updated=minute(r.get('updated',time)),ack=ack,state=state,parts=done,checks=sum(bool(t['done']) for t in r['tasks']),
+                           updated=minute(r.get('updated',time)),ack=ack,state=state,parts=done,checks=0 if state=='Rejected' else sum(bool(t['done']) for t in r['tasks']),
                           tasks=len(r['tasks']),reports=reports,last=last,received=received,
                           approved=0 if state=="Rejected" else sum(k in approved for k in ids)))
     orders.sort(key=lambda x:(x['batch'],x['issue']))
@@ -124,7 +127,7 @@ def summarize(rows,reviews,time):
             if k in REJECTED and order['issue']<=REJECTED[k]:continue
             current[k]=(order,done)
     for k,n in REJECTED.items():
-        current.setdefault(k,(dict(issue=n,agent='Pippa',state='Rejected',batch=next((o['batch'] for o in orders if o['issue']==n),None)),False))
+        current.setdefault(k,(dict(issue=n,agent=next((o['agent'] for o in orders if o['issue']==n),'Withdrawn' if n in RESET else 'Pippa'),state='Rejected',batch=next((o['batch'] for o in orders if o['issue']==n),None)),False))
     approved.difference_update({k for k,(o,_) in current.items() if o['state']=='Rejected'})
     items=[]
     for k,(kind,name,site) in CATALOG.items():

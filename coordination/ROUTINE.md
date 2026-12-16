@@ -1,5 +1,7 @@
 # Cloud shift checklist
 
+[Director reset](https://github.com/DPINE8302/Skykeeper/issues/9#issuecomment-7758250413) covers only the 12 issue revisions in coordination/world/reset508.json. Never reuse them. New orders and fresh branches required for all 24 rebuilds.
+
 **Cloud storage override** · Keep ≥90% free including projected writes. Run the [workspace check](https://github.com/DPINE8302/Skykeeper/blob/main/coordination/STORAGE.md) before production writes. Offload each file immediately and remove verified agent-side copies. Keep only context, orders, instructions and references between tasks.
 
 **Every delivery** follows https://github.com/DPINE8302/Skykeeper/blob/main/coordination/ONEDRIVE.md · Upload individually accessible files. ZIP-only work remains unverified. Check the private registry before dispatch and update it after readback.

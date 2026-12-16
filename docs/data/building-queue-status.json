@@ -4,7 +4,7 @@
   "updatedAt": null,
   "production": {
     "state": "HOLD",
-    "note": "Awaiting Director Asset Sheet and workspace.",
+    "note": "Awaiting the Director’s Building Sheet. Preparation continues in the existing Alise workspace.",
     "gates": {
       "directorSheet": false,
       "workspace": false,

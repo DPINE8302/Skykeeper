@@ -1,6 +1,8 @@
 (() => {
   "use strict";
-  const $ = (id) => document.getElementById(id);
+  const $ = (id) => document.getElementById("bq-" + id);
+  const panel = $("overview");
+  if (!panel) return;
   const fields = {
     HOLD:["Hold","wait"],NOT_STARTED:["Not started","quiet"],NOT_CHECKED:["Not checked","quiet"],
     UNASSIGNED:["Unassigned","quiet"],QUEUED:["Queued","quiet"],READY:["Ready","good"],ACTIVE:["Active","progress"],
@@ -28,13 +30,13 @@
   }
   function badge(s) {
     const pair = field(s);
-    const e = el("span", pair[0], "badge");
+    const e = el("span", pair[0], "bq-badge");
     e.dataset.tone = pair[1];
     return e;
   }
   function safeArtifact(s) {
     if (typeof s !== "string" || !/^(?:building-queue\/evidence|renders)\/[a-zA-Z0-9_-]{1,104}\.(?:html|json|png|webp|jpg|jpeg)$/.test(s)) return null;
-    return new URL(s, new URL("../", document.baseURI)).href;
+    return new URL(s, new URL("./", document.baseURI)).href;
   }
   function requireStatus(data) {
     const p = data?.production, g = p?.gates, s = data?.counts, a = s?.assetSheet, v = s?.verified,
@@ -58,7 +60,7 @@
     return data;
   }
   function metric(name, verified, total, label) {
-    const card = el("article",undefined,"metric");
+    const card = el("article",undefined,"bq-metric");
     card.append(el("p",name),el("strong",localNumber.format(verified)),el("small",label || (total === null ? "Total unknown" : "of " + localNumber.format(total) + " planned")));
     return card;
   }
@@ -66,20 +68,20 @@
     const subset = images.filter((row) => filter === "all" || row.kind === filter);
     const nodes = [];
     for (const row of subset) {
-      const a = el("article",undefined,"queue-card");
-      const bar = el("div",undefined,"queue-top");
-      bar.append(el("span",row.id + " · " + labels[row.kind],"queue-id"),badge(row.state));
-      const buildings = el("ul",undefined,"queue-buildings");
+      const a = el("article",undefined,"bq-queue-card");
+      const bar = el("div",undefined,"bq-queue-top");
+      bar.append(el("span",row.id + " · " + labels[row.kind],"bq-queue-id"),badge(row.state));
+      const buildings = el("ul",undefined,"bq-queue-buildings");
       for (const entry of row.buildings) buildings.append(el("li",entry.id + " · " + val(entry.name,90) + " — " + field(entry.state)[0]));
-      a.append(bar,el("h3",val(row.title)),el("p","QA: " + field(row.qaState)[0],"queue-meta"));
+      a.append(bar,el("h4",val(row.title)),el("p","QA: " + field(row.qaState)[0],"bq-queue-meta"));
       if (row.buildings.length) a.append(buildings);
-      else a.append(el("p","No building IDs listed for this image.","queue-meta"));
+      else a.append(el("p","No building IDs listed for this image.","bq-queue-meta"));
       const href = row.state === "VERIFIED" && row.qaState === "PASS" ? safeArtifact(row.verificationLink) : null;
       if (href) {
-        const link = el("a",undefined,"evidence-link");
+        const link = el("a",undefined,"bq-evidence-link");
         link.href = href;
         if (/\.(?:webp|png|jpg|jpeg)$/.test(href)) {
-          const preview = el("img",undefined,"evidence-thumb");
+          const preview = el("img",undefined,"bq-evidence-thumb");
           preview.src = href;
           preview.alt = "Verified render for " + val(row.title,110);
           preview.loading = "lazy";
@@ -92,9 +94,9 @@
       nodes.push(a);
     }
     if (nodes.length === 0) {
-      const blank = el("div",undefined,"empty");
-      blank.append(el("h3",images.length ? "No matching images" : "No images queued"),
-        el("p",images.length ? "Choose a different filter." : "Image and building IDs will appear here after the Director Asset Sheet and workspace are ready."));
+      const blank = el("div",undefined,"bq-empty");
+      blank.append(el("h4",images.length ? "No matching images" : "No images queued"),
+        el("p",images.length ? "Choose a different filter." : "Image and building IDs will appear after the Director submits the Building Sheet and releases the queue."));
       nodes.push(blank);
     }
     $("queue-list").replaceChildren(...nodes);
@@ -119,8 +121,8 @@
     $("phase").textContent = phase[0];
     $("phase").dataset.tone = phase[1];
     $("phase-note").textContent = val(p.note,240) || "See the published readiness checks.";
-    $("gates").replaceChildren(...[["Director Asset Sheet",p.gates.directorSheet],["Workspace",p.gates.workspace],["Director release",p.gates.directorRelease]].map(([name,ready]) => {
-      const li = el("li",name + ": " + (ready ? "ready" : "awaiting"));
+    $("gates").replaceChildren(...[["Director Asset Sheet",p.gates.directorSheet],["Existing workspace access",p.gates.workspace],["Director release",p.gates.directorRelease]].map(([name,ready]) => {
+      const li = el("li",name + ": " + (ready ? "ready" : name === "Existing workspace access" ? "awaiting verification" : "awaiting"));
       li.dataset.ready = String(ready);
       return li;
     }));
@@ -155,12 +157,29 @@
       listRows(button.dataset.filter);
     });
   }
-  fetch("./status.json",{cache:"no-store",credentials:"same-origin"})
-    .then((r) => { if (!r.ok) throw new Error("snapshot HTTP"); return r.json(); })
-    .then(requireStatus)
-    .then(draw)
-    .catch(() => {
-      $("snapshot").classList.add("is-error");
-      $("snapshot").textContent = "Status snapshot is unavailable. Production remains unconfirmed; the numbers shown are the preparation defaults.";
-    });
+  let started = false;
+  let refreshing = false;
+  function refresh() {
+    if (window.location.hash !== "#alise" || refreshing) return;
+    refreshing = true;
+    fetch("./data/building-queue-status.json",{cache:"no-store",credentials:"same-origin"})
+      .then((r) => { if (!r.ok) throw new Error("snapshot HTTP"); return r.json(); })
+      .then(requireStatus)
+      .then((data) => { $("snapshot").classList.remove("is-error"); draw(data); })
+      .catch(() => {
+        $("snapshot").classList.add("is-error");
+        $("snapshot").textContent = "Status snapshot is unavailable. Production remains unconfirmed; the displayed numbers are not live.";
+      })
+      .finally(() => { refreshing = false; });
+  }
+  function route() {
+    const active = window.location.hash === "#alise";
+    panel.hidden = !active;
+    if (!active || started) return;
+    started = true;
+    refresh();
+  }
+  document.getElementById("syncTeam")?.addEventListener("click", refresh);
+  window.addEventListener("hashchange", route);
+  route();
 })();

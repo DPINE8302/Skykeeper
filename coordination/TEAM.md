@@ -1,5 +1,7 @@
 # Skykeeper studio
 
+[Standing dispatch](cloud-lead.md) · Six makers during production. Check #9 and reserve the next task and fallback before handoff. Report idle slots immediately.
+
 Before each batch, every 30 minutes and after interruptions, follow https://github.com/DPINE8302/Skykeeper/blob/main/coordination/ROUTINE.md · Measure free space, checkpoint IDs and verify private OneDrive download, SHA-256 and reopen. Preserve originals. Resume missing work only. Report blockers and next action to Alise.
 
 

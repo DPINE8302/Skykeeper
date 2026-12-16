@@ -8,9 +8,9 @@ REPO='repos/DPINE8302/Skykeeper/issues/'
 MESSAGE=MARK+"""
 **Alise · Cloud checkpoint due** · [Shift checklist](https://github.com/DPINE8302/Skykeeper/blob/main/coordination/ROUTINE.md)
 
-Check each lane now, before every batch and every 30 minutes. Measure free space and peak write needs. Pause unsafe writes. Verify private OneDrive download, SHA-256, manifest and reopen before clearing only regenerable local temporary copies. Preserve originals and OneDrive. Resume missing work only. Keep independent work moving, queue Unity dependencies in #8 and check Mira’s actual session before releasing a finished producer slot.
+Check each lane now, before every batch and every 30 minutes. Measure free space and peak write needs. Pause unsafe writes. Verify private OneDrive download, SHA-256, manifest and reopen before clearing only regenerable local temporary copies. Preserve originals and OneDrive. Resume missing work only. Keep six makers supplied with current, next and fallback IDs. Refill immediately. Assets first, then buildings and rooms. Queue Unity dependencies in #8. Dedicated Mira review follows production.
 
-Reply here with **CHECKPOINT · Alise** alone on the first line, then batch, free GiB per lane, last verified IDs, missing work, blockers and next actions. No private paths or links."""
+Reply here with **CHECKPOINT · Alise** alone on the first line, then batch, each active maker, current/next/fallback, empty slots and recovery actions, free GiB per lane, last verified IDs, missing work, blockers and next actions. No private paths or links."""
 def due(desk,recent,now):
     latest=None
     for c in sorted(desk,key=lambda x:x['id'],reverse=True):

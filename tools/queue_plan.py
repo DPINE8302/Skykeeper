@@ -34,9 +34,10 @@ ZONES={'L':'Follow harvest cargo from Apple lane to the western mooring. Relight
 
 def generate(items,valid):
     assets={a['id']:a for a in world.p['assets']}
-    free={i['id'] for i in items if not i['issue'] and not i['approved']}
+    free={i['id'] for i in items if (not i['issue'] or i.get('state')=='Rejected') and not i['approved']}
     packets=[]
     def push(stage,key,title,lead,ids,needs,test,site='',notes=''):
+        if lead=="Pippa":lead="Replacement maker"
         missing=[d for d in dict.fromkeys(needs) if d not in valid]
         packets.append(dict(stage=stage,key=key,title=title,owner=lead,ids=ids,needs=missing,
             test=test,site=site,notes=notes,passed=key in valid))

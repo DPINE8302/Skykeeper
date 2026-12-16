@@ -1,5 +1,8 @@
 # Skykeeper macOS builds
 
+**Director override · 16 December 2026** — [Order #9](https://github.com/DPINE8302/Skykeeper/issues/9#issuecomment-7756855878) supersedes all Pippa dispatch instructions. No new Pippa assignments until Win lifts the rejection. See `coordination/world/rejected.json` for original issue numbers and IDs. Exclude these versions from integration, reuse and approval. Only Pippa's room contributions are affected in #424. Alise records scoped permanent deletion receipts or blockers. Preserve other makers' work and earlier orders. Assign clean rebuilds to other makers under new numbered orders with the same IDs, starting with AGR-11 and LMP-02. Compare construction, grain scale and functional detail against FUR-07 before repeating. CORE verifies replacements in Unity.
+
+
 Before each batch, every 30 minutes and after interruptions, follow https://github.com/DPINE8302/Skykeeper/blob/main/coordination/ROUTINE.md · Measure free space, checkpoint IDs and verify private OneDrive download, SHA-256 and reopen. Preserve originals. Resume missing work only. Report blockers and next action to Alise.
 
 

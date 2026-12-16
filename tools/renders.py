@@ -36,6 +36,7 @@ def export(d,out,comments):
             if k not in images or images[k][0]<rank:images[k]=(rank,sha)
     for item in d['items']:
         item.update(render='',visualQA='')
+        if item.get('state')=='Rejected':continue
         k=(item.get('issue'),item['id'])
         if k not in images:continue
         sha=images[k][1]

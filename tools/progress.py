@@ -6,6 +6,8 @@ from queue_plan import generate
 from pathlib import Path
 
 JOBS=json.loads((Path(__file__).resolve().parents[1]/'docs/briefs/index.json').read_text())
+REJECTED={k:int(n) for n,ids in json.loads((Path(__file__).resolve().parents[1]/'coordination/world/rejected.json').read_text()).items() for k in ids}
+
 def minute(value):
     return int(datetime.fromisoformat(value.replace('Z','+00:00')).timestamp()//60)*60
 
@@ -107,16 +109,23 @@ def summarize(rows,reviews,time):
                'In review' if 'review' in labels or latest=='HANDOFF' else
                'Building' if 'building' in labels or latest=='UPDATE' else
                'Acknowledged' if ack else 'Queued' if batch>1 else 'Awaiting ACK')
+        if agent=='Pippa' and n>=317:
+            state='Rejected'
+            done=[False]*len(ids)
         orders.append(dict(issue=n,agent=agent,key=key,batch=batch,ids=ids,unknown=unknown,
                            updated=minute(r.get('updated',time)),ack=ack,state=state,parts=done,checks=sum(bool(t['done']) for t in r['tasks']),
                           tasks=len(r['tasks']),reports=reports,last=last,received=received,
-                          approved=sum(k in approved for k in ids)))
+                          approved=0 if state=="Rejected" else sum(k in approved for k in ids)))
     orders.sort(key=lambda x:(x['batch'],x['issue']))
     # A later batch supersedes the earlier production state for repeated work.
     current={}
     for order in orders:
         for k,done in zip(order['ids'],order['parts']):
+            if k in REJECTED and order['issue']<=REJECTED[k]:continue
             current[k]=(order,done)
+    for k,n in REJECTED.items():
+        current.setdefault(k,(dict(issue=n,agent='Pippa',state='Rejected',batch=next((o['batch'] for o in orders if o['issue']==n),None)),False))
+    approved.difference_update({k for k,(o,_) in current.items() if o['state']=='Rejected'})
     items=[]
     for k,(kind,name,site) in CATALOG.items():
         o,done=current.get(k,({},False))
@@ -127,7 +136,7 @@ def summarize(rows,reviews,time):
     lanes=[]
     for agent in AGENTS:
         group=[o for o in orders if o['agent']==agent]
-        active=[o for o in group if o['state'] not in ('Closed','Reviewed')]
+        active=[o for o in group if o['state'] not in ('Closed','Reviewed','Rejected')]
         focus=(active or group)[-1]
         own=[dict(id=k,built=done,approved=k in approved) for k,(o,done) in current.items() if o['agent']==agent]
         events=signals[agent]
@@ -140,8 +149,8 @@ def summarize(rows,reviews,time):
     sim=dict(input=120000,output=30000,read=500,write=2500)
     sim.update(hours=hours,tokens=round(hours*(sim['input']+sim['output'])),
                thb=hours*(sim['input']*sim['read']+sim['output']*sim['write'])/1e6)
-    return dict(simulation=sim,plan=generate(items,approved|set(reviews.get("gates",[]))),asOf=minute(time),lanes=lanes,orders=orders,items=items,assets=len(reviews['assets']),
-                buildings=len(reviews['houses']),rooms=len(reviews.get('rooms',[])))
+    return dict(simulation=sim,plan=generate(items,approved|set(reviews.get("gates",[]))),asOf=minute(time),lanes=lanes,orders=orders,items=items,assets=len(approved.intersection(reviews.get('assets',[]))),
+                buildings=len(approved.intersection(reviews.get('houses',[]))),rooms=len(approved.intersection(reviews.get('rooms',[]))))
 
 if __name__=='__main__':
     from hub import snapshot

@@ -1,5 +1,6 @@
 """Read-only work preparation. Never issue assignments or claim branches."""
 import world
+import assembly_plan
 from asset_reference import ASSETS,refs,register
 from collections import defaultdict
 
@@ -109,6 +110,8 @@ def brief(packet,index):
            'Planning copy only. Recheck live assignments and prerequisites before work. Alise assigns the next free batch and SK number for cloud orders. CORE owns shared scenes and integration.',
            '','Before each batch, every 30 minutes and after interruptions, follow https://github.com/DPINE8302/Skykeeper/blob/main/coordination/ROUTINE.md · Confirm current, next and fallback IDs with Alise. Measure free space, checkpoint IDs and verify private OneDrive download, SHA-256 and reopen. Preserve originals. Resume missing work only. Report blockers and next action to Alise.','',x['notes'],x['test'],'',
            '## Outstanding reviews',', '.join(x['needs']) or ('Already signed off' if x['passed'] else 'None listed. Verify the live ledger and current handoff.')]
+    if x['stage'] in ('Buildings','Interiors','Shell fit'):
+        lines+=['','Use [assembly.csv]('+url+'assembly.csv) and the [shared input procedure](https://github.com/DPINE8302/Skykeeper/blob/main/coordination/ASSEMBLY.md). Pin verified shared files once per group. Submit distinct overrides, room evidence and dependency versions.']
     if x['site']:
         lines+=['',f"[Site {x['site']}]({url}#site-{x['site']}) · [Camera study]({url}art/sites/Site-{x['site']}.webp)"]
     house=key.split('-')[-2:]
@@ -143,6 +146,7 @@ def archive(data,dest):
             path=x['stage'].replace(' ','-')+'/'+x['key']+'.md'
             z.writestr(path,brief(x,index))
             lines.append(f"| {x['stage']} | [{x['key']}]({path}) | {x['owner']} | {x['title']} | {len(x['needs'])} |")
+        z.writestr('assembly.csv',assembly_plan.register().encode('utf-8-sig'))
         z.writestr('asset-references.csv',register().encode('utf-8-sig'))
         z.writestr('START-HERE.md','\n'.join(lines)+'\n')
 if __name__=='__main__':

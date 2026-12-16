@@ -1,5 +1,7 @@
 # Skykeeper production library
 
+For buildings and rooms, follow the [assembly plan](https://github.com/DPINE8302/Skykeeper/blob/main/coordination/ASSEMBLY.md). Keep verified shared inputs read-only through the last active use in a scheduled group. Transfer changed work immediately.
+
 **Cloud storage override** · Keep ≥15 GB free before starting jobs and ensure projected writes fit safely. Run the [workspace check](https://github.com/DPINE8302/Skykeeper/blob/main/coordination/STORAGE.md) before production writes. Offload each file immediately and remove verified agent-side copies. Keep only context, orders, instructions and references between tasks.
 
 Alise owns the private OneDrive library and is the sole index publisher. Makers own their claimed revisions. CORE owns Unity integration. This policy supersedes ZIP-only instructions. GitHub tracks orders and approved public previews. Keep production data, private URLs and receipts in OneDrive. Use the authorized cloud browser only. Never sync a local mirror.

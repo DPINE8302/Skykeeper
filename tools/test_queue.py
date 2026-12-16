@@ -18,7 +18,7 @@ class Planning(unittest.TestCase):
         blob=io.BytesIO()
         queue_plan.archive(dict(plan=plan,items=self.items),blob)
         with zipfile.ZipFile(blob) as z:
-            self.assertEqual(len(z.namelist()),len(plan)+2)
+            self.assertEqual(len(z.namelist()),len(plan)+3)
             self.assertIsNone(z.testzip())
     def test_after_assets(self):
         for it in self.items:

@@ -10,6 +10,7 @@ Shader "Skykeeper/Bedrock"
         _Turf("Grass",2D)="white"{}
         _TurfN("Turf normal",2D)="gray"{}
         _Walk("_Walk",2D)="white"{}
+        _Bathymetry("Signed water depth",2D)="black"{}
         _SkyView("_SkyView",2D)="white"{}
         _Meadow("_Meadow",2D)="white"{}
         _MeadowN("_MeadowN",2D)="white"{}
@@ -40,6 +41,8 @@ Shader "Skykeeper/Bedrock"
             #include "Valley.hlsl"
             #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Lighting.hlsl"
             TEXTURE2D(_Walk);
+            TEXTURE2D(_Bathymetry);
+            float _ExposeBed;
             TEXTURE2D(_SkyView);
             TEXTURE2D(_Meadow);
             TEXTURE2D(_MeadowN);
@@ -160,6 +163,9 @@ Shader "Skykeeper/Bedrock"
                 float alpine=smoothstep(690,970,p.y)*rock;
                 float cut=fbm(float2(.067*p.x+.041*p.z,.017*p.y)+float2(1.86*scar,.62*patch));
                 float exposure=smoothstep(.159,.419,relief+.42*(rib-.5)+.22*(cut-.5)+.14*(grain-.5)+.18*(op-.78));
+                // Fractured rock teeth on the headwall above the tarn.
+                float crags=glacier*smoothstep(1026,1142,p.y)*smoothstep(.058,.198,relief);
+                exposure=max(exposure,crags*smoothstep(.30,.67,cut+.46*(rib-.5)+.47*(scar-.5)));
                 snow*=1-alpine*exposure;
                 float stoneWeight=rock*(1-snow*.89);
                 float3 bare=lerp(base,stoneMap*float3(1.02,.96,.85),.73);
@@ -229,8 +235,17 @@ Shader "Skykeeper/Bedrock"
                 float cracks=1-smoothstep(.012,.078,fracture);
                 float ledges=1-smoothstep(.06,.18,abs(frac(band*.48)-.5));
                 base*=1-alpine*(1-snow)*(.29*cracks+.16*ledges+.09);
+                float iceJoint=abs(frac(.086*p.y+.037*p.x-.021*p.z+1.27*facets+.64*cut)-.5);
+                base*=1-crags*(1-snow)*(.25+.41*(1-smoothstep(.024,.127,iceJoint)));
                 float3 microN=lerp(float3(floorN.x,0,floorN.y),cleavage*.81+bump*.55,dry);
                 float roughness=lerp(scatter.g,ra.y,rock);
+                float2 texel=(p.xz/float2(4,2.25)+1024.5)/2049;
+                float depth=SAMPLE_TEXTURE2D_LOD(_Bathymetry,sampler_Catchment,texel,0).r*65.535-16;
+                float cobble=fbm(q*.76+patch*3);
+                float bank=smoothstep(-.62,.095,depth+.19*(grain-.5));
+                float3 gravel=lerp(float3(.108,.099,.084),float3(.445,.36,.19),.37*patch+.63*cobble);
+                gravel*=.58+.76*grain+.23*micro;
+                base=lerp(base,gravel,bank*(1-.7*snow));
                 if(_SurveyMode>.5) base=float3(.53,.50,.46);
                 else n=normalize(n+microN*(1-.88*snow));
                 float shadow=MainLightRealtimeShadow(TransformWorldToShadowCoord(p));
@@ -263,6 +278,17 @@ Shader "Skykeeper/Bedrock"
                     float isoline=(1-smoothstep(.0,interval,contour))*(1-smoothstep(.12,.5,interval));
                     lit=lerp(lit,float3(.14,.095,.055),isoline*.7);
                     lit=lerp(lit,float3(.04,.48,.48),smoothstep(.95,.99,info.r)*.69);
+                }
+                if(_ExposeBed>.5)
+                {
+                    // One metre contours follow local water depth even on a slope.
+                    float delta=max(.025,fwidth(depth));
+                    float stripe=1-smoothstep(.0,delta,abs(frac(depth+.5)-.5));
+                    float3 palette=lerp(float3(.56,.391,.174),float3(.067,.322,.297),smoothstep(.12,2.6,depth));
+                    palette=lerp(palette,float3(.018,.056,.155),smoothstep(2.3,8.5,depth));
+                    float3 survey=palette*(.58+.6*sun+.27*grain);
+                    survey+=float3(.2,.33,.34)*stripe*.62*(1-smoothstep(.15,.55,delta));
+                    lit=lerp(lit,survey,smoothstep(-.04,.04,depth)*.92);
                 }
                 if(_SurveyGrid>.5)
                 {

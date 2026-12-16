@@ -20,7 +20,7 @@ namespace Skykeeper
         readonly List<Vector2> uv=new List<Vector2>();
         readonly List<int> indices=new List<int>();
         TerrainData terrain;
-        Texture2D cover, trails;
+        Texture2D cover, trails, depth;
         Camera eye;
         System.Random rng;
         float R(float a,float b)=>Mathf.Lerp(a,b,(float)rng.NextDouble());
@@ -36,6 +36,7 @@ namespace Skykeeper
             var surface=Terrain.activeTerrain;
             terrain=surface.terrainData;
             cover=(Texture2D)surface.materialTemplate.GetTexture("_Catchment");
+            depth=(Texture2D)surface.materialTemplate.GetTexture("_Bathymetry");
             trails=(Texture2D)surface.materialTemplate.GetTexture("_Walk");
             eye=Camera.main;
         }
@@ -186,8 +187,11 @@ namespace Skykeeper
                         Tri(k,k+1,k+2); Tri(k+1,k+3,k+2); Tri(k+2,k+3,k+4);
                     }
                 }
-                bool rushes=site.b>.68f && clump>.59f && grade>.966f;
-                if(distance<1.08f+patch*.7f || y>820 || patch<.26f || (site.b>.995f && !rushes))continue;
+                float submersion=site.b>.4f && depth ?
+                    depth.GetPixelBilinear((.5f+2048*u)/2049,(.5f+2048*v)/2049).r*65.535f-16 : -16;
+                if(submersion>.11f) continue;
+                bool rushes=site.b>.68f && clump>.55f && grade>.966f && submersion> -1.6f;
+                if(distance<1.08f+patch*.7f || y>820 || patch<.26f || (site.b>.995f && submersion>-.54f && !rushes))continue;
                 float height=R(.28f,.82f)*patch*(1.27f-.41f*site.r);
                 bool grain=x< -1840 && z< -310 && grade>.972f && site.b<.045f && site.r<.12f;
                 height*=1-.68f*site.r;

@@ -26,7 +26,10 @@ namespace Skykeeper
             var terrain=Terrain.activeTerrain;
             var data=terrain.terrainData;
             var masks=(Texture2D)terrain.materialTemplate.GetTexture("_Catchment");
+            var bed=(Texture2D)terrain.materialTemplate.GetTexture("_Bathymetry");
+            var starts=Camera.main.GetComponent<SurveyCamera>().views;
             var rng=new System.Random(3137);
+            var stream=new System.Random(34987);
             float Unit()=>(float)rng.NextDouble();
             var vertices=new List<Vector3>();
             var colors=new List<Color>();
@@ -63,15 +66,25 @@ namespace Skykeeper
             for(int sectorX=0;sectorX<16;sectorX++)
             {
                 vertices.Clear(); tex.Clear(); indices.Clear(); colors.Clear();
-                for(int k=0;k<2950;k++)
+                var forest=rng;
+                for(int k=0;k<6800;k++)
                 {
+                    // A separate seed keeps the distant stands unchanged.
+                    bool bank=k>=2950;
+                    if(bank)rng=stream;
                     float x=(sectorX+Unit())*512-4096, z=(sectorZ+Unit())*512-2304;
                     float u=x/8192+.5f,v=z/4608+.5f;
                     var mask=masks.GetPixelBilinear(u,v);
-                    if(mask.r>.05f || mask.b>.84f) continue;
+                    if(mask.r>.05f || (bank ? mask.b<.13f : mask.b>.84f))continue;
+                    if(bank)
+                    {
+                        if(!bed || z>720 || bed.GetPixelBilinear((.5f+2048*u)/2049,(.5f+2048*v)/2049).r*65.535f>15.34f)continue;
+                        if(Mathf.PerlinNoise(509+x*.029f,710+z*.029f)<.48f)continue;
+                        if(System.Array.Exists(starts,p=>Mathf.Abs(p.position.x-x)<10 && Mathf.Abs(p.position.z-z)<10))continue;
+                    }
                     if(paths.Contains(new Vector2Int(Mathf.FloorToInt(x/4),Mathf.FloorToInt(z/4))))continue;
                     float y=data.GetInterpolatedHeight(u,v);
-                    if(y<150 || y>819 || data.GetInterpolatedNormal(u,v).y<.79f) continue;
+                    if(y<(bank?144.8f:150) || y>(bank?630:819) || data.GetInterpolatedNormal(u,v).y<.79f) continue;
                     float clump=Mathf.PerlinNoise(117+x/145,80+z/145)*.65f+Mathf.PerlinNoise(120+x/39,30+z/39)*.35f;
                     float density=Mathf.Clamp01((clump-.45f)*4.8f+mask.g*.5f)*Mathf.Clamp01((819-y)/105);
                     bool orchard=x < -1840 && z < -310;
@@ -79,8 +92,10 @@ namespace Skykeeper
                     if(orchard) density=Mathf.Lerp(.145f*density,.92f,riparian);
                     if(!orchard && mask.b>.025f && y<690)
                         density=Mathf.Max(density,Mathf.Clamp01((clump-.37f)*4.35f));
+                    if(bank)density=.79f;
                     if(Unit()>density) continue;
                     float height=(orchard?4+3*riparian:7)+Unit()*(orchard?5+6*riparian:12);
+                    if(bank)height=4.7f+Unit()*8.8f;
                     float radius=height*(orchard?.33f:.13f+Unit()*.085f);
                     float light=(.52f+mask.a*.48f)*(.67f+.65f*Unit());
                     var origin=new Vector3(x,y-1.15f,z);
@@ -106,6 +121,7 @@ namespace Skykeeper
                     Shade(x,z,height,radius);
                     count++;
                 }
+                rng=forest;
                 if (vertices.Count==0) continue;
                 var mesh=new Mesh {name="Relative heights"};
                 mesh.SetVertices(vertices); mesh.SetUVs(0,tex); mesh.SetColors(colors); mesh.SetTriangles(indices,0);

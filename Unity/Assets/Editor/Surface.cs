@@ -68,6 +68,7 @@ namespace Skykeeper.Editor
             var mask = new Texture2D(N, N, TextureFormat.RGBA32, true, true) { wrapMode = TextureWrapMode.Clamp };
             var pixels = new Color32[N*N];
             var openings=new byte[N*N];
+            var thickness=new ushort[N*N];
             // Terrain self-shadow from the west sun, plus local openness.
             // The packed map stays linear. Pad, drainage, bank, incident light.
             int[] offsets = { 1,2,3,5,8,12,18,27,40,60,90,130,190,275,400 };
@@ -76,6 +77,9 @@ namespace Skykeeper.Editor
             {
                 int i = z*N+x;
                 if (heights[z,x] <= 0) continue;
+                // Signed water thickness with a 16 m dry margin, one unit per mm.
+                float metres=(Height(water,i)-heights[z,x])*Size.y;
+                thickness[i]=(ushort)Mathf.Clamp(Mathf.RoundToInt(16000+1000*metres),0,65535);
                 float shadow = 1f;
                 foreach (int k in offsets)
                 {
@@ -111,6 +115,10 @@ namespace Skykeeper.Editor
             openness.SetPixelData(openings,0);
             openness.Apply();
             stone.SetTexture("_SkyView",Asset(openness,"SkyView.asset"));
+            var bed=new Texture2D(N,N,TextureFormat.R16,false,true){wrapMode=TextureWrapMode.Clamp};
+            bed.SetPixelData(thickness,0);
+            bed.Apply(false,false);
+            stone.SetTexture("_Bathymetry",Asset(bed,"Bathymetry.asset"));
             stone.SetTexture("_Catchment",mask);
             terrain.materialTemplate = Asset(stone, "Terrain.mat");
             CloudCliffs.Build(solid,heights);
@@ -140,8 +148,9 @@ namespace Skykeeper.Editor
                 int a = vertexIndex[i]-1, b = vertexIndex[i+N]-1;
                 int c = vertexIndex[i+1]-1, d = vertexIndex[i+N+1]-1;
                 if (a < 0 || b < 0 || c < 0 || d < 0) continue;
-                indices.Add(a); indices.Add(b); indices.Add(c);
-                indices.Add(c); indices.Add(b); indices.Add(d);
+                // Match the SW-NE diagonal of TerrainCollider on a sloping bed.
+                indices.Add(a); indices.Add(b); indices.Add(d);
+                indices.Add(a); indices.Add(d); indices.Add(c);
             }
             Check(indices.Count > 0, "Empty water guide");
             var mesh = new Mesh { indexFormat = IndexFormat.UInt32 };

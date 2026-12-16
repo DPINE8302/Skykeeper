@@ -1,9 +1,11 @@
 """RF-03. Rebuild the watershed proposal using metre coordinates and the gameplay anchors."""
+from courses import trunk, falls, mill
 import landforms
 import coast
 import floodplain
 import country
 import streets
+import river
 import trails
 import hashlib
 import json
@@ -86,35 +88,6 @@ h = mix(h, np.minimum(h, floor), fault)
 scar = (before-h > 10) & land
 assert scar.sum()/land.sum() < .015
 water = np.zeros_like(h)
-
-# X, Z, water elevation, half-width. The trunk passes west of the broken lip.
-# A short distributary falls beside the blue arch. Its pool drains underground.
-trunk = [
-    (2490,1630,1008,15),(2462,1590,1008,10),(2439,1552,989,8),
-    (2412,1510,965,12),(2425,1460,929,9),(2428,1410,897,10),
-    (2390,1353,866,14),(2360,1280,814,8),(2307,1253,784,11),
-    (2260,1190,754,14),(2284,1113,714,10),(2280,1050,696,16),
-    (2190,913,649,12),(2040,805,607,19),(2050,661,582,20),
-    (1980,550,551,21),(1825,459,526,22),(1790,301,498,21),
-    (1680,180,475,23),(1460,125,461,24),(1330,145,455,22),
-    (1210,100,449,24),(1030,155,442,22),(863,155,436,23),
-    (702,93,430,22),(520,61,425,24),(390,-43,420,23),
-    (207,-70,413,24),(53,-132,406,24),(-104,-195,397,26),
-    (-231,-317,386,25),(-413,-435,380,27),(-601,-460,371,25),
-    (-875,-279,359,23),(-1060,-391,344,25),(-1320,-406,333,23),
-    (-1540,-533,324,22),(-1785,-491,319,23),(-1980,-600,314,20),
-    (-2190,-551,311,20),(-2335,-689,308,18),(-2455,-735,305,19),
-    (-2504,-788,303,20),(-2430,-876,300,22),(-2240,-865,294,21),
-    (-2125,-890,280,19),(-2050,-927,260,19),(-1996,-964,241,20),(-1950,-1003,221,21),(-1810,-1070,178,22),
-    (-1742,-1121,162,21),(-1700,-1166,160,24),(-1660,-1280,154,25),(-1780,-1380,149,26),
-    (-1960,-1430,146,28),(-2080,-1510,144,26)]
-falls = [(1460,125,461,11),(1454,73,459,11),(1417,0,454,11),(1433,-85,449,11),
-         (1429,-144,444,12),(1429,-162,438,12),(1429,-187,164,13),(1429,-240,154,18)]
-# The forest mill has its own descending tributary.
-mill = [(-855,594,488,15),(-928,442,467,15),(-890,320,459,15),
-        (-862,215,446,15),(-993,138,436,15),(-1136,96,424,15),(-1111,38,419,15),
-        (-1057,-58,409,15),(-1009,-148,382,15),(-875,-279,359,15)]
-
 
 def channel(controls, valley):
     global h, water
@@ -223,6 +196,7 @@ streets.fit(h,water,pads,sites,proposed)
 streets.courts(h,water,atlas)
 adjusted,_=trails.plan(atlas, quantize(h), quantize(water))
 country.trim_routes(h,water,pads,atlas,adjusted)
+river.sculpt(xx,zz,h,water,pads)
 water[~land] = 0
 assert np.all((h>=0)&(h<1600)), h.max()
 for name,route in [('trunk',trunk),('falls',falls),('mill',mill)]:
@@ -243,7 +217,7 @@ for key,p in sites.items():
 from scipy.ndimage import distance_transform_edt
 bank = 1-smooth(distance_transform_edt(water==0,sampling=(2.25,4))/28)
 cover = np.rint(255*np.stack([pads,smooth(np.log1p(area/150)/6),bank],axis=-1)).astype('u1')
-manifest = {'version':'RF-03 watershed 7','sha256':{}}
+manifest = {'version':'RF-03 watershed 8','sha256':{}}
 for name,values in [('Land.u8',land.astype('u1')),('Relief.raw',h),('Water.raw',water),('Ground.rgb',cover)]:
     if values.dtype != np.uint8: values = np.rint(values*65535/1600).astype('<u2')
     payload = values.tobytes()

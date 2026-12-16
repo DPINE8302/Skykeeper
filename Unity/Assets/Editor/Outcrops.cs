@@ -175,11 +175,14 @@ namespace Skykeeper.Editor
                 if(dh < (cascade?-2.6f:-.5f) || dh>1.75f)continue;
                 float cluster=Mathf.PerlinNoise(423+q.x/61,607+q.z/61);
                 float scatter= Mathf.Abs(w-402)<.02f || Mathf.Abs(w-364)<.02f ? .115f : .026f;
+                bool chute=w>164 && w<287 && q.x< -1600 && q.z< -850;
+                if(chute)scatter=.19f;
+                else if(w<160)scatter=.067f;
                 if(cascade)scatter=.15f;
                 if(w>=1006)scatter=.14f;
                 if(cluster<.46f || R(0,1)>scatter)continue;
                 float axis=R(-.57f,.57f)+.35f;
-                float size=cascade?R(3,11):R(1.3f,4.7f);
+                float size=cascade?R(3,11):chute?R(2,7.4f):R(1.3f,4.7f);
                 int num=rng.Next(2,6);
                 for(int j=0;j<num;j++)
                 {

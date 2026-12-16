@@ -74,8 +74,21 @@ namespace Skykeeper
             Shader.SetGlobalFloat("_SurveyGrid",visible?1:0);
         }
 
+        public Renderer spray;
+        bool exposed;
+        public void ExposeBed(bool show)
+        {
+            if(!walk || !walk.water)return;
+            exposed=show;
+            walk.water.GetComponent<MeshRenderer>().enabled=!show;
+            if(spray) spray.enabled=!show;
+            Shader.SetGlobalFloat("_ExposeBed",show?1:0);
+        }
+
         void OnDisable()
         {
+            ExposeBed(false);
+            Shader.SetGlobalFloat("_ExposeBed",0);
             Grid(false);
             Shader.SetGlobalFloat("_SurveyMode",0);
         }
@@ -95,8 +108,12 @@ namespace Skykeeper
                 readout.normal.textColor=Color.white;
                 readout.padding=new RectOffset(12,12,6,6);
             }
-            GUI.Box(new Rect(16,Screen.height-58,Mathf.Min(458,Screen.width-32),40),
-                $"{Sector(p)}     X {p.x:F1}    Z {p.z:F1}    Elev. {p.y:F1} m    {grade:F1}°",readout);
+            string water="";
+            var ray=new Ray(new Vector3(p.x,1800,p.z),Vector3.down);
+            if(walk.water && walk.water.Raycast(ray,out var surface,2000) && surface.point.y>p.y)
+                water=$"    Depth {surface.point.y-p.y:F2} m";
+            GUI.Box(new Rect(16,Screen.height-58,Mathf.Min(615,Screen.width-32),40),
+                $"{Sector(p)}     X {p.x:F1}    Z {p.z:F1}    Elev. {p.y:F1} m    {grade:F1}°{water}",readout);
         }
         public void SetMode(int value)
         {
@@ -138,6 +155,8 @@ namespace Skykeeper
             if (k.vKey.wasPressedThisFrame && views.Length>=58) Jump(current>=52 && current<57?current+1:52);
             if (k.nKey.wasPressedThisFrame && views.Length>=52) Jump(current>=41 && current<44?current+1:41);
             if (k.tKey.wasPressedThisFrame && views.Length>=52) Jump(current>=45 && current<51?current+1:45);
+            if (k.jKey.wasPressedThisFrame && views.Length>=63) Jump(current>=58 && current<62?current+1:58);
+            if (k.uKey.wasPressedThisFrame) ExposeBed(!exposed);
             if (k.gKey.wasPressedThisFrame) Jump(24);
             if (k.yKey.wasPressedThisFrame) Grid(!grid);
             if (k.tabKey.wasPressedThisFrame) SetMode((mode+1)%3);

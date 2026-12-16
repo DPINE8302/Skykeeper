@@ -60,6 +60,15 @@ namespace Skykeeper.Editor
                     Capture(cam,step+200);
                     survey.SetMode(0);
                 }
+                if(step>=58)
+                {
+                    survey.ExposeBed(true);
+                    Atlas.Check(!survey.walk.water.GetComponent<MeshRenderer>().enabled &&
+                        !survey.walk.Dry(new Vector3(-2240,0,-865),out _),"Water collision in bed view");
+                    Capture(cam,500+step);
+                    survey.ExposeBed(false);
+                    Atlas.Check(survey.walk.water.GetComponent<MeshRenderer>().enabled,"Restore water");
+                }
                 if(step==25)
                 {
                     Atlas.Check(SurveyCamera.Sector(new Vector3(-4096,0,-2304))=="Tile A9" &&

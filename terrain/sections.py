@@ -51,6 +51,10 @@ if len(sys.argv)==1:
     assert nd.label(wet,np.ones((3,3)))[1]==3,'Check continuity of the channels and two main lakes'
     assert all(row[6]<26 for row in records if row[0]=='Observatory' and row[1]<120)
     assert all(row[7]<12 for row in records if row[0]=='All' and row[1]<120)
+    limits={'All':4, 'Alpine river':13, 'Tarn':29}
+    for row in records:
+        if row[1]==320 and row[0] in limits:
+            assert row[8]<limits[row[0]], 'Check steep upland share for '+row[0]
     with open(root/'sections.csv','w') as f:
         writer=csv.writer(f,lineterminator='\n')
         writer.writerow(['region','from_m','to_m_exclusive','dry_points','median_deg','p95_deg','max_deg','pct_over_30','pct_over_45'])

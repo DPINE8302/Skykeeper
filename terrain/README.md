@@ -1,4 +1,4 @@
-# RF-03 watershed 5
+# RF-03 watershed 8
 
 [Open the Unity study](../Unity) · [Survey and limits](../worklanes/02-world-geography)
 
@@ -9,9 +9,13 @@ python3 -B terrain/landscape.py
 python3 -B terrain/trails.py
 python3 -B terrain/check_coast.py
 python3 -B terrain/check_banks.py
+python3 -B terrain/sections.py
+python3 -B terrain/perimeters.py
+python3 -B terrain/tiles.py
+python3 -B terrain/river_sections.py
 ```
 
-The second command runs the parcel audit in check.py and exports the dry-route search. Review revision.json and all four grids together. Regenerate the Unity study and refresh both survey CSVs after changing any input. Keep the Refresh 1.2 atlas unchanged.
+The second command runs the parcel audit in check.py and exports the dry-route search. Review revision.json and all four grids together. Regenerate the Unity study and refresh all three Unity survey CSVs after changing any input. Keep the Refresh 1.2 atlas unchanged.
 
 ## Outline and relief
 
@@ -25,7 +29,9 @@ The relief function subtracts local and regional averages, rotates the remaining
 
 The first pass works at 8 × 4.5 m spacing. The ridges descend into a glacial trough with hanging valleys, inspired by the [geology of Yosemite](https://www.nps.gov/yose/learn/nature/geology.htm). The river widens into the lower valley with asymmetric banks following the [USGS meander description](https://www.usgs.gov/educational-resources/find-feature-meander).
 
-[Priority-Flood](https://arxiv.org/abs/1511.04463) routes across depressions. Eight neighbours use metre distances. A [stream-power approximation](https://landlab.readthedocs.io/en/latest/generated/api/landlab.components.erosion_deposition.shared_stream_power.html) scales incision with the square root of contributing area times slope. Fourteen erosion passes include slope transport. Broadening the cuts avoids incising a single pixel at a time. Coefficients are art controls. At the final routing pass 15.89 km² contributed to water and 6.91 km² to the coast. There were still 9,215 dry grid samples with more than 10 cm of depression fill. These numbers precede site grading. A rainfall event and water balance remain unmodelled.
+[Priority-Flood](https://arxiv.org/abs/1511.04463) routes across depressions. Eight neighbours use metre distances. A [stream-power approximation](https://landlab.readthedocs.io/en/latest/generated/api/landlab.components.erosion_deposition.shared_stream_power.html) scales incision with the square root of contributing area times slope. Fourteen erosion passes include slope transport. Broadening the cuts avoids incising a single pixel at a time. Coefficients are art controls. After the high relief pass, a second routing on the reshaped ground cuts tributaries by up to 31.64 m before road grading. The final routing diagnostic on the coarse grid measured 15.96 km² contributing to water and 6.81 km² to the coast. It filled 37,185 dry grid samples by more than 10 cm for routing. This is an intermediate depression count. Rainfall, transport over time and a water balance remain unmodelled.
+
+The [uplands](uplands.py) retain narrow rock divides and broader troughs. [Escarpments](escarpments.py) and [town grading](streets.py) shape the terrain at different scales. Compare the [NPS examples of arêtes and horns](https://www.nps.gov/articles/nunataksareteshorns.htm) and [glacial valleys](https://www.nps.gov/articles/ushapedvalleysfjordshangingvalleys.htm). [Trail design guidance](https://www.fs.usda.gov/sites/default/files/fs_media/fs_document/trail-maintenance-notebook.pdf#page=64) informed the use of traverses and grade changes. Angle limits here are in-game review targets.
 
 The export refines the surface to 2049² at 4 × 2.25 m spacing. X increases eastward and rows run south to north. Relief and water use little-endian unsigned 16-bit elevations spanning 0–1600 m. Zero water means dry. Land is one byte per vertex. Ground stores three bytes per vertex for site reservations, runoff concentration and bank proximity. Each manifest entry is SHA-256 of the raw bytes.
 
@@ -34,6 +40,16 @@ The export refines the surface to 2049² at 4 × 2.25 m spacing. X increases eas
 The main channel passes south of the L2 plots. The [grading pass](floodplain.py) follows the water level along the bend. It limits elevation changes along and across the grid, keeps the streets and foundation pads, and blends shallow gravel into a bench and the older river terrace. The rapids descend to the separate landing. The mill and trunk share a level at their junction. The mid-valley shoulders carry a reduced, filtered component of the same measured relief as the high peaks.
 
 [Bank checks](check_banks.py) use the serialized terrain and water, with grid gradients in metres. The orchard window is X −2590 to −2010 and Z −960 to −620. The downstream window is X −2050 to −1550 and Z −1350 to −755. Each sample band extends from the nearest wet vertex. Pass an earlier terrain directory as the first argument for comparison. These grid slopes are distinct from the longitudinal walk angles measured by Unity.
+
+## Channel, lake floor and outlet
+
+[Guide points](courses.py) establish the course and starting dimensions. [River sculpting](river.py) runs after street grading. It projects terrain samples onto the nearest channel in metre space and uses curvature to locate the inner bar and outer scour. Pool depth varies independently of width. The banks blend back into the graded floodplain. Ice and rock chutes, the orchard, mill and two separate lake floors use different profiles. At the lower basin a small gravel bar divides the inlet and tapers into a submerged tongue. The level at the mill junction is shared by both arms.
+
+The shapes draw on [stream morphology and bank processes](https://www.tceq.texas.gov/downloads/publications/rg/swqm-procedures-manual-volume-2-rg-416.pdf/%40%40download/file/rg-416.pdf#page=116) and the [mechanics of mouth bars and branching](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2006JF000574). This is an authored height field and static free surface. Ripples and foam are visual. The study does not predict discharge, sedimentation rates or bank migration.
+
+[Cross sections](river_sections.csv) are 10 guide metres apart. The guide parameter is cumulative straight-line distance between spline controls. Each section samples both ways in 0.5 m steps until the first shore, with interpolated zero crossings. Distances to banks are positive. The deepest offset is positive left looking downstream. The last two columns give the downstream unit vector in X and Z. Rise is ground height 10 m beyond each bank relative to its waterline. At a junction the cut can include a second reach. Drop uses horizontal distance to the next sample and is a percentage. A separate 2 m check follows the channel centrelines. The [audit](river_sections.py) also tests both sides of the mouth bar, the secondary arm and the variation in width and depth. Both Unity surfaces split each grid square southwest to northeast.
+
+[Tile register](tiles.csv) indexes the continuous surface in 512 m squares, A–P west to east and 1–9 north to south. A site and a tile can share a label. Site K1 occupies tile J4. The terrain is one shared grid, so adjoining tiles use identical elevations at their edges. [Slope bands](sections.csv) classify dry points by proximity to water. [Perimeters](perimeters.csv) track the grade around reserved plots.
 
 ## Materials
 

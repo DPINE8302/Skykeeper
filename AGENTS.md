@@ -1,5 +1,8 @@
 # Skykeeper macOS builds
 
+Before each batch, every 30 minutes and after interruptions, follow https://github.com/DPINE8302/Skykeeper/blob/main/coordination/ROUTINE.md · Measure free space, checkpoint IDs and verify private OneDrive download, SHA-256 and reopen. Preserve originals. Resume missing work only. Report blockers and next action to Alise.
+
+
 Keep at most four Skykeeper macOS app bundles outside Trash across this workspace, temporary build folders, and installed copies. Check the count before and after creating or copying a standalone build. When at the limit, replace an existing build or move a superseded bundle to Trash before building another.
 
 Reuse the current terrain review build path for successive terrain passes. Use Unity Play Mode for captures when a standalone build is unnecessary. Preserve Unity projects, assets, and captures when cleaning up app bundles.
@@ -10,11 +13,11 @@ Read README.md, coordination/work-orders.md and the relevant worklane before sta
 
 Use isolated checkouts. Keep Unity changes with matching metadata. Record test commands, evidence, unresolved risks and the next step in the same branch. Submit a pull request. One integrator reviews cross-lane changes. Work is only shared once pushed. A cloud test cannot establish native Mac performance.
 
-Everything under docs/ is public. Keep secrets, personal information, private discussions, proprietary third-party files, production libraries and builds out of the site. Only put approved public references in docs/art. Keep private status notes in worklanes. Use the same RF and site IDs in code and on the site.
+Everything under docs/ is public. Keep secrets, personal information, private discussions, proprietary third-party files, production libraries and builds out of the site. Only put approved public references in docs/art. Keep private status notes out of GitHub. Use the same RF and site IDs in code and on the site.
 
 ## SK-01 through SK-06
 
-For these six asset orders use coordination/batch-01/README.md and docs/briefs/SK-NN.md. The SK branch and deliveries/SK-NN/ record replace the RF branch and worklane for this batch only. Read the issue before claiming. Private GitHub issues own live status. The public site holds briefs only.
+For these six asset orders use coordination/batch-01/README.md and docs/briefs/SK-NN.md. The SK branch and deliveries/SK-NN/ record replace the RF branch and worklane for this batch only. Read the issue before claiming. GitHub issues and the site are public. Keep private storage details off GitHub.
 
 ## World integration
 

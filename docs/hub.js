@@ -82,12 +82,12 @@
      const x=current
      const pending=x.passed?'Reviewed':x.needs.length?'Outstanding reviews · '+x.needs.join(', '):'No listed prerequisites. Check authorization and ownership.'
      const scope=x.ids.map(id=>id+' · '+progress.items.find(it=>it.id===id).name)
-     const text=[x.stage+' · '+x.key+' · '+x.owner+' · '+x.title,'Proposed work only. Check #9 and existing claims before dispatch.',pending,x.notes,x.test,...scope.map(s=>'- [ ] '+s),'Record revision, measurements, renders or test recording, blockers and the next owner. CORE reviews in #8.'].join('\n')
+     const text=[x.stage+' · '+x.key+' · '+x.owner+' · '+x.title,'Proposed work only. Check #9 and existing claims before dispatch.','Before each batch, every 30 minutes and after interruptions, follow https://github.com/DPINE8302/Skykeeper/blob/main/coordination/ROUTINE.md · Measure free space, checkpoint IDs and verify private OneDrive download, SHA-256 and reopen. Preserve originals. Resume missing work only. Report blockers and next action to Alise.',pending,x.notes,x.test,...scope.map(s=>'- [ ] '+s),'Record revision, measurements, renders or test recording, blockers and the next owner. CORE reviews in #8.'].join('\n')
      box.innerHTML=`<small>${esc(x.stage)} · ${esc(x.owner)} · ${esc(x.key)}</small><h3>${esc(x.title)}</h3>
        ${x.site?`<a href="#site-${x.site}"><img src="preview/sites/Site-${x.site}.webp" alt="Open site ${x.site}">View ${x.site} in the atlas →</a>`:''}
        <p>${esc(x.notes)}</p><p><b>Proof to collect</b><br>${esc(x.test)}</p>
        ${scope.map((s,i)=>`<div>${itemLink(x.ids[i])} · ${esc(s.split(' · ').slice(1).join(' · '))}</div>`).join('')}
-       <p class=hubFine>${esc(pending)}</p><button class=hubPrimary id=copyProposal>Copy proposal</button> <a href="#pipeline">Production guide →</a><pre hidden></pre>`
+       <p class=hubFine>${esc(pending)}</p><button class=hubPrimary id=copyProposal>Copy proposal</button> <a href="https://github.com/DPINE8302/Skykeeper/blob/main/coordination/ROUTINE.md">Shift checklist ↗</a> · <a href="#pipeline">Production guide →</a><pre hidden></pre>`
      $('copyProposal').onclick=async e=>{
        const b=e.currentTarget
        try{await navigator.clipboard.writeText(text);b.textContent='Copied'}

@@ -62,7 +62,7 @@ class DirectorHold(unittest.TestCase):
         self.assertFalse(item('AGR-11')['built'])
         self.assertNotEqual(item('B-04')['state'],'Rejected')
         self.assertEqual(item('B-04-RM-01')['state'],'Rejected')
-        add(520,'Theo',20)
+        add(601,'Theo',20)
         self.assertEqual(item('AGR-11')['state'],'Built')
 
     def test_aster(self):
@@ -75,3 +75,18 @@ class DirectorHold(unittest.TestCase):
         self.assertEqual(d['retired'][0]['agent'],'Pippa')
         self.assertFalse(d['lanes'][2]['ack'])
         self.assertEqual(next(i for i in d['items'] if i['id']=='AGR-11')['issue'],483)
+
+    def test_reset_all_makers(self):
+        from progress import RESET
+        rows={n:dict(labels=[],closed=False,tasks=[],events=[]) for n in range(1,7)}
+        for n,ids in RESET.items():
+            rows[n]=dict(title=f'SK-{n} Batch 54 Sol',labels=[],closed=True,
+                         tasks=[dict(text=k,done=True) for k in ids],events=[])
+        def items():
+            return {i['id']:i for i in summarize(rows,dict(assets=[],houses=[]),'2026-12-16T01:00:00Z')['items']}
+        current=items()
+        for n,ids in RESET.items():
+            for k in ids:
+                self.assertEqual((current[k]['issue'],current[k]['state'],current[k]['built']),(n,'Rejected',False))
+        rows[600]=dict(title='SK-600 Batch 55 Kai',labels=[],closed=False,tasks=[dict(text='ARC-02',done=False)],events=[])
+        self.assertEqual(items()['ARC-02']['issue'],600)

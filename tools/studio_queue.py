@@ -46,7 +46,9 @@ def publish_status(orders, issues, held):
     valid = {o["key"]: o for o in orders}
     reports = {}
     for issue in issues:
-        if issue.get("author_association") not in OWNERS or "pull_request" in issue:
+        actor = issue.get("user") or {}
+        scheduler_issue = actor.get("login") == "github-actions[bot]" and actor.get("type") == "Bot"
+        if (issue.get("author_association") not in OWNERS and not scheduler_issue) or "pull_request" in issue:
             continue
         body = issue.get("body") or ""
         match = re.search(r"(?m)^Sheet: (ST-[0-9]{2})\s*$", body)
@@ -87,7 +89,8 @@ def publish_status(orders, issues, held):
                 usage=dict(apiCalls=sum(t["apiCalls"] for t in done if t["apiCalls"] is not None),
                            costUSD=str(sum((Decimal(t["costUSD"]) for t in done if t["costUSD"] is not None), Decimal(0))),
                            renders=sum(t["renders"] or 0 for t in done),
-                           costReported=sum(t["costUSD"] is not None for t in done), handedOff=len(done)))
+                           costReported=sum(t["costUSD"] is not None for t in done),
+                           callsReported=sum(t["apiCalls"] is not None for t in done), handedOff=len(done)))
 
 
 def read_github():

@@ -103,7 +103,7 @@ async function readStatus() {
     if (storage) get('storage').textContent = storage.freeGB+' GB · '+new Date(storage.storageCheck).toLocaleString();
     if (usage) {
       get('renders').textContent=usage.renders;
-      get('calls').textContent=usage.apiCalls;
+      get('calls').textContent=usage.callsReported?usage.apiCalls+' · '+usage.callsReported+'/'+usage.handedOff+' receipts':'Awaiting reports';
       get('cost').textContent=usage.costReported?'$'+usage.costUSD+' USD · '+usage.costReported+'/'+usage.handedOff+' receipts':'Awaiting reports';
     }
     const recovery=get('recovery');

@@ -31,6 +31,8 @@ class StudioQueueTests(unittest.TestCase):
 
     def test_untrusted_or_duplicate_reports(self):
         self.assertEqual(publish_status(ORDER, [report(actor="NONE")], False)["orders"], {})
+        bot = dict(report(actor="NONE"), user={"login":"github-actions[bot]","type":"Bot"})
+        self.assertEqual(publish_status(ORDER, [bot], False)["orders"]["ST-01"]["issue"], 600)
         result = publish_status(ORDER, [report(), report(number=601)], True)
         self.assertTrue(result["held"])
         self.assertEqual(result["orders"]["ST-01"]["issues"], [600, 601])

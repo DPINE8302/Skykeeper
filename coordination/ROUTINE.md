@@ -17,10 +17,10 @@ Alise owns the shift. Each maker measures their own session. Start every batch h
 
 ## Alise’s recurring report
 
-Post a new comment on #9 each round. Start with the exact header below. Keep the first line free of extra text. Include each active lane on a separate line. Unknown measurements must be labeled unknown.
+Post a new comment on #9 each round. Reminders can repeat after 90 minutes of missed checkpoints while activity continues. Start with the exact header below. Keep the first line free of extra text. Include each active lane on a separate line. Unknown measurements must be labeled unknown.
 
     CHECKPOINT · Alise
     Batch NN · Bangkok time · active lanes · Mira status
     Name · session state · SK-NN · next reserved ID · fallback · free GiB before/after · measured peak need · last verified ID · SHA/readback state · missing IDs · next step · blocker
 
-GitHub checks hourly for this header while the team has recent activity. An overdue reminder remains open until the next checkpoint. A reminder cannot inspect storage, restart a session or verify an upload. Keep checking on schedule even if Actions is delayed.
+GitHub is scheduled to check every 15 minutes for this header while the team has recent activity. An overdue reminder remains open until the next checkpoint. A reminder cannot inspect storage, restart a session or verify an upload. Keep checking on schedule even if Actions is delayed.

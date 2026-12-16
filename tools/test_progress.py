@@ -64,3 +64,14 @@ class DirectorHold(unittest.TestCase):
         self.assertEqual(item('B-04-RM-01')['state'],'Rejected')
         add(520,'Theo',20)
         self.assertEqual(item('AGR-11')['state'],'Built')
+
+    def test_aster(self):
+        rows={n:dict(labels=[],closed=False,tasks=[],events=[]) for n in range(1,7)}
+        rows[483]=dict(title='SK-286 · Batch 48 · Aster · Replacement art',labels=[],closed=False,
+            tasks=[dict(text='AGR-11 Apple crate',done=False)],events=[])
+        d=summarize(rows,dict(assets=[],houses=[]),'2026-12-16T01:00:00Z')
+        self.assertEqual(len(d['lanes']),6)
+        self.assertEqual(d['lanes'][2]['agent'],'Aster')
+        self.assertEqual(d['retired'][0]['agent'],'Pippa')
+        self.assertFalse(d['lanes'][2]['ack'])
+        self.assertEqual(next(i for i in d['items'] if i['id']=='AGR-11')['issue'],483)

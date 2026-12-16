@@ -16,7 +16,9 @@ def due(desk,recent,now):
     for c in sorted(desk,key=lambda x:x['id'],reverse=True):
         body=(c['body'] or '').strip()
         if c['user']['login']=='github-actions[bot]' and body.startswith(MARK):
-            return False
+            if now-datetime.fromisoformat(c['created_at'].replace('Z','+00:00'))<timedelta(minutes=90):
+                return False
+            break
         if c['author_association'] in ('OWNER','MEMBER','COLLABORATOR') and body and body.splitlines()[0].strip()==HEADER:
             latest=datetime.fromisoformat(c['created_at'].replace('Z','+00:00'))
             break

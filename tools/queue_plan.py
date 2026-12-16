@@ -5,7 +5,7 @@ from collections import defaultdict
 ROLES={
  'Finn':'SHP GLD TRV RIG CHR',
  'Theo':'WAL PIE TRM ROF TRS FLR STR DOR WIN BAL DOM',
- 'Pippa':'FUR KIT HOM FAB LMP PAP AGR BOT ARC SIG',
+ 'Aster':'FUR KIT HOM FAB LMP PAP AGR BOT ARC SIG',
  'Kai':'QUA RDW BRG HYD WAT RFT',
  'Fern':'GEO CAV TRE FLR2 FX RUI',
  'Sol':'OPT GEA AST IMP'}
@@ -13,14 +13,14 @@ ROLES={
 FIRST={
 'Finn':('SHP-04 SHP-05','Cutter mast and sail','Check the mast foot against the approved deck reference, sail clearance over the helm and folded silhouette. Report the socket coordinates for RF-02.'),
 'Theo':('TRM-01 TRS-01','Orchard cottage support section','Fit one plinth and one truss section to the SK-14 gable study. Prove a load path, dry ridge and player headroom at L-02. Return unsupported spans to CORE.'),
-'Pippa':('FUR-01 FUR-07 FUR-09 LMP-03','Cider press furniture','Fit the L-03 supply and receiving rooms. Preserve the barrel route, press sweep, readable seal and hanging lamp clearance.'),
+'Aster':('FUR-01 FUR-07 FUR-09 LMP-03','Cider press furniture','Fit the L-03 supply and receiving rooms. Preserve the barrel route, press sweep, readable seal and hanging lamp clearance.'),
 'Kai':('RDW-01 RDW-05','Apple lane transition','Fit the cobble to dirt transition at L1. Test the threshold lip, drainage and walking line without modifying the terrain.'),
 'Fern':('TRE-07 TRE-08','Orchard edge','Compare mature tree and shrub sightlines at human height. Keep the cottage approach and fruit ladder route clear. Inspect wind and LOD changes.'),
 'Sol':('OPT-05 OPT-07 OPT-10','Sunspire receiver','Bench-test the shutter, prism and receiver against the existing mirror centreline. Document occlusion and required clearance. No S2 placement.')}
 PROOF={
 'Finn':'Demonstrate pivot or rig travel, reference orientation and gameplay-camera clearance. Review character, cloth and flight interfaces with CORE before replication.',
 'Theo':'Join three repeats and an end condition. Show interior and exterior faces, collision seams, headroom and a section at a player opening.',
-'Pippa':'Show function, handling or reading distance, physical support, collision and clear circulation in the named consumer space.',
+'Aster':'Show function, handling or reading distance, physical support, collision and clear circulation in the named consumer space.',
 'Kai':'Test both directions through a joined module. State support, slope, datum, clearance and moving interfaces. Confirm the terrain owner before placement.',
 'Fern':'Test placement at two slopes, silhouette at three distances, alpha or surface seams and traversal visibility. Budget overdraw on target hardware.',
 'Sol':'Document the mechanism’s purpose, sockets, service access, moving bounds and reset state. Demonstrate the optical or mechanical path.'}
@@ -37,7 +37,6 @@ def generate(items,valid):
     free={i['id'] for i in items if (not i['issue'] or i.get('state')=='Rejected') and not i['approved']}
     packets=[]
     def push(stage,key,title,lead,ids,needs,test,site='',notes=''):
-        if lead=="Pippa":lead="Replacement maker"
         missing=[d for d in dict.fromkeys(needs) if d not in valid]
         packets.append(dict(stage=stage,key=key,title=title,owner=lead,ids=ids,needs=missing,
             test=test,site=site,notes=notes,passed=key in valid))
@@ -77,7 +76,7 @@ def generate(items,valid):
         todo=[r for r in rooms if r in free]
         if todo:
             needs=world.nodes[rooms[0]][1]
-            push('Interiors','ROOMS-'+k,b['name'],'Pippa',todo,[*prep,*needs],'Fit each room separately, with light, purpose, furniture, player clearance and story evidence. Supply door-to-room and return routes for CORE to reproduce after reload. Never check a room from a shell.',b['site'],desc+' Dressing: '+', '.join(b['dressing']))
+            push('Interiors','ROOMS-'+k,b['name'],'Aster',todo,[*prep,*needs],'Fit each room separately, with light, purpose, furniture, player clearance and story evidence. Supply door-to-room and return routes for CORE to reproduce after reload. Never check a room from a shell.',b['site'],desc+' Dressing: '+', '.join(b['dressing']))
         push('Buildings',k,b['name'],'CORE',[k] if k in free else [],[*prep,*world.nodes[k][1]],'Integrate the supported exterior and all approved rooms. Verify normal approach, entry, interaction, exit and streaming reload. Record a separate native review for this placement.',b['site'],desc)
     for z in 'LBCSMRK':
         for k,s in world.p['sites'].items():
@@ -91,7 +90,7 @@ def generate(items,valid):
     for owner,site,gate_id,title,test in [
         ('Finn','L6','RF-02','Vessel continuity','Compare hull, deck, helm, rig and ramp across the waterline, takeoff and docking poses. Hand CORE a socket map and repeatable transition test.'),
         ('Theo','L1','L-02','Construction audit','Check seam repeats, full sections and roof bearing at the cottage, mill and port buildings. Return an annotated defect list by ID.'),
-        ('Pippa','L3','PILOT','Interior continuity','Audit every room against its profession, clue and furniture route. Trace the cider seal from the press to Bellwake. Record obstructed doors by room ID.'),
+        ('Aster','L3','PILOT','Interior continuity','Audit every room against its profession, clue and furniture route. Trace the cider seal from the press to Bellwake. Record obstructed doors by room ID.'),
         ('Kai','B5','RF-04','Access and infrastructure','Reconcile shore, fenders and ramp in section. Produce a route-by-route collision and recovery checklist for CORE, including the three open sites.'),
         ('Fern','C5','ZONE-C','Ecology and scenery','Compare tree scale, wind anchors, water contact, alpha edges and LOD transitions along the forest route. Return collision and occlusion risks by viewpoint.'),
         ('Sol','S2','LIGHT','Puzzle continuity','Map each control, beam, receiver and reset state from the first mirror to Everlight. Supply interrupted and restored state tests for CORE.')]:

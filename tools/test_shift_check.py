@@ -10,6 +10,7 @@ class Shift(unittest.TestCase):
         marker=event(2,MARK,70,'NONE','github-actions[bot]')
         self.assertTrue(due([],activity,now))
         self.assertFalse(due([marker],activity,now))
+        self.assertTrue(due([event(2,MARK,95,'NONE','github-actions[bot]')],activity,now))
         self.assertFalse(due([marker,event(3,HEADER,5)],activity,now))
         self.assertTrue(due([marker,event(3,HEADER,31)],activity,now))
         self.assertTrue(due([event(3,HEADER,1,'NONE')],activity,now))

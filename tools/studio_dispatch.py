@@ -4,10 +4,10 @@ from datetime import datetime, timedelta, timezone
 import json
 import subprocess
 
-from studio_queue import ROOT, STATES, WORKERS, api, publish_status, read_github
+from studio_queue import ROOT, STATES, WORKERS, gate_state, publish_status, read_github
 
 REPO = "DPINE8302/Skykeeper"
-LIVE = "https://dpine8302.github.io/Skykeeper/sheet-queue/"
+LIVE = "https://dpine8302.github.io/Skykeeper/building-queue/"
 
 
 def next_claims(queue, status, now):
@@ -46,7 +46,7 @@ def issue_payload(order, worker):
     bits = [
         f"Sheet: {order['key']}", f"Worker: {worker}", "",
         LIVE + "#" + order["key"], "",
-        "Open the sheet desk, read #9 and copy the execution prompt. ACK after checking the active session, capacity, ownership and private OneDrive access.",
+        "Reservation only while the Building Queue is on HOLD. After workspace readback and explicit production release, open the sheet desk and #9. ACK only after checking the active session, shared capacity, ownership and private OneDrive access.",
         "",
         "- [ ] Worker acknowledged this sheet",
         *(f"- [ ] {item['id']} {item['name']}" for item in order["items"]),
@@ -76,9 +76,9 @@ if __name__ == "__main__":
     p.add_argument("--apply", action="store_true")
     p.add_argument("--seed", action="store_true")
     args = p.parse_args()
-    queue = json.loads((ROOT/"docs/sheet-queue/queue.json").read_text())
+    queue = json.loads((ROOT/"docs/building-queue/queue.json").read_text())
     issues, held = read_github()
-    status = publish_status(queue["orders"], issues, held)
+    status = publish_status(queue["orders"], issues, held or not gate_state())
     if args.seed:
         if held or (status["orders"] and any(k not in {o["key"] for o in queue["orders"][:6]} for k in status["orders"])):
             raise SystemExit("Initial reservation blocked by hold or a queue already in progress")
@@ -93,7 +93,7 @@ if __name__ == "__main__":
             current, held_now = read_github()
             live = publish_status(queue["orders"], current, held_now)
             occupied = [e for e in live["orders"].values() if e["state"] != STATES[3]]
-            if held_now or order["key"] in live["orders"] or len(occupied) >= queue["maxParallel"] or any(e.get("owner")==worker for e in occupied):
+            if held_now or (not args.seed and not gate_state()) or order["key"] in live["orders"] or len(occupied) >= queue["maxParallel"] or any(e.get("owner")==worker for e in occupied):
                 continue
             issue = create(issue_payload(order, worker))
             print(order["key"], worker, issue["html_url"])

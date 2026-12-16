@@ -2,7 +2,7 @@ const summary = document.getElementById('sheetSummary');
 async function refreshSheetSummary() {
   if (!summary || !location.hash.startsWith('#alise')) return;
   try {
-    const response = await fetch('sheet-queue/live.json', {cache:'no-store'});
+    const response = await fetch('building-queue/live.json', {cache:'no-store'});
     if (!response.ok) return;
     const data = await response.json();
     const handoffs = Object.values(data.orders).filter(entry => entry.state === 'Handed off').length;

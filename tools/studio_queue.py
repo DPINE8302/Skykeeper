@@ -93,6 +93,12 @@ def publish_status(orders, issues, held):
                            callsReported=sum(t["apiCalls"] is not None for t in done), handedOff=len(done)))
 
 
+def gate_state():
+    """Read the committed readiness ledger. Issue checkboxes cannot open its gates."""
+    intake = json.loads((ROOT / "docs/building-queue/status.json").read_text())["production"]
+    return intake["state"] != "HOLD" and all(intake["gates"].values())
+
+
 def read_github():
     repo = "repos/DPINE8302/Skykeeper"
     desk = api(repo + "/issues/9")
@@ -107,6 +113,6 @@ def api(path, *flags):
 
 
 if __name__ == "__main__":
-    queue = json.loads((ROOT / "docs/sheet-queue/queue.json").read_text())
+    queue = json.loads((ROOT / "docs/building-queue/queue.json").read_text())
     issues, held = read_github()
-    print(json.dumps(publish_status(queue["orders"], issues, held), separators=(",", ":")))
+    print(json.dumps(publish_status(queue["orders"], issues, held or not gate_state()), separators=(",", ":")))

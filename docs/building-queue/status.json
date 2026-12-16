@@ -1,0 +1,1172 @@
+{
+  "schemaVersion": 1,
+  "project": "Skykeeper",
+  "updatedAt": null,
+  "production": {
+    "state": "HOLD",
+    "note": "Approved studio sheets loaded. Private workspace check-in and production release pending.",
+    "gates": {
+      "directorSheet": true,
+      "workspace": false,
+      "directorRelease": false
+    }
+  },
+  "counts": {
+    "assetSheet": {
+      "images": 37,
+      "buildings": 132,
+      "rooms": 316
+    },
+    "verified": {
+      "images": 0,
+      "buildings": 0,
+      "rooms": 0,
+      "renders": 0
+    },
+    "separateMasterLandmarks": {
+      "intended": 7,
+      "verified": 0
+    }
+  },
+  "slots": [
+    {
+      "id": "SLOT-01",
+      "state": "NOT_STARTED",
+      "imageId": null,
+      "stage": "UNASSIGNED"
+    },
+    {
+      "id": "SLOT-02",
+      "state": "NOT_STARTED",
+      "imageId": null,
+      "stage": "UNASSIGNED"
+    },
+    {
+      "id": "SLOT-03",
+      "state": "NOT_STARTED",
+      "imageId": null,
+      "stage": "UNASSIGNED"
+    },
+    {
+      "id": "SLOT-04",
+      "state": "NOT_STARTED",
+      "imageId": null,
+      "stage": "UNASSIGNED"
+    },
+    {
+      "id": "SLOT-05",
+      "state": "NOT_STARTED",
+      "imageId": null,
+      "stage": "UNASSIGNED"
+    },
+    {
+      "id": "SLOT-06",
+      "state": "NOT_STARTED",
+      "imageId": null,
+      "stage": "UNASSIGNED"
+    }
+  ],
+  "queue": [
+    {
+      "id": "ST-01",
+      "kind": "MASTER_LANDMARK",
+      "title": "Lantern Lighthouse",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "L4",
+          "name": "Lantern Lighthouse",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-02",
+      "kind": "MASTER_LANDMARK",
+      "title": "Mechanical Bell Tower",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "B3",
+          "name": "Mechanical Bell Tower",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-03",
+      "kind": "MASTER_LANDMARK",
+      "title": "Heart Tree Sanctuary",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "C5",
+          "name": "Heart Tree Sanctuary",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-04",
+      "kind": "MASTER_LANDMARK",
+      "title": "Prism Tower and Solar Lens",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "S4",
+          "name": "Prism Tower and Solar Lens",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-05",
+      "kind": "MASTER_LANDMARK",
+      "title": "Celestial Library Dome",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "M3",
+          "name": "Celestial Library Dome",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-06",
+      "kind": "MASTER_LANDMARK",
+      "title": "Crown Everlight",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "K4",
+          "name": "Crown Everlight",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-07",
+      "kind": "MASTER_LANDMARK",
+      "title": "Blue Arch Gate",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "R4",
+          "name": "Blue Arch Gate",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-08",
+      "kind": "BUILDINGS",
+      "title": "Lantern Isle · local landmarks 1",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "L1",
+          "name": "Orchard irrigation walk",
+          "state": "QUEUED"
+        },
+        {
+          "id": "L2",
+          "name": "Twin arches and mill sluice",
+          "state": "QUEUED"
+        },
+        {
+          "id": "L3",
+          "name": "Orchard square cider press",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-09",
+      "kind": "BUILDINGS",
+      "title": "Lantern Isle · local landmarks 2",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "L5",
+          "name": "River landing and store",
+          "state": "QUEUED"
+        },
+        {
+          "id": "L6",
+          "name": "Western mooring and cutter",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-10",
+      "kind": "BUILDINGS",
+      "title": "Bellwake Haven · local landmarks 1",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "B1",
+          "name": "Harbour cargo crane",
+          "state": "QUEUED"
+        },
+        {
+          "id": "B2",
+          "name": "Slipway and shipwright shed",
+          "state": "QUEUED"
+        },
+        {
+          "id": "B4",
+          "name": "Market arcade",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-11",
+      "kind": "BUILDINGS",
+      "title": "Bellwake Haven · local landmarks 2",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "B5",
+          "name": "Harbour boarding berth",
+          "state": "QUEUED"
+        },
+        {
+          "id": "B6",
+          "name": "Pass customs gate",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-12",
+      "kind": "BUILDINGS",
+      "title": "Cloudwood · local landmarks 1",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "C1",
+          "name": "Moss trail threshold",
+          "state": "QUEUED"
+        },
+        {
+          "id": "C2",
+          "name": "Palm conservatory",
+          "state": "QUEUED"
+        },
+        {
+          "id": "C3",
+          "name": "Cloudwood stone footbridge",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-13",
+      "kind": "BUILDINGS",
+      "title": "Cloudwood · local landmarks 2",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "C4",
+          "name": "Waterwheel and flume",
+          "state": "QUEUED"
+        },
+        {
+          "id": "C6",
+          "name": "Rim lookout",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-14",
+      "kind": "BUILDINGS",
+      "title": "Sunspire · local landmarks 1",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "S1",
+          "name": "Mirror workshop",
+          "state": "QUEUED"
+        },
+        {
+          "id": "S2",
+          "name": "Lower reflector",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-15",
+      "kind": "BUILDINGS",
+      "title": "Sunspire · local landmarks 2",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "S3",
+          "name": "Reflector trail relay",
+          "state": "QUEUED"
+        },
+        {
+          "id": "S5",
+          "name": "Glider launch shelf",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-16",
+      "kind": "BUILDINGS",
+      "title": "Moonreach · local landmarks 1",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "M1",
+          "name": "Wisteria colonnade",
+          "state": "QUEUED"
+        },
+        {
+          "id": "M2",
+          "name": "Moonreach garden bridge",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-17",
+      "kind": "BUILDINGS",
+      "title": "Moonreach · local landmarks 2",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "M4",
+          "name": "Armillary pavilion and transit observatory",
+          "state": "QUEUED"
+        },
+        {
+          "id": "M5",
+          "name": "Moonreach ferry jetty",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-18",
+      "kind": "BUILDINGS",
+      "title": "The Crown · local landmarks 1",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "K1",
+          "name": "Outer Forum",
+          "state": "QUEUED"
+        },
+        {
+          "id": "K2",
+          "name": "First Flight stairs",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-19",
+      "kind": "BUILDINGS",
+      "title": "The Crown · local landmarks 2",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "K3",
+          "name": "Mosaic pylons",
+          "state": "QUEUED"
+        },
+        {
+          "id": "K5",
+          "name": "Crown departure court",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-20",
+      "kind": "BUILDINGS",
+      "title": "The Fracture · local landmarks 1",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "R1",
+          "name": "Broken aqueduct fall",
+          "state": "QUEUED"
+        },
+        {
+          "id": "R2",
+          "name": "Rim maintenance lodge",
+          "state": "QUEUED"
+        },
+        {
+          "id": "R3",
+          "name": "Fracture switchback",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-21",
+      "kind": "BUILDINGS",
+      "title": "The Fracture · local landmarks 2",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "R5",
+          "name": "Underground mirror chamber",
+          "state": "QUEUED"
+        },
+        {
+          "id": "R6",
+          "name": "Inclined lift head",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-22",
+      "kind": "BUILDINGS",
+      "title": "Lantern Isle · buildings 1",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "L-V01",
+          "name": "Orchard drying cottage",
+          "state": "QUEUED"
+        },
+        {
+          "id": "L-06",
+          "name": "Sluice keeper lodge",
+          "state": "QUEUED"
+        },
+        {
+          "id": "L-07",
+          "name": "Flour mill",
+          "state": "QUEUED"
+        },
+        {
+          "id": "L-03",
+          "name": "Cider press",
+          "state": "QUEUED"
+        },
+        {
+          "id": "L-09",
+          "name": "Harvest exchange",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-23",
+      "kind": "BUILDINGS",
+      "title": "Lantern Isle · buildings 2",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "L-02",
+          "name": "Orchard cottage",
+          "state": "QUEUED"
+        },
+        {
+          "id": "L-04",
+          "name": "Picker kitchen",
+          "state": "QUEUED"
+        },
+        {
+          "id": "L-05",
+          "name": "Pruner house",
+          "state": "QUEUED"
+        },
+        {
+          "id": "L-08",
+          "name": "Bread oven",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-24",
+      "kind": "BUILDINGS",
+      "title": "Lantern Isle · buildings 3",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "L-10",
+          "name": "Seed cooperative",
+          "state": "QUEUED"
+        },
+        {
+          "id": "L-01",
+          "name": "Lantern Lighthouse",
+          "state": "QUEUED"
+        },
+        {
+          "id": "L-11",
+          "name": "Wick maker cottage",
+          "state": "QUEUED"
+        },
+        {
+          "id": "L-12",
+          "name": "River store",
+          "state": "QUEUED"
+        },
+        {
+          "id": "L-13",
+          "name": "Net mender home",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-25",
+      "kind": "BUILDINGS",
+      "title": "Lantern Isle · buildings 4",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "L-14",
+          "name": "Mooring office",
+          "state": "QUEUED"
+        },
+        {
+          "id": "L-15",
+          "name": "Weather shelter",
+          "state": "QUEUED"
+        },
+        {
+          "id": "L-16",
+          "name": "Hull wash house",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-26",
+      "kind": "BUILDINGS",
+      "title": "Bellwake Haven · buildings 1",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "B-04",
+          "name": "Sail loft",
+          "state": "QUEUED"
+        },
+        {
+          "id": "B-05",
+          "name": "Crane tender cabin",
+          "state": "QUEUED"
+        },
+        {
+          "id": "B-06",
+          "name": "Rope walk",
+          "state": "QUEUED"
+        },
+        {
+          "id": "B-V01",
+          "name": "Quay sail repair annex",
+          "state": "QUEUED"
+        },
+        {
+          "id": "B-03",
+          "name": "Shipwright shed",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-27",
+      "kind": "BUILDINGS",
+      "title": "Bellwake Haven · buildings 2",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "B-07",
+          "name": "Pitch house",
+          "state": "QUEUED"
+        },
+        {
+          "id": "B-08",
+          "name": "Rib yard",
+          "state": "QUEUED"
+        },
+        {
+          "id": "B-09",
+          "name": "Keel inspector office",
+          "state": "QUEUED"
+        },
+        {
+          "id": "B-01",
+          "name": "Mechanical bell tower",
+          "state": "QUEUED"
+        },
+        {
+          "id": "B-10",
+          "name": "Signal school",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-28",
+      "kind": "BUILDINGS",
+      "title": "Bellwake Haven · buildings 3",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "B-11",
+          "name": "Timekeeper home",
+          "state": "QUEUED"
+        },
+        {
+          "id": "B-16",
+          "name": "Dockers bath",
+          "state": "QUEUED"
+        },
+        {
+          "id": "B-02",
+          "name": "Bonded warehouse",
+          "state": "QUEUED"
+        },
+        {
+          "id": "B-12",
+          "name": "Lake fish market",
+          "state": "QUEUED"
+        },
+        {
+          "id": "B-13",
+          "name": "Trade court",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-29",
+      "kind": "BUILDINGS",
+      "title": "Bellwake Haven · buildings 4",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "B-14",
+          "name": "Pilot inn",
+          "state": "QUEUED"
+        },
+        {
+          "id": "B-15",
+          "name": "Cooper workshop",
+          "state": "QUEUED"
+        },
+        {
+          "id": "B-17",
+          "name": "Pass customs",
+          "state": "QUEUED"
+        },
+        {
+          "id": "B-18",
+          "name": "Courier dormitory",
+          "state": "QUEUED"
+        },
+        {
+          "id": "B-19",
+          "name": "Departure house",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-30",
+      "kind": "BUILDINGS",
+      "title": "Cloudwood · buildings 1",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "C-05",
+          "name": "Trail station",
+          "state": "QUEUED"
+        },
+        {
+          "id": "C-06",
+          "name": "Ranger cottage",
+          "state": "QUEUED"
+        },
+        {
+          "id": "C-01",
+          "name": "Palm conservatory",
+          "state": "QUEUED"
+        },
+        {
+          "id": "C-02",
+          "name": "Seed library",
+          "state": "QUEUED"
+        },
+        {
+          "id": "C-04",
+          "name": "Potting house",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-31",
+      "kind": "BUILDINGS",
+      "title": "Cloudwood · buildings 2",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "C-V01",
+          "name": "Canopy seed sorting annex",
+          "state": "QUEUED"
+        },
+        {
+          "id": "C-07",
+          "name": "Water sampler hut",
+          "state": "QUEUED"
+        },
+        {
+          "id": "C-03",
+          "name": "Wheelhouse",
+          "state": "QUEUED"
+        },
+        {
+          "id": "C-08",
+          "name": "Flume shop",
+          "state": "QUEUED"
+        },
+        {
+          "id": "C-09",
+          "name": "Root sanctuary",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-32",
+      "kind": "BUILDINGS",
+      "title": "Cloudwood · buildings 3",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "C-10",
+          "name": "Canopy archive",
+          "state": "QUEUED"
+        },
+        {
+          "id": "C-11",
+          "name": "Gorge watch",
+          "state": "QUEUED"
+        },
+        {
+          "id": "C-12",
+          "name": "Landing refuge",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-33",
+      "kind": "BUILDINGS",
+      "title": "Sunspire · buildings 1",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "S-02",
+          "name": "Mirror workshop",
+          "state": "QUEUED"
+        },
+        {
+          "id": "S-03",
+          "name": "Calibration court",
+          "state": "QUEUED"
+        },
+        {
+          "id": "S-04",
+          "name": "Optics laboratory",
+          "state": "QUEUED"
+        },
+        {
+          "id": "S-05",
+          "name": "Reflector service bay",
+          "state": "QUEUED"
+        },
+        {
+          "id": "S-06",
+          "name": "Alloy forge",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-34",
+      "kind": "BUILDINGS",
+      "title": "Sunspire · buildings 2",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "S-07",
+          "name": "Relay station",
+          "state": "QUEUED"
+        },
+        {
+          "id": "S-08",
+          "name": "Rest pavilion",
+          "state": "QUEUED"
+        },
+        {
+          "id": "S-01",
+          "name": "Prism tower",
+          "state": "QUEUED"
+        },
+        {
+          "id": "S-09",
+          "name": "Lens vault",
+          "state": "QUEUED"
+        },
+        {
+          "id": "S-10",
+          "name": "Chief engineer lodge",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-35",
+      "kind": "BUILDINGS",
+      "title": "Sunspire · buildings 3",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "S-11",
+          "name": "Wing hangar",
+          "state": "QUEUED"
+        },
+        {
+          "id": "S-12",
+          "name": "Wind school",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-36",
+      "kind": "BUILDINGS",
+      "title": "Moonreach · buildings 1",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "M-03",
+          "name": "Astronomer villa",
+          "state": "QUEUED"
+        },
+        {
+          "id": "M-05",
+          "name": "Garden lodge",
+          "state": "QUEUED"
+        },
+        {
+          "id": "M-06",
+          "name": "Reflection bath",
+          "state": "QUEUED"
+        },
+        {
+          "id": "M-V01",
+          "name": "Lakeside instrument rest house",
+          "state": "QUEUED"
+        },
+        {
+          "id": "M-01",
+          "name": "Celestial library",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-37",
+      "kind": "BUILDINGS",
+      "title": "Moonreach · buildings 2",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "M-04",
+          "name": "Index house",
+          "state": "QUEUED"
+        },
+        {
+          "id": "M-07",
+          "name": "Scribe hall",
+          "state": "QUEUED"
+        },
+        {
+          "id": "M-12",
+          "name": "Silence chapel",
+          "state": "QUEUED"
+        },
+        {
+          "id": "M-02",
+          "name": "Armillary pavilion",
+          "state": "QUEUED"
+        },
+        {
+          "id": "M-08",
+          "name": "Transit observatory",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-38",
+      "kind": "BUILDINGS",
+      "title": "Moonreach · buildings 3",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "M-09",
+          "name": "Instrument case shop",
+          "state": "QUEUED"
+        },
+        {
+          "id": "M-10",
+          "name": "Lake keeper boathouse",
+          "state": "QUEUED"
+        },
+        {
+          "id": "M-11",
+          "name": "Night ferry office",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-39",
+      "kind": "BUILDINGS",
+      "title": "The Crown · buildings 1",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "K-03",
+          "name": "Assembly hall",
+          "state": "QUEUED"
+        },
+        {
+          "id": "K-05",
+          "name": "Petition office",
+          "state": "QUEUED"
+        },
+        {
+          "id": "K-06",
+          "name": "Imperial granary",
+          "state": "QUEUED"
+        },
+        {
+          "id": "K-07",
+          "name": "House of names",
+          "state": "QUEUED"
+        },
+        {
+          "id": "K-04",
+          "name": "Council chamber",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-40",
+      "kind": "BUILDINGS",
+      "title": "The Crown · buildings 2",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "K-08",
+          "name": "Stair stewards lodge",
+          "state": "QUEUED"
+        },
+        {
+          "id": "K-09",
+          "name": "Mosaic workshop",
+          "state": "QUEUED"
+        },
+        {
+          "id": "K-10",
+          "name": "Public cistern",
+          "state": "QUEUED"
+        },
+        {
+          "id": "K-02",
+          "name": "Gate of measures",
+          "state": "QUEUED"
+        },
+        {
+          "id": "K-11",
+          "name": "Eastern control hall",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-41",
+      "kind": "BUILDINGS",
+      "title": "The Crown · buildings 3",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "K-12",
+          "name": "Western control hall",
+          "state": "QUEUED"
+        },
+        {
+          "id": "K-01",
+          "name": "Everlight sanctuary",
+          "state": "QUEUED"
+        },
+        {
+          "id": "K-13",
+          "name": "Imperial archive",
+          "state": "QUEUED"
+        },
+        {
+          "id": "K-14",
+          "name": "Sun chamber",
+          "state": "QUEUED"
+        },
+        {
+          "id": "K-15",
+          "name": "Departure observatory",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-42",
+      "kind": "BUILDINGS",
+      "title": "The Crown · buildings 4",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "K-16",
+          "name": "Imperial hangar",
+          "state": "QUEUED"
+        },
+        {
+          "id": "K-17",
+          "name": "Last watch house",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-43",
+      "kind": "BUILDINGS",
+      "title": "The Fracture · buildings 1",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "R-05",
+          "name": "Aqueduct office",
+          "state": "QUEUED"
+        },
+        {
+          "id": "R-02",
+          "name": "Cliff maintenance lodge",
+          "state": "QUEUED"
+        },
+        {
+          "id": "R-06",
+          "name": "Rescue hut",
+          "state": "QUEUED"
+        },
+        {
+          "id": "R-01",
+          "name": "Blue arch gate",
+          "state": "QUEUED"
+        },
+        {
+          "id": "R-07",
+          "name": "Silt trap",
+          "state": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "ST-44",
+      "kind": "BUILDINGS",
+      "title": "The Fracture · buildings 2",
+      "state": "QUEUED",
+      "qaState": "NOT_STARTED",
+      "buildings": [
+        {
+          "id": "R-04",
+          "name": "Mirror chamber",
+          "state": "QUEUED"
+        },
+        {
+          "id": "R-08",
+          "name": "Mechanic refuge",
+          "state": "QUEUED"
+        },
+        {
+          "id": "R-03",
+          "name": "Incline station",
+          "state": "QUEUED"
+        }
+      ]
+    }
+  ],
+  "qa": {
+    "state": "NOT_STARTED",
+    "flags": []
+  },
+  "storage": {
+    "state": "NOT_CHECKED",
+    "freeBytes": null,
+    "targetFreeBytes": null
+  },
+  "failures": []
+}

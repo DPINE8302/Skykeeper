@@ -30,3 +30,5 @@ Post a new comment on #9 each round. Reminders can repeat after 90 minutes of mi
     Name · session state · SK-NN · next reserved ID · fallback · volume alias · free/total GiB before/after · % free · reclaimed bytes · unverified count · measured peak need · last verified ID · SHA/readback state · missing IDs · next step · blocker
 
 GitHub is scheduled to check every 15 minutes for this header while the team has recent activity. An overdue reminder remains open until the next checkpoint. A reminder cannot inspect storage, restart a session or verify an upload. Keep checking on schedule even if Actions is delayed.
+
+During production-hold, every scheduled check requests cleanup evidence even if the team is silent. Keep production stopped until every worker reports zero remaining Skykeeper working files and zero unverified files, each volume can sustain ≥90% free after projected writes and CORE explicitly releases the hold. A checkpoint alone never releases it.

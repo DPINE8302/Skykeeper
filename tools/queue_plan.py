@@ -5,7 +5,7 @@ from asset_reference import ASSETS,refs,register
 from collections import defaultdict
 
 ROLES={
- 'Finn':'SHP GLD TRV RIG CHR',
+ 'Finn':'SHP GLD TRV RIG',
  'Theo':'WAL PIE TRM ROF TRS FLR STR DOR WIN BAL DOM',
  'Aster':'FUR KIT HOM FAB LMP PAP AGR BOT ARC SIG',
  'Kai':'QUA RDW BRG HYD WAT RFT',
@@ -20,7 +20,7 @@ FIRST={
 'Fern':('TRE-07 TRE-08','Orchard edge','Compare mature tree and shrub sightlines at human height. Keep the cottage approach and fruit ladder route clear. Inspect wind and LOD changes.'),
 'Sol':('OPT-05 OPT-07 OPT-10','Sunspire receiver','Bench-test the shutter, prism and receiver against the existing mirror centreline. Document occlusion and required clearance. No S2 placement.')}
 PROOF={
-'Finn':'Demonstrate pivot or rig travel, reference orientation and gameplay-camera clearance. Review character, cloth and flight interfaces with CORE before replication.',
+'Finn':'Demonstrate pivot or rig travel, reference orientation and gameplay-camera clearance. Review hull, sail and flight interfaces with CORE before replication.',
 'Theo':'Join three repeats and an end condition. Show interior and exterior faces, collision seams, headroom and a section at a player opening.',
 'Aster':'Show function, handling or reading distance, physical support, collision and clear circulation in the named consumer space.',
 'Kai':'Test both directions through a joined module. State support, slope, datum, clearance and moving interfaces. Confirm the terrain owner before placement.',

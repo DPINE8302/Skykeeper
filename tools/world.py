@@ -5,7 +5,8 @@ root = Path(__file__).resolve().parents[1]
 def read(path):
     return json.loads((root / path).read_text())
 data = read('docs/data/blueprint.json')
-p = data['production']
+p = dict(data['production'])
+p['assets'] = [a for a in p['assets'] if not a['id'].startswith('CHR-')]
 batch = read('docs/briefs/index.json')
 ledger = read('coordination/world/accepted.json')
 extra = read('docs/data/assembly.json')

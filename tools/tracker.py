@@ -8,7 +8,7 @@ def ratio(done,total):
 
 def tracker(d):
     stamp=datetime.fromtimestamp(d['asOf'],timezone(timedelta(hours=7)))
-    output=[f"**{stamp:%d %b %Y · %H:%M} Bangkok** · [Dashboard](https://dpine8302.github.io/Skykeeper/#alise) · [All 916 records CSV](https://dpine8302.github.io/Skykeeper/progress.csv) · [How to add orders](https://github.com/DPINE8302/Skykeeper/blob/main/coordination/HUB.md)",
+    output=[f"**{stamp:%d %b %Y · %H:%M} Bangkok** · [Dashboard](https://dpine8302.github.io/Skykeeper/#alise) · [All 904 records CSV](https://dpine8302.github.io/Skykeeper/progress.csv) · [How to add orders](https://github.com/DPINE8302/Skykeeper/blob/main/coordination/HUB.md)",
             '', 'Scope | Assigned | Reported built | CORE approved','---|---|---|---']
     for kind in ['Asset','Building','Room']:
         items=[it for it in d['items'] if it['kind']==kind]

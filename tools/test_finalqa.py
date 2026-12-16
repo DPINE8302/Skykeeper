@@ -10,7 +10,7 @@ def clean(sha):
     return [msg('MIRA CLEAN '+stage+' '+sha) for stage in ('FULL','REGRESSION')]
 class Final(unittest.TestCase):
     def test_loop(self):
-        items=[dict(render='hash',approved=True,visualQA='PASS') for _ in range(916)]
+        items=[dict(render='hash',approved=True,visualQA='PASS') for _ in range(904)]
         log=[ack,*clean(A),msg('MIRA OPEN D1 '+A)]
         with patch.dict(world.valid,RC='b'),patch.dict(world.ledger,RC={'revision':B}):
             def ready(extra):

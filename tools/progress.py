@@ -75,6 +75,7 @@ def summarize(rows,reviews,time):
         info=header(n,r)
         if not info:continue
         batch,agent,key=info
+        if n in {541,542,543,544,545,546,557}:continue
         flags={}
         unknown=0
         for task in r['tasks']:
@@ -85,6 +86,7 @@ def summarize(rows,reviews,time):
             item=task_id(dict(text=bullet))
             if item in CATALOG:flags.setdefault(item,False)
         ids=JOBS[n-1]['ids'] if n<=6 else list(flags)
+        if not ids and re.search(r'\bCHR-\d+',r.get('title','')+' '+r.get('body',''),re.I):continue
         done=[flags.get(item,False) for item in ids]
         ack=False
         signal=0
@@ -130,6 +132,7 @@ def summarize(rows,reviews,time):
             if k in REJECTED and order['issue']<=REJECTED[k]:continue
             current[k]=(order,done)
     for k,n in REJECTED.items():
+        if k not in CATALOG:continue
         current.setdefault(k,(dict(issue=n,agent=next((o['agent'] for o in orders if o['issue']==n),'Withdrawn' if n in RESET else 'Pippa'),state='Rejected',batch=next((o['batch'] for o in orders if o['issue']==n),None)),False))
     approved.difference_update({k for k,(o,_) in current.items() if o['state']=='Rejected'})
     items=[]

@@ -129,7 +129,7 @@ function diagram(r,i){
 R.forEach((r,i)=>{let wrap=document.createElement('div');wrap.className='grid';let note=document.createElement('div');note.innerHTML='<small>Local plan · '+r.place+'</small><h3>Camera directions</h3><p>Cyan marks the first view and gold the second. The narrow wedges show facing direction only. Use the coordinates above to place a test camera. Check for blocked sightlines and adjust after building the paths.</p><p class=thin>'+['Keep the two bridge openings readable from L1. Preserve the western lighthouse position even if its apparent size changes.','Keep the unfinished hull between the crane and the bell. Preserve the open inland lake on the right.','The bridge deck sits above the stream. Add local flow and a wheel channel when sculpting the ravine.','Keep the prism visible above intervening mirrors. Test the beam against the ridge in the player camera.','Keep the observatory connected to the mainland. Place a garden inlet beneath M2 and keep the sphere right of the dome.','Test the approach along the full stair run. Maintain the dark centre of the rings before the finale.','The second direction is inside the rock. R4 needs a built ledge above the plunge pool and R5 needs a separate room.'][i]+'</p>';wrap.append(diagram(r,i),note);el(r.key).querySelector('.scroll').before(wrap)})
 
 ;(()=>{const T=master.production;
-const B=T.buildings,A=T.assets,M=T.materials,reg='LBCSMKR',get=id=>A.find(a=>a.id===id),sheet=i=>'Sheet-'+String(i+1).padStart(2,'0')+'.png',btn=(id,f)=>el(id).onclick=f,download=(n,o)=>save(n,JSON.stringify(o,null,2)),csv=(name,list)=>{const k=Object.keys(list[0]);save(name,[k,...list.map(r=>k.map(c=>r[c]))].map(r=>r.map(v=>'"'+String(typeof v=='object'?JSON.stringify(v):v).replaceAll('"','""')+'"').join(',')).join('\r\n'))}
+const B=T.buildings,A=T.assets.filter(a=>!a.id.startsWith('CHR-')),M=T.materials,reg='LBCSMKR',get=id=>A.find(a=>a.id===id),sheet=i=>'Sheet-'+String(i+1).padStart(2,'0')+'.png',btn=(id,f)=>el(id).onclick=f,download=(n,o)=>save(n,JSON.stringify(o,null,2)),csv=(name,list)=>{const k=Object.keys(list[0]);save(name,[k,...list.map(r=>k.map(c=>r[c]))].map(r=>r.map(v=>'"'+String(typeof v=='object'?JSON.stringify(v):v).replaceAll('"','""')+'"').join(',')).join('\r\n'))}
 btn('fulljson',()=>download('Production.json',T));btn('partsCSV',()=>csv('Assets.csv',A));btn('buildCSV',()=>csv('Buildings.csv',B));btn('matCSV',()=>csv('Materials.csv',M))
 function familyArt(pl){
  el('familypic').innerHTML=pic(pl.file)
@@ -307,7 +307,7 @@ function cards(){
  Array.from(el('cards').children).forEach((o,i)=>o.onclick=()=>{part(batch[i]);el('partDetail').scrollIntoView()})
  el('pager').textContent=results.length?'Page '+(pageNo+1)+' / '+Math.ceil(results.length/12):'No matching parts'
  el('backpage').disabled=!pageNo;el('nextpage').disabled=(pageNo+1)*12>=results.length
- el('count').textContent=results.length+' / 504'
+ el('count').textContent=results.length+' / 492'
 }
 function filter(){
  let q=el('search').value.trim().toLowerCase()

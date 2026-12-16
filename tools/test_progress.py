@@ -37,7 +37,7 @@ class Counts(unittest.TestCase):
         rows[65]=dict(title='private',labels=[])
         result=summarize(rows,dict(assets=[],houses=[],rooms=['L-02-RM-01']),stamp)
         index={r['id']:r for r in result['items']}
-        self.assertEqual(len(index),916)
+        self.assertEqual(len(index),904)
         self.assertEqual(len(result['orders']),8)
         self.assertEqual(result['orders'][6]['unknown'],1)
         self.assertEqual(index['SHP-01']['agent'],'Sol')
@@ -80,12 +80,14 @@ class DirectorHold(unittest.TestCase):
         from progress import RESET
         rows={n:dict(labels=[],closed=False,tasks=[],events=[]) for n in range(1,7)}
         for n,ids in RESET.items():
+            if n==546:continue
             rows[n]=dict(title=f'SK-{n} Batch 54 Sol',labels=[],closed=True,
                          tasks=[dict(text=k,done=True) for k in ids],events=[])
         def items():
             return {i['id']:i for i in summarize(rows,dict(assets=[],houses=[]),'2026-12-16T01:00:00Z')['items']}
         current=items()
         for n,ids in RESET.items():
+            if n==546:continue
             for k in ids:
                 self.assertEqual((current[k]['issue'],current[k]['state'],current[k]['built']),(n,'Rejected',False))
         rows[600]=dict(title='SK-600 Batch 55 Kai',labels=[],closed=False,tasks=[dict(text='ARC-02',done=False)],events=[])
@@ -97,9 +99,19 @@ class DeskEvidence(unittest.TestCase):
         rows={n:dict(labels=[],closed=False,tasks=[],events=[]) for n in range(1,7)}
         rows[1]['events']=[dict(id=1,time=stamp,text='UPDATE · Finn · old')]
         rows[9]=dict(labels=['production-hold'],events=[dict(id=2,time=stamp,text='CHECKPOINT · Alise\nprivate')])
-        rows[541]=dict(title='SK-340 Batch 57 Finn',labels=[],closed=False,tasks=[],events=[dict(id=3,time=stamp,text='ACK SK-340 · Finn')])
+        rows[561]=dict(title='SK-372 Batch 64 Finn',labels=[],closed=False,tasks=[],events=[dict(id=3,time=stamp,text='ACK SK-372 · Finn')])
         d=summarize(rows,dict(assets=[],houses=[]),stamp)
         self.assertTrue(d['held'] and d['checkpoint'])
         self.assertNotIn('private',json.dumps(d))
         self.assertTrue(d['lanes'][0]['ack'])
         self.assertFalse(d['lanes'][0]['currentReport'])
+
+class EnvironmentOnly(unittest.TestCase):
+    def test_new_character_order_cannot_displace_environment(self):
+        rows={n:dict(labels=[],closed=False,tasks=[],events=[]) for n in range(1,7)}
+        rows[900]=dict(title='SK-900 Batch 90 Kai CHR-08',labels=[],closed=False,
+                       tasks=[dict(text='CHR-08',done=True)],events=[])
+        d=summarize(rows,dict(assets=[],houses=[]),'2026-12-16T05:00:00Z')
+        self.assertEqual(sum(i['kind']=='Asset' for i in d['items']),492)
+        self.assertNotIn('CHR-',json.dumps(d))
+        self.assertNotIn(900,[o['issue'] for o in d['orders']])

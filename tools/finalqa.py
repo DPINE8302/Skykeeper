@@ -40,7 +40,7 @@ def summary(items,comments):
     count=len(runs) if 'RC' in world.valid and runs and runs[0]==rc else 0
     pending=sum(not i.get('render') or i.get('visualQA')!='PASS' or not i['approved'] for i in items)
     return dict(open=len(bugs),pending=pending,passes=count,ack=ack,
-                ready=bool(ack and count==2 and not bugs and not pending and len(items)==916))
+                ready=bool(ack and count==2 and not bugs and not pending and len(items)==904))
 
 if __name__=='__main__':
     import json,sys,time

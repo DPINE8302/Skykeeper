@@ -41,7 +41,7 @@
     ${lanes.map((r,i)=>`<tr><td>${r.agent}</td><td>${r.reports.UPDATE}</td><td>${r.reports.BLOCKED}</td><td>${r.reports.HANDOFF}</td><td>${reportTime(r)}</td></tr>`).join('')}
     </tbody></table></div>
     <h3>World approvals</h3>
-    <div class="hubLine"><b>Catalogue assets</b><span>${progress.assets}/504 · ${pct(progress.assets,504)}</span></div>${bar(progress.assets,504)}
+    <div class="hubLine"><b>Catalogue assets</b><span>${progress.assets}/492 · ${pct(progress.assets,492)}</span></div>${bar(progress.assets,492)}
     <div class="hubLine"><b>Buildings</b><span>${progress.buildings}/96 · ${pct(progress.buildings,96)}</span></div>${bar(progress.buildings,96)}
     <p class="hubFine">Rooms approved · ${progress.rooms}/316 · ${pct(progress.rooms,316)}</p>
     <details><summary>How progress is counted</summary><p>Built parts count checked asset IDs. Tasks include setup, tests and delivery. Each part and each task has equal weight within its own measure. Reports count named UPDATE, BLOCKED and HANDOFF comments in the agent’s own issue. ACK is separate. Independent approvals come from CORE’s ledger. These percentages measure quantities, not time remaining.</p></details></div>`

@@ -32,12 +32,12 @@ class Planning(unittest.TestCase):
 class ReferenceTests(unittest.TestCase):
     def test_reference_images(self):
         from asset_reference import ASSETS,refs,register
-        self.assertEqual(len(ASSETS),504)
+        self.assertEqual(len(ASSETS),492)
         self.assertEqual((world.root/'docs/asset-references.csv').read_text(encoding='utf-8-sig'),register())
         images={f for a in ASSETS.values() for f in refs(a)[:2]}
         self.assertEqual(len(images),25)
         for name in images:
             with (world.root/'docs/art'/name).open('rb') as f:
                 self.assertEqual(f.read(8),b'\x89PNG\r\n\x1a\n')
-        self.assertEqual(refs(ASSETS['CHR-07'])[:2],('Sheet-09.png','Family-13.png'))
+        self.assertEqual(refs(ASSETS['ROF-11'])[:2],('Sheet-08.png','Family-02.png'))
 if __name__=='__main__':unittest.main()

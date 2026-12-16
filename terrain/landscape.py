@@ -1,0 +1,200 @@
+"""RF-03. Rebuild the watershed proposal using metre coordinates and the gameplay anchors."""
+import hashlib
+import json
+from pathlib import Path
+
+import numpy as np
+from scipy import ndimage as nd
+from scipy.interpolate import CubicSpline, PchipInterpolator, RBFInterpolator
+from scipy.spatial import cKDTree
+
+HERE = Path(__file__).resolve().parent
+DATA = HERE.parent / 'docs/data'
+atlas = json.loads((DATA / 'blueprint.json').read_text())
+sites = atlas['world']['sites']
+n = 1025
+z, x = np.mgrid[-2304:2304:1025j, -4096:4096:1025j]
+rng = np.random.default_rng(20261216)
+
+
+def smooth(t):
+    t = np.clip(t, 0, 1)
+    return t*t*(3-2*t)
+
+
+def mix(a, b, t):
+    return a + (b-a)*t
+
+
+def noise(scale):
+    grid = rng.standard_normal((int(4608/scale)+5, int(8192/scale)+5))
+    return nd.map_coordinates(grid, [(z+2304)/scale+2, (x+4096)/scale+2], order=3)
+
+
+def sample(field, px, pz):
+    return nd.map_coordinates(field, [(np.atleast_1d(pz)+2304)/4.5, (np.atleast_1d(px)+4096)/8], order=1)
+
+
+# Use the old coast only as a loose extent. Do not import the painted height or river shapes.
+mask = np.fromfile(DATA/'Land.u8', np.uint8).reshape(n, n)
+large, medium, small, fine = [noise(s) for s in (290, 95, 32, 12)]
+land = nd.gaussian_filter(mask.astype(float), (11, 6)) + .07*small + .025*fine > .48
+labels, _ = nd.label(land)
+land = nd.binary_fill_holes(labels == labels[n//2, n//2])
+distance = nd.distance_transform_edt(land, sampling=(4.5, 8))
+
+# Establish the connected country before the rupture. Broad passes between towns,
+# high ridges around the eastern snowfields, lower saddles at the two lake outlets.
+controls = [
+    (-3800,-1400,275),(-3400,400,410),(-3050,1200,575),(-2550,1550,660),
+    (-1700,1650,670),(-1050,1850,770),(-250,1780,870),(380,1610,795),
+    (900,1830,1010),(1540,1630,990),(2120,1790,1200),(2870,1800,1180),
+    (3370,1600,1050),(3210,1080,838),(3530,440,701),(3010,-80,585),
+    (2380,-270,595),(2060,-950,605),(1650,-1440,545),(900,-1430,495),
+    (350,-1450,423),(-520,-1370,350),(-1160,-1230,310),(-1720,-1470,195),
+    (-2400,-1680,164),(-2740,-1240,303),(-2240,-1040,290),(-1950,-720,291),
+    (-1460,-730,300),(-670,-770,357),(-20,-900,432),(430,-670,497),
+    (1090,-490,475),(1660,-480,517),(2110,400,597),(1460,105,491),
+    (80,310,537),(-365,850,587),(-1000,885,577),(-2070,1000,529),
+    (-1820,125,476),(-2330,63,434),(-2660,400,392),(-2750,755,425),
+    (1080,1140,725),(2900,700,745),(2780,170,643),(1450,-1180,424),
+    (-3620,-380,360),(-750,-235,421),(-1350,-345,378),(-510,-500,390)]
+controls += [(s['x'],s['z'],s['y']) for s in sites.values() if s['layer']=='ground']
+points = np.array(controls)
+coarse = RBFInterpolator(points[:,:2], points[:,2], smoothing=12000)
+h = coarse(np.c_[x[::8,::8].ravel(), z[::8,::8].ravel()]).reshape(129,129)
+h = nd.zoom(h, n/129, order=3)
+rough = smooth((h-410)/560)
+ridge = 1-np.minimum(1,np.abs(large*.72 + medium*.31 + small*.1))
+h += (ridge-.48)*(24+rough*155) + medium*(4+16*rough) + small*(1.3+4*rough) + fine*(.35+rough)
+h = nd.gaussian_filter(h,(2.2,1.25))
+h -= 53*(1-smooth(distance/160))
+h = np.maximum(h,95)
+# A physically small, deep break near the aqueduct. Taper both ends into intact rock.
+axis = CubicSpline([480,690,895,1020,1260,1450,1610,1780,2010],
+                   [-4,-46,-63,-128,-169,-241,-284,-267,-325])
+along = np.clip(x,480,2010)
+offset = z-axis(along) + 6*small + 2*fine
+width = (90 + 9*medium + 10*np.sin(x/93))*np.sqrt(smooth((x-480)/350)*smooth((2010-x)/360))
+fault = smooth((width-np.abs(offset)+24)/59)*smooth((x-480)/260)*smooth((2010-x)/280)
+floor = 151 + 16*medium + 5*small + .00019*(x-1450)**2 + 22*(offset/100)**2
+before = h.copy()
+h = mix(h, np.minimum(h, floor), fault)
+scar = (before-h > 10) & land
+assert scar.sum()/land.sum() < .015
+water = np.zeros_like(h)
+
+# X, Z, water elevation, half-width. The trunk passes west of the broken lip.
+# A short distributary falls beside the blue arch. Its pool drains underground.
+trunk = [
+    (2490,1630,1008,15),(2440,1520,932,16),(2450,1410,865,17),
+    (2360,1280,783,18),(2260,1190,751,19),(2280,1050,694,18),
+    (2190,913,649,21),(2040,805,607,21),(2050,661,582,20),
+    (1980,550,551,21),(1825,459,526,22),(1790,301,498,21),
+    (1680,180,475,23),(1460,125,461,24),(1330,145,455,22),
+    (1210,100,449,24),(1030,155,442,22),(863,155,436,23),
+    (702,93,430,22),(520,100,425,24),(390,26,420,23),
+    (192,35,413,24),(78,-61,406,24),(-112,-146,397,26),
+    (-214,-261,386,25),(-403,-267,380,27),(-601,-326,371,25),
+    (-875,-279,359,23),(-1060,-391,344,25),(-1320,-406,333,23),
+    (-1540,-533,324,22),(-1785,-491,319,23),(-1980,-600,314,20),
+    (-2190,-551,311,20),(-2340,-615,308,18),(-2460,-655,304,21),
+    (-2510,-763,301,20),(-2430,-857,293,22),(-2240,-841,284,21),
+    (-2050,-897,265,19),(-1950,-1003,217,20),(-1810,-1070,175,21),
+    (-1700,-1166,162,24),(-1660,-1280,154,25),(-1780,-1380,149,26),
+    (-1960,-1430,146,28),(-2080,-1510,144,26)]
+falls = [(1460,125,461,11),(1454,73,459,11),(1417,0,454,11),(1433,-85,449,11),
+         (1429,-144,444,12),(1429,-162,438,12),(1429,-187,164,13),(1429,-240,154,18)]
+# The forest mill has its own descending tributary.
+mill = [(-855,594,488,15),(-928,442,467,15),(-890,320,459,15),
+        (-895,223,443,15),(-1010,157,435,15),(-1136,96,424,15),
+        (-1142,-58,409,15),(-1009,-148,382,15),(-875,-279,359,15)]
+
+
+def channel(controls, valley):
+    global h, water
+    a = np.array(controls)
+    s = np.r_[0,np.cumsum(np.linalg.norm(np.diff(a[:,:2],axis=0),axis=1))]
+    u = np.linspace(0,s[-1],int(s[-1])+1)
+    center = CubicSpline(s,a[:,:2])(u)
+    level, radius = PchipInterpolator(s,a[:,2:])(u).T
+    assert np.all(np.diff(level) <= 1e-7)
+    d, idx = cKDTree(center).query(np.c_[x.ravel(),z.ravel()],distance_upper_bound=valley+60)
+    d, idx = d.reshape(h.shape), np.minimum(idx.reshape(h.shape),len(u)-1)
+    edge = d-radius[idx]*(1+.075*small)
+    stage = level[idx]
+    # Keep the thalweg submerged. Ease banks into a wider V-shaped catchment.
+    rise = np.clip(edge,0,valley)
+    bottom = stage - 4.2 + .34*np.clip(edge+12,0,18) + .18*rise + .001*rise**2
+    bottom -= 4*smooth(-edge/12)
+    bottom += smooth(rise/40)*(3*small+fine)
+    zone = 1-smooth((rise-12)/(valley-12))
+    zone = np.where((water>0) & (edge>0),0,zone)
+    h = mix(h,bottom,zone)
+    water = np.where(edge<10,stage,water)
+
+
+
+def lake(cx,cz,rx,rz,angle,stage,depth):
+    global h,water
+    c,s = np.cos(angle),np.sin(angle)
+    dx,dz = x-cx,z-cz
+    radial = np.hypot((dx*c+dz*s)/rx,(dz*c-dx*s)/rz)
+    edge = (radial-1)*rz - (medium*min(16,rz*.07)+small*3)
+    bed = stage + np.clip(edge*.27,-depth,30) + np.minimum(0,radial-1)*4
+    h = mix(h,bed,1-smooth((edge-8)/90))
+    water = np.where(edge<12,stage,water)
+
+
+lake(-2690,415,421,191,.085,364,24)
+lake(1585,-1155,470,165,.38,402,27)
+lake(-2125,-1515,148,82,-.15,144,13)
+lake(2490,1650,62,42,.25,1008,10)
+channel(mill,108)
+channel(trunk,174)
+channel(falls,44)
+# Only the south side joins the pool. Keep the lip and the plunge face intact.
+north_bank = h.copy(),water.copy()
+lake(1429,-253,60,44,0,154,11)
+h = mix(north_bank[0],h,smooth((-z-194)/29))
+water = np.where(z>-202, north_bank[1],water)
+# Preserve the cascade bed at the transition into the pool.
+h = np.where((water>0) & (np.abs(x-1429)<14) & (z < -135) & (z > -228), np.minimum(h, water-4), h)
+# Stabilise ground access at named places. Leave pier decks and the chamber independent.
+for key,s in sites.items():
+    if s['layer'] != 'ground' and key not in ('R3','R4'): continue
+    px,pz,py = s['x'],s['z'],s['y']
+    radius = 58 if key.startswith('R') else 128
+    near = np.s_[max(0,int((pz+2304-radius)/4.5)):int((pz+2304+radius)/4.5)+2,
+                 max(0,int((px+4096-radius)/8)):int((px+4096+radius)/8)+2]
+    dist = np.hypot(x[near]-px,z[near]-pz)
+    weight = 1-smooth((dist-14)/(radius-14))
+    h[near] = mix(h[near],py,weight*(water[near]==0))
+
+# Keep the edges of the water guide buried in the banks. Water outside
+# a channel must never stop in mid-air, even on the diagonal of a bend.
+fringe = (water>0) & ~nd.binary_erosion(water>0,structure=np.ones((3,3)))
+h[fringe] = np.maximum(h[fringe], water[fringe]+.4)
+h[~land] = 0
+water[~land] = 0
+assert np.all((h>=0)&(h<1600))
+print('Fault area above 10 m displacement',round(scar.sum()*36/1e6,3),'km2,',round(100*scar.sum()/land.sum(),3),'% of land')
+for name,route in [('trunk',trunk),('falls',falls),('mill',mill)]:
+    a = np.array(route)
+    s = np.r_[0,np.cumsum(np.linalg.norm(np.diff(a[:,:2],axis=0),axis=1))]
+    px,pz = CubicSpline(s,a[:,:2])(np.arange(0,s[-1],2)).T
+    depth = sample(water-h,px,pz)
+    print(name,'minimum bed clearance',round(depth.min(),2),'m, dry points',int((depth<=0).sum()), 'at',px[depth.argmin()],pz[depth.argmin()])
+    assert np.all(depth > 0), name
+    # Quantization and interpolation near confluences allow a few centimetres.
+    assert np.max(np.diff(sample(water,px,pz))) < .1, name
+for key,p in sites.items():
+    m=sample(h,p['x'],p['z'])[0]
+    if abs(m-p['y'])>.5:print(key,'surface',round(m,1),'plan',p['y'])
+manifest = {'version':'RF-03 watershed 2','sha256':{}}
+for name,values in [('Land.u8',land.astype('u1')),('Relief.raw',h),('Water.raw',water)]:
+    if values.dtype != np.uint8: values = np.rint(values*65535/1600).astype('<u2')
+    payload = values.tobytes()
+    (HERE/name).write_bytes(payload)
+    manifest['sha256'][name] = hashlib.sha256(payload).hexdigest()
+(HERE/'revision.json').write_text(json.dumps(manifest,indent=2)+'\n')

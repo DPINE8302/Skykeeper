@@ -318,7 +318,7 @@
     <div class=hubCards>${jobs.map((j,i)=>{
       const n=issue(i),r=row(n),s=status(n)
       return go(n,`<img src="preview/${j.refs[0]}.jpg" alt=""><div><small>${lane(i+1)?.key||j.key} · ${crew(i)}</small><strong>${n<=6?j.name:'Batch '+order(n).batch+' · '+j.role}</strong>
-      <div class="hubLine"><span class="${['Blocked','On hold'].includes(s)?'caution':''}">${s}</span><span>${lane(i+1)?.ack?'ACK ✓':''}</span></div><small>${lane(i+1)?.lastSignal?'Last signal · '+fmt(lane(i+1).lastSignal*1000):'No maker signal yet'}</small>${breakdown(i)}</div>`)
+      <div class="hubLine"><span class="${['Blocked','On hold'].includes(s)?'caution':''}">${s}</span><span>${lane(i+1)?.ack?'ACK ✓':''}</span></div><small>${lane(i+1)?.currentReport?'Report · '+fmt(lane(i+1).currentReport*1000):lane(i+1)?.ack?'Acknowledged · Awaiting report':'Awaiting acknowledgment'}</small>${breakdown(i)}</div>`)
     }).join('')}</div>
     ${reviewSummary()}
     ${data?`<h3>Team activity</h3>${events(feed.slice(0,15))}
@@ -354,6 +354,16 @@
  }
  function paint(){
    $('alise').classList.toggle('usageMode',selected===-5)
+   const desk=$('shiftEvidence')
+   if(desk && progress){
+     desk.hidden=false
+     const cp=progress.checkpoint,rows=progress.lanes
+     const due=cp && Date.now()/1000-cp>=1800
+     const state=progress.held?'Production on hold':progress.held===false?'No hold label':'Awaiting desk status'
+     desk.innerHTML=`<div class="hubLine"><strong>${state}</strong><a href="${repo}/issues/9">Director’s desk ↗</a></div>
+       <div>${rows.filter(r=>r.ack).length}/6 acknowledged · ${rows.filter(r=>r.currentReport).length}/6 current orders with reports</div>
+       <small>Alise · ${cp?fmt(cp*1000)+(due?' · Checkpoint overdue':''):'Awaiting checkpoint'}</small>`
+   }
    $('hubCounts').innerHTML=selected===0?summary():''
    $('hubNote').hidden=selected!==0
    const opts=(n,name)=>`<option value="${n}" ${selected===n?'selected':''}>${esc(name)}</option>`

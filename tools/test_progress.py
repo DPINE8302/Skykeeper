@@ -90,3 +90,16 @@ class DirectorHold(unittest.TestCase):
                 self.assertEqual((current[k]['issue'],current[k]['state'],current[k]['built']),(n,'Rejected',False))
         rows[600]=dict(title='SK-600 Batch 55 Kai',labels=[],closed=False,tasks=[dict(text='ARC-02',done=False)],events=[])
         self.assertEqual(items()['ARC-02']['issue'],600)
+
+class DeskEvidence(unittest.TestCase):
+    def test_current_order_only(self):
+        stamp='2026-12-16T03:00:00Z'
+        rows={n:dict(labels=[],closed=False,tasks=[],events=[]) for n in range(1,7)}
+        rows[1]['events']=[dict(id=1,time=stamp,text='UPDATE · Finn · old')]
+        rows[9]=dict(labels=['production-hold'],events=[dict(id=2,time=stamp,text='CHECKPOINT · Alise\nprivate')])
+        rows[541]=dict(title='SK-340 Batch 57 Finn',labels=[],closed=False,tasks=[],events=[dict(id=3,time=stamp,text='ACK SK-340 · Finn')])
+        d=summarize(rows,dict(assets=[],houses=[]),stamp)
+        self.assertTrue(d['held'] and d['checkpoint'])
+        self.assertNotIn('private',json.dumps(d))
+        self.assertTrue(d['lanes'][0]['ack'])
+        self.assertFalse(d['lanes'][0]['currentReport'])

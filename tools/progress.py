@@ -87,6 +87,7 @@ def summarize(rows,reviews,time):
         ids=JOBS[n-1]['ids'] if n<=6 else list(flags)
         done=[flags.get(item,False) for item in ids]
         ack=False
+        signal=0
         last=0
         reports={'UPDATE':0,'HANDOFF':0,'BLOCKED':0}
         latest=''
@@ -98,7 +99,9 @@ def summarize(rows,reviews,time):
                 latest=kind
                 continue
             if owner!=agent:continue
-            if kind=='ACK' or kind in reports:signals[agent].append(minute(event['time']))
+            if kind=='ACK' or kind in reports:
+                signal=minute(event['time'])
+                signals[agent].append(signal)
             if kind=='ACK':ack=True
             elif kind in reports:
                 reports[kind]+=1
@@ -116,7 +119,7 @@ def summarize(rows,reviews,time):
             state='Rejected'
             done=[False]*len(ids)
         orders.append(dict(issue=n,agent=agent,key=key,batch=batch,ids=ids,unknown=unknown,
-                           updated=minute(r.get('updated',time)),ack=ack,state=state,parts=done,checks=0 if state=='Rejected' else sum(bool(t['done']) for t in r['tasks']),
+                           updated=minute(r.get('updated',time)),ack=ack,currentSignal=signal,currentReport=last,state=state,parts=done,checks=0 if state=='Rejected' else sum(bool(t['done']) for t in r['tasks']),
                           tasks=len(r['tasks']),reports=reports,last=last,received=received,
                           approved=0 if state=="Rejected" else sum(k in approved for k in ids)))
     orders.sort(key=lambda x:(x['batch'],x['issue']))
@@ -157,7 +160,10 @@ def summarize(rows,reviews,time):
     sim=dict(input=120000,output=30000,read=500,write=2500)
     sim.update(hours=hours,tokens=round(hours*(sim['input']+sim['output'])),
                thb=hours*(sim['input']*sim['read']+sim['output']*sim['write'])/1e6)
-    return dict(simulation=sim,plan=generate(items,approved|set(reviews.get("gates",[]))),asOf=minute(time),retired=retired,lanes=lanes,orders=orders,items=items,assets=len(approved.intersection(reviews.get('assets',[]))),
+    desk=rows.get(9,{})
+    checkpoint=max((minute(e['time']) for e in desk.get('events',[])
+                    if e['text'].strip().split('\n',1)[0].strip()=='CHECKPOINT · Alise'),default=0)
+    return dict(held='production-hold' in desk.get('labels',[]),checkpoint=checkpoint,simulation=sim,plan=generate(items,approved|set(reviews.get("gates",[]))),asOf=minute(time),retired=retired,lanes=lanes,orders=orders,items=items,assets=len(approved.intersection(reviews.get('assets',[]))),
                 buildings=len(approved.intersection(reviews.get('houses',[]))),rooms=len(approved.intersection(reviews.get('rooms',[]))))
 
 if __name__=='__main__':

@@ -13,12 +13,16 @@ def tracker(d):
     for kind in ['Asset','Building','Room']:
         items=[it for it in d['items'] if it['kind']==kind]
         output.append(kind+'s | '+' | '.join(ratio(sum(bool(it[k]) for it in items),len(items)) for k in ('agent','built','approved')))
-    output.extend(['','Agent | Focus | State | Current IDs built | Tasks | Reports | Last report','---|---|---|---|---|---|---'])
+    output.extend(['','Agent | Focus | State | Current IDs built | Tasks | All reports | Current order report','---|---|---|---|---|---|---'])
     if 'simulation' in d:
         s=d['simulation']
         output.insert(1,f"[Astra 6.3 Ultra · fictional API estimate](https://dpine8302.github.io/Skykeeper/#usage) · {s['hours']:.2f} agent-hours · {s['tokens']:,} tokens · ฿{s['thb']:,.2f} · First to latest maker reports including gaps, ฿135 per agent-hour. No billing data.")
+    cp=d.get("checkpoint")
+    when=datetime.fromtimestamp(cp,stamp.tzinfo).strftime('%d %b %H:%M') if cp else 'No checkpoint'
+    state='Production on hold' if d.get('held') else 'No hold label'
+    output[1:1]=['',f"**{state}** · [Desk #9](https://github.com/DPINE8302/Skykeeper/issues/9) · {when} · {sum(bool(r.get('currentReport')) for r in d['lanes'])}/6 current orders with reports",'']
     for r in d['lanes']:
-        latest=datetime.fromtimestamp(r['last'],stamp.tzinfo).strftime('%d %b %H:%M') if r['last'] else '—'
+        latest=datetime.fromtimestamp(r.get('currentReport'),stamp.tzinfo).strftime('%d %b %H:%M') if r.get('currentReport') else '—'
         output.append(f"{r['agent']} | #{r['issue']} | {r['state']} | {ratio(sum(r['parts']),len(r['parts']))} | {ratio(r['checks'],r['tasks'])} | {sum(r['reports'].values())} | {latest}")
     output.extend(['','Batch | Work threads | Unique IDs built | Tasks | Reports | Blocked or held','---|---|---|---|---|---'])
     for batch in sorted({r['batch'] for r in d['orders']},reverse=True):

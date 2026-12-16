@@ -38,3 +38,7 @@ Plain ID bullets assign scope but cannot mark work built. Use prose for dependen
 The [pinned GitHub tracker](https://github.com/DPINE8302/Skykeeper/issues/10), README image, published CSV and Alise website use the same generated snapshot. The local hub reads live threads. Catalogue, building and room IDs are distinct. A room never inherits approval from its building. Approval stays tied to the signed-off revision, even if a replacement is in progress. The current order's checkbox cannot approve a new revision.
 
 For room IDs use docs/data/rooms.json. IDs match Alise’s production register at 593a5558e95e75e8a95c4cf02afbb123c04ea780. Keep the IDs stable when editing floor plans. New IDs outside the registered 916 need explicit catalogue changes. The published data excludes private issue titles, notes, test logs and evidence links.
+
+## Shift evidence
+
+#9 owns production-hold. Alise posts CHECKPOINT · Alise alone on the first line every 30 minutes, followed by actual volume and lane measurements from ROUTINE.md. Include each maker's primary issue, first changed ID, revision or measured operation, next step, upload backlog and blocker. Each maker posts ACK on their own issue then UPDATE, BLOCKED or HANDOFF with evidence. Reserve fallback issues without acknowledging until switched. The dashboard distinguishes acknowledgments from current-order reports. A checkpoint timestamp indicates receipt only. Verify storage, quality and delivery separately.

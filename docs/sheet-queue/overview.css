@@ -1,0 +1,4 @@
+.sheet-overview{margin:0 0 18px;padding:15px clamp(12px,2.5vw,24px);border:1px solid var(--line,#9caba9);display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;align-items:center}
+.sheet-overview h2{margin:.18em 0;font-size:clamp(22px,3vw,36px)}
+.sheet-overview p{margin:.25em 0}
+.sheet-overview a{display:inline-block;margin:5px 7px 5px 0}

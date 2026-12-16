@@ -1,0 +1,3151 @@
+{
+  "version": 1,
+  "terrain": "Watershed 9",
+  "maxParallel": 6,
+  "orders": [
+    {
+      "key": "ST-01",
+      "kind": "signature",
+      "region": "Lantern Isle",
+      "title": "Lantern Lighthouse",
+      "art": "art/ST-01.webp",
+      "sha256": "8472e66c4af643d4832b41366097968f1040cb4ce9698e22cc69376ef915a802",
+      "preferred": "Theo",
+      "items": [
+        {
+          "id": "L4",
+          "site": "L4",
+          "name": "Lantern Lighthouse",
+          "pair": "L-01",
+          "design": "Western bluff, layered limestone and a narrow lantern crown above the low terracotta village. Keep the glazed chamber distinct from the loggia and preserve a clean silhouette against the channel.",
+          "interior": "Keep the approach open through the loggia. Use the vestibule for sheltered arrival, records for the keeper’s notes and the lens room for split-sun alignment. Develop a dedicated stair, service landing and accessible lantern deck within the tall envelope.",
+          "test": "The light should read from the western mooring before the village. Check the player eye point at the lens, full sweep, guardrails, maintenance access and night glare. Verify the upper section and balcony against the reference before locking geometry."
+        }
+      ]
+    },
+    {
+      "key": "ST-02",
+      "kind": "signature",
+      "region": "Bellwake Haven",
+      "title": "Mechanical Bell Tower",
+      "art": "art/ST-02.webp",
+      "sha256": "db9573132938bd3a3cd0fbd9f87edb8d6392fc64bbeeed44449fe2a95ae303a1",
+      "preferred": "Kai",
+      "items": [
+        {
+          "id": "B3",
+          "site": "B3",
+          "name": "Mechanical Bell Tower",
+          "pair": "B-01",
+          "design": "The open limestone belfry reveals a bronze bell against the harbour sky. Preserve the tall narrow belfry and blue crown above the low arcades.",
+          "interior": "Sequence sheltered vestibule, records and bell control room. Develop a register and governor bench at ground level, a guarded inspection stair and a separate upper bell service landing. Leave the bell readable from arch and street.",
+          "test": "Compare from crane walk, the arcade and harbor approach. Check clapper sweep, bell swing, service isolation, acoustic cue and the stop state. Place guards outside the sweep."
+        }
+      ]
+    },
+    {
+      "key": "ST-03",
+      "kind": "signature",
+      "region": "Cloudwood",
+      "title": "Heart Tree Sanctuary",
+      "art": "art/ST-03.webp",
+      "sha256": "9fb65311cd70061617400a4848edaa51d54f7dea336015d819c4fd3944ed0b8b",
+      "preferred": "Fern",
+      "items": [
+        {
+          "id": "C5",
+          "site": "C5",
+          "name": "Heart Tree Sanctuary",
+          "pair": "C-09",
+          "design": "Giant mossy root buttresses arch over a luminous pool and stone sanctuary. Small stone windows and bronze fittings stay subordinate to the tree.",
+          "interior": "Lead the visitor under the root arch and through a dry arrival ledge to the sanctuary. Keep the quiet inner chamber tucked into stone, with water and reflected light along one edge. Use the canopy archive as an adjacent stop.",
+          "test": "Leave dominant roots continuous through the approach, keep root mesh and chamber collision aligned and test pool-edge fall protection, water level and readable exit cues. Review the sanctuary from opposite banks and beneath the canopy."
+        }
+      ]
+    },
+    {
+      "key": "ST-04",
+      "kind": "signature",
+      "region": "Sunspire",
+      "title": "Prism Tower and Solar Lens",
+      "art": "art/ST-04.webp",
+      "sha256": "4b86aa9d9f9dbf5a6c21a5f9423b886de1f8f14ca534d3e2d969b630b8e8336a",
+      "preferred": "Sol",
+      "items": [
+        {
+          "id": "S4",
+          "site": "S4",
+          "name": "Prism Tower and Solar Lens",
+          "pair": "S-01",
+          "design": "Pale vertical colonnades rise from a broad plinth to a bronze-mounted glass prism. Give the upper mechanism clean sky and preserve the hill approach.",
+          "interior": "Use the lower room sequence for arrival, lens records and alignment. Study a separated service stair, shaded calibration landing and crown service gallery above the ground plan. Put the operator on the shaded side of the focal axis.",
+          "test": "Check approach from lower mirror and glider shelf. Trace the beam through two aligned targets, model the prism’s full travel and protect maintenance access and spark-free reflected-light readability."
+        }
+      ]
+    },
+    {
+      "key": "ST-05",
+      "kind": "signature",
+      "region": "Moonreach",
+      "title": "Celestial Library Dome",
+      "art": "art/ST-05.webp",
+      "sha256": "42108fa3268f3c0e969e3f820cbbfc91367240dcf83f7cba1108ed803ac5c62b",
+      "preferred": "Aster",
+      "items": [
+        {
+          "id": "M3",
+          "site": "M3",
+          "name": "Celestial Library Dome",
+          "pair": "M-01",
+          "design": "A lapis dome with gilt ribs sits above a warm lit colonnade reflected in the night lake. Keep the dome taller than neighbouring roofs and its windows legible from the jetty.",
+          "interior": "Use the vestibule as a dark adaptation zone. Route through the index to the sky-facing reading and instrument room. Reserve a dome gallery study for a clear celestial sightline and service access.",
+          "test": "Compare lake reflections from jetty and garden bridge. Check the dome opening, instrument clearance and the dimmest playable route."
+        }
+      ]
+    },
+    {
+      "key": "ST-06",
+      "kind": "signature",
+      "region": "The Crown",
+      "title": "Crown Everlight",
+      "art": "art/ST-06.webp",
+      "sha256": "4173fe897ace257a99e01bbfc9a56ad799c43b721a719adcba8b559c72aee41f",
+      "preferred": "Finn",
+      "items": [
+        {
+          "id": "K4",
+          "site": "K4",
+          "name": "Crown Everlight",
+          "pair": "K-01",
+          "design": "Concentric bronze rings float over a broad snow-pale sanctuary and frame the sunrise at the top of an imperial stair. Keep the rings dominant and the approach symmetric.",
+          "interior": "Sequence the public threshold, protected records and sanctuary control room. Develop a service route under the ring mechanism, operator landing and two protected inspection positions with views across the assembly.",
+          "test": "Check ring sweep in every state, tall silhouette from the outer forum and departure court, sun alignment, safeguards at moving connections and egress through the ritual path."
+        }
+      ]
+    },
+    {
+      "key": "ST-07",
+      "kind": "signature",
+      "region": "The Fracture",
+      "title": "Blue Arch Gate",
+      "art": "art/ST-07.webp",
+      "sha256": "3548ca80d3e363ad79303503e2316c35daff2815f17abd83d4626df7e1a7ee87",
+      "preferred": null,
+      "items": [
+        {
+          "id": "R4",
+          "site": "R4",
+          "name": "Blue Arch Gate",
+          "pair": "R-01",
+          "design": "Deep blue and gold mosaic arch recessed into fractured warm rock above active turquoise spillway. Preserve the dramatic dark opening and bright water edge.",
+          "interior": "Sequence the exposed approach, dry threshold and main gate chamber. Keep the latch readable from the control position. Study a landward service alcove and preserve access to the silt trap.",
+          "test": "Check wet-zone and door sweep, rock masking, a legible return route and the approach from the upper rim. Review gate alignment with the underground mirror in section."
+        }
+      ]
+    },
+    {
+      "key": "ST-08",
+      "kind": "local",
+      "region": "Lantern Isle",
+      "title": "Lantern Isle · local landmarks 1",
+      "art": "art/ST-08.webp",
+      "sha256": "e81f77ca539751c226477ac87ff6033e554624795b69eac97e014158a0b830a7",
+      "preferred": null,
+      "items": [
+        {
+          "id": "L1",
+          "site": "L1",
+          "name": "Orchard irrigation walk",
+          "pair": "L-02",
+          "design": "Low cream limestone, terracotta eaves and blue-and-gold plaques sit under dense fruiting boughs beside the stone channel.",
+          "interior": "Lead from the orchard path into the cottage grafting bench. Set a worktop by the side window, store scions within reach and keep the hearth passage free.",
+          "test": "Keep the channel edge and bridge approach visible. Show how water feeds the orchard through a small sluice; protect the root zone."
+        },
+        {
+          "id": "L2",
+          "site": "L2",
+          "name": "Twin arches and mill sluice",
+          "pair": "L-07",
+          "design": "Two rounded pale-stone arches frame turquoise flow. Put the mill and its timber gate drive beside the crossing.",
+          "interior": "Use the mill intake, grinding room and dry store as successive stops. Show the sluice stem at the service wall and the bridge from the inspection opening.",
+          "test": "Check flood stage against arch springing and deck. Keep wheel sweep below the crossing and show the maintenance stop."
+        },
+        {
+          "id": "L3",
+          "site": "L3",
+          "name": "Orchard square cider press",
+          "pair": "L-03",
+          "design": "An open timber press canopy sits opposite terracotta arcades around a stone square.",
+          "interior": "Feed receiving from the square, stage barrels along the supply wall and hold the press bed as the focal axis.",
+          "test": "Clear the cart turn between the press and bakery. Show the juice trough, barrel rack and the Bellwake seal at player height."
+        }
+      ]
+    },
+    {
+      "key": "ST-09",
+      "kind": "local",
+      "region": "Lantern Isle",
+      "title": "Lantern Isle · local landmarks 2",
+      "art": "art/ST-09.webp",
+      "sha256": "83f8e3ee79535bbeb3e8b2c7f9e59838d332aeafe75cbb421025395ded435820",
+      "preferred": null,
+      "items": [
+        {
+          "id": "L5",
+          "site": "L5",
+          "name": "River landing and store",
+          "pair": "L-12",
+          "design": "Short stone stair and timber quay below vine-covered store arches. Keep the waterline and quay piles legible.",
+          "interior": "Keep crates on the dry storage run and a clear unload bay through the street door. Reserve a net-drying line outside the service turn.",
+          "test": "Check the stair and unloading lip at surveyed floor height. Preserve a sightline from the terrace to the landing."
+        },
+        {
+          "id": "L6",
+          "site": "L6",
+          "name": "Western mooring and cutter",
+          "pair": "L-14",
+          "design": "Pale cutter sail below the bluff separates from the lighthouse silhouette. Timber fenders line a modest stone landing.",
+          "interior": "Use the mooring office for tide and berth records, with the boarding approach outside. Place ropes and spare fenders against the wall.",
+          "test": "Verify quay edge, boarding height, wing deployment and an unobstructed approach from both sides."
+        }
+      ]
+    },
+    {
+      "key": "ST-10",
+      "kind": "local",
+      "region": "Bellwake Haven",
+      "title": "Bellwake Haven · local landmarks 1",
+      "art": "art/ST-10.webp",
+      "sha256": "4d4fc0474a303488192b2eb920ecfc726a38ed09df66c58d4b867b0b0b2176d8",
+      "preferred": null,
+      "items": [
+        {
+          "id": "B1",
+          "site": "B1",
+          "name": "Harbour cargo crane",
+          "pair": "B-05",
+          "design": "Heavy radial timber frame, long boom and hanging cargo against the sunset arches.",
+          "interior": "Keep the tender cabin as a sheltered control and log station. Route the rope run outside the public arcade.",
+          "test": "Draw full boom and suspended load sweep. Keep the service passage clear of moving rigging and provide a visible stop."
+        },
+        {
+          "id": "B2",
+          "site": "B2",
+          "name": "Slipway and shipwright shed",
+          "pair": "B-03",
+          "design": "Expose the unfinished hull ribs along the waterfront axis, framed by heavy roof trusses.",
+          "interior": "Bring stock through a side door, leave a straight keel axis through the work bay and keep layout tools by the drawing table.",
+          "test": "Check hull removal on the slip, truss clearance and retreat space beside the rib jig."
+        },
+        {
+          "id": "B4",
+          "site": "B4",
+          "name": "Market arcade",
+          "pair": "B-12",
+          "design": "Repeated limestone arches frame waterfront stalls and broad views across the lake.",
+          "interior": "Keep display counters under the arcade, wash and storage behind them and a continuous walk lane between arches.",
+          "test": "Reserve alternating view bays and work bays. Check market loading and a dry route toward the tower."
+        }
+      ]
+    },
+    {
+      "key": "ST-11",
+      "kind": "local",
+      "region": "Bellwake Haven",
+      "title": "Bellwake Haven · local landmarks 2",
+      "art": "art/ST-11.webp",
+      "sha256": "fe0a2de8f55bd60d8ca5444b8789f500d365d40adf40ed56762efa9b30606cf5",
+      "preferred": null,
+      "items": [
+        {
+          "id": "B5",
+          "site": "B5",
+          "name": "Harbour boarding berth",
+          "pair": null,
+          "design": "Ivory sail, timber quay, stone arches and a reflection corridor. Keep the atlas boarding berth open.",
+          "interior": "Open-air quay and vessel boarding. Use the approved cutter cabin for covered space and keep the quay clear.",
+          "test": "Test waterline, fender clearance, gangway pitch and full deployed wing sweep."
+        },
+        {
+          "id": "B6",
+          "site": "B6",
+          "name": "Pass customs gate",
+          "pair": "B-17",
+          "design": "Two pale masonry sides support an open decorated arch across the climbing route.",
+          "interior": "Put inspection and ledger space to the inside edge. Keep the main passage straight, with a separate waiting recess and visible onward exit.",
+          "test": "Check loaded cart and player clearance on the incline. Frame mountain skyline in the arch."
+        }
+      ]
+    },
+    {
+      "key": "ST-12",
+      "kind": "local",
+      "region": "Cloudwood",
+      "title": "Cloudwood · local landmarks 1",
+      "art": "art/ST-12.webp",
+      "sha256": "62f20d4c4bc29252726f5d2e7c589279b210750552d0b16c29673bc7fa3b1491",
+      "preferred": null,
+      "items": [
+        {
+          "id": "C1",
+          "site": "C1",
+          "name": "Moss trail threshold",
+          "pair": "C-05",
+          "design": "Low circular stonework and ferns sit beneath overhead roots. Keep the canopy tunnel darker than the village.",
+          "interior": "Keep the trail station doorway on the bend. Put sample books and used tools under a shaded window facing the trail.",
+          "test": "Avoid severing visible roots at the station apron. Make drainage and the next bend legible at eye height."
+        },
+        {
+          "id": "C2",
+          "site": "C2",
+          "name": "Palm conservatory",
+          "pair": "C-01",
+          "design": "Bronze ribs, glazed barrels and round end lights rise through the forest under a broken canopy.",
+          "interior": "Keep a central growing aisle. Place drainage below the potting bench and use high vents over warm planting beds.",
+          "test": "Test the two-way circulation around pots, access to vent cranks and wet-glass readability at forest exposure."
+        },
+        {
+          "id": "C3",
+          "site": "C3",
+          "name": "Cloudwood stone footbridge",
+          "pair": "C-07",
+          "design": "Single moss-softened arch spans bright water against dense vegetation.",
+          "interior": "Open-air crossing. Use the sampler hut for the bench, rack and dry sample log. Keep the bridge itself clear.",
+          "test": "Check flood freeboard, parapet endpoints and approach grades. Preserve the water view from the crown."
+        }
+      ]
+    },
+    {
+      "key": "ST-13",
+      "kind": "local",
+      "region": "Cloudwood",
+      "title": "Cloudwood · local landmarks 2",
+      "art": "art/ST-13.webp",
+      "sha256": "4c34f7db3ccf32c5f9fdaabbc2b97417f2b61d1628080484829c521dbc615f28",
+      "preferred": null,
+      "items": [
+        {
+          "id": "C4",
+          "site": "C4",
+          "name": "Waterwheel and flume",
+          "pair": "C-03",
+          "design": "A large dark overshot wheel anchors the stone wheelhouse and mossy flume.",
+          "interior": "Separate wet control at the inlet from dry service and storage. Expose the axle and governor where visible from a safe landing.",
+          "test": "Check wheel and shaft sweep, visible water transfer, kill-gate travel and downstream release."
+        },
+        {
+          "id": "C6",
+          "site": "C6",
+          "name": "Rim lookout",
+          "pair": "C-11",
+          "design": "Vine-covered stone watch and bronze marker open toward a broad ravine.",
+          "interior": "Keep the sheltered watch room lower than the outside overlook. Place route bearings against the landward wall.",
+          "test": "Test lip protection and refuge-to-lookout travel. Leave the landing corridor clear of large foliage."
+        }
+      ]
+    },
+    {
+      "key": "ST-14",
+      "kind": "local",
+      "region": "Sunspire",
+      "title": "Sunspire · local landmarks 1",
+      "art": "art/ST-14.webp",
+      "sha256": "a906d4cb36961c1d53a619815c1bf262ac5cf9eae25e527d1c9412c239094bf2",
+      "preferred": null,
+      "items": [
+        {
+          "id": "S1",
+          "site": "S1",
+          "name": "Mirror workshop",
+          "pair": "S-02",
+          "design": "An open pale-sandstone bay shows a bronze reflector on the main bench in direct sun.",
+          "interior": "Keep the reflector on its padded work cradle. Line tool racks along the sheltered wall and place the calibration court beyond the public threshold.",
+          "test": "Trace the optic route from the assembly bench to the outside service bay and clear the roof edge from that path."
+        },
+        {
+          "id": "S2",
+          "site": "S2",
+          "name": "Lower reflector",
+          "pair": "S-05",
+          "design": "A broad bronze dish on a geared cradle catches strong side light above dry ochre grass.",
+          "interior": "Put the service bay beneath and to the side of the reflector, with visible access to the trunnion and gear drive.",
+          "test": "Test full dish and hand-crank motion. Keep the southward optical axis and service approach clear."
+        }
+      ]
+    },
+    {
+      "key": "ST-15",
+      "kind": "local",
+      "region": "Sunspire",
+      "title": "Sunspire · local landmarks 2",
+      "art": "art/ST-15.webp",
+      "sha256": "75d1f72aa1cf811dee0bdc77c4c45084bc879ec266e6ec12a43dab6c2b13817f",
+      "preferred": null,
+      "items": [
+        {
+          "id": "S3",
+          "site": "S3",
+          "name": "Reflector trail relay",
+          "pair": "S-07",
+          "design": "Terraced dry-stone paths climb past bronze reflectors without losing the long sky view.",
+          "interior": "Use the relay station for spare bearings and a sighting bench. Let the outer terrace provide the main view turnout.",
+          "test": "Keep link angles clear of parapets. Test travel through each bend with the relay device at its extremes."
+        },
+        {
+          "id": "S5",
+          "site": "S5",
+          "name": "Glider launch shelf",
+          "pair": "S-11",
+          "design": "Low stone hangar gives way to a cloth-wing silhouette at the open cliff shelf.",
+          "interior": "Keep the rigging bay and wing store behind the takeoff line. Let players rehearse on a side apron outside the wing sweep.",
+          "test": "Test glider extraction width, deployed wings, crosswind exposure and the Cloudwood descent sightline."
+        }
+      ]
+    },
+    {
+      "key": "ST-16",
+      "kind": "local",
+      "region": "Moonreach",
+      "title": "Moonreach · local landmarks 1",
+      "art": "art/ST-16.webp",
+      "sha256": "178d7d6b89acb5c303004238554a80155a25f6f72d860bcea08ccc0c3afd141b",
+      "preferred": null,
+      "items": [
+        {
+          "id": "M1",
+          "site": "M1",
+          "name": "Wisteria colonnade",
+          "pair": "M-03",
+          "design": "Purple vines and warm lamps spill from arches onto a dark lakeside promenade.",
+          "interior": "Use the villa’s lake-side rooms for observation and rest. Keep the shaded circulation lane beneath the vines and lamps out of telescope view.",
+          "test": "Check arch repetition, vine clearance and alternating pools of light at walking scale."
+        },
+        {
+          "id": "M2",
+          "site": "M2",
+          "name": "Moonreach garden bridge",
+          "pair": null,
+          "design": "Low stone crossing framed by wisteria and blue shadows keeps the far dome centered.",
+          "interior": "Open-air crossing. Hold the sheltered viewing pause at a bridge end and preserve the open garden view.",
+          "test": "Test entry gradients, parapet height, reflected light and dome silhouette from both banks."
+        }
+      ]
+    },
+    {
+      "key": "ST-17",
+      "kind": "local",
+      "region": "Moonreach",
+      "title": "Moonreach · local landmarks 2",
+      "art": "art/ST-17.webp",
+      "sha256": "f61d68fbf97812db95b43ec6e1a27d911668ea83585f44e08c521bc569a8ef58",
+      "preferred": null,
+      "items": [
+        {
+          "id": "M4",
+          "site": "M4",
+          "name": "Armillary pavilion and transit observatory",
+          "pair": "M-02",
+          "design": "A large bronze armillary floats within an open colonnade with clear star views.",
+          "interior": "Use the pavilion for public viewing. Use M-08 for protected transit readings, records and adjustable optics.",
+          "test": "Guard the full ring travel and leave a straight exit to the promenade. Check glare and Moonreach sky sightlines."
+        },
+        {
+          "id": "M5",
+          "site": "M5",
+          "name": "Moonreach ferry jetty",
+          "pair": "M-10",
+          "design": "Timber posts, lamps and lily pads lead into the inlet. Preserve the luminous dome across water.",
+          "interior": "Use the boathouse for poles and spare fittings. Put the ferry log and queue on the dry side of the gangway.",
+          "test": "Check boarding across water stages and keep lamp height below the dome view."
+        }
+      ]
+    },
+    {
+      "key": "ST-18",
+      "kind": "local",
+      "region": "The Crown",
+      "title": "The Crown · local landmarks 1",
+      "art": "art/ST-18.webp",
+      "sha256": "1002d21855636bd793f57b752fc2bac9f29532a0b8764033e94a256a7ec2ab5f",
+      "preferred": null,
+      "items": [
+        {
+          "id": "K1",
+          "site": "K1",
+          "name": "Outer Forum",
+          "pair": "K-03",
+          "design": "Long pale colonnades enclose a broad approach to the civic dome. Keep weathering low on windward steps.",
+          "interior": "Put assembly and waiting spaces along the perimeter. Keep the main axial walk and the imposing center of the forum open.",
+          "test": "Verify crossing width, frontal sightlines, wind and snow accumulation between columns."
+        },
+        {
+          "id": "K2",
+          "site": "K2",
+          "name": "First Flight stairs",
+          "pair": "K-08",
+          "design": "Broad pale treads and carved walls look toward a high terrace under a cool sky.",
+          "interior": "Keep the stewards’ storage off the primary stair. Provide side landings for rest, sightline pauses and service returns.",
+          "test": "Check tread rhythm, walking transitions, snow breaks and landmark visibility from each flight."
+        }
+      ]
+    },
+    {
+      "key": "ST-19",
+      "kind": "local",
+      "region": "The Crown",
+      "title": "The Crown · local landmarks 2",
+      "art": "art/ST-19.webp",
+      "sha256": "fc4884eb1caa5ee502f0915429ba748fdc0e58b59aee14f5b1f7f00c97557db9",
+      "preferred": null,
+      "items": [
+        {
+          "id": "K3",
+          "site": "K3",
+          "name": "Mosaic pylons",
+          "pair": "K-02",
+          "design": "Twin tall pylons with deep blue panels frame a distant ring system.",
+          "interior": "Stage inspection and control in the gate flanks. Keep the central route and paired sightlines symmetric.",
+          "test": "Check the gateway centreline against Crown Everlight and test doorway clearance when gates move."
+        },
+        {
+          "id": "K5",
+          "site": "K5",
+          "name": "Crown departure court",
+          "pair": "K-16",
+          "design": "Stone balustrades and an ivory sail pick out the rim of a bright sunrise court.",
+          "interior": "Use the hangar apron as the service side and the observatory as the sheltered navigation point. Keep the court clear for the cutter.",
+          "test": "Test departure movement and deployed wings. Protect the departure observation line around the last watch house."
+        }
+      ]
+    },
+    {
+      "key": "ST-20",
+      "kind": "local",
+      "region": "The Fracture",
+      "title": "The Fracture · local landmarks 1",
+      "art": "art/ST-20.webp",
+      "sha256": "61988c14c2bf58259b38f1b1995f24d61c51e5a4ee0414fd1cdff91f01cf314f",
+      "preferred": null,
+      "items": [
+        {
+          "id": "R1",
+          "site": "R1",
+          "name": "Broken aqueduct fall",
+          "pair": "R-05",
+          "design": "Severed warm stone arches and a free water drop read above the gorge.",
+          "interior": "Use the surviving inspection office for drawings and upstream gate records. Keep exposed exterior stone outside the occupied room.",
+          "test": "Check flood path and damaged edge collision. Preserve both severed arch ends in the long view."
+        },
+        {
+          "id": "R2",
+          "site": "R2",
+          "name": "Rim maintenance lodge",
+          "pair": "R-02",
+          "design": "Worn stone lodge and exposed cliff path occupy a narrow ledge above turbulent blue water.",
+          "interior": "Put rescue supplies at the public threshold. Keep inspection, gear drying and sheltered rest away from the cliff edge.",
+          "test": "Check safe two-way access and the approach from both rim directions."
+        },
+        {
+          "id": "R3",
+          "site": "R3",
+          "name": "Fracture switchback",
+          "pair": null,
+          "design": "Cut stone terraces, narrow turns and wet cliff faces expose the depth of the ravine.",
+          "interior": "Open-air traverse. Keep catch ledges and landings clear and use rock cuts for short shelter.",
+          "test": "Test collision on stair edges, catch ledges, runoff and visibility from turn to turn."
+        }
+      ]
+    },
+    {
+      "key": "ST-21",
+      "kind": "local",
+      "region": "The Fracture",
+      "title": "The Fracture · local landmarks 2",
+      "art": "art/ST-21.webp",
+      "sha256": "d146c6279fdebdbf07a2bd1230ddee02e0ad24127f39d5a8d30afa8a3189259a",
+      "preferred": null,
+      "items": [
+        {
+          "id": "R5",
+          "site": "R5",
+          "name": "Underground mirror chamber",
+          "pair": "R-04",
+          "design": "A geared bronze mirror and mosaic latch meet across a turquoise cistern beneath rock.",
+          "interior": "Keep a continuous inspection walk around the pool. Give the operator clear sight of both reflector and latch.",
+          "test": "Trace beam and return path in section. Check underground relief separately from surface sampling and keep stairs above the wet stage."
+        },
+        {
+          "id": "R6",
+          "site": "R6",
+          "name": "Inclined lift head",
+          "pair": "R-03",
+          "design": "A heavy stone arch shelters the rails as they rise to daylight.",
+          "interior": "Keep waiting and control niches beside the platform. Set the maintenance bay behind the rail head and protect the pedestrian exit.",
+          "test": "Test platform locks, carriage limits, grade transition and safe bypass at the top."
+        }
+      ]
+    },
+    {
+      "key": "ST-22",
+      "kind": "building",
+      "region": "Lantern Isle",
+      "title": "Lantern Isle · buildings 1",
+      "art": "art/ST-22.webp",
+      "sha256": "94ace1402320d2a2415732e516a88c9af8e29ea7593ee60074f6a0bcd9bce84c",
+      "preferred": null,
+      "items": [
+        {
+          "id": "L-V01",
+          "site": "L1",
+          "name": "Orchard drying cottage",
+          "variantOf": "L-02",
+          "test": "Resolve the proposed placement and site fit with CORE before Unity integration."
+        },
+        {
+          "id": "L-06",
+          "site": "L2",
+          "name": "Sluice keeper lodge",
+          "blueprint": "../#house-L-06",
+          "door": [
+            -2424,
+            314,
+            -576
+          ],
+          "yaw": 0,
+          "dimensions": [
+            15,
+            5.4,
+            15
+          ],
+          "rooms": [
+            "Hearth",
+            "Pantry",
+            "Sleeping",
+            "Gate winch"
+          ],
+          "note": "Read the low mark before opening the bypass"
+        },
+        {
+          "id": "L-07",
+          "site": "L2",
+          "name": "Flour mill",
+          "blueprint": "../#house-L-07",
+          "door": [
+            -2424,
+            314,
+            -624
+          ],
+          "yaw": 180,
+          "dimensions": [
+            24,
+            5.4,
+            21
+          ],
+          "rooms": [
+            "Grinding floor",
+            "Supply",
+            "Repair"
+          ],
+          "note": "A flour trail ends at a stalled wheel"
+        },
+        {
+          "id": "L-03",
+          "site": "L3",
+          "name": "Cider press",
+          "blueprint": "../#house-L-03",
+          "door": [
+            -2528,
+            319,
+            -480
+          ],
+          "yaw": 90,
+          "dimensions": [
+            24,
+            5.4,
+            18
+          ],
+          "rooms": [
+            "Supply",
+            "Receiving",
+            "Press bed"
+          ],
+          "note": "The final barrel bears a Bellwake customs seal"
+        },
+        {
+          "id": "L-09",
+          "site": "L3",
+          "name": "Harvest exchange",
+          "blueprint": "../#house-L-09",
+          "door": [
+            -2576,
+            319,
+            -480
+          ],
+          "yaw": 270,
+          "dimensions": [
+            21,
+            5.4,
+            18
+          ],
+          "rooms": [
+            "Receiving",
+            "Supply",
+            "Weighing hall"
+          ],
+          "note": "Trace the capital levy on a brass balance"
+        }
+      ]
+    },
+    {
+      "key": "ST-23",
+      "kind": "building",
+      "region": "Lantern Isle",
+      "title": "Lantern Isle · buildings 2",
+      "art": "art/ST-23.webp",
+      "sha256": "fe425dbcd28c65c1f35c4ca89efb7cf08c25e0961ad88ea32cc85b9e86143cfc",
+      "preferred": null,
+      "items": [
+        {
+          "id": "L-02",
+          "site": "L1",
+          "name": "Orchard cottage",
+          "blueprint": "../#house-L-02",
+          "door": [
+            -2680.82,
+            321,
+            -670.21
+          ],
+          "yaw": 105,
+          "dimensions": [
+            18,
+            5.4,
+            15
+          ],
+          "rooms": [
+            "Grafting bench",
+            "Pantry",
+            "Sleeping"
+          ],
+          "note": "A surviving scion matches the Heart Tree nursery tags"
+        },
+        {
+          "id": "L-04",
+          "site": "L1",
+          "name": "Picker kitchen",
+          "blueprint": "../#house-L-04",
+          "door": [
+            -2704,
+            321,
+            -688
+          ],
+          "yaw": 180,
+          "dimensions": [
+            18,
+            5.4,
+            18
+          ],
+          "rooms": [
+            "Pantry",
+            "Hearth",
+            "Cooking hearth"
+          ],
+          "note": "Count the bowls set out for a crew that never returned"
+        },
+        {
+          "id": "L-05",
+          "site": "L1",
+          "name": "Pruner house",
+          "blueprint": "../#house-L-05",
+          "door": [
+            -2704,
+            321,
+            -640
+          ],
+          "yaw": 0,
+          "dimensions": [
+            15,
+            7.2,
+            21
+          ],
+          "rooms": [
+            "Vestibule",
+            "Records",
+            "Tool room"
+          ],
+          "note": "A pruning calendar stops on the first missed sunset"
+        },
+        {
+          "id": "L-08",
+          "site": "L3",
+          "name": "Bread oven",
+          "blueprint": "../#house-L-08",
+          "door": [
+            -2545.79,
+            319,
+            -456.82
+          ],
+          "yaw": 15,
+          "dimensions": [
+            21,
+            5.4,
+            24
+          ],
+          "rooms": [
+            "Oven room",
+            "Supply",
+            "Repair"
+          ],
+          "note": "Compare the ration stamps with those at the forum"
+        }
+      ]
+    },
+    {
+      "key": "ST-24",
+      "kind": "building",
+      "region": "Lantern Isle",
+      "title": "Lantern Isle · buildings 3",
+      "art": "art/ST-24.webp",
+      "sha256": "a743ea4bfcff3dadb395c3045f88667dd648f2d4d37855ef47401220a3411f1f",
+      "preferred": null,
+      "items": [
+        {
+          "id": "L-10",
+          "site": "L3",
+          "name": "Seed cooperative",
+          "blueprint": "../#house-L-10",
+          "door": [
+            -2558.21,
+            319,
+            -503.18
+          ],
+          "yaw": 195,
+          "dimensions": [
+            24,
+            5.4,
+            21
+          ],
+          "rooms": [
+            "Seed bins",
+            "Supply",
+            "Repair"
+          ],
+          "note": "A missing drawer is labelled for Cloudwood"
+        },
+        {
+          "id": "L-01",
+          "site": "L4",
+          "name": "Lantern Lighthouse",
+          "blueprint": "../#house-L-01",
+          "door": [
+            -3463.18,
+            355,
+            -993.79
+          ],
+          "yaw": 285,
+          "dimensions": [
+            27,
+            27,
+            18
+          ],
+          "rooms": [
+            "Vestibule",
+            "Records",
+            "Lens room"
+          ],
+          "note": "Centre the split sun to reveal the western approach",
+          "reuse": "ST-01"
+        },
+        {
+          "id": "L-11",
+          "site": "L4",
+          "name": "Wick maker cottage",
+          "blueprint": "../#house-L-11",
+          "door": [
+            -3460.78,
+            355,
+            -1012
+          ],
+          "yaw": 240,
+          "dimensions": [
+            18,
+            5.4,
+            12
+          ],
+          "rooms": [
+            "Wax kettle",
+            "Pantry",
+            "Sleeping"
+          ],
+          "note": "An old wick reveals the earlier oil lamp"
+        },
+        {
+          "id": "L-12",
+          "site": "L5",
+          "name": "River store",
+          "blueprint": "../#house-L-12",
+          "door": [
+            -1680,
+            164,
+            -1128
+          ],
+          "yaw": 0,
+          "dimensions": [
+            24,
+            5.4,
+            21
+          ],
+          "rooms": [
+            "Supply",
+            "Receiving",
+            "Repair",
+            "Loading bay"
+          ],
+          "note": "A damaged float marks the last spring flood"
+        },
+        {
+          "id": "L-13",
+          "site": "L5",
+          "name": "Net mender home",
+          "blueprint": "../#house-L-13",
+          "door": [
+            -1663.03,
+            164,
+            -1135.03
+          ],
+          "yaw": 45,
+          "dimensions": [
+            18,
+            5.4,
+            15
+          ],
+          "rooms": [
+            "Hearth",
+            "Pantry",
+            "Repair table"
+          ],
+          "note": "Fish scales collect on the upstream side of the nets"
+        }
+      ]
+    },
+    {
+      "key": "ST-25",
+      "kind": "building",
+      "region": "Lantern Isle",
+      "title": "Lantern Isle · buildings 4",
+      "art": "art/ST-25.webp",
+      "sha256": "688befba5349071d1321f2218e47651b2b67b70488f99d537c4b0dfedd580c76",
+      "preferred": null,
+      "items": [
+        {
+          "id": "L-14",
+          "site": "L6",
+          "name": "Mooring office",
+          "blueprint": "../#house-L-14",
+          "door": [
+            -3260,
+            321,
+            -795.22
+          ],
+          "yaw": 30,
+          "dimensions": [
+            18,
+            7.2,
+            24
+          ],
+          "rooms": [
+            "Vestibule",
+            "Records",
+            "Berth desk",
+            "Service"
+          ],
+          "note": "Find the release sequence for the cutter"
+        },
+        {
+          "id": "L-15",
+          "site": "L6",
+          "name": "Weather shelter",
+          "blueprint": "../#house-L-15",
+          "door": [
+            -3296,
+            321,
+            -816
+          ],
+          "yaw": 270,
+          "dimensions": [
+            18,
+            5.4,
+            12
+          ],
+          "rooms": [
+            "Pantry",
+            "Hearth",
+            "Wind recorder",
+            "Sleeping"
+          ],
+          "note": "Wind ribbons predict the safe departure bearing"
+        },
+        {
+          "id": "L-16",
+          "site": "L6",
+          "name": "Hull wash house",
+          "blueprint": "../#house-L-16",
+          "door": [
+            -3278.21,
+            321,
+            -792.82
+          ],
+          "yaw": 345,
+          "dimensions": [
+            24,
+            7.2,
+            24
+          ],
+          "rooms": [
+            "Rinse trough",
+            "Records",
+            "Service"
+          ],
+          "note": "Mineral streaks match the lake at Bellwake"
+        }
+      ]
+    },
+    {
+      "key": "ST-26",
+      "kind": "building",
+      "region": "Bellwake Haven",
+      "title": "Bellwake Haven · buildings 1",
+      "art": "art/ST-26.webp",
+      "sha256": "ce7f03d92d0706dec0e7db3f2c57c372614d154b9f5476740c7c7504b32f514b",
+      "preferred": null,
+      "items": [
+        {
+          "id": "B-04",
+          "site": "B1",
+          "name": "Sail loft",
+          "blueprint": "../#house-B-04",
+          "door": [
+            -3062.21,
+            367,
+            264.82
+          ],
+          "yaw": 195,
+          "dimensions": [
+            15,
+            5.4,
+            15
+          ],
+          "rooms": [
+            "Cutting floor",
+            "Supply",
+            "Repair"
+          ],
+          "note": "A half sewn solar sail shows where to fold the wings"
+        },
+        {
+          "id": "B-05",
+          "site": "B1",
+          "name": "Crane tender cabin",
+          "blueprint": "../#house-B-05",
+          "door": [
+            -3076.78,
+            367,
+            276
+          ],
+          "yaw": 240,
+          "dimensions": [
+            18,
+            5.4,
+            24
+          ],
+          "rooms": [
+            "Brake station",
+            "Supply",
+            "Repair"
+          ],
+          "note": "Read the warning scratched beside the brake"
+        },
+        {
+          "id": "B-06",
+          "site": "B1",
+          "name": "Rope walk",
+          "blueprint": "../#house-B-06",
+          "door": [
+            -3037.37,
+            367,
+            218.45
+          ],
+          "yaw": 165,
+          "dimensions": [
+            24,
+            5.4,
+            15
+          ],
+          "rooms": [
+            "Receiving",
+            "Supply",
+            "Twisting bed"
+          ],
+          "note": "Compare two lines worn by different loads"
+        },
+        {
+          "id": "B-V01",
+          "site": "B1",
+          "name": "Quay sail repair annex",
+          "variantOf": "B-04",
+          "test": "Resolve the proposed placement and site fit with CORE before Unity integration."
+        },
+        {
+          "id": "B-03",
+          "site": "B2",
+          "name": "Shipwright shed",
+          "blueprint": "../#house-B-03",
+          "door": [
+            -3148,
+            367,
+            411.22
+          ],
+          "yaw": 210,
+          "dimensions": [
+            24,
+            10.8,
+            24
+          ],
+          "rooms": [
+            "Supply",
+            "Receiving",
+            "Keel cradle"
+          ],
+          "note": "The unfinished keel still bears its launch date"
+        }
+      ]
+    },
+    {
+      "key": "ST-27",
+      "kind": "building",
+      "region": "Bellwake Haven",
+      "title": "Bellwake Haven · buildings 2",
+      "art": "art/ST-27.webp",
+      "sha256": "6ad411e8ed260aa30d62d1ef428f3e812c645937108acc937d9023ffad32c278",
+      "preferred": null,
+      "items": [
+        {
+          "id": "B-07",
+          "site": "B2",
+          "name": "Pitch house",
+          "blueprint": "../#house-B-07",
+          "door": [
+            -3124,
+            367,
+            452.78
+          ],
+          "yaw": 30,
+          "dimensions": [
+            15,
+            7.2,
+            24
+          ],
+          "rooms": [
+            "Sealant vat",
+            "Records",
+            "Service",
+            "Reading"
+          ],
+          "note": "An unsealed hull patch preserves the repair order"
+        },
+        {
+          "id": "B-08",
+          "site": "B2",
+          "name": "Rib yard",
+          "blueprint": "../#house-B-08",
+          "door": [
+            -3160,
+            367,
+            432
+          ],
+          "yaw": 270,
+          "dimensions": [
+            18,
+            5.4,
+            24
+          ],
+          "rooms": [
+            "Steam box",
+            "Supply",
+            "Repair"
+          ],
+          "note": "A bending jig fits the cutter ribs"
+        },
+        {
+          "id": "B-09",
+          "site": "B2",
+          "name": "Keel inspector office",
+          "blueprint": "../#house-B-09",
+          "door": [
+            -3158.63,
+            367,
+            454.63
+          ],
+          "yaw": 315,
+          "dimensions": [
+            24,
+            7.2,
+            21
+          ],
+          "rooms": [
+            "Vestibule",
+            "Records",
+            "Gauge bench"
+          ],
+          "note": "A hull plan carries a cancelled passenger permit"
+        },
+        {
+          "id": "B-01",
+          "site": "B3",
+          "name": "Mechanical bell tower",
+          "blueprint": "../#house-B-01",
+          "door": [
+            -2948,
+            373,
+            611.22
+          ],
+          "yaw": 210,
+          "dimensions": [
+            18,
+            24,
+            27
+          ],
+          "rooms": [
+            "Vestibule",
+            "Records",
+            "Bell drive"
+          ],
+          "note": "Align the gear with the slipway signal",
+          "reuse": "ST-02"
+        },
+        {
+          "id": "B-10",
+          "site": "B3",
+          "name": "Signal school",
+          "blueprint": "../#house-B-10",
+          "door": [
+            -2912.82,
+            373,
+            625.79
+          ],
+          "yaw": 105,
+          "dimensions": [
+            18,
+            7.2,
+            18
+          ],
+          "rooms": [
+            "Vestibule",
+            "Records",
+            "Practice bells",
+            "Service"
+          ],
+          "note": "Repeat a three note shift call"
+        }
+      ]
+    },
+    {
+      "key": "ST-28",
+      "kind": "building",
+      "region": "Bellwake Haven",
+      "title": "Bellwake Haven · buildings 3",
+      "art": "art/ST-28.webp",
+      "sha256": "9f5cfe86b98cfa7352fcf3c222f922f3a16a68a230925e5a722e66245d80951c",
+      "preferred": null,
+      "items": [
+        {
+          "id": "B-11",
+          "site": "B3",
+          "name": "Timekeeper home",
+          "blueprint": "../#house-B-11",
+          "door": [
+            -2959.18,
+            373,
+            638.21
+          ],
+          "yaw": 285,
+          "dimensions": [
+            18,
+            5.4,
+            12
+          ],
+          "rooms": [
+            "Clock bench",
+            "Pantry",
+            "Sleeping"
+          ],
+          "note": "The clock lacks a night sector"
+        },
+        {
+          "id": "B-16",
+          "site": "B3",
+          "name": "Dockers bath",
+          "blueprint": "../#house-B-16",
+          "door": [
+            -2927.72,
+            373,
+            601.09
+          ],
+          "yaw": 165,
+          "dimensions": [
+            24,
+            5.4,
+            21
+          ],
+          "rooms": [
+            "Heated pool",
+            "Supply",
+            "Repair"
+          ],
+          "note": "The hot line now carries cold lake water"
+        },
+        {
+          "id": "B-02",
+          "site": "B4",
+          "name": "Bonded warehouse",
+          "blueprint": "../#house-B-02",
+          "door": [
+            -3120,
+            370,
+            560
+          ],
+          "yaw": 90,
+          "dimensions": [
+            18,
+            7.2,
+            15
+          ],
+          "rooms": [
+            "Vestibule",
+            "Records",
+            "Service",
+            "Cargo racks"
+          ],
+          "note": "Inspect an orchard barrel impounded for the capital"
+        },
+        {
+          "id": "B-12",
+          "site": "B4",
+          "name": "Lake fish market",
+          "blueprint": "../#house-B-12",
+          "door": [
+            -3156,
+            370,
+            539.22
+          ],
+          "yaw": 210,
+          "dimensions": [
+            15,
+            5.4,
+            18
+          ],
+          "rooms": [
+            "Supply",
+            "Receiving",
+            "Repair",
+            "Cold counter"
+          ],
+          "note": "The price board lists one final delivery"
+        },
+        {
+          "id": "B-13",
+          "site": "B4",
+          "name": "Trade court",
+          "blueprint": "../#house-B-13",
+          "door": [
+            -3167.18,
+            370,
+            553.79
+          ],
+          "yaw": 255,
+          "dimensions": [
+            24,
+            7.2,
+            24
+          ],
+          "rooms": [
+            "Vestibule",
+            "Records",
+            "Arbitration hall"
+          ],
+          "note": "Read the claim against the imperial levy"
+        }
+      ]
+    },
+    {
+      "key": "ST-29",
+      "kind": "building",
+      "region": "Bellwake Haven",
+      "title": "Bellwake Haven · buildings 4",
+      "art": "art/ST-29.webp",
+      "sha256": "1feb8b4ba6539855e1dd38a8b34b18baa3a7b99a9a18d1c29ec651312a47e5e8",
+      "preferred": null,
+      "items": [
+        {
+          "id": "B-14",
+          "site": "B4",
+          "name": "Pilot inn",
+          "blueprint": "../#house-B-14",
+          "door": [
+            -3132,
+            370,
+            580.78
+          ],
+          "yaw": 30,
+          "dimensions": [
+            15,
+            5.4,
+            15
+          ],
+          "rooms": [
+            "Chart room",
+            "Pantry",
+            "Sleeping"
+          ],
+          "note": "A stained table map marks the forest inlet"
+        },
+        {
+          "id": "B-15",
+          "site": "B4",
+          "name": "Cooper workshop",
+          "blueprint": "../#house-B-15",
+          "door": [
+            -3128,
+            370,
+            532.29
+          ],
+          "yaw": 150,
+          "dimensions": [
+            18,
+            5.4,
+            21
+          ],
+          "rooms": [
+            "Supply",
+            "Receiving",
+            "Hoop station",
+            "Repair"
+          ],
+          "note": "Match the seal to the press at Lantern"
+        },
+        {
+          "id": "B-17",
+          "site": "B6",
+          "name": "Pass customs",
+          "blueprint": "../#house-B-17",
+          "door": [
+            -2048,
+            399,
+            696
+          ],
+          "yaw": 90,
+          "dimensions": [
+            21,
+            5.4,
+            21
+          ],
+          "rooms": [
+            "Inspection lane",
+            "Supply",
+            "Repair"
+          ],
+          "note": "Find the stamped forest bearing"
+        },
+        {
+          "id": "B-18",
+          "site": "B6",
+          "name": "Courier dormitory",
+          "blueprint": "../#house-B-18",
+          "door": [
+            -2095.18,
+            399,
+            702.21
+          ],
+          "yaw": 285,
+          "dimensions": [
+            12,
+            5.4,
+            18
+          ],
+          "rooms": [
+            "Hearth",
+            "Pantry",
+            "Sleeping",
+            "Dispatch wall"
+          ],
+          "note": "An undelivered seed order links to the ravine"
+        },
+        {
+          "id": "B-19",
+          "site": "B6",
+          "name": "Departure house",
+          "blueprint": "../#house-B-19",
+          "door": [
+            -2072,
+            399,
+            720
+          ],
+          "yaw": 0,
+          "dimensions": [
+            24,
+            7.2,
+            21
+          ],
+          "rooms": [
+            "Mast control",
+            "Records",
+            "Service"
+          ],
+          "note": "Unlock the forest wind lane"
+        }
+      ]
+    },
+    {
+      "key": "ST-30",
+      "kind": "building",
+      "region": "Cloudwood",
+      "title": "Cloudwood · buildings 1",
+      "art": "art/ST-30.webp",
+      "sha256": "548545295bbe86a38670ba08a24615180941aeaf6fff835dc1aae75d8302fe8f",
+      "preferred": null,
+      "items": [
+        {
+          "id": "C-05",
+          "site": "C1",
+          "name": "Trail station",
+          "blueprint": "../#house-C-05",
+          "door": [
+            -1288,
+            438,
+            -32
+          ],
+          "yaw": 90,
+          "dimensions": [
+            21,
+            5.4,
+            18
+          ],
+          "rooms": [
+            "Survey desk",
+            "Supply",
+            "Repair"
+          ],
+          "note": "Find the old forest crossing on a bark rubbing"
+        },
+        {
+          "id": "C-06",
+          "site": "C1",
+          "name": "Ranger cottage",
+          "blueprint": "../#house-C-06",
+          "door": [
+            -1332.78,
+            438,
+            -44
+          ],
+          "yaw": 240,
+          "dimensions": [
+            18,
+            5.4,
+            18
+          ],
+          "rooms": [
+            "Hearth",
+            "Pantry",
+            "Sleeping",
+            "Drying racks"
+          ],
+          "note": "A patched boot marks the high water line"
+        },
+        {
+          "id": "C-01",
+          "site": "C2",
+          "name": "Palm conservatory",
+          "blueprint": "../#house-C-01",
+          "door": [
+            -1464,
+            461,
+            192
+          ],
+          "yaw": 0,
+          "dimensions": [
+            27,
+            12,
+            24
+          ],
+          "rooms": [
+            "Supply",
+            "Receiving",
+            "Propagation beds"
+          ],
+          "note": "Follow irrigation tags to the upper flume"
+        },
+        {
+          "id": "C-02",
+          "site": "C2",
+          "name": "Seed library",
+          "blueprint": "../#house-C-02",
+          "door": [
+            -1488,
+            461,
+            168
+          ],
+          "yaw": 270,
+          "dimensions": [
+            21,
+            7.2,
+            15
+          ],
+          "rooms": [
+            "Vestibule",
+            "Records",
+            "Cold drawers",
+            "Service"
+          ],
+          "note": "Match the graft sample to an extinct orchard row"
+        },
+        {
+          "id": "C-04",
+          "site": "C2",
+          "name": "Potting house",
+          "blueprint": "../#house-C-04",
+          "door": [
+            -1440.82,
+            461,
+            174.21
+          ],
+          "yaw": 75,
+          "dimensions": [
+            21,
+            7.2,
+            21
+          ],
+          "rooms": [
+            "Soil bench",
+            "Records",
+            "Service"
+          ],
+          "note": "A scoop holds ash from the plateau"
+        }
+      ]
+    },
+    {
+      "key": "ST-31",
+      "kind": "building",
+      "region": "Cloudwood",
+      "title": "Cloudwood · buildings 2",
+      "art": "art/ST-31.webp",
+      "sha256": "c5f3142be184d02fb818ac7fe1ccf86a8355bd3e739b161229f1b828e0dca1e6",
+      "preferred": null,
+      "items": [
+        {
+          "id": "C-V01",
+          "site": "C2",
+          "name": "Canopy seed sorting annex",
+          "variantOf": "C-02",
+          "test": "Resolve the proposed placement and site fit with CORE before Unity integration."
+        },
+        {
+          "id": "C-07",
+          "site": "C3",
+          "name": "Water sampler hut",
+          "blueprint": "../#house-C-07",
+          "door": [
+            -1164,
+            432,
+            47.5
+          ],
+          "yaw": 210,
+          "dimensions": [
+            12,
+            5.4,
+            15
+          ],
+          "rooms": [
+            "Hearth",
+            "Pantry",
+            "Test basin"
+          ],
+          "note": "Compare spring clarity above and below the intake"
+        },
+        {
+          "id": "C-03",
+          "site": "C4",
+          "name": "Wheelhouse",
+          "blueprint": "../#house-C-03",
+          "door": [
+            -976,
+            449,
+            224
+          ],
+          "yaw": 270,
+          "dimensions": [
+            18,
+            7.2,
+            18
+          ],
+          "rooms": [
+            "Wheel drive",
+            "Records",
+            "Service",
+            "Reading"
+          ],
+          "note": "Divert the overflow while leaving the roots wet"
+        },
+        {
+          "id": "C-08",
+          "site": "C4",
+          "name": "Flume shop",
+          "blueprint": "../#house-C-08",
+          "door": [
+            -928.82,
+            449,
+            230.21
+          ],
+          "yaw": 75,
+          "dimensions": [
+            18,
+            5.4,
+            21
+          ],
+          "rooms": [
+            "Joinery floor",
+            "Supply",
+            "Repair"
+          ],
+          "note": "A spare channel shows how to reroute the flow"
+        },
+        {
+          "id": "C-09",
+          "site": "C5",
+          "name": "Root sanctuary",
+          "blueprint": "../#house-C-09",
+          "door": [
+            -1016,
+            477,
+            448
+          ],
+          "yaw": 0,
+          "dimensions": [
+            24,
+            7.2,
+            21
+          ],
+          "rooms": [
+            "Records",
+            "Vestibule",
+            "Viewing hall"
+          ],
+          "note": "Watch the first roots recover after the repair",
+          "reuse": "ST-03"
+        }
+      ]
+    },
+    {
+      "key": "ST-32",
+      "kind": "building",
+      "region": "Cloudwood",
+      "title": "Cloudwood · buildings 3",
+      "art": "art/ST-32.webp",
+      "sha256": "71450ff60e1fc1905a5731cb901b251737340ff76b9fc5f5db0c807525bcc851",
+      "preferred": null,
+      "items": [
+        {
+          "id": "C-10",
+          "site": "C5",
+          "name": "Canopy archive",
+          "blueprint": "../#house-C-10",
+          "door": [
+            -1016,
+            477,
+            400
+          ],
+          "yaw": 180,
+          "dimensions": [
+            15,
+            7.2,
+            24
+          ],
+          "rooms": [
+            "Vestibule",
+            "Records",
+            "Tree ring wall",
+            "Service"
+          ],
+          "note": "The narrowest ring records a season without night"
+        },
+        {
+          "id": "C-11",
+          "site": "C6",
+          "name": "Gorge watch",
+          "blueprint": "../#house-C-11",
+          "door": [
+            -480.82,
+            476,
+            -121.79
+          ],
+          "yaw": 75,
+          "dimensions": [
+            21,
+            7.2,
+            18
+          ],
+          "rooms": [
+            "Lookout bench",
+            "Records",
+            "Service",
+            "Reading"
+          ],
+          "note": "Identify the old mirror trail across the heights"
+        },
+        {
+          "id": "C-12",
+          "site": "C6",
+          "name": "Landing refuge",
+          "blueprint": "../#house-C-12",
+          "door": [
+            -504,
+            476,
+            -104
+          ],
+          "yaw": 0,
+          "dimensions": [
+            18,
+            5.4,
+            18
+          ],
+          "rooms": [
+            "Pantry",
+            "Hearth",
+            "Sleeping",
+            "Harness rack"
+          ],
+          "note": "Recover the ship after the return glide"
+        }
+      ]
+    },
+    {
+      "key": "ST-33",
+      "kind": "building",
+      "region": "Sunspire",
+      "title": "Sunspire · buildings 1",
+      "art": "art/ST-33.webp",
+      "sha256": "80028d3568409fe4528a56b6e105429ae5843d783a3aecdc4deaed9965c91a80",
+      "preferred": null,
+      "items": [
+        {
+          "id": "S-02",
+          "site": "S1",
+          "name": "Mirror workshop",
+          "blueprint": "../#house-S-02",
+          "door": [
+            -1368.82,
+            644,
+            1321.79
+          ],
+          "yaw": 105,
+          "dimensions": [
+            24,
+            5.4,
+            15
+          ],
+          "rooms": [
+            "Polishing table",
+            "Supply",
+            "Repair"
+          ],
+          "note": "Test a spare facet against the tower silhouette"
+        },
+        {
+          "id": "S-03",
+          "site": "S1",
+          "name": "Calibration court",
+          "blueprint": "../#house-S-03",
+          "door": [
+            -1412.78,
+            644,
+            1340
+          ],
+          "yaw": 300,
+          "dimensions": [
+            21,
+            7.2,
+            24
+          ],
+          "rooms": [
+            "Shadow scale",
+            "Records",
+            "Service"
+          ],
+          "note": "Compare the true noon line to the altered scale"
+        },
+        {
+          "id": "S-04",
+          "site": "S1",
+          "name": "Optics laboratory",
+          "blueprint": "../#house-S-04",
+          "door": [
+            -1375.03,
+            644,
+            1344.97
+          ],
+          "yaw": 45,
+          "dimensions": [
+            24,
+            5.4,
+            21
+          ],
+          "rooms": [
+            "Focus bench",
+            "Supply",
+            "Repair"
+          ],
+          "note": "Split a test ray into its visible bands"
+        },
+        {
+          "id": "S-05",
+          "site": "S2",
+          "name": "Reflector service bay",
+          "blueprint": "../#house-S-05",
+          "door": [
+            -1145.79,
+            672,
+            1400.82
+          ],
+          "yaw": 165,
+          "dimensions": [
+            21,
+            5.4,
+            24
+          ],
+          "rooms": [
+            "Tilt gears",
+            "Supply",
+            "Repair"
+          ],
+          "note": "Free the lower mirror pivot"
+        },
+        {
+          "id": "S-06",
+          "site": "S2",
+          "name": "Alloy forge",
+          "blueprint": "../#house-S-06",
+          "door": [
+            -1176,
+            672,
+            1424
+          ],
+          "yaw": 270,
+          "dimensions": [
+            18,
+            5.4,
+            24
+          ],
+          "rooms": [
+            "Receiving",
+            "Supply",
+            "Casting floor"
+          ],
+          "note": "A warped test casting shows the heat limit"
+        }
+      ]
+    },
+    {
+      "key": "ST-34",
+      "kind": "building",
+      "region": "Sunspire",
+      "title": "Sunspire · buildings 2",
+      "art": "art/ST-34.webp",
+      "sha256": "e9375a267ccd821745252943941dfa67d9ef67d42d44b61bfca9f6dc9497c16c",
+      "preferred": null,
+      "items": [
+        {
+          "id": "S-07",
+          "site": "S3",
+          "name": "Relay station",
+          "blueprint": "../#house-S-07",
+          "door": [
+            -991.03,
+            694,
+            1527.03
+          ],
+          "yaw": 135,
+          "dimensions": [
+            15,
+            5.4,
+            15
+          ],
+          "rooms": [
+            "Beam shutter",
+            "Supply",
+            "Repair"
+          ],
+          "note": "Follow the secondary channel toward the capital"
+        },
+        {
+          "id": "S-08",
+          "site": "S3",
+          "name": "Rest pavilion",
+          "blueprint": "../#house-S-08",
+          "door": [
+            -1001.79,
+            694,
+            1567.18
+          ],
+          "yaw": 15,
+          "dimensions": [
+            21,
+            5.4,
+            24
+          ],
+          "rooms": [
+            "Shade court",
+            "Supply",
+            "Repair"
+          ],
+          "note": "A scorched bench shows where the shade failed"
+        },
+        {
+          "id": "S-01",
+          "site": "S4",
+          "name": "Prism tower",
+          "blueprint": "../#house-S-01",
+          "door": [
+            -792,
+            723,
+            1672
+          ],
+          "yaw": 90,
+          "dimensions": [
+            27,
+            39,
+            18
+          ],
+          "rooms": [
+            "Records",
+            "Vestibule",
+            "Prism cradle"
+          ],
+          "note": "Shut the beam before the brass pointer crosses red",
+          "reuse": "ST-04"
+        },
+        {
+          "id": "S-09",
+          "site": "S4",
+          "name": "Lens vault",
+          "blueprint": "../#house-S-09",
+          "door": [
+            -816,
+            723,
+            1648
+          ],
+          "yaw": 180,
+          "dimensions": [
+            24,
+            5.4,
+            15
+          ],
+          "rooms": [
+            "Supply",
+            "Receiving",
+            "Cold mounts"
+          ],
+          "note": "The largest mount is empty"
+        },
+        {
+          "id": "S-10",
+          "site": "S4",
+          "name": "Chief engineer lodge",
+          "blueprint": "../#house-S-10",
+          "door": [
+            -839.18,
+            723,
+            1665.79
+          ],
+          "yaw": 255,
+          "dimensions": [
+            12,
+            5.4,
+            18
+          ],
+          "rooms": [
+            "Hearth",
+            "Pantry",
+            "Drawing room"
+          ],
+          "note": "Read the order to extend daylight"
+        }
+      ]
+    },
+    {
+      "key": "ST-35",
+      "kind": "building",
+      "region": "Sunspire",
+      "title": "Sunspire · buildings 3",
+      "art": "art/ST-35.webp",
+      "sha256": "b40f7a67b8ccdd5754d008df099a7c5e4684439a8468e0e4e23831429c392542",
+      "preferred": null,
+      "items": [
+        {
+          "id": "S-11",
+          "site": "S5",
+          "name": "Wing hangar",
+          "blueprint": "../#house-S-11",
+          "door": [
+            -535.03,
+            679,
+            1415.03
+          ],
+          "yaw": 135,
+          "dimensions": [
+            27,
+            10.8,
+            21
+          ],
+          "rooms": [
+            "Receiving",
+            "Supply",
+            "Rigging floor"
+          ],
+          "note": "Fit the folding glider before the first launch"
+        },
+        {
+          "id": "S-12",
+          "site": "S5",
+          "name": "Wind school",
+          "blueprint": "../#house-S-12",
+          "door": [
+            -558.21,
+            679,
+            1455.18
+          ],
+          "yaw": 345,
+          "dimensions": [
+            15,
+            7.2,
+            24
+          ],
+          "rooms": [
+            "Trim platform",
+            "Records",
+            "Service"
+          ],
+          "note": "Learn the glide angle from the painted horizon"
+        }
+      ]
+    },
+    {
+      "key": "ST-36",
+      "kind": "building",
+      "region": "Moonreach",
+      "title": "Moonreach · buildings 1",
+      "art": "art/ST-36.webp",
+      "sha256": "16f9438a88d2e332edea31ff5d8d8a52ede886af65932c6eeccbf426fb5d8ad1",
+      "preferred": null,
+      "items": [
+        {
+          "id": "M-03",
+          "site": "M1",
+          "name": "Astronomer villa",
+          "blueprint": "../#house-M-03",
+          "door": [
+            760,
+            414,
+            -1040
+          ],
+          "yaw": 180,
+          "dimensions": [
+            15,
+            5.4,
+            18
+          ],
+          "rooms": [
+            "Hearth",
+            "Pantry",
+            "Study",
+            "Sleeping"
+          ],
+          "note": "An ink sketch records a displaced constellation"
+        },
+        {
+          "id": "M-05",
+          "site": "M1",
+          "name": "Garden lodge",
+          "blueprint": "../#house-M-05",
+          "door": [
+            772,
+            414,
+            -1036.78
+          ],
+          "yaw": 150,
+          "dimensions": [
+            15,
+            5.4,
+            12
+          ],
+          "rooms": [
+            "Trellis bench",
+            "Pantry",
+            "Sleeping"
+          ],
+          "note": "Night flowers reveal the old path"
+        },
+        {
+          "id": "M-06",
+          "site": "M1",
+          "name": "Reflection bath",
+          "blueprint": "../#house-M-06",
+          "door": [
+            739.22,
+            414,
+            -1004
+          ],
+          "yaw": 300,
+          "dimensions": [
+            24,
+            5.4,
+            21
+          ],
+          "rooms": [
+            "Receiving",
+            "Supply",
+            "Still pool"
+          ],
+          "note": "Compare the waterline to the library sill"
+        },
+        {
+          "id": "M-V01",
+          "site": "M1",
+          "name": "Lakeside instrument rest house",
+          "variantOf": "M-05",
+          "test": "Resolve the proposed placement and site fit with CORE before Unity integration."
+        },
+        {
+          "id": "M-01",
+          "site": "M3",
+          "name": "Celestial library",
+          "blueprint": "../#house-M-01",
+          "door": [
+            1166.21,
+            432,
+            -728.82
+          ],
+          "yaw": 15,
+          "dimensions": [
+            24,
+            21,
+            27
+          ],
+          "rooms": [
+            "Records",
+            "Vestibule",
+            "Rotunda"
+          ],
+          "note": "Recover the missing night interval",
+          "reuse": "ST-05"
+        }
+      ]
+    },
+    {
+      "key": "ST-37",
+      "kind": "building",
+      "region": "Moonreach",
+      "title": "Moonreach · buildings 2",
+      "art": "art/ST-37.webp",
+      "sha256": "598fd1371f7930fa9c88bbfd2e038d80190457bfea8f3a2c04cf52b9617dc760",
+      "preferred": null,
+      "items": [
+        {
+          "id": "M-04",
+          "site": "M3",
+          "name": "Index house",
+          "blueprint": "../#house-M-04",
+          "door": [
+            1136,
+            432,
+            -752
+          ],
+          "yaw": 270,
+          "dimensions": [
+            15,
+            7.2,
+            18
+          ],
+          "rooms": [
+            "Catalogue stacks",
+            "Records",
+            "Service"
+          ],
+          "note": "Locate the forbidden night volume by its gap"
+        },
+        {
+          "id": "M-07",
+          "site": "M3",
+          "name": "Scribe hall",
+          "blueprint": "../#house-M-07",
+          "door": [
+            1153.79,
+            432,
+            -775.18
+          ],
+          "yaw": 195,
+          "dimensions": [
+            21,
+            7.2,
+            24
+          ],
+          "rooms": [
+            "Copy desks",
+            "Records",
+            "Service",
+            "Reading"
+          ],
+          "note": "A corrected chart keeps the original dates beneath"
+        },
+        {
+          "id": "M-12",
+          "site": "M3",
+          "name": "Silence chapel",
+          "blueprint": "../#house-M-12",
+          "door": [
+            1183.18,
+            432,
+            -745.79
+          ],
+          "yaw": 75,
+          "dimensions": [
+            18,
+            7.2,
+            15
+          ],
+          "rooms": [
+            "Acoustic chamber",
+            "Records",
+            "Service"
+          ],
+          "note": "Hear the central motif with its final rest restored"
+        },
+        {
+          "id": "M-02",
+          "site": "M4",
+          "name": "Armillary pavilion",
+          "blueprint": "../#house-M-02",
+          "door": [
+            1319.03,
+            425,
+            -791.03
+          ],
+          "yaw": 315,
+          "dimensions": [
+            24,
+            5.4,
+            18
+          ],
+          "rooms": [
+            "Axis platform",
+            "Supply",
+            "Repair"
+          ],
+          "note": "Align the ring against reflected stars"
+        },
+        {
+          "id": "M-08",
+          "site": "M4",
+          "name": "Transit observatory",
+          "blueprint": "../#house-M-08",
+          "door": [
+            1312.82,
+            425,
+            -814.21
+          ],
+          "yaw": 255,
+          "dimensions": [
+            15,
+            7.2,
+            21
+          ],
+          "rooms": [
+            "Meridian slit",
+            "Records",
+            "Service"
+          ],
+          "note": "Frame a star between the pillars"
+        }
+      ]
+    },
+    {
+      "key": "ST-38",
+      "kind": "building",
+      "region": "Moonreach",
+      "title": "Moonreach · buildings 3",
+      "art": "art/ST-38.webp",
+      "sha256": "6b377f113d9b78788b39aab046fe19c272f0af54811c88a8d56696656a2d8b98",
+      "preferred": null,
+      "items": [
+        {
+          "id": "M-09",
+          "site": "M4",
+          "name": "Instrument case shop",
+          "blueprint": "../#house-M-09",
+          "door": [
+            1352.97,
+            425,
+            -791.03
+          ],
+          "yaw": 45,
+          "dimensions": [
+            24,
+            5.4,
+            15
+          ],
+          "rooms": [
+            "Supply",
+            "Receiving",
+            "Felt table",
+            "Repair"
+          ],
+          "note": "Find a brass pivot from the damaged armillary"
+        },
+        {
+          "id": "M-10",
+          "site": "M5",
+          "name": "Lake keeper boathouse",
+          "blueprint": "../#house-M-10",
+          "door": [
+            1304.57,
+            404,
+            -1048
+          ],
+          "yaw": 300,
+          "dimensions": [
+            21,
+            7.2,
+            21
+          ],
+          "rooms": [
+            "Vestibule",
+            "Records",
+            "Launch cradle",
+            "Service"
+          ],
+          "note": "A rope gauge records lake level changes"
+        },
+        {
+          "id": "M-11",
+          "site": "M5",
+          "name": "Night ferry office",
+          "blueprint": "../#house-M-11",
+          "door": [
+            1251.82,
+            404,
+            -1051.01
+          ],
+          "yaw": 285,
+          "dimensions": [
+            18,
+            7.2,
+            21
+          ],
+          "rooms": [
+            "Route desk",
+            "Records",
+            "Service",
+            "Reading"
+          ],
+          "note": "Follow a cancelled crossing to the blue arch"
+        }
+      ]
+    },
+    {
+      "key": "ST-39",
+      "kind": "building",
+      "region": "The Crown",
+      "title": "The Crown · buildings 1",
+      "art": "art/ST-39.webp",
+      "sha256": "2308ca91fac29bf8f474707dc9834a9d00bbe088fa07d0293c62a210edea5a2f",
+      "preferred": null,
+      "items": [
+        {
+          "id": "K-03",
+          "site": "K1",
+          "name": "Assembly hall",
+          "blueprint": "../#house-K-03",
+          "door": [
+            697.79,
+            575,
+            559.18
+          ],
+          "yaw": 345,
+          "dimensions": [
+            21,
+            7.2,
+            24
+          ],
+          "rooms": [
+            "Public benches",
+            "Records",
+            "Service",
+            "Reading"
+          ],
+          "note": "Read the vote promising endless daylight"
+        },
+        {
+          "id": "K-05",
+          "site": "K1",
+          "name": "Petition office",
+          "blueprint": "../#house-K-05",
+          "door": [
+            720.97,
+            575,
+            519.03
+          ],
+          "yaw": 135,
+          "dimensions": [
+            24,
+            7.2,
+            21
+          ],
+          "rooms": [
+            "Records",
+            "Vestibule",
+            "Records counter"
+          ],
+          "note": "Find the forest request to return its water"
+        },
+        {
+          "id": "K-06",
+          "site": "K1",
+          "name": "Imperial granary",
+          "blueprint": "../#house-K-06",
+          "door": [
+            680.82,
+            575,
+            529.79
+          ],
+          "yaw": 255,
+          "dimensions": [
+            21,
+            5.4,
+            21
+          ],
+          "rooms": [
+            "Receiving",
+            "Supply",
+            "Ration bins"
+          ],
+          "note": "Count the empty village allotments"
+        },
+        {
+          "id": "K-07",
+          "site": "K1",
+          "name": "House of names",
+          "blueprint": "../#house-K-07",
+          "door": [
+            704,
+            575,
+            512
+          ],
+          "yaw": 180,
+          "dimensions": [
+            24,
+            7.2,
+            21
+          ],
+          "rooms": [
+            "Memorial wall",
+            "Records",
+            "Service",
+            "Reading"
+          ],
+          "note": "Match the pilot names to the last manifest"
+        },
+        {
+          "id": "K-04",
+          "site": "K2",
+          "name": "Council chamber",
+          "blueprint": "../#house-K-04",
+          "door": [
+            891.22,
+            589,
+            636
+          ],
+          "yaw": 300,
+          "dimensions": [
+            21,
+            5.4,
+            18
+          ],
+          "rooms": [
+            "Witness gallery",
+            "Supply",
+            "Repair"
+          ],
+          "note": "One dissenting seal matches the library"
+        }
+      ]
+    },
+    {
+      "key": "ST-40",
+      "kind": "building",
+      "region": "The Crown",
+      "title": "The Crown · buildings 2",
+      "art": "art/ST-40.webp",
+      "sha256": "d75d60a3c7e8dce5ed1c7a871fd7fc871fd3d90fe2a7b8492a7bad43af32e8f6",
+      "preferred": null,
+      "items": [
+        {
+          "id": "K-08",
+          "site": "K2",
+          "name": "Stair stewards lodge",
+          "blueprint": "../#house-K-08",
+          "door": [
+            935.18,
+            589,
+            617.79
+          ],
+          "yaw": 105,
+          "dimensions": [
+            12,
+            5.4,
+            18
+          ],
+          "rooms": [
+            "Winch room",
+            "Pantry",
+            "Sleeping"
+          ],
+          "note": "Start the service stair shortcut"
+        },
+        {
+          "id": "K-09",
+          "site": "K2",
+          "name": "Mosaic workshop",
+          "blueprint": "../#house-K-09",
+          "door": [
+            912,
+            589,
+            600
+          ],
+          "yaw": 180,
+          "dimensions": [
+            24,
+            5.4,
+            21
+          ],
+          "rooms": [
+            "Supply",
+            "Receiving",
+            "Pattern table",
+            "Repair"
+          ],
+          "note": "The original crest includes a dark half"
+        },
+        {
+          "id": "K-10",
+          "site": "K2",
+          "name": "Public cistern",
+          "blueprint": "../#house-K-10",
+          "door": [
+            918.21,
+            589,
+            647.18
+          ],
+          "yaw": 15,
+          "dimensions": [
+            24,
+            5.4,
+            24
+          ],
+          "rooms": [
+            "Outlet gate",
+            "Supply",
+            "Repair"
+          ],
+          "note": "Trace the diverted water under the stair"
+        },
+        {
+          "id": "K-02",
+          "site": "K3",
+          "name": "Gate of measures",
+          "blueprint": "../#house-K-02",
+          "door": [
+            1217.79,
+            620,
+            728.82
+          ],
+          "yaw": 195,
+          "dimensions": [
+            24,
+            7.2,
+            18
+          ],
+          "rooms": [
+            "Vestibule",
+            "Records",
+            "Counterweight bay",
+            "Service"
+          ],
+          "note": "Balance the two gate loads"
+        },
+        {
+          "id": "K-11",
+          "site": "K3",
+          "name": "Eastern control hall",
+          "blueprint": "../#house-K-11",
+          "door": [
+            1247.18,
+            620,
+            758.21
+          ],
+          "yaw": 75,
+          "dimensions": [
+            24,
+            7.2,
+            24
+          ],
+          "rooms": [
+            "Return bus",
+            "Records",
+            "Service"
+          ],
+          "note": "Inspect the scorched energy return"
+        }
+      ]
+    },
+    {
+      "key": "ST-41",
+      "kind": "building",
+      "region": "The Crown",
+      "title": "The Crown · buildings 3",
+      "art": "art/ST-41.webp",
+      "sha256": "a0c10c2c93be165f83f6ed0680701d3615e0f63fd6ea147f14bff4d92e59c758",
+      "preferred": null,
+      "items": [
+        {
+          "id": "K-12",
+          "site": "K3",
+          "name": "Western control hall",
+          "blueprint": "../#house-K-12",
+          "door": [
+            1236,
+            620,
+            772.78
+          ],
+          "yaw": 30,
+          "dimensions": [
+            18,
+            7.2,
+            18
+          ],
+          "rooms": [
+            "Brake train",
+            "Records",
+            "Service"
+          ],
+          "note": "Discover why the emergency release jammed"
+        },
+        {
+          "id": "K-01",
+          "site": "K4",
+          "name": "Everlight sanctuary",
+          "blueprint": "../#house-K-01",
+          "door": [
+            1456,
+            654,
+            968
+          ],
+          "yaw": 0,
+          "dimensions": [
+            18,
+            42,
+            27
+          ],
+          "rooms": [
+            "Records",
+            "Vestibule",
+            "Regulator dais"
+          ],
+          "note": "Allow each ring to slow and restore darkness",
+          "reuse": "ST-06"
+        },
+        {
+          "id": "K-13",
+          "site": "K4",
+          "name": "Imperial archive",
+          "blueprint": "../#house-K-13",
+          "door": [
+            1456,
+            654,
+            920
+          ],
+          "yaw": 180,
+          "dimensions": [
+            21,
+            7.2,
+            21
+          ],
+          "rooms": [
+            "Records",
+            "Vestibule",
+            "Charter vault"
+          ],
+          "note": "Read the original balance covenant"
+        },
+        {
+          "id": "K-14",
+          "site": "K4",
+          "name": "Sun chamber",
+          "blueprint": "../#house-K-14",
+          "door": [
+            1480,
+            654,
+            944
+          ],
+          "yaw": 90,
+          "dimensions": [
+            15,
+            5.4,
+            21
+          ],
+          "rooms": [
+            "Daylight dial",
+            "Supply",
+            "Repair"
+          ],
+          "note": "Compare the false noon setting to Moonreach"
+        },
+        {
+          "id": "K-15",
+          "site": "K5",
+          "name": "Departure observatory",
+          "blueprint": "../#house-K-15",
+          "door": [
+            1601.79,
+            628,
+            831.18
+          ],
+          "yaw": 345,
+          "dimensions": [
+            15,
+            7.2,
+            18
+          ],
+          "rooms": [
+            "Horizon room",
+            "Records",
+            "Service",
+            "Reading"
+          ],
+          "note": "Frame the first restored sunrise"
+        }
+      ]
+    },
+    {
+      "key": "ST-42",
+      "kind": "building",
+      "region": "The Crown",
+      "title": "The Crown · buildings 4",
+      "art": "art/ST-42.webp",
+      "sha256": "61d5f3ec13611177e54c75146f9813f957be55d8823c1f3b7f9bece7eebd22ab",
+      "preferred": null,
+      "items": [
+        {
+          "id": "K-16",
+          "site": "K5",
+          "name": "Imperial hangar",
+          "blueprint": "../#house-K-16",
+          "door": [
+            1591.03,
+            628,
+            791.03
+          ],
+          "yaw": 225,
+          "dimensions": [
+            27,
+            10.8,
+            21
+          ],
+          "rooms": [
+            "Supply",
+            "Receiving",
+            "Ship cradle"
+          ],
+          "note": "Release the cutter for departure"
+        },
+        {
+          "id": "K-17",
+          "site": "K5",
+          "name": "Last watch house",
+          "blueprint": "../#house-K-17",
+          "door": [
+            1584.82,
+            628,
+            814.21
+          ],
+          "yaw": 285,
+          "dimensions": [
+            18,
+            7.2,
+            24
+          ],
+          "rooms": [
+            "Records",
+            "Vestibule",
+            "Signal desk"
+          ],
+          "note": "Silence the call that guided the opening"
+        }
+      ]
+    },
+    {
+      "key": "ST-43",
+      "kind": "building",
+      "region": "The Fracture",
+      "title": "The Fracture · buildings 1",
+      "art": "art/ST-43.webp",
+      "sha256": "dc3f53a74889e74371530dd0dd4ba7d7dd48a9418fb276ad01fe0e75bcfb27ba",
+      "preferred": null,
+      "items": [
+        {
+          "id": "R-05",
+          "site": "R1",
+          "name": "Aqueduct office",
+          "blueprint": "../#house-R-05",
+          "door": [
+            323.22,
+            493,
+            164
+          ],
+          "yaw": 300,
+          "dimensions": [
+            24,
+            7.2,
+            21
+          ],
+          "rooms": [
+            "Vestibule",
+            "Records",
+            "Span plans"
+          ],
+          "note": "Compare the missing arches with the old drawing"
+        },
+        {
+          "id": "R-02",
+          "site": "R2",
+          "name": "Cliff maintenance lodge",
+          "blueprint": "../#house-R-02",
+          "door": [
+            648,
+            504,
+            256
+          ],
+          "yaw": 270,
+          "dimensions": [
+            15,
+            5.4,
+            12
+          ],
+          "rooms": [
+            "Line rack",
+            "Pantry",
+            "Sleeping"
+          ],
+          "note": "A frayed survey line identifies the collapse"
+        },
+        {
+          "id": "R-06",
+          "site": "R2",
+          "name": "Rescue hut",
+          "blueprint": "../#house-R-06",
+          "door": [
+            695.18,
+            504,
+            262.21
+          ],
+          "yaw": 75,
+          "dimensions": [
+            18,
+            5.4,
+            15
+          ],
+          "rooms": [
+            "Hearth",
+            "Pantry",
+            "Sleeping",
+            "Rescue racks"
+          ],
+          "note": "The last rope points down the switchback"
+        },
+        {
+          "id": "R-01",
+          "site": "R4",
+          "name": "Blue arch gate",
+          "blueprint": "../#house-R-01",
+          "door": [
+            1568,
+            191,
+            -280
+          ],
+          "yaw": 180,
+          "dimensions": [
+            27,
+            12,
+            21
+          ],
+          "rooms": [
+            "Vestibule",
+            "Records",
+            "Intake gallery"
+          ],
+          "note": "Match the mosaic to the seal in Moonreach",
+          "reuse": "ST-07"
+        },
+        {
+          "id": "R-07",
+          "site": "R4",
+          "name": "Silt trap",
+          "blueprint": "../#house-R-07",
+          "door": [
+            1592,
+            191,
+            -256
+          ],
+          "yaw": 90,
+          "dimensions": [
+            21,
+            5.4,
+            15
+          ],
+          "rooms": [
+            "Settling trough",
+            "Supply",
+            "Repair"
+          ],
+          "note": "A buried maintenance seal dates the fracture"
+        }
+      ]
+    },
+    {
+      "key": "ST-44",
+      "kind": "building",
+      "region": "The Fracture",
+      "title": "The Fracture · buildings 2",
+      "art": "art/ST-44.webp",
+      "sha256": "222a01d677d514618f7410740461cd5322ba1ad212bf51bcc25a93b2d7a8a008",
+      "preferred": null,
+      "items": [
+        {
+          "id": "R-04",
+          "site": "R5",
+          "name": "Mirror chamber",
+          "blueprint": "../#house-R-04",
+          "door": [
+            1640,
+            180,
+            40
+          ],
+          "yaw": 90,
+          "dimensions": [
+            18,
+            10.8,
+            24
+          ],
+          "rooms": [
+            "Supply",
+            "Receiving",
+            "Reflection pool"
+          ],
+          "note": "Redirect light to release the regulator"
+        },
+        {
+          "id": "R-08",
+          "site": "R5",
+          "name": "Mechanic refuge",
+          "blueprint": "../#house-R-08",
+          "door": [
+            1616,
+            180,
+            64
+          ],
+          "yaw": 0,
+          "dimensions": [
+            12,
+            5.4,
+            15
+          ],
+          "rooms": [
+            "Writing desk",
+            "Pantry",
+            "Sleeping"
+          ],
+          "note": "Read the final shutdown instructions"
+        },
+        {
+          "id": "R-03",
+          "site": "R6",
+          "name": "Incline station",
+          "blueprint": "../#house-R-03",
+          "door": [
+            1632.82,
+            524,
+            286.21
+          ],
+          "yaw": 285,
+          "dimensions": [
+            21,
+            5.4,
+            24
+          ],
+          "rooms": [
+            "Supply",
+            "Receiving",
+            "Lift drum",
+            "Repair"
+          ],
+          "note": "Return to the capital shelf"
+        }
+      ]
+    }
+  ],
+  "portfolio": [
+    {
+      "path": "portfolio/01.png",
+      "label": "Lantern Lighthouse"
+    },
+    {
+      "path": "portfolio/02.png",
+      "label": "Mechanical Bell Tower"
+    },
+    {
+      "path": "portfolio/03.png",
+      "label": "Heart Tree Sanctuary"
+    },
+    {
+      "path": "portfolio/04.png",
+      "label": "Prism Tower and Solar Lens"
+    },
+    {
+      "path": "portfolio/05.png",
+      "label": "Celestial Library Dome"
+    },
+    {
+      "path": "portfolio/06.png",
+      "label": "Crown Everlight"
+    },
+    {
+      "path": "portfolio/07.png",
+      "label": "Blue Arch Gate"
+    },
+    {
+      "path": "portfolio/08.jpg",
+      "label": "Smaller landmarks"
+    },
+    {
+      "path": "portfolio/09.jpg",
+      "label": "Building turnarounds"
+    }
+  ]
+}

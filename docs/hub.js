@@ -64,7 +64,7 @@
  function nextWork(){
    if(!progress?.plan)return '<p>Loading the work plan…</p>'
    const choose=(field,title,values)=>`<select data-queue="${field}" aria-label="${title}"><option value="">${title}</option>${[...new Set(values)].map(v=>`<option ${v===queueFilter[field]?'selected':''}>${esc(v)}</option>`).join('')}</select>`
-   return `<div class=hubLine><h2>Next work</h2><a href="https://dpine8302.github.io/Skykeeper/next-work.zip">Download all briefs ↓</a></div>
+   return `<div class=hubLine><h2>Next work</h2><a href="https://dpine8302.github.io/Skykeeper/next-work.zip">Download all briefs ↓</a></div><p><a href="assembly.csv" download>Building and room schedule ↓</a> · <a href="${repo}/blob/main/coordination/ASSEMBLY.md">Shared asset workflow ↗</a></p>
     <p>Proposals only. Finish the current handoff and recheck claims with Alise before assigning a new order. CORE reviews shared interfaces before rollout.</p>
     <div class=hubFilters>${choose('stage','All stages',progress.plan.map(x=>x.stage))}${choose('owner','All leads',progress.plan.map(x=>x.owner))}
     <input id=queueQuery type=search placeholder="Find L-02, a site or a test" aria-label="Search work plan" value="${esc(queueFilter.search)}"><button id=clearQueue>Reset</button></div>

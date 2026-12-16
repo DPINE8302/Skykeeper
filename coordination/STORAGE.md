@@ -1,5 +1,7 @@
 # Agent workspace policy
 
+For buildings and rooms, follow the [assembly plan](https://github.com/DPINE8302/Skykeeper/blob/main/coordination/ASSEMBLY.md). Keep verified shared inputs read-only through the last active use in a scheduled group. Transfer changed work immediately.
+
 [Director order](https://github.com/DPINE8302/Skykeeper/issues/9#issuecomment-7758193636) applies to Alise and each cloud maker. This supersedes any earlier advice allowing production copies between tasks. OneDrive holds production originals. Only required context, orders, instructions and references persist in agent project storage.
 
 1. Measure at startup, after interruptions, before each write, after each transfer and at every checkpoint. Alise coordinates one reservation per shared volume. Run `python3 tools/storage_gate.py . --peak-mib 120` in the actual cloud workspace, replacing 120 with the combined peak additional MiB for all writers, staging, autosaves, browser downloads and verification. Check separate scratch and download volumes too. Use the tighter platform quota if applicable. Unknown peak means no new heavy writes. The command is a preflight check, not a background service.

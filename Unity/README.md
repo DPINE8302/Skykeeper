@@ -35,7 +35,7 @@ The terrain, water and rim generate in the Editor. Enter Play Mode for the tree 
 
 The [atlas anchors](../docs/data/blueprint.json), the four [RF-03 rasters](../terrain), Unity settings and generator define the study. Pull the latest reviewed changes before regenerating. Keep authored scenes and prefabs with their metadata outside `Assets/Generated`. The menu replaces the disposable scene and terrain. Generated GUIDs are local. Resolve future placement by site and door ID instead of referencing these generated objects across projects.
 
-One metre per unit. +X east, +Z north, +Y up. Southwest origin (−4096, 0, −2304). Size 8192 × 1600 × 4608 m. The 2049² grid runs south to north at 4 × 2.25 m spacing. Every ground cell requires four land corners. Water quads require four nonzero stage samples. Their dry fringes sit below ground. The old atlas elevations describe an earlier design. Physics samples the revised surface at the original anchors. Keep architectural Y values separate.
+One metre per unit. +X east, +Z north, +Y up. Southwest origin (−4096, 0, −2304). Size 8192 × 1600 × 4608 m. The 2049² grid runs south to north at 4 × 2.25 m spacing. Every ground cell requires four land corners. Water quads require four nonzero stage samples. Their dry fringes sit below ground. The atlas and Unity require the same 2049² dimensions and all four SHA-256 values. Physics samples the revised surface at the original anchors. Keep architectural Y values separate.
 
 ## Reproduce the checks
 

@@ -8,7 +8,7 @@ CORE · Mac · [Unity setup](../../Unity/README.md) · [work/RF-03](https://gith
 
 ## Geography and review
 
-CORE owns the local Mac terrain study on the existing RF-03 branch. It consumes Refresh 1.2 site, connection, camera and building IDs. The atlas and the public site remain unchanged. The four grids and [terrain recipe](../../terrain) feed Unity. Grade changes affect walks, doorways, bridge seats and the L5 pier interface. Recheck L-12 and L-13 before placing decks.
+CORE owns the local Mac terrain study on the existing RF-03 branch. It consumes Refresh 1.2 site, connection, camera and building IDs. Use the [live atlas](https://dpine8302.github.io/Skykeeper/#atlas) as the terrain reference. The four grids and [terrain recipe](../../terrain) feed Unity. Grade changes affect walks, doorways, bridge seats and the L5 pier interface. Recheck L-12 and L-13 before placing decks.
 
 Start with **V** above the divide. **N** reaches the mountain trails, **T** the city approaches and **B** the building volumes. **J** cycles the river. Use **U** to expose the bed and **Y** for coordinates and water depth. [144 tiles](../../terrain/tiles.csv) cover the shared world. 121 contain solid cells across [22.71 km² of continuous land](../../terrain/coast.json). The nearest site, trail vertex and water grid margins are 243.6 m, 108.3 m and 164.7 m respectively.
 
@@ -16,7 +16,7 @@ The summit reaches 1,246.7 m. Compared with Watershed 6, the [share of dry point
 
 The eastern snowfield feeds a 1,008 m tarn. The main channel passes the Crown and turns west around the break. The mill tributary joins it before the lower agricultural valley and 144 m terminal basin. The two town lakes retain their separate levels of 364 m and 402 m. A small branch leaves the main channel at 461 m, falls from a 438 m lip and reaches a 154 m pool. Underground discharge is a design assumption. Both ends of the break taper into land. The fault operation lowered 0.273 km² by more than 10 m, or 1.196% of the land grid before channel and foundation work.
 
-Along the Crown route the five sites are at 575, 589, 620, 654 and 628 m. K4 is the summit. K5 sits on the lower departure terrace. K1 to K5 totals 1,311.6 m along the proposed paths, about 14.6 minutes at 1.5 m/s. Review whether the switchbacks and view reveals earn that length. The [recipe](../../terrain) describes the elevation, drainage and material sources. Only the study uses this terrain. The public atlas retains the original Refresh 1.2 relief and all shared IDs.
+Along the Crown route the five sites are at 575, 589, 620, 654 and 628 m. K4 is the summit. K5 sits on the lower departure terrace. The four measured walks from K1 to K5 total 1,217.3 m, about 13.5 minutes at 1.5 m/s. Review whether the switchbacks and view reveals earn that length. The [recipe](../../terrain) describes the elevation, drainage and material sources. The blueprint and Unity study share the same four terrain grids and site IDs. The ground elevations in the atlas use the same diagonal as the collider.
 
 ## Whole-map inspection
 
@@ -53,3 +53,7 @@ At X −2240 the orchard's north shore rises 3.17 m over 33.75 m from the last w
 ## Open work
 
 The measuring capsule covers terrain and simple wall volumes. Production locomotion, interiors, thresholds and collision with the final assets still require testing. The gorge rocks, rim skirt and vegetation are visual. Review contact, collision, overhangs and LOD before production. Inspect tree transitions and ground coverage from the trail. Plume strands use a 9.81 m/s² ballistic fall. Spray, foam, field boundaries, tree shadows and reflections are approximations. Check the headwater banks, repeated rock forms, waterfall lip and distant vegetation at gameplay speed. Check performance on target hardware. R5 needs a separate undercroft and R-B remains underground. Flight, vessels, bridges, stairs, cave, lift and production dressing remain open. No asset approval or cross-lane integration is implied.
+
+## Atlas handoff
+
+The [Pages update](https://github.com/DPINE8302/Skykeeper/pull/588) publishes the current terrain. Unity 6000.7.0f1 ran `Skykeeper.Editor.WorldStudy.Validate` on the saved Watershed 9 scene against the matching web blueprint. The terrain, collider, 39 sites and 96 doors passed. The survey did not modify terrain geometry.

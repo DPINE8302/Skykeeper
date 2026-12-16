@@ -16,7 +16,7 @@ python3 -B terrain/river_sections.py
 python3 -B terrain/faces.py
 ```
 
-The second command runs the parcel audit in check.py and exports the dry-route search. Review revision.json and all four grids together. Regenerate the Unity study and refresh all four Unity survey CSVs after changing any input. Keep the Refresh 1.2 atlas unchanged.
+The second command runs the parcel audit in check.py and exports the dry-route search. Review revision.json and all four grids together. Regenerate the Unity study and refresh all four Unity survey CSVs after changing any input. Update the [public atlas](https://dpine8302.github.io/Skykeeper/#atlas), developer downloads and the Unity revision together. Use the latest published terrain for placement.
 
 ## Outline and relief
 

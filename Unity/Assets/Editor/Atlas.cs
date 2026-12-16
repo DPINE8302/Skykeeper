@@ -60,7 +60,9 @@ namespace Skykeeper.Editor
             atlas.revision = (Revision)new DataContractJsonSerializer(typeof(Revision), settings).ReadObject(revision);
             Check(atlas.revision.version == "RF-03 watershed 9", "Review terrain revision.");
             var w = atlas.world;
-            Check(w.version.StartsWith("Refresh 1.2") && w.grid.SequenceEqual(new[] { 1025, 1025 })
+            Check(w.version == "Refresh · Watershed 9" && w.grid.SequenceEqual(new[] { N, N })
+                && w.sha256.Count == atlas.revision.sha256.Count
+                && atlas.revision.sha256.All(pair => w.sha256.TryGetValue(pair.Key, out var hash) && hash == pair.Value)
                 && w.boundsXZ.SequenceEqual(new[] { -4096, -2304, 4096, 2304 })
                 && w.sizeXYZ.SequenceEqual(new[] { 8192, 1600, 4608 }), "Review the new atlas dimensions or version.");
             var ids = w.regions.SelectMany(r => r.ids).ToArray();

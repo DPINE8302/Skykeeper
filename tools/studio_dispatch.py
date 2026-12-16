@@ -4,7 +4,7 @@ from datetime import datetime, timedelta, timezone
 import json
 import subprocess
 
-from studio_queue import ROOT, STATES, WORKERS, gate_state, publish_status, read_github
+from studio_queue import REPORT_FIELDS, TIME_FIELDS, ROOT, STATES, WORKERS, gate_state, publish_status, read_github
 
 REPO = "DPINE8302/Skykeeper"
 LIVE = "https://dpine8302.github.io/Skykeeper/#alise"
@@ -55,12 +55,13 @@ def issue_payload(order, worker):
         "- [ ] Scratch cleared after readback",
         "",
         "Renders delivered: Pending",
-        "API calls: Unknown",
-        "Reported cost USD: Unknown",
+        *(f"{name}: Unknown" for name in (*REPORT_FIELDS, *TIME_FIELDS)),
         "Cloud free GB: Pending",
         "Storage check UTC: Pending",
         "",
-        "Use verified figures. Upload individual editable source, exports, materials, textures, previews and QA privately. Post the public-safe receipt status here. CORE owns Unity review.",
+        f"{LIVE.split('#')[0]}#usage",
+        "Art gate: https://github.com/DPINE8302/Skykeeper/blob/main/coordination/STUDIO-ART-GATE.md",
+        "Use measured cumulative usage and timestamps for this order. For API estimates state the actual model, rate source and assumptions. Keep Unknown when metering is unavailable. Publish a safe summary of responses and errors; keep private payloads and model files in OneDrive. CORE owns Unity review.",
     ]
     return dict(title=f"{order['key']} · {worker} · {order['title']}", body="\n".join(bits)+"\n", labels=["studio-sheet"])
 

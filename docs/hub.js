@@ -89,6 +89,7 @@
      i.blueprint?base+'#house-'+i.id:'',
      i.design||'',i.interior||'',i.test||''
    ].filter(Boolean).join('\n')).join('\n\n')
+   const moonreach=x.items.some(i=>i.id==='M3'||i.id==='M-01'||i.reuse==='ST-05')
    return `ORDER ${x.key} · ${x.title} · ${r?.owner||x.preferred||'Unassigned'} · Astra 6.3 Ultra
 Approved sheet ${base}building-queue/${x.art}
 Reference SHA-256 ${x.sha256}
@@ -98,9 +99,12 @@ Read #9 and the owning order. Verify the release, shared disk, current session, 
 
 ${scopes}
 
-Compare the actual model's elevations, roof and furnished interior against the approved studio plate and original site. Fit to the Watershed 9 placement. Review construction, finishes, dimensions, clearance, moving parts and collision. Give an independent reviewer the exact candidate.
+Art gate ${repo}/blob/main/coordination/STUDIO-ART-GATE.md
+Use mineral masonry with stone grain, matte roughness variation, real joints and selectively chipped or dressed edges. Show plausible age from weather, drainage and foot traffic. Give the building readable human scale, a specific function and a furnished player-height route. For landmarks, show the grand silhouette, how it is supported and how its mechanism or rooms tell its story. Compare matched exterior, stone close-up and furnished interior for the exact candidate revision. Fit to Watershed 9 and check clearance, moving parts and collision.${moonreach?'\nMoonreach: model actual glass panes and frame. Daylight tint may be subtle; at night show visible stars through the functioning roof from a player-eye view inside. Give CORE the glass material intent and the night-view check.':''}
 
-Upload loose editable sources, exports, dependencies, materials, textures, renders and QA to private OneDrive. Verify fresh downloaded SHA-256 and native reopen. Record a durable receipt, actual API calls and reported USD cost or Unknown, renders and fresh shared free GB. Clear only verified redundant scratch, keeping shared assets in use and canonical sources. Handoff the complete sheet before taking the next. CORE records Unity approval.
+If the current source is still local, revise it in a new revision. If the verified copy is already delivered and scratch has been retired, flag an art revisit and continue the next eligible sheet.
+
+Upload loose editable sources, exports, dependencies, materials, textures, renders and QA to private OneDrive. Verify fresh downloaded SHA-256 and native reopen. Record a durable receipt, renders and fresh shared free GB. Update the owning issue's cumulative API calls, API responses/errors, input/output tokens, active agent seconds, start and checkpoint UTC, estimated API USD and provider-reported USD. Use Unknown if unavailable. Summarize public-safe response outcomes in the issue thread and retain raw logs privately. Clear only verified redundant scratch, keeping shared assets in use and canonical sources. Handoff the complete sheet before taking the next. CORE records Unity approval.
 
 ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
  }
@@ -112,7 +116,7 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
    ${bar(r?.complete?.length||0,x.items.length)}
    <a class=sheetReference href="${root}building-queue/${esc(x.art)}" target="_blank" rel="noopener"><img src="${root}building-queue/${esc(x.art)}" alt="${esc(x.title)} studio views"></a>
    <ol class=sheetSubjects>${x.items.map(i=>`<li><a href="${esc(i.blueprint?.replace('../','')||'#site-'+i.site)}">${esc(i.id)} · ${esc(i.name)}</a>${i.reuse?' · Reuse '+esc(i.reuse):i.variantOf?' · Proposed variant':''}</li>`).join('')}</ol>
-   <div class=hubLinks><button type=button class=hubPrimary id=copyProposal>Copy prompt</button>${r?.issue?`<a href="${repo}/issues/${r.issue}">GitHub #${r.issue} ↗</a>`:''}</div>
+   <div class=hubLinks><button type=button class=hubPrimary id=copyProposal>Copy prompt</button>${r?.issue?`<a href="${repo}/issues/${r.issue}">GitHub #${r.issue} ↗</a>`:''}${r?.art?`<small>Art · ${esc(r.art)}</small>`:''}</div>
    <details><summary>Execution prompt</summary><pre id=sheetPrompt>${esc(sheetPrompt(x,r))}</pre></details>`
    return intro
  }
@@ -248,7 +252,8 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
      const sheet=d.studio.register?.orders.find(o=>o.key===key)
      return (report.previews||[]).filter(path=>/^(?:building-queue\/evidence|renders)\/[A-Za-z0-9_-]{1,96}\.(png|webp|jpg)$/.test(path)).map(path=>({
        id:key,name:sheet?.title||key,agent:report.owner,issue:report.issue,render:path,
-       sheetRender:true,visualQA:'PASS',built:true,batch:Number.MAX_SAFE_INTEGER
+       sheetRender:true,visualQA:report.art==='Accepted'?'PASS':report.art?'FIX':'Pending',
+       art:report.art,built:true,batch:Number.MAX_SAFE_INTEGER
      }))
    })
    const all=[...plates,...d.items.filter(i=>i.kind==='Asset'||i.agent)], pics=all.filter(i=>i.render)
@@ -278,7 +283,7 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
      $('renderCount').textContent=items.length?items.length+' matches · latest batches first':'No matches. Try another filter.'
      $('renderGrid').innerHTML=items.slice(0,gallery.limit).map((i,k)=>`<article>${i.render?`<button data-pic="${k}" aria-label="Inspect ${esc(i.name)}"><img loading=lazy alt="${esc(i.name)}" src="${escapedPreview(i)}"></button>`:''}
       <small>${esc(i.id)} · ${esc(i.agent||'Unassigned')}</small><strong>${esc(i.name)}</strong>
-      <div>${esc(i.visualQA||'No render')} ${i.issue?` · <a href="${repo}/issues/${i.issue}">Order #${i.issue} ↗</a>`:''}</div></article>`).join('')
+      <div>${esc(i.art||i.visualQA||'No render')} ${i.issue?` · <a href="${repo}/issues/${i.issue}">Order #${i.issue} ↗</a>`:''}</div></article>`).join('')
      $('renderMore').hidden=items.length<=gallery.limit
      $('renderGrid').onclick=e=>{
        const b=e.target.closest('[data-pic]')
@@ -300,12 +305,32 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
  }
  let scenario={}
  try{scenario=JSON.parse(localStorage.getItem('skyRunV1'))||{}}catch{}
+ const whole=value=>value==null?'—':Number(value).toLocaleString('en-US')
+ const usd=value=>value==null?'—':'$'+Number(value).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:6})
+ function durationSeconds(value){
+   if(value==null)return '—'
+   const seconds=Math.floor(value)
+   return seconds>=3600?Math.floor(seconds/3600)+'h '+Math.floor(seconds%3600/60)+'m':
+     seconds>=60?Math.floor(seconds/60)+'m '+seconds%60+'s':seconds+'s'
+ }
  function reportedUsage(){
-   const u=studio()?.usage, space=studio()?.storage
-   if(!u)return 'Sheet usage unavailable.'
-   const calls=u.callsReported?`${u.apiCalls} API calls (${u.callsReported}/${u.handedOff} receipts)`:'API calls awaiting receipts'
-   const cost=u.costReported?`$${u.costUSD} USD (${u.costReported}/${u.handedOff} receipts)`:'Cost awaiting receipts'
-   return `Reported sheet work · ${u.renders} renders · ${calls} · ${cost}${space?' · '+space.freeGB+' GB free reported':''}`
+   const state=studio(), u=state?.usage
+   if(!u)return '<p>Waiting for sheet telemetry.</p>'
+   const known=(key,format)=>u.coverage?.[key]?`${format(u[key])} (${u.coverage[key]}/${u.ordersReported} orders)`:'Unknown'
+   const rows=Object.entries(state.orders).filter(([,r])=>r.telemetry).sort(([a],[b])=>a.localeCompare(b))
+   return `<p class=hubFine>${u.renders} delivered renders · ${u.handedOff} handed-off sheets${state.storage?' · '+state.storage.freeGB+' GB free reported':''}</p>
+   <p>Agent time ${known('agentSeconds',durationSeconds)} · Input tokens ${known('inputTokens',whole)} · Output tokens ${known('outputTokens',whole)}<br>
+   Estimated API cost ${known('estimatedUSD',usd)} · Provider-reported cost ${known('costUSD',usd)}</p>
+   <div class=scroll><table><thead><tr><th>Order</th><th>Maker</th><th>Elapsed</th><th>Agent time</th><th>Calls / responses / errors</th><th>Tokens in / out</th><th>API estimate</th><th>Reported cost</th></tr></thead>
+   <tbody>${rows.map(([key,r])=>{
+     const t=r.telemetry
+     return `<tr><td><a href="${repo}/issues/${r.issue}">${esc(key)} ↗</a></td><td>${esc(r.owner||'—')}</td>
+     <td>${durationSeconds(t.elapsedSeconds)}</td><td>${durationSeconds(t.agentSeconds)}</td>
+     <td>${whole(t.apiCalls)} / ${whole(t.apiResponses)} / ${whole(t.apiErrors)}</td>
+     <td>${whole(t.inputTokens)} / ${whole(t.outputTokens)}</td>
+     <td>${usd(t.estimatedUSD)}</td><td>${usd(t.costUSD)}</td></tr>`
+   }).join('')}</tbody></table></div>
+   <p class=hubFine>Dash means unreported. Elapsed uses the reported start and checkpoint timestamps. Estimates use the order’s reported rates or estimate. <a href="${repo}/blob/main/coordination/STUDIO-SHEETS.md#art-gate-and-metering">Reporting fields ↗</a></p>`
  }
  function simulate(){
    const box=$('usageDesk'),s=progress?.simulation
@@ -325,7 +350,7 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
    signals.forEach(t=>bins[Math.min(15,Math.floor(pos(t)*.16))]++)
    const clock=t=>stamp(t).slice(-5)
    box.innerHTML=`<div class=hubLine><h2>Runtime & cost</h2></div>
-   <p>${reportedUsage()}</p>
+   ${reportedUsage()}
    <details class=runPanel><summary>Runtime estimates · THB</summary>
    <div class=runSub>Astra 6.3 Ultra · Six agents · ${stamp(progress.asOf)} Bangkok</div>
    <div id=runTotals></div>

@@ -1,6 +1,6 @@
 import unittest
 
-from studio_queue import hub_snapshot, publish_status
+from studio_queue import hub_snapshot, publish_status, receipt
 
 ORDER = [{"key": "ST-01", "kind": "signature", "items": [{"id": "L4"}, {"id": "L6"}]}]
 BODY = ("Sheet: ST-01\nWorker: Theo\n- [x] Worker acknowledged this sheet\n"
@@ -50,6 +50,37 @@ class StudioQueueTests(unittest.TestCase):
         self.assertEqual(out["orders"]["ST-01"]["issue"], 600)
         self.assertEqual(len(out["register"]["orders"]), 44)
         self.assertEqual(len(out["register"]["portfolio"]), 9)
+
+    def test_usage_observed_for_live_orders_and_separate_costs(self):
+        body = BODY.replace("[x] Cloud", "[ ] Cloud").replace("API calls: 34", "API calls: 0") + (
+            "API responses: 0\nAPI errors: Unknown\nInput tokens: 600000\n"
+            "Output tokens: 200000\nAgent working seconds: 180\n"
+            "Work started UTC: 2026-12-16T12:00:00Z\nReported through UTC: 2026-12-16T12:05:00Z\n"
+            "Cached input tokens: 100000\nInput USD per million: 3\n"
+            "Cached input USD per million: 0.5\nOutput USD per million: 9\n"
+            "API rate source: https://example.com/pricing\nArt review: Revisit later\n"
+        )
+        out = publish_status(ORDER, [report(body)], False)
+        data = out["orders"]["ST-01"]
+        self.assertEqual(data["art"], "Revisit later")
+        self.assertEqual(data["telemetry"]["elapsedSeconds"], 300)
+        self.assertEqual(data["telemetry"]["agentSeconds"], 180)
+        self.assertIsNone(data["telemetry"]["apiErrors"])
+        totals = out["usage"]
+        self.assertEqual(totals["handedOff"], 0)
+        self.assertEqual(totals["apiCalls"], 0)
+        self.assertEqual(totals["coverage"]["apiCalls"], 1)
+        self.assertEqual(totals["coverage"]["apiErrors"], 0)
+        self.assertEqual(totals["estimatedUSD"], "3.35")
+        self.assertEqual(totals["costUSD"], "0.13")
+
+    def test_incomplete_rates_and_invalid_timestamp_are_unknown(self):
+        s = receipt("Input tokens: 100\nOutput tokens: 30\n"
+                    "Input USD per million: 3\nReported through UTC: 2026-02-30T12:00:00Z\n"
+                    "Work started UTC: 2026-02-01T12:00:00Z\n")
+        self.assertIsNone(s["estimatedUSD"])
+        self.assertIsNone(s["elapsedSeconds"])
+        self.assertIsNone(s["agentSeconds"])
 
 
 class StudioDispatchTests(unittest.TestCase):

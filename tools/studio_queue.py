@@ -93,10 +93,12 @@ def publish_status(orders, issues, held):
                            callsReported=sum(t["apiCalls"] is not None for t in done), handedOff=len(done)))
 
 
-def gate_state():
+def gate_state(workspace_attested=False):
     """Read the committed readiness ledger. Issue checkboxes cannot open its gates."""
     intake = json.loads((ROOT / "docs/building-queue/status.json").read_text())["production"]
-    return intake["state"] != "HOLD" and all(intake["gates"].values())
+    gates = intake["gates"]
+    return bool(gates["directorSheet"] and gates["directorRelease"] and
+                (gates["workspace"] or workspace_attested))
 
 
 def read_github():
@@ -104,7 +106,7 @@ def read_github():
     desk = api(repo + "/issues/9")
     labels = {label["name"] for label in desk["labels"]}
     pages = api(repo + "/issues?labels=studio-sheet&state=all&per_page=100", "--paginate", "--slurp")
-    return [issue for page in pages for issue in page], "production-hold" in labels
+    return [issue for page in pages for issue in page], "production-hold" in labels, "studio-workspace-verified" in labels
 
 
 def api(path, *flags):
@@ -114,5 +116,5 @@ def api(path, *flags):
 
 if __name__ == "__main__":
     queue = json.loads((ROOT / "docs/building-queue/queue.json").read_text())
-    issues, held = read_github()
-    print(json.dumps(publish_status(queue["orders"], issues, held or not gate_state()), separators=(",", ":")))
+    issues, held, workspace = read_github()
+    print(json.dumps(publish_status(queue["orders"], issues, held or not gate_state(workspace)), separators=(",", ":")))

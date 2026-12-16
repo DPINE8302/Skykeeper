@@ -4,11 +4,11 @@
   "updatedAt": null,
   "production": {
     "state": "HOLD",
-    "note": "Approved studio sheets loaded. Private workspace check-in and production release pending.",
+    "note": "Director-approved sheets and conditional release. Waiting for Alise to verify private OneDrive access and shared capacity.",
     "gates": {
       "directorSheet": true,
       "workspace": false,
-      "directorRelease": false
+      "directorRelease": true
     }
   },
   "counts": {

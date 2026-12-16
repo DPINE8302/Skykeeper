@@ -113,7 +113,7 @@ async function readStatus() {
       stale.length?'Needs a check-in: '+stale.join(', ')+'. Recover the last checkpoint in its owning issue before moving the claim.':'';
     recovery.textContent=warning;
     recovery.hidden=!warning;
-    get('phase').textContent=progress.held?'Production on hold. Confirm the private workspace and director’s release before claiming a sheet.':
+    get('phase').textContent=progress.held?'Production on hold. Check the director’s desk and confirm the private workspace before claiming a sheet.':
       progress.overlap||progress.active>queue.maxParallel?'Resolve overlapping claims with Alise before refilling a slot.':
       progress.mastersDone?'Master landmark handoffs are recorded. Refill with the next ready sheet.':
       'Master landmark phase. Start with ST-01 through ST-06, then ST-07 as a slot opens.';

@@ -77,8 +77,8 @@ if __name__ == "__main__":
     p.add_argument("--seed", action="store_true")
     args = p.parse_args()
     queue = json.loads((ROOT/"docs/building-queue/queue.json").read_text())
-    issues, held = read_github()
-    status = publish_status(queue["orders"], issues, held or not gate_state())
+    issues, held, workspace = read_github()
+    status = publish_status(queue["orders"], issues, held or not gate_state(workspace))
     if args.seed:
         if held or (status["orders"] and any(k not in {o["key"] for o in queue["orders"][:6]} for k in status["orders"])):
             raise SystemExit("Initial reservation blocked by hold or a queue already in progress")
@@ -90,10 +90,10 @@ if __name__ == "__main__":
     for order, worker in claims:
         if args.apply:
             # Fresh lookup prevents a duplicate if manual dispatch happened after the initial read.
-            current, held_now = read_github()
+            current, held_now, workspace_now = read_github()
             live = publish_status(queue["orders"], current, held_now)
             occupied = [e for e in live["orders"].values() if e["state"] != STATES[3]]
-            if held_now or (not args.seed and not gate_state()) or order["key"] in live["orders"] or len(occupied) >= queue["maxParallel"] or any(e.get("owner")==worker for e in occupied):
+            if held_now or (not args.seed and not gate_state(workspace_now)) or order["key"] in live["orders"] or len(occupied) >= queue["maxParallel"] or any(e.get("owner")==worker for e in occupied):
                 continue
             issue = create(issue_payload(order, worker))
             print(order["key"], worker, issue["html_url"])

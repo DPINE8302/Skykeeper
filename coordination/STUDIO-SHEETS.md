@@ -1,5 +1,7 @@
 # Alise building and landmark sheet production
 
+**Current Director standard:** Read the [Studio art gate](STUDIO-ART-GATE.md) before every geometry or material pass and again at visual review. Mechanical QA or a verified upload is not visual acceptance.
+
 Open the [live sheet desk](https://dpine8302.github.io/Skykeeper/#alise). The seven master landmarks each have their own full-resolution studio image and order. Across the remaining sheets there are 100 building rows and 32 smaller landmarks. Four building rows are proposed variants and require placement review. Seven building rows point back to the corresponding master and reuse its verified files.
 
 ## Alise dispatch

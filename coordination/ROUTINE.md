@@ -1,5 +1,7 @@
 # Cloud shift checklist
 
+**Check [#9](https://github.com/DPINE8302/Skykeeper/issues/9) before any work or refill.** The production-hold label or an unreleased director HOLD overrides all dispatch and restart instructions. Halt all sessions safely. Only checkpoint, private OneDrive verification, cleanup and recovery reporting may proceed. Follow the [stop order](https://github.com/DPINE8302/Skykeeper/issues/9#issuecomment-7758392079). Require both CORE RELEASE after verified recovery and removal of the label. Resume from verified work and inspect a first sample per lane before scaling.
+
 [Director reset](https://github.com/DPINE8302/Skykeeper/issues/9#issuecomment-7758250413) covers only the 12 issue revisions in coordination/world/reset508.json. Never reuse them. New orders and fresh branches required for all 24 rebuilds.
 
 **Cloud storage override** · Keep ≥90% free including projected writes. Run the [workspace check](https://github.com/DPINE8302/Skykeeper/blob/main/coordination/STORAGE.md) before production writes. Offload each file immediately and remove verified agent-side copies. Keep only context, orders, instructions and references between tasks.

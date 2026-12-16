@@ -40,7 +40,7 @@ def report(text,key=None,agent=None):
     owner=next((a for a in AGENTS if re.match(a+r'\b',name,flags)),None)
     return lead[1].upper(),owner
 
-AGENTS=[j['agent'] for j in JOBS]
+AGENTS=[j['agent'] for j in JOBS]+['Aster']
 CATALOG={a['id']:('Asset',a['name'],a['site']) for a in world.p['assets']}
 for b in world.p['buildings']:
     CATALOG[b['id']]=('Building',b['name'],b['site'])
@@ -136,6 +136,7 @@ def summarize(rows,reviews,time):
     lanes=[]
     for agent in AGENTS:
         group=[o for o in orders if o['agent']==agent]
+        if not group:continue
         active=[o for o in group if o['state'] not in ('Closed','Reviewed','Rejected')]
         focus=(active or group)[-1]
         own=[dict(id=k,built=done,approved=k in approved) for k,(o,done) in current.items() if o['agent']==agent]
@@ -146,10 +147,14 @@ def summarize(rows,reviews,time):
                           last=max(o['last'] for o in group),
                           **{k:sum(o[k] for o in group) for k in ('checks','tasks')}))
     hours=sum(x['lastSignal']-x['firstSignal'] for x in lanes)/3600
+    retired=[]
+    if any(l['agent']=='Aster' for l in lanes):
+        retired=[lanes[2]]
+        lanes[2]=lanes.pop()
     sim=dict(input=120000,output=30000,read=500,write=2500)
     sim.update(hours=hours,tokens=round(hours*(sim['input']+sim['output'])),
                thb=hours*(sim['input']*sim['read']+sim['output']*sim['write'])/1e6)
-    return dict(simulation=sim,plan=generate(items,approved|set(reviews.get("gates",[]))),asOf=minute(time),lanes=lanes,orders=orders,items=items,assets=len(approved.intersection(reviews.get('assets',[]))),
+    return dict(simulation=sim,plan=generate(items,approved|set(reviews.get("gates",[]))),asOf=minute(time),retired=retired,lanes=lanes,orders=orders,items=items,assets=len(approved.intersection(reviews.get('assets',[]))),
                 buildings=len(approved.intersection(reviews.get('houses',[]))),rooms=len(approved.intersection(reviews.get('rooms',[]))))
 
 if __name__=='__main__':

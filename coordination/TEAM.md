@@ -35,7 +35,7 @@ The director is the project owner. CORE is the local Codex role. Alise is the Ch
 
 - [ ] Read #9 and the [batch instructions](batch-01/README.md). Give each session its own prompt from the launch desk.
 - [ ] Record who actually checked in, including access to Git, storage and 3D tools. No double claims.
-- [ ] Match Finn with Kai, coordinate the cottage clearance between Theo, Pippa and Fern, and route Sol’s optical interface to CORE.
+- [ ] Match Finn with Kai, coordinate the cottage clearance between Theo, Aster and Fern, and route Sol’s optical interface to CORE.
 - [ ] Check that every completed box has evidence. Ask for missing information on its issue. Summarize the shift in #9 and flag incomplete uploads separately.
 
 | Call sign | Work thread | First proof | Consumer |

@@ -31,7 +31,7 @@ def card(snapshot,jobs):
     for i,(r,j) in enumerate(zip(rows,jobs)):
         y=183+42*i
         done=sum(r['parts'])
-        label(30,y,j['agent'])
+        label(30,y,r['agent'])
         total=len(r['parts'])
         label(152,y,f'{done}/{total}   {done/total:.0%}' if total else '—')
         out.append(f'<rect x="286" y="{y-12}" width="146" height="9" rx="4" fill="#364355"/>')

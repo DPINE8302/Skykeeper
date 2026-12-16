@@ -10,6 +10,7 @@
  const lane=n=>progress?.lanes[n-1]
  const order=n=>progress?.orders?.find(o=>o.issue===n)
  const agent=n=>names[n]||order(n)?.agent||jobs[n-1]?.agent||'Order #'+n
+ const crew=i=>lane(i+1)?.agent||jobs[i].agent
  const issue=i=>lane(i+1)?.issue||i+1
  const pct=(a,b)=>b?Math.round(1000*a/b)/10+'%':'—'
  const count=a=>a.filter(Boolean).length
@@ -37,7 +38,7 @@
    return `<div class="hubReview"><h3>Reporting log</h3>
     <p>${n('UPDATE')} updates · ${n('BLOCKED')} blocker reports · ${n('HANDOFF')} handoffs · ${count(lanes.map(r=>r.received))}/6 reporting reminders confirmed</p>
     <div class="scroll"><table><thead><tr><th>Agent</th><th>Updates</th><th>Blockers</th><th>Handoffs</th><th>Latest report</th></tr></thead><tbody>
-    ${lanes.map((r,i)=>`<tr><td>${jobs[i].agent}</td><td>${r.reports.UPDATE}</td><td>${r.reports.BLOCKED}</td><td>${r.reports.HANDOFF}</td><td>${reportTime(r)}</td></tr>`).join('')}
+    ${lanes.map((r,i)=>`<tr><td>${r.agent}</td><td>${r.reports.UPDATE}</td><td>${r.reports.BLOCKED}</td><td>${r.reports.HANDOFF}</td><td>${reportTime(r)}</td></tr>`).join('')}
     </tbody></table></div>
     <h3>World approvals</h3>
     <div class="hubLine"><b>Catalogue assets</b><span>${progress.assets}/504 · ${pct(progress.assets,504)}</span></div>${bar(progress.assets,504)}
@@ -107,7 +108,7 @@
    return `<div class=hubLine><h2>${n===-1?'Production inventory':'Batch history'}</h2><a href="https://dpine8302.github.io/Skykeeper/progress.csv" download>Published CSV ↓</a></div>
      <p>${n===-1?'Select an ID to open its blueprint.':'Each batch keeps its own checklist history. Choose an order for its report and signoffs.'}</p>
      <div class=hubFilters>${n===-1?options('kind','All types',kinds)+options('state','All states',['Unassigned','Assigned','Built','Not built','Approved','Pending approval','Blocked','Rejected']):''}
-       ${options('agent','All agents',jobs.map(j=>j.agent))}${options('batch','All batches',batches)}
+       ${options('agent','All agents',[...jobs.map(j=>j.agent),'Aster'])}${options('batch','All batches',batches)}
        <input id=registerSearch type=search aria-label="Search records" placeholder="Search ID, name or site" value="${esc(filters.search)}"><button id=resetRegister>Reset</button></div>
      <div id=regResults></div>`
  }
@@ -171,7 +172,7 @@
    <a href="${repo}/blob/main/coordination/FINAL-QA.md">Review instructions ↗</a></details>`:''}
    <div class=renderTools><input id=renderSearch aria-label="Search renders" placeholder="Name or ID" value="${esc(gallery.q)}">
    <select id=renderView aria-label="Review state">${['Renders','Pending','FIX','PASS','Built without image','All records'].map(v=>`<option ${v===gallery.view?'selected':''}>${v}</option>`).join('')}</select>
-   <select id=renderOwner aria-label="Maker"><option value="">All makers</option>${jobs.map(j=>`<option ${gallery.owner===j.agent?'selected':''}>${esc(j.agent)}</option>`).join('')}</select></div>
+   <select id=renderOwner aria-label="Maker"><option value="">All makers</option>${[...jobs,{agent:'Aster'}].map(j=>`<option ${gallery.owner===j.agent?'selected':''}>${esc(j.agent)}</option>`).join('')}</select></div>
    <p id=renderCount aria-live=polite></p><div id=renderGrid></div><button id=renderMore>Show more</button>
    <dialog id=renderZoom><div class=hubLine><strong></strong><button>Close</button></div><img><p></p></dialog>`
    const zoom=$('renderZoom')
@@ -208,7 +209,7 @@
    if(!s){box.textContent='Waiting for a GitHub runtime snapshot…';return}
    const fields={input:'Input tokens / agent-hour',output:'Output tokens / agent-hour',read:'฿ / million input tokens',write:'฿ / million output tokens',hours:'Projected wall hours'}
    const defaults={...s,hours:8}
-   const rows=progress.lanes.map(l=>({...l,h:(l.lastSignal-l.firstSignal)/3600}))
+   const rows=[...progress.lanes,...(progress.retired||[]).map(l=>({...l,agent:l.agent+" (past)"}))].map(l=>({...l,h:(l.lastSignal-l.firstSignal)/3600}))
    const starts=rows.map(r=>r.firstSignal).filter(Boolean),start=Math.min(...starts),end=Math.max(...rows.map(r=>r.lastSignal))
    const span=starts.length?(end-start)/3600:0
    const val=k=>Number.isFinite(scenario[k])?scenario[k]:defaults[k]
@@ -313,11 +314,11 @@
  function overview(){
    const feed=data?Object.entries(data.rows).flatMap(([n,r])=>r.events.map(e=>({...e,n}))):[]
    return `${worldCards()}<div class=hubLine><h2>Shift overview</h2><a href="#studio">All briefs →</a></div>
-    <p class=hubFine>All assignments · Each card opens that agent’s active order. <a href="https://github.com/DPINE8302/Skykeeper/issues/10">GitHub tracker ↗</a></p>
+    <p class=hubFine>Current roster · Each card opens that agent’s active order. <a href="https://github.com/DPINE8302/Skykeeper/issues/10">GitHub tracker ↗</a></p>
     <div class=hubCards>${jobs.map((j,i)=>{
       const n=issue(i),r=row(n),s=status(n)
-      return go(n,`<img src="preview/${j.refs[0]}.jpg" alt=""><div><small>${lane(i+1)?.key||j.key} · ${j.agent}</small><strong>${n<=6?j.name:'Batch '+order(n).batch+' · '+j.role}</strong>
-      <div class="hubLine"><span class="${['Blocked','On hold'].includes(s)?'caution':''}">${s}</span><span>${lane(i+1)?.ack?'ACK ✓':''}</span></div>${breakdown(i)}</div>`)
+      return go(n,`<img src="preview/${j.refs[0]}.jpg" alt=""><div><small>${lane(i+1)?.key||j.key} · ${crew(i)}</small><strong>${n<=6?j.name:'Batch '+order(n).batch+' · '+j.role}</strong>
+      <div class="hubLine"><span class="${['Blocked','On hold'].includes(s)?'caution':''}">${s}</span><span>${lane(i+1)?.ack?'ACK ✓':''}</span></div><small>${lane(i+1)?.lastSignal?'Last signal · '+fmt(lane(i+1).lastSignal*1000):'No maker signal yet'}</small>${breakdown(i)}</div>`)
     }).join('')}</div>
     ${reviewSummary()}
     ${data?`<h3>Team activity</h3>${events(feed.slice(0,15))}
@@ -356,12 +357,12 @@
    $('hubCounts').innerHTML=selected===0?summary():''
    $('hubNote').hidden=selected!==0
    const opts=(n,name)=>`<option value="${n}" ${selected===n?'selected':''}>${esc(name)}</option>`
-   $('workspacePick').innerHTML='<optgroup label="Workspace">'+[0,-4,-5,-3,-1,-2,9,7,8].map(n=>opts(n,who(n))).join('')+'</optgroup><optgroup label="Agents">'+jobs.map((j,i)=>opts(issue(i),j.agent+' · '+status(issue(i)))).join('')+'<option value="-4">Mira · QA</option>'+'</optgroup>'
+   $('workspacePick').innerHTML='<optgroup label="Workspace">'+[0,-4,-5,-3,-1,-2,9,7,8].map(n=>opts(n,who(n))).join('')+'</optgroup><optgroup label="Agents">'+jobs.map((j,i)=>opts(issue(i),crew(i)+' · '+status(issue(i)))).join('')+'<option value="-4">Mira · QA</option>'+'</optgroup>'
    if(!$('workspacePick').querySelector('[selected]'))$('workspacePick').add(new Option('Order #'+selected,selected,true,true))
    $('workspacePick').onchange=e=>{if(!writing)location.hash=channelHash(+e.target.value)}
 
    $('hubChannels').innerHTML=[0,-4,-5,-3,-1,-2,9,7,8].map(n=>go(n,who(n))).join('')
-   $('hubCrew').innerHTML=jobs.map((j,i)=>go(issue(i),`<span class=hubInitial>${j.agent[0]}</span><span><strong>${j.agent}</strong><span>${status(issue(i))}</span></span>`)).join('')
+   $('hubCrew').innerHTML=jobs.map((j,i)=>go(issue(i),`<span class=hubInitial>${crew(i)[0]}</span><span><strong>${crew(i)}</strong><span>${status(issue(i))}</span></span>`)).join('')
    $('hubCrew').innerHTML+=go(-4,`<span class=hubInitial>M</span><span><strong>Mira · QA</strong><span>${progress?.miraAck?'Checked in':local?'Review desk':'Awaiting ACK'}</span></span>`)
    $('hubDetail').innerHTML=selected?detail(selected):overview()
    if(selected===-5)simulate();else if(selected===-4)bindGallery();else if(selected===-3)bindQueue();else if(selected<0)bindRegister()

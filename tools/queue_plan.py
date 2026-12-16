@@ -106,7 +106,7 @@ def brief(packet,index):
     url='https://dpine8302.github.io/Skykeeper/'
     lines=[f"# {key} · {x['title']}",'',f"Proposed lead · {x['owner']}  |  {x['stage']}",
            'Planning copy only. Recheck live assignments and prerequisites before work. Alise assigns the next free batch and SK number for cloud orders. CORE owns shared scenes and integration.',
-           '','Before each batch, every 30 minutes and after interruptions, follow https://github.com/DPINE8302/Skykeeper/blob/main/coordination/ROUTINE.md · Measure free space, checkpoint IDs and verify private OneDrive download, SHA-256 and reopen. Preserve originals. Resume missing work only. Report blockers and next action to Alise.','',x['notes'],x['test'],'',
+           '','Before each batch, every 30 minutes and after interruptions, follow https://github.com/DPINE8302/Skykeeper/blob/main/coordination/ROUTINE.md · Confirm current, next and fallback IDs with Alise. Measure free space, checkpoint IDs and verify private OneDrive download, SHA-256 and reopen. Preserve originals. Resume missing work only. Report blockers and next action to Alise.','',x['notes'],x['test'],'',
            '## Outstanding reviews',', '.join(x['needs']) or ('Already signed off' if x['passed'] else 'None listed. Verify the live ledger and current handoff.')]
     if x['site']:
         lines+=['',f"[Site {x['site']}]({url}#site-{x['site']}) · [Camera study]({url}art/sites/Site-{x['site']}.webp)"]

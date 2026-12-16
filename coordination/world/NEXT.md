@@ -8,7 +8,7 @@
 2. Compare the snapshot time against open orders and remote branches. Search every proposed ID in the live tracker and check the latest claims. Never issue the same work twice. The dashboard filters known assignments, but it can lag. A recommendation is neither a claim nor a new order number.
 3. Filter Next work by lead and Parts. Check the proposed use, skill fit and interface. Before SCALE and common fit approval, keep work isolated. If an interface is unresolved, choose an independent study. No shared scene edits by cloud agents. Request a specialist if a character, rig, shader or audio task exceeds the lane's verified tools.
 4. Copy the proposal into a new numbered order only within authorized scope. Use the [order format](../HUB.md). Keep the pilot tests, item-specific evidence and full asset sheet. Verify one sample before repeats. Report ACK, UPDATE, BLOCKED and HANDOFF in that order’s own issue. Regenerate the list after each assignment. Never use a KIT key as an SK number.
-5. If a lane runs out of eligible work, switch to its Specialist QA brief. Reproduce defects, check consumers and submit isolated fixes against original IDs. Avoid making variants just to fill the shift. Return unreviewed work to CORE in #8.
+5. If a lane runs out of eligible work, first reassign compatible unclaimed assets under [six-slot dispatch](../cloud-lead.md). If none are available, use its maker checks brief. Reproduce defects, check consumers and submit isolated fixes against original IDs. Avoid making variants just to fill the shift. Return unreviewed work to CORE in #8.
 
 ## CORE at each integration cycle
 

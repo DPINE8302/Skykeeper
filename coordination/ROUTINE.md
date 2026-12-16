@@ -7,7 +7,7 @@ Alise owns the shift. Each maker measures their own session. Start every batch h
 3. **Protect originals.** Use the authorized private OneDrive folder via the cloud browser. Upload a versioned package without overwriting earlier work. Download it again, compare SHA-256 with the original, reopen the downloaded contents and check the manifest. If any check fails or login expires, preserve the source and local package, report pending and retry only the failed step. Request human authentication when necessary.
 4. **Recover space safely.** Only after verified readback, remove individually identified, regenerable temporary files or redundant local transfer copies from your own session. Never delete originals, unique work, unverified packages, other sessions’ files, or anything in OneDrive. No bulk deletion. Measure space again. If still low, stop large writes and report.
 5. **Resume precisely.** Reconcile last checkpoint with Git, the private manifest and running processes. Do not duplicate a live job. Restart only interrupted or missing renders and failed transfers. Reconcile checked IDs, gallery entries and verified archives separately. Continue independent work while dependent items queue for CORE in #8.
-6. **Hand off.** When Finn or another maker has finished their authorized scope, preserve a restart point before freeing a slot. Check #91 and the session list first. Maintain one independent Mira session only. Route fixes to their maker and follow coordination/FINAL-QA.md. CORE alone records Unity acceptance.
+6. **Refill immediately.** Maintain six maker sessions as described in [the dispatch instructions](cloud-lead.md). Reserve the next eligible task and a separate fallback before each handoff. Switch on a blocker without abandoning the current save or duplicating another claim. All 504 assets take priority, then buildings and rooms. Keep maker checks during production. Reserve a dedicated Mira slot for the final review phase. Check #91 before any session change.
 
 ## Alise’s recurring report
 
@@ -15,6 +15,6 @@ Post a new comment on #9 each round. Start with the exact header below. Keep the
 
     CHECKPOINT · Alise
     Batch NN · Bangkok time · active lanes · Mira status
-    Name · SK-NN · free GiB before/after · measured peak need · last verified ID · SHA/readback state · missing IDs · next step · blocker
+    Name · session state · SK-NN · next reserved ID · fallback · free GiB before/after · measured peak need · last verified ID · SHA/readback state · missing IDs · next step · blocker
 
 GitHub checks hourly for this header while the team has recent activity. An overdue reminder remains open until the next checkpoint. A reminder cannot inspect storage, restart a session or verify an upload. Keep checking on schedule even if Actions is delayed.

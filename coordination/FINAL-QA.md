@@ -1,6 +1,6 @@
 # One final reviewer · Skykeeper
 
-Alise keeps production moving. Once a maker finishes the planned work, preserve the handoff and free that slot for **Mira**. Maintain one independent QA session. If blocked, report the staffing gap and keep the queue open. Never impersonate Mira. Makers run their own checks and fix assigned defects. CORE supplies native runs and records integration decisions. Win alone authorizes release.
+Alise keeps production moving. Keep six makers while production work remains. At final review, preserve the handoff and free one slot for **Mira**. Maintain one independent QA session. If blocked, report the staffing gap and keep the queue open. Never impersonate Mira. Makers run their own checks and fix assigned defects. CORE supplies native runs and records integration decisions. Win alone authorizes release.
 
 ## Fix until verified
 

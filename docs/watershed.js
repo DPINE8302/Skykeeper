@@ -16,7 +16,7 @@ async function openWatershed(addRecord) {
     b.onclick=act
     $(id).append(b)
   }
-  const file=async name=>(await request('watershed/'+name+'.json')).json()
+  const file=async name=>(await request('watershed/'+name+'.json?v=w9')).json()
   let views, record, data
   try {
     ;[views,record,data]=await Promise.all(['views','record','survey'].map(file))
@@ -26,9 +26,9 @@ async function openWatershed(addRecord) {
     return
   }
   const {tiles,river,walks}=data
-  const versions=Object.keys(record.commits).reverse()
   const framePath=(v,id)=>'w'+v+'/'+id+'.webp'
-  let index=0, selectedFrame=52, version='9'
+  let index=0, selectedFrame=52
+  const version='9'
   views.forEach((v,i)=>{
     option('framePick',v.name,i)
     addRecord('W9',v.name,'Unity view','terrain-'+v.id)
@@ -40,11 +40,10 @@ async function openWatershed(addRecord) {
     a.innerHTML='<img loading="lazy" src="watershed/w9/'+n+'.webp" alt="">'+view.name
     $('frameChoices').append(a)
   }
-  function show(i,frame,v,save=true) {
+  function show(i,frame,save=true) {
     index=(i+views.length)%views.length
     const view=views[index]
     selectedFrame=Object.hasOwn(view.layers,frame)?Number(frame):view.id
-    version=versions.includes(v)&&record.frames[framePath(v,selectedFrame)]?v:'9'
     if(save)selection('terrain-'+selectedFrame+'-'+version)
     const path='watershed/'+framePath(version,selectedFrame)
     $('framePick').value=index
@@ -54,21 +53,18 @@ async function openWatershed(addRecord) {
     $('frameImage').alt=view.name+' · '+$('frameTag').textContent
     $('frameImage').src=$('frameSave').href=$('frameLink').href=path
     $('frameSave').download='Skykeeper-W'+version+'-'+selectedFrame+'.webp'
-    $('frameNote').textContent=version==='9'?view.note:'Earlier Unity study. Switch back to Watershed 9 to see the latest measurements.'
+    $('frameNote').textContent=view.note
     $('frameCut').hidden=view.cut===undefined
     if(view.cut!==undefined)$('frameCut').href='#river-'+view.cut
-    for(const id of ['frameVersions','frameModes'])$(id).replaceChildren()
-    for(const rev of versions)if(record.frames[framePath(rev,selectedFrame)]){
-      button('frameVersions','W'+rev,rev===version,()=>show(index,selectedFrame,rev))
-    }
+    $('frameModes').replaceChildren()
     for(const [id,label] of Object.entries(view.layers)) {
-      if(record.frames[framePath(version,id)])button('frameModes',label,+id===selectedFrame,()=>show(index,id,version))
+      if(record.frames[framePath(version,id)])button('frameModes',label,+id===selectedFrame,()=>show(index,id))
     }
     for(const choice of $('frameChoices').children)choice.classList.toggle('ws-selected',choice.hash==='#terrain-'+view.id)
   }
-  $('framePrev').onclick=()=>show(index-1,undefined,version)
-  $('frameNext').onclick=()=>show(index+1,undefined,version)
-  $('framePick').onchange=e=>show(+e.target.value,undefined,version)
+  $('framePrev').onclick=()=>show(index-1)
+  $('frameNext').onclick=()=>show(index+1)
+  $('framePick').onchange=e=>show(+e.target.value)
 
   const legend=['0–10°','10–20°','20–30°','30–45°','45–60°','Over 60°']
   const palette=['#20666b','#5ca18e','#bad2a2','#e7b665','#e07247','#d94352']
@@ -300,18 +296,19 @@ async function openWatershed(addRecord) {
   const repo='https://github.com/DPINE8302/Skykeeper'
   const source=repo+'/tree/'+record.commits[9]
   $('wsSources').innerHTML='<a href="'+source+'/Unity">Unity project ↗</a><a href="'+source+'/terrain">Grids and generation ↗</a><a href="'+source+'/worklanes/02-world-geography">Survey notes ↗</a><a href="'+repo+'/pull/577">Integration review ↗</a><a href="watershed/revision.json" download>Grid checksums ↓</a>'
-  for(const key of ['Relief.raw','Water.raw']){
-    button('wsGrids','Download '+key,false,()=>{
-      const size=2049*2049*2, offset=key==='Water.raw'?size:0
-      save('W9-'+key,new Uint8Array(Relief.ground.buffer,offset,size))
-    })
+  for(const key of Object.keys(window.master.world.sha256)){
+    const link=document.createElement('a')
+    link.href=gridURL(key)
+    link.download=key
+    link.textContent=key+' ↓'
+    $('wsGrids').append(link)
   }
-  $('wsHistory').innerHTML=versions.map(v=>'<a href="'+repo+'/commit/'+record.commits[v]+'">W'+v+' · '+record.commits[v].slice(0,7)+'</a>').join('')
   function route(){
     const [page,key,v]=location.hash.slice(1).split('-')
     if(page==='terrain'){
       const i=views.findIndex(view=>Object.hasOwn(view.layers,key))
-      show(i<0?0:i,key,v,false)
+      show(i<0?0:i,key,false)
+      if(v&&v!==version)selection('terrain-'+selectedFrame+'-'+version)
     }
     if(page==='slopes')compare(key)
     if(page==='river'){

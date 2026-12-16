@@ -52,7 +52,22 @@ class TerrainAtlas(unittest.TestCase):
             with Image.open(BASE/key) as image:
                 self.assertEqual(image.size,tuple(record['resolution']),key)
                 self.assertEqual(image.format,'WEBP')
-        self.assertEqual(len(frames),325)
+        self.assertEqual(len(frames),93)
+        self.assertTrue(all(key.startswith('w9/') for key in frames))
+
+    def test_current_grids_and_registers(self):
+        atlas=json.loads((BASE.parent/'data/blueprint.json').read_text())
+        world, prod=atlas['world'], atlas['production']
+        self.assertEqual(world['version'],'Refresh · Watershed 9')
+        self.assertEqual(world['grid'], [2049,2049])
+        self.assertEqual(world['sha256'], read('revision')['sha256'])
+        for name, digest in world['sha256'].items():
+            self.assertEqual(sha((BASE.parent/'data'/name).read_bytes()),digest)
+        self.assertEqual(sum(map(len,world['riverControlsUVY'])),952)
+        for key, place in world['sites'].items():
+            self.assertEqual(place['surface'], prod['sites'][key]['surface'])
+        self.assertAlmostEqual(world['sites']['R5']['surface'],489.154,places=3)
+        self.assertEqual(len([b for b in prod['buildings'] if b['gradeReview']=='Ground entrance']),90)
 
     def test_survey(self):
         data=read('survey')

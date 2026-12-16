@@ -6,15 +6,30 @@ async function request(path) {
 async function getBinary(path) {
   return new Uint8Array(await (await request(path)).arrayBuffer())
 }
+function gridURL(name) {
+  return 'data/'+name+'?v='+window.master.world.sha256[name].slice(0,12)
+}
+async function gridBytes(name) {
+  const bytes=await getBinary(gridURL(name))
+  if(window.crypto?.subtle){
+    const hash=await crypto.subtle.digest('SHA-256',bytes)
+    const hex=Array.from(new Uint8Array(hash),n=>n.toString(16).padStart(2,'0')).join('')
+    if(hex!==window.master.world.sha256[name])throw Error('Data changed. Reload the atlas for '+name)
+  }
+  return bytes
+}
 async function start() {
   const status = document.getElementById('loading')
   try {
-    const data = request('data/blueprint.json').then(r => r.json())
+    const data = request('data/blueprint.json?v=w9').then(r => r.json())
     const artwork = request('data/site-art.json').then(r => r.json()).catch(error => {
       console.warn('Site artwork index unavailable', error)
       return {}
     })
     ;[window.master, window.siteArtwork] = await Promise.all([data, artwork, Relief.load()])
+    if(window.master.world.version!=='Refresh · Watershed 9'||window.master.world.grid.join()!=='2049,2049'){
+      throw Error('Mismatched terrain revision')
+    }
     const script = document.createElement('script')
     script.src = 'app.js?v=w9'
     await new Promise((resolve, reject) => {

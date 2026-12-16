@@ -3,7 +3,7 @@ const D=master.world,F={"01-Golden-Age.png": "art/01-Golden-Age.png", "01-Lanter
 function url(k){return 'preview/'+encodeURIComponent(k)+'.jpg'}
 function save(k,content){
  let a=document.createElement('a');a.download=k
- if(content==null&&(F[k]||codes.includes(k))){a.href=F[k]||'data/'+k;a.click();return}
+ if(content==null&&(F[k]||codes.includes(k))){a.href=F[k]||gridURL(k);a.click();return}
  let link=URL.createObjectURL(new Blob([content]));a.href=link;a.click();setTimeout(()=>URL.revokeObjectURL(link),30000)
 }
 function enlarge(k, title=k, alt=title){
@@ -52,24 +52,29 @@ el('budget').innerHTML='<div style="display:flex;height:10px;margin:24px 0">'+or
 const total=D.legs.reduce((s,r)=>s+r.seconds,0)/60
 el('timing').textContent=total.toFixed(1)+' min of direct movement within the 160 regional minutes. The remaining '+(160-total).toFixed(1)+' min cover detours, interaction, reveals and transitions. Each segment uses straight 3D distance divided by proposed speed. Lines show sequence only. Terrain clearance, takeoff, switchbacks and loading are untested. The S5 glide back to C6 needs about 8 m forward per metre lost. Test a 9:1 glide and keep ship recall available.'
 el('legs').innerHTML=table(['From','To','Mode','Distance m','Rise m','m/s','Seconds'],D.legs.map(t=>[site(t.start),site(t.end),t.mode,t.metres,t.rise,t.speed,t.seconds]))
-const codes=['Relief.raw','Land.u8','Water.raw']
+const codes=Object.keys(D.sha256)
 for(let k of ['World.json','Sites.csv',...codes,'Continent.png']){let b=document.createElement('button');b.textContent='↓ '+k;b.onclick=()=>save(k,k==='World.json'?JSON.stringify({...D,story,order},null,2):k==='Sites.csv'?['id,name,x,y,z,surface,layer,u,v',...Object.entries(P).map(([id,p])=>[id,p.name,p.x,p.y,p.z,p.surface,p.layer,p.u,p.v].join(','))].join('\n'):null);el('downloads').append(b)}
 el('hashes').textContent=Object.entries(D.sha256).map(([k,v])=>k+'   '+v).join('\n')
 const paper=el('paper'),ctx=paper.getContext('2d'),art=new Image(),hh=1000*941/1672
-let layer=0,chosen='L2'
-function mode(n){layer=n;draw()}
+let layer=1,chosen='L2'
+function mode(n){
+ layer=n
+ el('read').textContent='Point or tap to read Watershed 9 elevations. Select a site to see its views.'
+ draw()
+}
 function draw(){
  for(let j=0;j<4;j++)el('m'+j).classList.toggle('on',layer===j)
  ctx.fillStyle='#091b29';ctx.fillRect(0,0,1800,1013)
- if(layer)Relief.plate(ctx,layer,0,0,1800,1013)
+ if(layer)ctx.drawImage(Relief.render(layer),0,0,1800,1013)
  else if(art.naturalWidth)ctx.drawImage(art,0,0,1800,1013)
- ctx.save();ctx.scale(1.8,1013/hh)
+ const width=layer?1024:1000,height=layer?576:hh
+ ctx.save();ctx.scale(1800/width,1013/height)
  if(el('route').checked)for(let r of D.legs){
  let a=P[r.start],b=P[r.end];ctx.setLineDash(r.mode==='ship'?[7,4]:[]);ctx.beginPath();ctx.moveTo(a.u,a.v);ctx.lineTo(b.u,b.v);ctx.strokeStyle='#132330';ctx.lineWidth=4;ctx.stroke();ctx.strokeStyle=r.mode==='ship'?'#7ef0ff':'#ffdc8b';ctx.lineWidth=2;ctx.stroke()}
  ctx.restore()
  let all=el('all').checked
- el('pins').innerHTML=el('hide').checked?'':[...new Set([...(all?Object.keys(P):anchors).filter(k=>k!==chosen),chosen])].map(k=>{let p=P[k],i=anchors.indexOf(k);return `<button title="${p.name}" aria-label="${k} ${p.name}" class="pin ${k===chosen?'on':''}" style="left:${p.u/10}%;top:${p.v*100/hh}%;${all?'font:11px monospace;padding:2px 3px;':''}" onclick="choose('${k}')">${all||i<0?k:'0'+(i+1)+'<span> · '+R[i].name+'</span>'}</button>`}).join('')
- el('legend').innerHTML=['Painted map · measurements use Watershed 9.','<span style="display:inline-block;background:linear-gradient(90deg,#23666c,#618e64,#b88655,#d7e3ec);width:32%;height:10px"></span> &nbsp; Watershed 9 · 160 / 310 / 625 / 1100 m','50 m contour interval · pale index lines at 200 m steps · steep faces merge at this scale.','Watershed 9 · bright shallows fade to deep blue. Point at water to read depth.'][layer]+(el('route').checked?' &nbsp; • &nbsp; Dashed cyan = ship · gold = other travel.':'')
+ el('pins').innerHTML=el('hide').checked?'':[...new Set([...(all?Object.keys(P):anchors).filter(k=>k!==chosen),chosen])].map(k=>{let p=P[k],i=anchors.indexOf(k);return `<button title="${p.name}" aria-label="${k} ${p.name}" class="pin ${k===chosen?'on':''}" style="left:${p.u*100/width}%;top:${p.v*100/height}%;${all?'font:11px monospace;padding:2px 3px;':''}" onclick="choose('${k}')">${all||i<0?k:'0'+(i+1)+'<span> · '+R[i].name+'</span>'}</button>`}).join('')
+ el('legend').innerHTML=['Painted map · measurements use Watershed 9.','<span style="display:inline-block;background:linear-gradient(90deg,#23666c,#618e64,#b88655,#d7e3ec);width:32%;height:10px"></span> &nbsp; Watershed 9 · 160 / 310 / 625 / 1100 m','Watershed 9 · 50 m contour interval · pale index lines at 200 m steps · steep faces merge at this scale.','Watershed 9 · bright shallows fade to deep blue. Point at water to read depth.'][layer]+(el('route').checked?' &nbsp; • &nbsp; Dashed cyan = ship · gold = other travel.':'')
 }
 function choose(id,reset=false){
  chosen=id;if(reset)el('all').checked=false;el('hide').checked=false;el('pick').value=id;let i=R.findIndex(r=>r.ids.includes(id)),r=R[i],p=P[id],c=D.cameras[2*i+(i===6&&id!=='R5'?0:1)]
@@ -81,7 +86,7 @@ function choose(id,reset=false){
 }
 for(let id of ['route','all','hide'])el(id).onchange=draw
 paper.onpointermove=paper.onclick=e=>{
- const r=paper.getBoundingClientRect(), x=8000*(e.clientX-r.left)/r.width-4096, z=2304-hh*8*(e.clientY-r.top)/r.height
+ const r=paper.getBoundingClientRect(), x=(layer?8192:8000)*(e.clientX-r.left)/r.width-4096, z=2304-(layer?4608:hh*8)*(e.clientY-r.top)/r.height
  const h=Relief.sample(x,z), w=Relief.sample(x,z,true)
  el('read').textContent='Tile '+Relief.tile(x,z)+' · X '+Math.round(x)+' · Z '+Math.round(z)+(h?' · ground '+h.toFixed(1)+' m'+(w>h?' · water '+w.toFixed(1)+' m · depth '+(w-h).toFixed(2)+' m':''):' · cloud sea')
 }
@@ -249,7 +254,7 @@ function building(b){
  el('buildingname').textContent=b.id+' · '+b.name;el('buildingnote').textContent=b.main+' — '+b.story+'.'
  el('hubname').textContent=b.site+' · '+P[b.site].name+' / '+group.length+' parcels'
  el('rooms').textContent='Gold marks the main room. Cyan dots mark 1.5 m openings. Entry faces the street. The plan rotates with the building.'
- el('buildingdetails').innerHTML=`<div class=three><div class=box><small>Street door · XYZ</small><h3>${b.doorXZ[0]}, ${b.y}, ${b.doorXZ[1]}</h3><p>Inward yaw ${b.yawIn}° · ${b.foundation}. Door ground ${Relief.sample(...b.doorXZ).toFixed(2)} m in Watershed 9. Blueprint 1.2 · ${b.gradeReview}. ${b.maxRelief===null?'Model a dedicated underground or cliff floor.':'Maximum sampled grade difference '+b.maxRelief+' m.'}</p></div><div class=box><small>Silhouette</small><h3>${b.roof}</h3><p>${b.layout} · ${b.front} · ${b.height} m target height. ${b.exteriorBays} exterior bays. ${b.width*b.depth} m² gross ground floor.</p></div><div class=box><small>Story feature · ${b.feature}</small><h3>${get(b.feature).name}</h3><p>${b.status}. Test prop placement, step height, moving parts and line of sight in Unity.</p></div></div><details><summary>Shell takeoff and feature allowance</summary>${table(['Part','Module','Quantity'],Object.entries(b.kit).map(([k,n])=>[k,get(k).name,n]).concat(b.dressing.map(k=>[k,get(k).name,'Optional dressing'])))}</details>`
+ el('buildingdetails').innerHTML=`<div class=three><div class=box><small>Street door · XYZ</small><h3>${b.doorXZ[0]}, ${b.y}, ${b.doorXZ[1]}</h3><p>Inward yaw ${b.yawIn}° · ${b.foundation}. Door ground ${b.terrain.toFixed(2)} m in Watershed 9. ${b.gradeReview}. ${b.maxRelief===null?'Model a dedicated underground or cliff floor.':'Sampled ground range '+b.maxRelief+' m.'}</p></div><div class=box><small>Silhouette</small><h3>${b.roof}</h3><p>${b.layout} · ${b.front} · ${b.height} m target height. ${b.exteriorBays} exterior bays. ${b.width*b.depth} m² gross ground floor.</p></div><div class=box><small>Story feature · ${b.feature}</small><h3>${get(b.feature).name}</h3><p>${b.status}. Test prop placement, step height, moving parts and line of sight in Unity.</p></div></div><details><summary>Shell takeoff and feature allowance</summary>${table(['Part','Module','Quantity'],Object.entries(b.kit).map(([k,n])=>[k,get(k).name,n]).concat(b.dressing.map(k=>[k,get(k).name,'Optional dressing'])))}</details>`
  el('buildingdetails').insertAdjacentHTML('beforeend','<div class=crumbs>'+[...Object.keys(b.kit),...b.dressing].map(k=>'<a href="#item-'+k+'">'+k+' · '+get(k).name+'</a>').join('')+'</div>');btn('oneobj',()=>save(b.id+'.obj',shell(b,false)));btn('recipe',()=>download(b.id+'.json',b));btn('planSVG',()=>svgOut('floor',b.id));btn('plotSVG',()=>svgOut('lotmap',b.site));btn('focuspart',()=>{filterBy('',b.feature);location.hash='catalog'});el('mapback').href='#site-'+b.site
 }
 el('townnav').innerHTML=R.map(r=>'<button>'+r.name+'</button>').join('')
@@ -353,8 +358,8 @@ btn('openFind',()=>{el('findBox').showModal();el('needle').value='';searchMaster
 btn('closeFind',()=>el('findBox').close());el('needle').oninput=searchMaster
 el('needle').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();el('matches').firstChild?.click()};if(e.key==='ArrowDown')el('matches').firstChild?.focus()}
 window.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();if(!el('viewer').open)el('openFind').click()}})
-const bundle={edition:'Skykeeper Refresh 1.2',stage:'Planning / untested Unity blockout',world:{...D,story,order},production:T,workAreas:jobs,links:masterIndex.map(({text,...v})=>v)}
-btn('masterjson',()=>download('Skykeeper-1.2.json',bundle))
+const bundle={edition:'Skykeeper · Watershed 9',stage:'Surveyed terrain and planned architecture',world:{...D,story,order},production:T,workAreas:jobs,links:masterIndex.map(({text,...v})=>v)}
+btn('masterjson',()=>download('Skykeeper-W9.json',bundle))
 const utf=new TextEncoder(),crcTable=Uint32Array.from({length:256},(_,i)=>{for(let j=0;j<8;j++)i=(i>>>1)^((i&1)?0xedb88320:0);return i>>>0})
 function crc32(arr){let x=-1;for(let j=0;j<arr.length;j++)x=crcTable[(x^arr[j])&255]^(x>>>8);return (x^-1)>>>0}
 function archive(){
@@ -374,28 +379,33 @@ async function pack(full){
  el('allkit').disabled=el('compact').disabled=true
  try{
  label.textContent='Preparing registers and terrain…';await pause()
- z.put('README.txt',`SKYKEEPER REFRESH   /   MASTER 1.2
+ z.put('README.txt',`SKYKEEPER REFRESH   /   WATERSHED 9
 This export is a planning snapshot. Review the atlas at https://dpine8302.github.io/Skykeeper/.
 Start with Skykeeper.json for the complete ID system. Work areas are proposals.
 Schedules link site IDs to rooms, resources and shots. Use the district plans for orientation.
 OBJ files in Shells use local metres from front left. World.obj uses project coordinates, +Y up.
 All shells have empty interiors. They need fitting, materials, collision and Play Mode testing.
 SVG drawings are diagrams. Design references show families, not a one-to-one item index.
-Terrain starts at (-4096,0,-2304). Size 8192 x 1600 x 4608. 1025 samples per axis.
+Terrain starts at (-4096,0,-2304). Size 8192 x 1600 x 4608. 2049 samples per axis at 4 x 2.25 metre spacing.
 Relief and water are little-endian uint16 from southwest, row order south to north.
-Y = sample * 1600 / 65535. Land.u8 has one byte per vertex. Water zero means dry.
+Y = sample * 1600 / 65535. Land.u8 has one byte per vertex. Keep ground cells with four land vertices.
+Use a water quad only where all four stage samples are nonzero. Clip dry fringes below ground.
+Ground.rgb stores parcel, drainage and bank weights. Use Skykeeper.json world.sha256 to verify all grids.
 Use separate cave geometry. First test storm controls, then sailing and flight with one ship.
-${full?'Original PNGs are in Art.':'This lightweight package omits PNG files. The master HTML retains the images.'}`)
+${full?'Original PNGs are in Art.':'Use the online atlas for art references.'}`)
  z.put('Skykeeper.json',JSON.stringify(bundle,null,2))
  for(let [n,l] of Object.entries({Assets:A,Buildings:B,Materials:M,Sites:Object.entries(P).map(([id,p])=>({id,...p})),Shots:D.cameras,Route:D.legs,Rooms:B.flatMap(b=>b.rooms.map((r,i)=>({building:b.id,room:i,site:b.site,...r}))) }))z.put('Schedules/'+n+'.csv',rows(l))
- for(let k of codes)z.put('Terrain/'+k,await getBinary('data/'+k))
+ for(let k of codes)z.put('Terrain/'+k,await gridBytes(k))
+ for(const key of ['revision.json','tiles.csv','faces.csv','parcels.csv','river_sections.csv','GroundSurvey.csv','WalkSurvey.csv','AccessSurvey.csv','RouteSurvey.csv']){
+   z.put('Surveys/'+key,await getBinary('watershed/'+key+'?v=w9'))
+ }
  z.put('World.obj',B.map(b=>shell(b,true)).join(''))
  for(let b of B){z.put('Shells/'+b.id+'.obj',shell(b,false));z.put('Plans/'+b.id+'.svg',floor(b,true));z.put('Elevations/'+b.id+'.svg',elevation(b))}
  for(let a of A)z.put('Dimensions/'+a.id+'.svg',drawing(a))
  label.textContent='Drawing the districts and parcels…';await pause()
  for(let [i,r] of R.entries()){let g=B.filter(b=>b.site[0]===r.key);z.put('Districts/'+r.key+'.svg',districtMap(i,g,g[0],false,true));for(let id of r.ids){let h=g.filter(b=>b.site===id);if(h.length)z.put('Parcels/'+id+'.svg',districtMap(i,h,h[0],true,true))}}
- if(full){let arts=Object.keys(F).filter(k=>k.endsWith('.png'));for(let [i,k] of arts.entries()){label.textContent='Including original '+(i+1)+' of '+arts.length+'…';if(i%3===0)await pause();z.put('Art/'+k,await getBinary(F[k]))}}
- let blob=z.finish();save('Skykeeper-'+(full?'Full':'Technical')+'-1.2.zip',blob);label.textContent=z.count()+' files · '+(blob.size/1048576).toFixed(1)+' MiB · download requested'
+ if(full){z.put('Art/Cloud-cliffs.png',await getBinary('watershed/cloud-cliffs.png'));let arts=Object.keys(F).filter(k=>k.endsWith('.png'));for(let [i,k] of arts.entries()){label.textContent='Including original '+(i+1)+' of '+arts.length+'…';if(i%3===0)await pause();z.put('Art/'+k,await getBinary(F[k]))}}
+ let blob=z.finish();save('Skykeeper-'+(full?'Full':'Technical')+'-W9.zip',blob);label.textContent=z.count()+' files · '+(blob.size/1048576).toFixed(1)+' MiB · download requested'
  }catch(e){label.textContent='Export stopped. '+e.message;console.error(e)}
  finally{el('allkit').disabled=el('compact').disabled=false}
 }

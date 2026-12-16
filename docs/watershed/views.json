@@ -1,0 +1,508 @@
+[
+  {
+    "id": 52,
+    "name": "The Divide",
+    "note": "The northeast ice basin feeds a river that bends around the Fracture and runs southwest to the fields.",
+    "layers": {
+      "52": "Landscape",
+      "152": "Bare ground",
+      "252": "Contours"
+    }
+  },
+  {
+    "id": 58,
+    "name": "The branching inlet",
+    "note": "Two arms enter the 144 m basin around a gravel bar. Switch to the bed to see the submerged tail.",
+    "layers": {
+      "58": "Landscape",
+      "558": "Exposed bed"
+    },
+    "cut": 793
+  },
+  {
+    "id": 59,
+    "name": "Orchard bend",
+    "note": "A deep outer pool sweeps below the trees. A broader gravel shelf follows the inside of the bend.",
+    "layers": {
+      "59": "Landscape",
+      "559": "Exposed bed"
+    },
+    "cut": 653
+  },
+  {
+    "id": 60,
+    "name": "Rock steps",
+    "note": "The lower rapids absorb the descent beyond the village. Steeper rock banks remain here.",
+    "layers": {
+      "60": "Landscape",
+      "560": "Exposed bed"
+    },
+    "cut": 708
+  },
+  {
+    "id": 61,
+    "name": "Mill confluence",
+    "note": "The tributary joins the main stem at a shared level near 359 m.",
+    "layers": {
+      "61": "Landscape",
+      "561": "Exposed bed"
+    },
+    "cut": 909
+  },
+  {
+    "id": 62,
+    "name": "The shallows",
+    "note": "Compare the waterline with the gravel entry, shoal and metre contours underneath.",
+    "layers": {
+      "62": "Landscape",
+      "562": "Exposed bed"
+    },
+    "cut": 669
+  },
+  {
+    "id": 17,
+    "name": "Lantern farmland",
+    "note": "Follow the broad valley into the orchard loop. The older survey is available for comparison.",
+    "layers": {
+      "17": "Landscape",
+      "117": "Bare ground",
+      "217": "Contours"
+    },
+    "cut": 653
+  },
+  {
+    "id": 27,
+    "name": "North bank",
+    "note": "A 1.65 m eye-height view from the orchard bank. The ground rises 3.17 m in 33.75 m on the measured section.",
+    "layers": {
+      "27": "Landscape"
+    }
+  },
+  {
+    "id": 39,
+    "name": "The source bowl",
+    "note": "The meltwater leaves the 1,008 m tarn through an ice-cut valley.",
+    "layers": {
+      "39": "Landscape",
+      "139": "Bare ground",
+      "239": "Contours"
+    },
+    "cut": 9
+  },
+  {
+    "id": 41,
+    "name": "At the ice margin",
+    "note": "A view from the west shore at walking height. The ice fringe follows the shallow shelf.",
+    "layers": {
+      "41": "Landscape"
+    }
+  },
+  {
+    "id": 43,
+    "name": "Crown saddle",
+    "note": "At eye height on the pass. The eroded ribs rise beyond the treeline.",
+    "layers": {
+      "43": "Landscape",
+      "443": "Building volumes"
+    }
+  },
+  {
+    "id": 55,
+    "name": "Crown terraces",
+    "note": "The river passes beneath the upper terraces and feeds a branch at the Fracture.",
+    "layers": {
+      "55": "Landscape"
+    }
+  },
+  {
+    "id": 45,
+    "name": "Crown street",
+    "note": "Test the space between the reserved buildings at eye level.",
+    "layers": {
+      "45": "Landscape",
+      "445": "Building volumes"
+    }
+  },
+  {
+    "id": 49,
+    "name": "Orchard square",
+    "note": "The reserved streets set out the footprint and approach to each ground entrance.",
+    "layers": {
+      "49": "Landscape",
+      "449": "Building volumes"
+    }
+  },
+  {
+    "id": 31,
+    "name": "Moonreach",
+    "note": "The independent lake and its surrounding circuit. The high divide lies beyond.",
+    "layers": {
+      "31": "Landscape",
+      "131": "Bare ground",
+      "231": "Contours"
+    }
+  },
+  {
+    "id": 34,
+    "name": "Bellwake Haven",
+    "note": "The western harbour basin sits at 364 m.",
+    "layers": {
+      "34": "Landscape",
+      "134": "Bare ground",
+      "234": "Contours"
+    }
+  },
+  {
+    "id": 53,
+    "name": "Sunspire",
+    "note": "High grassland and bedrock above the northern ridge.",
+    "layers": {
+      "53": "Landscape"
+    }
+  },
+  {
+    "id": 54,
+    "name": "Lantern headland",
+    "note": "The fields terminate at the cloud cliffs.",
+    "layers": {
+      "54": "Landscape"
+    }
+  },
+  {
+    "id": 63,
+    "name": "The eastern shoulder",
+    "note": "The previous 79° slope stood on this approach near the sector line. The new grade carries through the crossing.",
+    "layers": {
+      "63": "Landscape"
+    }
+  },
+  {
+    "id": 64,
+    "name": "Mill landing",
+    "note": "The last ten metres of the planned C-07 footbridge approach stay grounded. The bridge still needs its deck.",
+    "layers": {
+      "64": "Landscape"
+    }
+  },
+  {
+    "id": 65,
+    "name": "Eastern spur",
+    "note": "The bedrock slope above this upper bend was one of the steepest faces outside the gorge.",
+    "layers": {
+      "65": "Landscape"
+    }
+  },
+  {
+    "id": 66,
+    "name": "The ice divide",
+    "note": "A high saddle with branching ridges. This camera looks toward the sharpest change of direction in the previous uplands.",
+    "layers": {
+      "66": "Landscape"
+    }
+  },
+  {
+    "id": 67,
+    "name": "The south wall",
+    "note": "The Fracture retains its high cliffs. The grade pass spreads severe folds over a wider rock face.",
+    "layers": {
+      "67": "Landscape"
+    }
+  },
+  {
+    "id": 68,
+    "name": "The western rim",
+    "note": "The cliff mesh follows every exposed cell. Rock and softer lighting carry over the edge. Some facets are still visible close up.",
+    "layers": {
+      "68": "Landscape"
+    }
+  },
+  {
+    "id": 25,
+    "name": "World coordinates",
+    "note": "Use the tile register below to locate any anchor by sector.",
+    "layers": {
+      "25": "Landscape",
+      "525": "Tile grid"
+    }
+  },
+  {
+    "id": 0,
+    "name": "Continent • aerial survey",
+    "note": "Continent · aerial survey in Unity Play Mode.",
+    "layers": {
+      "0": "Landscape",
+      "100": "Bare ground",
+      "200": "Contours"
+    }
+  },
+  {
+    "id": 1,
+    "name": "Lantern • twin arches",
+    "note": "Lantern · twin arches in Unity Play Mode.",
+    "layers": {
+      "1": "Landscape"
+    }
+  },
+  {
+    "id": 13,
+    "name": "The Fracture • rim",
+    "note": "The Fracture · rim in Unity Play Mode.",
+    "layers": {
+      "13": "Landscape"
+    }
+  },
+  {
+    "id": 15,
+    "name": "Gorge • south rim",
+    "note": "Gorge · south rim in Unity Play Mode.",
+    "layers": {
+      "15": "Landscape",
+      "115": "Bare ground",
+      "215": "Contours"
+    }
+  },
+  {
+    "id": 16,
+    "name": "Headwaters • east",
+    "note": "Headwaters · east in Unity Play Mode.",
+    "layers": {
+      "16": "Landscape"
+    }
+  },
+  {
+    "id": 18,
+    "name": "Falls • inside gorge",
+    "note": "Falls · inside gorge in Unity Play Mode.",
+    "layers": {
+      "18": "Landscape"
+    }
+  },
+  {
+    "id": 19,
+    "name": "Crown • first terrace",
+    "note": "Crown · first terrace in Unity Play Mode.",
+    "layers": {
+      "19": "Landscape",
+      "119": "Bare ground",
+      "219": "Contours"
+    }
+  },
+  {
+    "id": 20,
+    "name": "Crown • on foot",
+    "note": "At walking height, 1.65 m above the Unity terrain.",
+    "layers": {
+      "20": "Landscape",
+      "420": "Building volumes"
+    }
+  },
+  {
+    "id": 21,
+    "name": "Orchard • on foot",
+    "note": "At walking height, 1.65 m above the Unity terrain.",
+    "layers": {
+      "21": "Landscape",
+      "421": "Building volumes"
+    }
+  },
+  {
+    "id": 22,
+    "name": "Ridgeline • pass",
+    "note": "Ridgeline · pass in Unity Play Mode.",
+    "layers": {
+      "22": "Landscape"
+    }
+  },
+  {
+    "id": 23,
+    "name": "Valley • approach",
+    "note": "Valley · approach in Unity Play Mode.",
+    "layers": {
+      "23": "Landscape"
+    }
+  },
+  {
+    "id": 24,
+    "name": "Gorge • westward",
+    "note": "Gorge · westward in Unity Play Mode.",
+    "layers": {
+      "24": "Landscape",
+      "124": "Bare ground",
+      "224": "Contours"
+    }
+  },
+  {
+    "id": 26,
+    "name": "Headland • lighthouse",
+    "note": "Headland · lighthouse in Unity Play Mode.",
+    "layers": {
+      "26": "Landscape"
+    }
+  },
+  {
+    "id": 28,
+    "name": "Orchard • south bank",
+    "note": "At walking height, 1.65 m above the Unity terrain.",
+    "layers": {
+      "28": "Landscape"
+    }
+  },
+  {
+    "id": 29,
+    "name": "Twin arches • village edge",
+    "note": "At walking height, 1.65 m above the Unity terrain.",
+    "layers": {
+      "29": "Landscape"
+    }
+  },
+  {
+    "id": 30,
+    "name": "Orchard • long bend",
+    "note": "At walking height, 1.65 m above the Unity terrain.",
+    "layers": {
+      "30": "Landscape"
+    }
+  },
+  {
+    "id": 32,
+    "name": "Observatory • western strand",
+    "note": "At walking height, 1.65 m above the Unity terrain.",
+    "layers": {
+      "32": "Landscape"
+    }
+  },
+  {
+    "id": 33,
+    "name": "Observatory • eastern strand",
+    "note": "At walking height, 1.65 m above the Unity terrain.",
+    "layers": {
+      "33": "Landscape"
+    }
+  },
+  {
+    "id": 35,
+    "name": "Harbour • working quay",
+    "note": "At walking height, 1.65 m above the Unity terrain.",
+    "layers": {
+      "35": "Landscape"
+    }
+  },
+  {
+    "id": 36,
+    "name": "Mill • valley",
+    "note": "Mill · valley in Unity Play Mode.",
+    "layers": {
+      "36": "Landscape"
+    }
+  },
+  {
+    "id": 37,
+    "name": "Mill • meadow",
+    "note": "At walking height, 1.65 m above the Unity terrain.",
+    "layers": {
+      "37": "Landscape"
+    }
+  },
+  {
+    "id": 38,
+    "name": "Crown • river approaches",
+    "note": "Crown · river approaches in Unity Play Mode.",
+    "layers": {
+      "38": "Landscape"
+    }
+  },
+  {
+    "id": 40,
+    "name": "Observatory • upper path",
+    "note": "At walking height, 1.65 m above the Unity terrain.",
+    "layers": {
+      "40": "Landscape"
+    }
+  },
+  {
+    "id": 42,
+    "name": "Ice • outflow",
+    "note": "At walking height, 1.65 m above the Unity terrain.",
+    "layers": {
+      "42": "Landscape"
+    }
+  },
+  {
+    "id": 44,
+    "name": "Sunspire • ridge walk",
+    "note": "At walking height, 1.65 m above the Unity terrain.",
+    "layers": {
+      "44": "Landscape",
+      "444": "Building volumes"
+    }
+  },
+  {
+    "id": 46,
+    "name": "Crown • departure",
+    "note": "At walking height, 1.65 m above the Unity terrain.",
+    "layers": {
+      "46": "Landscape",
+      "446": "Building volumes"
+    }
+  },
+  {
+    "id": 47,
+    "name": "Bell • from the arcade",
+    "note": "At walking height, 1.65 m above the Unity terrain.",
+    "layers": {
+      "47": "Landscape",
+      "447": "Building volumes"
+    }
+  },
+  {
+    "id": 48,
+    "name": "Cloudwood • mill road",
+    "note": "At walking height, 1.65 m above the Unity terrain.",
+    "layers": {
+      "48": "Landscape",
+      "448": "Building volumes"
+    }
+  },
+  {
+    "id": 50,
+    "name": "Observatory • library street",
+    "note": "At walking height, 1.65 m above the Unity terrain.",
+    "layers": {
+      "50": "Landscape",
+      "450": "Building volumes"
+    }
+  },
+  {
+    "id": 51,
+    "name": "Rift • aqueduct walk",
+    "note": "At walking height, 1.65 m above the Unity terrain.",
+    "layers": {
+      "51": "Landscape",
+      "451": "Building volumes"
+    }
+  },
+  {
+    "id": 56,
+    "name": "Moonreach • southern divide",
+    "note": "Moonreach · southern divide in Unity Play Mode.",
+    "layers": {
+      "56": "Landscape"
+    }
+  },
+  {
+    "id": 57,
+    "name": "The Divide • looking upstream",
+    "note": "The Divide · looking upstream in Unity Play Mode.",
+    "layers": {
+      "57": "Landscape"
+    }
+  },
+  {
+    "id": 300,
+    "name": "Crown • guided walk",
+    "note": "At walking height, 1.65 m above the Unity terrain.",
+    "layers": {
+      "300": "Landscape"
+    }
+  }
+]

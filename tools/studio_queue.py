@@ -42,6 +42,11 @@ def receipt(body):
                 storageCheck=timestamp)
 
 
+def preview_paths(body):
+    matched = re.findall(r"(?m)^Render preview: ((?:building-queue/evidence|renders)/[A-Za-z0-9_-]{1,96}\.(?:png|webp|jpg))\s*$", body)
+    return [name for name in dict.fromkeys(matched) if (ROOT / "docs" / name).is_file()][:12]
+
+
 def publish_status(orders, issues, held):
     valid = {o["key"]: o for o in orders}
     reports = {}
@@ -69,6 +74,7 @@ def publish_status(orders, issues, held):
         state = STATES[3] if cleared else STATES[2] if verified else STATES[1] if claimed else STATES[0]
         reports.setdefault(key, []).append(dict(issue=issue["number"], owner=owner,
                                                 state=state, complete=completed, telemetry=receipt(body),
+                                                previews=preview_paths(body) if verified else [],
                                                 updated=issue.get("updated_at"), closed=issue.get("state") == "closed"))
     records = {}
     for key, entries in reports.items():

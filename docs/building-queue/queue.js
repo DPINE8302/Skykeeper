@@ -68,7 +68,21 @@ function selectOrder(key) {
   }
   const prompt=el('details');
   prompt.append(el('summary','Execution prompt'),el('pre',brief(order),{id:'prompt'}));
-  details.append(rows,prompt);
+  details.append(rows);
+  if (report?.telemetry) {
+    const r=report.telemetry;
+    details.append(el('p',`Reported for this sheet: ${r.renders ?? '—'} renders · ${r.apiCalls ?? 'Unknown'} API calls · ${r.costUSD===null?'Cost unknown':'$'+r.costUSD+' USD'}.`));
+  }
+  if (report?.previews?.length) {
+    const previews=el('div','',{class:'actions'});
+    for (const [i,path] of report.previews.entries()) {
+      if (/^(?:(?:building-queue\/evidence)|renders)\/[A-Za-z0-9_-]{1,96}\.(png|webp|jpg)$/.test(path)) {
+        previews.append(anchor('Verified render '+(i+1)+' ↗', '../'+path));
+      }
+    }
+    details.append(previews);
+  }
+  details.append(prompt);
   for (const button of get('list').querySelectorAll('button')) button.setAttribute('aria-current',String(button.dataset.key===key));
 }
 

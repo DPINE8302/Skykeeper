@@ -4,7 +4,7 @@
 
 [Director reset](https://github.com/DPINE8302/Skykeeper/issues/9#issuecomment-7758250413) covers only the 12 issue revisions in coordination/world/reset508.json. Never reuse them. New orders and fresh branches required for all 24 rebuilds.
 
-**Cloud storage override** · Keep ≥90% free including projected writes. Run the [workspace check](https://github.com/DPINE8302/Skykeeper/blob/main/coordination/STORAGE.md) before production writes. Offload each file immediately and remove verified agent-side copies. Keep only context, orders, instructions and references between tasks.
+**Cloud storage override** · Keep ≥15 GB free before starting jobs and ensure projected writes fit safely. Run the [workspace check](https://github.com/DPINE8302/Skykeeper/blob/main/coordination/STORAGE.md) before production writes. Offload each file immediately and remove verified agent-side copies. Keep only context, orders, instructions and references between tasks.
 
 **Every delivery** follows https://github.com/DPINE8302/Skykeeper/blob/main/coordination/ONEDRIVE.md · Upload individually accessible files. ZIP-only work remains unverified. Check the private registry before dispatch and update it after readback.
 
@@ -31,4 +31,4 @@ Post a new comment on #9 each round. Reminders can repeat after 90 minutes of mi
 
 GitHub is scheduled to check every 15 minutes for this header while the team has recent activity. An overdue reminder remains open until the next checkpoint. A reminder cannot inspect storage, restart a session or verify an upload. Keep checking on schedule even if Actions is delayed.
 
-During production-hold, every scheduled check requests cleanup evidence even if the team is silent. Keep production stopped until every worker reports zero remaining Skykeeper working files and zero unverified files, each volume can sustain ≥90% free after projected writes and CORE explicitly releases the hold. A checkpoint alone never releases it.
+During production-hold, every scheduled check requests cleanup evidence even if the team is silent. Keep production stopped until every worker reports zero remaining Skykeeper working files and zero unverified files, each volume has ≥15 GB free at job start with space for projected writes and CORE explicitly releases the hold. A checkpoint alone never releases it.

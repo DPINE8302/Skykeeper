@@ -8,7 +8,7 @@ REPO='repos/DPINE8302/Skykeeper/issues/'
 MESSAGE=MARK+"""
 **Alise · Cloud checkpoint due** · [Shift checklist](https://github.com/DPINE8302/Skykeeper/blob/main/coordination/ROUTINE.md)
 
-Check each lane now, before every batch and every 30 minutes. Keep ≥90% free including concurrent writes. Run the [storage check](https://github.com/DPINE8302/Skykeeper/blob/main/coordination/STORAGE.md) inside each cloud workspace. Hold heavy writes below target. Upload each production file to private OneDrive immediately. Verify fresh readback SHA-256, access, reopen and private receipt before immediately removing closed unchanged agent copies outside synced paths. Preserve OneDrive and unverified files. Resume missing work only. Keep six makers supplied with current, next and fallback IDs. Refill immediately. Assets first, then buildings and rooms. Queue Unity dependencies in #8. Dedicated Mira review follows production.
+Check each lane now, before every batch and every 30 minutes. Keep ≥15 GB free before dispatch and ensure concurrent writes fit safely. Run the [storage check](https://github.com/DPINE8302/Skykeeper/blob/main/coordination/STORAGE.md) inside each cloud workspace. Hold heavy writes below target. Upload each production file to private OneDrive immediately. Verify fresh readback SHA-256, access, reopen and private receipt before immediately removing closed unchanged agent copies outside synced paths. Preserve OneDrive and unverified files. Resume missing work only. Keep six makers supplied with current, next and fallback IDs. Refill immediately. Assets first, then buildings and rooms. Queue Unity dependencies in #8. Dedicated Mira review follows production.
 
 Reply here with **CHECKPOINT · Alise** alone on the first line, then batch, each active maker, current/next/fallback, empty slots and recovery actions, volume alias, free/total GiB before and after, percent free, reclaimed bytes and unverified count per lane, last verified IDs, missing work, blockers and next actions. No private paths or links."""
 def held(issue):
@@ -17,7 +17,7 @@ def held(issue):
 def reminder(issue):
     if held(issue):
         return MARK + """
-**HOLD · No production or refill.** Alise, report stopped sessions and recovery every 30 minutes in #9. Follow the [stop order](https://github.com/DPINE8302/Skykeeper/issues/9#issuecomment-7758392079). Confirm private OneDrive verification before clearing agent copies. Report measured free/total bytes, projected writes, reclaimed bytes, remaining working files, unverified files and blockers per volume. Both file counts must be zero and projected free space ≥90% on each volume. Account for all six makers and Alise. Stay stopped pending CORE RELEASE and label removal."""
+**HOLD · No production or refill.** Alise, report stopped sessions and recovery every 30 minutes in #9. Follow the [stop order](https://github.com/DPINE8302/Skykeeper/issues/9#issuecomment-7758392079). Confirm private OneDrive verification before clearing agent copies. Report measured free/total bytes, projected writes, reclaimed bytes, remaining working files, unverified files and blockers per volume. Both file counts must be zero and free space at dispatch ≥15 GB (15,000,000,000 bytes) on each volume. Account for all six makers and Alise. Stay stopped pending CORE RELEASE and label removal."""
     return MESSAGE
 
 def due(desk,recent,now,hold=False):

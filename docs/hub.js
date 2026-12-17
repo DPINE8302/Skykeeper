@@ -75,6 +75,14 @@
    if(stalled.length)return 'Needs check-in · '+stalled.join(', ')
    return c.mastersDone?'Landmark & building production':'Master landmark phase'
  }
+ function priorArtRevision(state,key,issue,id){
+   const rows=state?.artRework?.rows||[]
+   return rows.some(r=>{
+     if(issue&&r.originalIssue===issue)return true
+     if(!issue&&key&&r.sheet===key)return true
+     return !issue&&id&&r.id===id
+   })
+ }
  function sheetDownloads(){
    const files=studio()?.register?.portfolio||[]
    return files.length?`<details id=sheetDownloads><summary>Reference downloads</summary><div class=hubLinks>${files.map(f=>`<a href="${root}building-queue/${esc(f.path)}" download>${esc(f.label)}</a>`).join('')}</div></details>`:''
@@ -116,7 +124,7 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
    ${bar(r?.complete?.length||0,x.items.length)}
    <a class=sheetReference href="${root}building-queue/${esc(x.art)}" target="_blank" rel="noopener"><img src="${root}building-queue/${esc(x.art)}" alt="${esc(x.title)} studio views"></a>
    <ol class=sheetSubjects>${x.items.map(i=>`<li><a href="${esc(i.blueprint?.replace('../','')||'#site-'+i.site)}">${esc(i.id)} · ${esc(i.name)}</a>${i.reuse?' · Reuse '+esc(i.reuse):i.variantOf?' · Proposed variant':''}</li>`).join('')}</ol>
-   <div class=hubLinks><button type=button class=hubPrimary id=copyProposal>Copy prompt</button>${r?.issue?`<a href="${repo}/issues/${r.issue}">GitHub #${r.issue} ↗</a>`:''}${r?.art?`<small>Art · ${esc(r.art)}</small>`:''}</div>
+   <div class=hubLinks><button type=button class=hubPrimary id=copyProposal>Copy prompt</button>${r?.issue?`<a href="${repo}/issues/${r.issue}">GitHub #${r.issue} ↗</a>`:''}${priorArtRevision(studio(),x.key,r?.issue)?'<small>Art · Prior revision · art rework</small>':r?.art?`<small>Art · ${esc(r.art)}</small>`:''}</div>
    <details><summary>Execution prompt</summary><pre id=sheetPrompt>${esc(sheetPrompt(x,r))}</pre></details>`
    return intro
  }
@@ -250,13 +258,15 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
    if(!d?.items?.some(i=>'render' in i)){box.textContent='Render snapshot unavailable. Try Refresh.';return}
    const plates=Object.entries(d.studio?.orders||{}).flatMap(([key,report])=>{
      const sheet=d.studio.register?.orders.find(o=>o.key===key)
+     const prior=priorArtRevision(d.studio,key,report.issue)
      return (report.previews||[]).filter(path=>/^(?:building-queue\/evidence|renders)\/[A-Za-z0-9_-]{1,96}\.(png|webp|jpg)$/.test(path)).map(path=>({
        id:key,name:sheet?.title||key,agent:report.owner,issue:report.issue,render:path,
-       sheetRender:true,visualQA:report.art==='Accepted'?'PASS':report.art?'FIX':'Pending',
-       art:report.art,built:true,batch:Number.MAX_SAFE_INTEGER
+       sheetRender:true,visualQA:prior?'Prior revision':report.art==='Accepted'?'PASS':report.art?'FIX':'Pending',
+       art:prior?'Prior revision · art rework':report.art,built:true,batch:Number.MAX_SAFE_INTEGER
      }))
    })
-   const all=[...plates,...d.items.filter(i=>i.kind==='Asset'||i.agent)], pics=all.filter(i=>i.render)
+   const items=d.items.filter(i=>i.kind==='Asset'||i.agent).map(i=>priorArtRevision(d.studio,null,i.issue,i.kind==='Asset'?null:i.id)?{...i,visualQA:'Prior revision',art:'Prior revision · art rework'}:i)
+   const all=[...plates,...items], pics=all.filter(i=>i.render)
    const preview=(i,thumb)=>root+(i.sheetRender?i.render:'renders/'+i.render+(thumb?'-sm':'')+'.webp')
    const missing=i=>i.built&&!i.render
    const n=state=>pics.filter(i=>i.visualQA===state).length
@@ -265,13 +275,13 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
    box.innerHTML=`<div class=hubLine><h2>Render review</h2><a href="${repo}/issues/91">Mira · QA ↗</a></div>
    <p><strong>${have} / ${assets.length} assets pictured · ${pct(have,assets.length)}</strong> · ${all.filter(missing).length} built without images</p>
    <div class=hubMeter><i style="width:${pct(have,assets.length)}"></i></div>
-   <p>${n('Pending')} awaiting review · ${n('FIX')} need changes · ${n('PASS')} passed visual QA<br>CORE checks Unity separately. Published ${fmt(d.asOf*1000)}.</p>
+   <p>${n('Pending')} awaiting review · ${n('FIX')} need changes · ${n('PASS')} passed visual QA · ${n('Prior revision')} historical previews need art rework<br>CORE checks Unity separately. Published ${fmt(d.asOf*1000)}.</p>
    ${d.finalQA?`<details class="finalReview"><summary>Final QA · ${d.finalQA.ready?'Ready for CORE review':'On hold'} · ${d.finalQA.passes}/2 clean runs</summary>
    <p>Mira · ${d.finalQA.ack?'Checked in':'Awaiting check-in'} · ${d.finalQA.open} open findings<br>${d.finalQA.pending} of ${d.items.length} records still need visual or Unity approval.</p>
    <p>Maker fixes → Mira retests → CORE verifies the candidate. Any changed build requires both runs again.</p>
    <a href="${repo}/blob/main/coordination/FINAL-QA.md">Review instructions ↗</a></details>`:''}
    <div class=renderTools><input id=renderSearch aria-label="Search renders" placeholder="Name or ID" value="${esc(gallery.q)}">
-   <select id=renderView aria-label="Review state">${['Renders','Pending','FIX','PASS','Built without image','All records'].map(v=>`<option ${v===gallery.view?'selected':''}>${v}</option>`).join('')}</select>
+   <select id=renderView aria-label="Review state">${['Renders','Pending','FIX','PASS','Prior revision','Built without image','All records'].map(v=>`<option ${v===gallery.view?'selected':''}>${v}</option>`).join('')}</select>
    <select id=renderOwner aria-label="Maker"><option value="">All makers</option>${[...jobs,{agent:'Aster'}].map(j=>`<option ${gallery.owner===j.agent?'selected':''}>${esc(j.agent)}</option>`).join('')}</select></div>
    <p id=renderCount aria-live=polite></p><div id=renderGrid></div><button id=renderMore>Show more</button>
    <dialog id=renderZoom><div class=hubLine><strong></strong><button>Close</button></div><img><p></p></dialog>`
@@ -279,7 +289,7 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
    zoom.querySelector('button').onclick=()=>zoom.close()
    const escapedPreview=i=>esc(preview(i,true))
    function draw(){
-     const items=all.filter(i=>(!gallery.owner||gallery.owner===i.agent)&&[i.id,i.name].join(' ').toLowerCase().includes(gallery.q.toLowerCase().trim())&&(gallery.view==='All records'||(gallery.view==='Renders'?i.render:gallery.view==='Built without image'?missing(i):i.visualQA===gallery.view))).sort((a,b)=>b.batch-a.batch)
+     const items=all.filter(i=>(!gallery.owner||gallery.owner===i.agent)&&[i.id,i.name].join(' ').toLowerCase().includes(gallery.q.toLowerCase().trim())&&(gallery.view==='All records'||(gallery.view==='Renders'?(i.render&&i.visualQA!=='Prior revision'):gallery.view==='Built without image'?missing(i):i.visualQA===gallery.view))).sort((a,b)=>b.batch-a.batch)
      $('renderCount').textContent=items.length?items.length+' matches · latest batches first':'No matches. Try another filter.'
      $('renderGrid').innerHTML=items.slice(0,gallery.limit).map((i,k)=>`<article>${i.render?`<button data-pic="${k}" aria-label="Inspect ${esc(i.name)}"><img loading=lazy alt="${esc(i.name)}" src="${escapedPreview(i)}"></button>`:''}
       <small>${esc(i.id)} · ${esc(i.agent||'Unassigned')}</small><strong>${esc(i.name)}</strong>

@@ -419,7 +419,9 @@
       "name": "Dockers bath",
       "sheet": "ST-28",
       "originalIssue": 624,
-      "status": "Revision required"
+      "status": "In revision",
+      "revisionStartedUTC": "2026-12-17T03:34:16Z",
+      "revisionOwner": "Fern"
     },
     {
       "id": "B-02",

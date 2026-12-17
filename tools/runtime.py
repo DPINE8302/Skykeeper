@@ -1,5 +1,7 @@
 """One public, cumulative usage model. Keep message bodies and provider receipts separate."""
+import csv
 import re
+from pathlib import Path
 from collections import Counter
 from datetime import datetime
 from decimal import Decimal, ROUND_HALF_UP
@@ -29,6 +31,28 @@ def checkpoint(events, now):
         if end <= now + 600 and hours >= original:
             return end, int(hours * 3600), int(original * 3600)
     return None
+
+
+def revisions(frozen, end, balance):
+    """Attribute verified portions of the continuation without increasing its total."""
+    by_sheet = {w['order']: w for w in frozen}
+    latest = {key: w['end'] for key, w in by_sheet.items()}
+    path = Path(__file__).resolve().parents[1] / 'coordination/runtime-windows.csv'
+    with path.open(newline='') as source:
+        for record in csv.DictReader(source):
+            key = record['sheet']
+            # Preserve endpoints at the ledger's whole-second resolution.
+            a, b = [round(datetime.fromisoformat(record[k].replace('Z', '+00:00')).timestamp())
+                    for k in ('startUTC', 'endUTC')]
+            if key not in by_sheet or by_sheet[key]['issue'] != int(record['issue']):
+                continue
+            if not latest[key] <= a < b <= end:
+                continue
+            if b - a > balance:
+                break
+            latest[key] = b
+            balance -= b-a
+            yield dict(by_sheet[key], start=a, end=b, seconds=b-a, revision=True)
 
 
 def combined(progress, rows):
@@ -71,8 +95,11 @@ def combined(progress, rows):
         known = sum(w['seconds'] for w in frozen)
         # A base published to hundredths of an hour can round up by 18 seconds.
         if known >= base - 18 and total > known:
+            additions = list(revisions(frozen, end, total-known))
+            entries.extend(additions)
+            remaining = total-known-sum(w['seconds'] for w in additions)
             entries.append(dict(start=max((w['end'] for w in frozen), default=end),
-                                end=end, seconds=total-known, checkpoint=NOTE))
+                                end=end, seconds=remaining, checkpoint=NOTE))
     # Each independent view uses one set of entries. Never add a
     # hypothetical six-slot projection to the historical work records.
     result = estimate(entries)

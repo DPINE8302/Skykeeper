@@ -1,6 +1,6 @@
 // Both the Pages export and the loopback hub supply the same cumulative ledger.
 const usageView = (() => {
-  let view = 'Combined', currency = 'USD', step = 3600, metric = 'Cost', maker = ''
+  let view = 'Combined', currency = 'USD', step = 3600, maker = ''
   const number = n => Math.round(n).toLocaleString('en-US')
   const duration = s => {
     const minutes = Math.round(s/60)
@@ -11,24 +11,21 @@ const usageView = (() => {
   })
   const escape = value => String(value).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';')
 
-  // Allocate only the recorded duration, spreading pauses and aggregate
-  // continuation time evenly within the known bounds. Totals use raw seconds.
-  function series(entries, start, step) {
-    const end = Math.max(...entries.map(e=>e.end))
-    const bins = Array(Math.max(1,Math.ceil((end-start)/step))).fill(0)
-    for(const e of entries){
-      if(e.end===e.start){
-        bins[Math.min(bins.length-1,Math.floor((e.start-start)/step))]+=e.seconds
-        continue
-      }
-      for(let t=e.start;t<e.end;){
-        const i=Math.floor((t-start)/step)
-        const through=Math.min(e.end,start+(i+1)*step)
-        bins[i]+=e.seconds*(through-t)/(e.end-e.start)
-        t=through
-      }
-    }
-    return bins
+  // Count real timestamps only. A signed sheet records a start and
+  // checkpoint. The cumulative continuation has only one publication time.
+  function activity(entries,progress,step,first,last) {
+    const lanes=[...progress.lanes,...(progress.retired||[])]
+    const points=entries.flatMap(e=>{
+      const times=e.checkpoint?[e.end]:e.order?[e.start,e.end]:
+        lanes.find(l=>l.agent===e.agent)?.signals.filter(t=>e.start<=t&&t<=e.end)||[]
+      return times.map(time=>({time,agent:e.agent||'Shared',type:e.checkpoint?'Checkpoint':e.revision?'Revision':e.order?'Sheet':'Report'}))
+    })
+    const unit=Math.max(step,Math.ceil((last-first)/3600/180)*3600)
+    const offset=7*3600
+    const start=Math.floor((first+offset)/unit)*unit-offset
+    const bins=Array.from({length:1+Math.floor((last-start)/unit)},()=>[])
+    for(const point of points)bins[Math.floor((point.time-start)/unit)].push(point)
+    return {unit,start,bins,points}
   }
 
   // Allocate display rounding to the largest fractional remainders so the
@@ -65,37 +62,29 @@ const usageView = (() => {
     if(!agents.includes(maker))maker=''
     const entries=selected.filter(e=>!maker||owner(e)===maker)
     const first=Math.min(...entries.map(e=>e.start)),last=Math.max(...entries.map(e=>e.end))
-    const unit=Math.max(step,Math.ceil((last-first)/3600/180)*3600)
-    const start=Math.floor(first/unit)*unit
-    const runtime=series(entries,start,unit)
-    const events=entries.filter(e=>!e.order&&!e.checkpoint&&!projected)
-      .flatMap(e=>[...progress.lanes,...(progress.retired||[])].find(l=>l.agent===e.agent)?.signals
-        .filter(t=>e.start<=t&&t<=e.end)||[])
-    const activity=runtime.map(()=>0)
-    for(const time of events)activity[Math.min(activity.length-1,Math.floor((time-start)/unit))]++
-    if(!events.length&&metric==='Signals')metric='Cost'
-    const bins=metric==='Signals'?activity:runtime
-    const clockMax=Math.max(...runtime,1)
-
+    const {unit,start,bins,points}=activity(projected?[]:entries,progress,step,first,last)
     const seconds=entries.reduce((sum,e)=>sum+e.seconds,0)
     const inputRate=currency==='USD'?model.inputUSD:model.read
     const outputRate=currency==='USD'?model.outputUSD:model.write
     const money=n=>n.toLocaleString('en-US',{style:'currency',currency,currencyDisplay:'narrowSymbol'})
     const tokens=s=>s*(model.input+model.output)/3600
     const cost=s=>s*(model.input*inputRate+model.output*outputRate)/3600000000
-    const format=s=>metric==='Signals'?number(s)+' signals':metric==='Cost'?money(cost(s)):metric==='Tokens'?number(tokens(s)):duration(s)
-    const max=Math.max(...bins,1)
+    const peak=Math.max(...bins.map(bin=>bin.length),1)
+    const increment=peak>50?10:peak>10?5:1
+    const max=Math.ceil(peak/increment)*increment
     const stamp=i=>date(start+i*unit,unit<86400)
-    const bar=(s,i)=>'<button type="button" aria-label="'+stamp(i)+' ICT · '+format(s)+'" style="--bar:'+100*s/max+'%"><i></i></button>'
-    const spark=(title,value)=>'<div><span>'+title+'</span><b>'+value+'</b><div class="microBars" aria-hidden="true">'+
-      runtime.map(s=>'<i style="height:'+100*s/clockMax+'%"></i>').join('')+'</div></div>'
+    const bar=(bin,i)=>{
+      const text=stamp(i)+' ICT · '+number(bin.length)+(bin.length===1?' event':' events')
+      return '<button type="button" aria-label="'+text+'" style="--bar:'+100*bin.length/max+'%"><i></i></button>'
+    }
+    const stat=(title,value,sub)=>'<div><span>'+title+'</span><b>'+value+'</b><span>'+sub+'</span></div>'
     const toggle=(name,options,current)=>'<div class="usageOptions">'+options.map(o=>
       '<button type="button" data-'+name+'="'+o+'" aria-pressed="'+(current===o)+'">'+o+'</button>').join('')+'</div>'
     const labels=Array.from(new Set([0,Math.floor(bins.length/2),bins.length-1]))
     const detail=box.querySelector('details')?.open
     const sources=entries.map(e=>{
-      const link=e.order?repo+'/issues/'+e.issue:e.checkpoint?repo+'/issues/9#issuecomment-'+e.checkpoint:repo+'/issues/10'
-      const name=projected?'Projection':e.order|| (e.checkpoint?'Continuations':'Production')
+      const link=e.revision?repo+'/issues/9#issuecomment-7773684458':e.order?repo+'/issues/'+e.issue:e.checkpoint?repo+'/issues/9#issuecomment-'+e.checkpoint:repo+'/issues/10'
+      const name=projected?'Projection':e.revision?e.order+' · '+date(e.start,true):e.order|| (e.checkpoint?'Continuations':'Production')
       return '<tr><td><a href="'+link+'">'+escape(name)+'</a></td><td>'+escape(e.agent||'Shared')+'</td><td>'+duration(e.seconds)+'</td><td>'+number(tokens(e.seconds))+'</td><td>'+money(cost(e.seconds))+'</td></tr>'
     }).join('')
     const names=[...new Set(entries.map(owner))]
@@ -107,8 +96,9 @@ const usageView = (() => {
     const timeline=names.map((agent,index)=>{
       const list=groups[index]
       const pos=t=>100*(t-first)/Math.max(last-first,1)
-      const windows=list.map(e=>'<i title="'+escape(e.order||agent)+' · '+duration(e.seconds)+'" style="left:'+pos(e.start)+'%;width:'+(pos(e.end)-pos(e.start))+'%"></i>').join('')
-      return `<button class="agentUsage" data-agent="${escape(agent)}"><b>${escape(agent)}</b><span class="agentTrack">${windows}</span><span>${duration(minutes[index]*60)}</span><span>${number(counts[index])}</span><strong>${money(cents[index]/100)}</strong></button>`
+      const windows=points.filter(p=>p.agent===agent).map(p=>
+        '<i title="'+p.type+' · '+date(p.time,true)+' ICT" style="left:'+pos(p.time)+'%"></i>').join('')
+      return `<button class="agentUsage" data-agent="${escape(agent)}"><b>${escape(agent)}</b><span class="agentTrack" ${projected?'style="visibility:hidden"':''}>${windows}</span><span>${duration(minutes[index]*60)}</span><span>${number(counts[index])}</span><strong>${money(cents[index]/100)}</strong></button>`
     }).join('')
     const splitCosts=reconcile([model.input*inputRate,model.output*outputRate].map(rate=>rate*seconds/36000000))
     const splitTokens=reconcile([model.input,model.output].map(count=>count*seconds/3600))
@@ -123,14 +113,20 @@ const usageView = (() => {
           <div class="usageHead"><span>Total spend</span>${toggle('currency',['USD','THB'],currency)}</div>
           <div class="usageAmount"><span>≈</span> ${money(cost(seconds))}</div>
           <div class="usageFormula">Astra 6.3 Ultra · ${projected?entries.length+' × ':''}${duration(last-first)} elapsed</div>
-          <div class="usageHead usageControls">${toggle('metric',events.length?['Cost','Tokens','Runtime','Signals']:['Cost','Tokens','Runtime'],metric)}
+          ${projected?'':`<div class="usageHead usageControls"><h3>Activity</h3>
             <select aria-label="Time interval" id="usageStep"><option value="3600">1h</option><option value="86400" ${step===86400?'selected':''}>1d</option></select>
           </div>
           <div class="chartReadout" aria-live="polite"></div>
-          <div class="usageBars" role="group" aria-label="${metric} by interval">${bins.map(bar).join('')}</div>
-          <div class="usageAxis">${labels.map(i=>'<span>'+stamp(i)+'</span>').join('')}</div>
+          <div class="eventPlot">
+            <div class="eventScale"><span>${max}</span><span>0</span></div>
+            <div class="usageBars" role="group" aria-label="Recorded events by interval">${bins.map(bar).join('')}</div>
+          </div>
+          <div class="usageAxis">${labels.map(i=>'<span>'+stamp(i)+'</span>').join('')}</div>`}
         </div>
-        <div class="usageAside">${spark('Total tokens','≈ '+number(tokens(seconds)))}${spark('Agent time',duration(seconds))}</div>
+        <div class="usageAside">
+          ${stat('Total tokens','≈ '+number(tokens(seconds)),number(splitTokens[0])+' in · '+number(splitTokens[1])+' out')}
+          ${stat('Agent time',duration(seconds),projected?'Continuous scenario':number(entries.filter(e=>e.order&&!e.revision).length)+' sheets')}
+        </div>
       </div>
       <div class="usageHead usagePeriod"><span>${date(first,true)} – ${date(last,true)} ICT</span><a href="${repo}/issues/9#issuecomment-7773684458">GitHub</a></div>
       <div class="usageCosts"><h3>Cost breakdown</h3>
@@ -138,13 +134,13 @@ const usageView = (() => {
         ${['Input','Output'].map((name,i)=>
           '<div class="usageLine"><b>'+name+'</b><span>'+number(splitTokens[i])+' tokens</span><strong>'+money(splitCosts[i]/100)+'</strong></div>').join('')}
       </div>
-      <div class="usagePeople"><div class="usageHead"><h3>Parallel activity</h3><span>${events.length?number(events.length)+' GitHub signals':''}</span></div>
-        <div class="agentUsage usageLabels"><span>Maker</span><span>Bangkok</span><span>Time</span><span>Tokens</span><span>Cost</span></div>
+      <div class="usagePeople"><div class="usageHead"><h3>${projected?'Projected usage':'Parallel activity'}</h3><span>${projected?'':number(points.length)+' events'}</span></div>
+        <div class="agentUsage usageLabels"><span>Maker</span><span>${projected?'':'Bangkok'}</span><span>Time</span><span>Tokens</span><span>Cost</span></div>
         ${timeline}
       </div>
       <details ${detail?'open':''}><summary>Details</summary>
         <p>${number(model.input)} input and ${number(model.output)} output tokens per hour at ${money(inputRate)} and ${money(outputRate)} per million. ${currency==='USD'?'Standard API rates.':'THB planning rates.'} Actual billing and token counts are unavailable. <a href="https://developers.openai.com/api/docs/models/gpt-6.3-astra#pricing">Pricing</a></p>
-        <p>${projected?'Assumes the current slots ran continuously from the first signal. This is a scenario.':(view==='Combined'?'Early GitHub spans include gaps. ':'')+'Signed sheet windows exclude reported pauses. Shared time is the unallocated continuation from #9. Charts spread recorded time across each window. Totals use unrounded seconds.'}</p>
+        <p>${projected?'Assumes the current slots ran continuously from the first signal. This is a scenario.':(view==='Combined'?'Early GitHub spans include gaps. ':'')+'Signed sheet windows exclude reported pauses. Shared time is the unallocated balance of #9. Activity counts GitHub reports, sheet and revision starts and endpoints, and the latest continuation checkpoint. Empty bars mean no recorded events. These counts do not measure utilization. Totals use unrounded seconds.'}</p>
         <div class="scroll"><table id="usageOrderReceipts"><thead><tr><th>Work record</th><th>Maker</th><th>Runtime</th><th>Tokens</th><th>Cost</th></tr></thead><tbody>${sources}</tbody></table></div>
       </details>`
     const get=selector=>box.querySelector(selector)
@@ -152,11 +148,12 @@ const usageView = (() => {
     get('#usageScope').onchange=e=>{view=e.target.value;maker='';redraw('#usageScope')}
     box.querySelectorAll('[data-agent]').forEach(b=>b.onclick=()=>{maker=maker?'':b.dataset.agent;redraw('#usageMaker')})
     get('#usageMaker').onchange=e=>{maker=e.target.value;redraw('#usageMaker')}
-    get('#usageStep').onchange=e=>{step=Number(e.target.value);redraw('#usageStep')}
+    if(!projected)get('#usageStep').onchange=e=>{step=Number(e.target.value);redraw('#usageStep')}
     box.querySelectorAll('[data-currency]').forEach(b=>b.onclick=()=>{currency=b.dataset.currency;redraw('[data-currency="'+currency+'"]')})
-    box.querySelectorAll('[data-metric]').forEach(b=>b.onclick=()=>{metric=b.dataset.metric;redraw('[data-metric="'+metric+'"]')})
     const readout=get('.chartReadout')
-    const reset=()=>{readout.textContent=metric+' · '+(unit===86400?'Daily':unit/3600+'h')+' · ICT'}
+    const types=['Report','Sheet','Revision','Checkpoint'].map(type=>[type,points.filter(p=>p.type===type).length])
+    const reset=()=>{if(readout)readout.textContent=types.filter(([,count])=>count).map(([type,count])=>
+      number(count)+' '+(type==='Sheet'?'sheet events':type==='Revision'?'revision events':type==='Report'?'reports':'checkpoint')).join(' · ')||'No events'}
     reset()
     box.querySelectorAll('.usageBars button').forEach(b=>{
       b.onfocus=b.onmouseenter=b.onclick=()=>{readout.textContent=b.getAttribute('aria-label')}
@@ -164,7 +161,7 @@ const usageView = (() => {
     })
     get('#usageExport').onclick=()=>{
       const csv=[['Source','Maker','Start UTC','End UTC','Seconds','Modeled input','Modeled output','Modeled '+currency],
-        ...entries.map(e=>[projected?'Projection':e.order||(e.checkpoint?'Continuations':'Production'),e.agent||'Shared',
+        ...entries.map(e=>[projected?'Projection':e.revision?e.order+' revision':e.order||(e.checkpoint?'Continuations':'Production'),e.agent||'Shared',
           new Date(e.start*1000).toISOString(),new Date(e.end*1000).toISOString(),e.seconds,
           e.seconds*model.input/3600,e.seconds*model.output/3600,cost(e.seconds)])]
       const a=document.createElement('a')

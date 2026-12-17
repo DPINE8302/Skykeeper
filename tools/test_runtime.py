@@ -64,3 +64,13 @@ class Usage(unittest.TestCase):
         self.assertEqual(history['tokens'], 27072500)
         self.assertEqual(history['usd'], 389.84)
         self.assertEqual(history['thb'], 24365.25)
+
+    def test_revision_balance(self):
+        from runtime import revisions
+        frozen = [dict(order='ST-01',issue=593,end=1797480318)]
+        windows = list(revisions(frozen,1797512700,23256))
+        self.assertTrue(windows)
+        self.assertTrue(all(w['revision'] and w['issue']==593 for w in windows))
+        self.assertTrue(all(x['end']<=y['start'] for x,y in zip(windows,windows[1:])))
+        self.assertEqual(list(revisions(frozen,1797512700,1)),[])
+        self.assertEqual(list(revisions(frozen,1797480318,23256)),[])

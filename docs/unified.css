@@ -184,7 +184,6 @@ html[data-theme] body{font-family:"LINE Seed Sans TH",-apple-system,BlinkMacSyst
 html[data-theme] body :is(button,input,textarea,select),html[data-theme] nav a.wordmark:first-child{font-family:inherit}
 html[data-theme] nav a.wordmark:first-child,main #atlas h1,main>section>h2{font-weight:800;letter-spacing:-.035em;line-height:1.18}
 #alise :is(h1,h2,h3),main h3{letter-spacing:-.025em;line-height:1.23}
-.runStats b,#runForecast b{letter-spacing:-.025em}
 html[data-theme] :is(#primary,#sections) a{font-weight:400}
 #shiftEvidence:not([hidden]){display:grid;gap:6px;padding:14px 0;margin-bottom:18px;border-block:1px solid var(--edge);font-size:14px;line-height:1.45;overflow-wrap:anywhere}
 #shiftEvidence .hubLine{flex-wrap:wrap;gap:6px 14px}

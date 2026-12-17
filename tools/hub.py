@@ -60,8 +60,7 @@ def snapshot():
                 rows[n]['events'].append(dict(author=c['user']['login'],time=c['created_at'],
                                          text=c['body'] or '',id=c['id']))
         stamp=datetime.datetime.now(datetime.timezone.utc).isoformat()
-        progress=summarize(rows,metrics.result(),stamp)
-        progress['studio']=studio
+        progress=summarize(rows,metrics.result(),stamp,studio)
         return dict(rows=rows,reviews=metrics.result(),progress=progress,
                     branches={b['name']:b['commit']['sha'][:8] for b in branches.result() if b['name'].startswith('work/SK-')},
                     time=stamp)

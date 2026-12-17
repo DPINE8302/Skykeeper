@@ -124,45 +124,6 @@
 #renderZoom::backdrop{background:#000b}
 #renderZoom img{width:100%;max-height:65vh;object-fit:contain}
 .finalReview{background:var(--tile);padding:16px;border-radius:14px;margin:16px 0}.finalReview summary{cursor:pointer;font-weight:600}
-.runFields input{display:block;width:100%;padding:12px;border:1px solid var(--edge);border-radius:10px;font:inherit;font-size:16px;color:var(--text);background:var(--surf)}
-.runFields input:invalid{border-color:#d95448}
-#alise.usageMode :is(#hubCounts,#hubNote){display:none}
-#usageDesk{font-variant-numeric:tabular-nums;overflow-wrap:anywhere;--blue:#4286f5;--mint:#35bda4;container-type:inline-size}
-#usageDesk .hubLine{margin:0}
-#usageDesk h3,#usageDesk summary{font-size:17px;letter-spacing:-.025em;font-weight:600;margin:0}
-#usageDesk small,.runFields label,.runSub,#runForecast span{color:var(--dim);font-size:13px}
-.runSub{margin:6px 0 22px}
-.simPill{border-radius:20px;background:var(--soft);color:var(--g);padding:6px 12px;font-size:13px;font-weight:600}
-.runStats,.runFields,.runPair{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-.runStats{padding:18px 0;border-block:1px solid var(--edge)}
-.runStats b,#runForecast b{display:block;font-size:clamp(20px,3.2cqw,32px);letter-spacing:-.045em;line-height:1.4}
-.runPair{grid-template-columns:1fr 1fr}
-.runPanel{border:1px solid var(--edge);border-radius:21px;padding:clamp(14px,2.4cqw,24px);margin-top:16px;min-width:0;background:var(--surf)}
-.runBars{display:flex;height:88px;gap:4px;margin:14px 0 6px;background:repeating-linear-gradient(to top,var(--edge) 0 1px,transparent 1px 33%)}
-#alise .runBars button{flex:1;display:flex;align-items:end;border:0;background:transparent;padding:0;min-width:0}
-.runBars i{height:max(2px,var(--height));width:100%;background:var(--blue);border-radius:4px 4px 0 0}
-.runBars button:is(:hover,:focus) i{background:var(--mint)}
-.runSplit{--diameter:clamp(88px,13cqw,120px);display:grid;grid-template-columns:var(--diameter) minmax(0,1fr);align-items:center;gap:6%;margin-top:15px}
-.runSplit svg.runRing{display:block;width:var(--diameter);height:var(--diameter);flex:none;color:var(--text);-webkit-text-size-adjust:100%}
-.splitLine{display:flex;align-items:center;justify-content:space-between;font-size:14px;padding:6px 0;gap:4px}
-.splitLine b:before{content:'';display:inline-block;background:var(--blue);width:8px;height:8px;border-radius:50%;margin-right:6px}
-.splitLine+.splitLine b:before{background:var(--mint)}
-.splitLine small{display:block}
-.runRow{display:grid;grid-template-columns:56px 1fr 68px 126px 92px;text-align:right;gap:12px;align-items:center;font-size:14px;padding:15px 0;border-bottom:1px solid var(--edge)}
-.runRow strong:first-child{text-align:left}
-.runRow:last-child{border:0;padding-bottom:0}
-.runRow span{color:var(--dim)}
-.runTrack{height:12px;position:relative;background:var(--tile);border-radius:8px}
-.runTrack i,.runTrack em{height:100%;position:absolute;background:var(--soft);border-radius:8px}
-.runTrack em{width:3px;background:var(--blue);transform:translateX(-50%)}
-.runToggle{display:flex;padding:3px;background:var(--tile);border-radius:12px}
-#alise .runToggle button{border:none;background:transparent;color:var(--dim);padding:7px 13px;font-size:14px;border-radius:9px}
-#alise .runToggle [aria-pressed=true]{background:var(--surf);color:var(--text);box-shadow:0 1px 5px #0002}
-#runForecast{margin-top:12px}
-.runFields{grid-template-columns:repeat(auto-fit,minmax(145px,1fr));margin:16px 0}
-@container(max-width:740px){.runPair{grid-template-columns:1fr;gap:0}.runStats{grid-template-columns:1fr 1fr}.runSplit{--diameter:clamp(84px,25cqw,120px)}.runRow{grid-template-columns:1fr auto auto;gap:8px;font-size:13px}.runTrack{grid-row:2;grid-column:1/-1}.runRow span:nth-child(4){grid-column:1/3;grid-row:3;text-align:left;font-size:12px}.runRow strong:last-child{grid-column:3;grid-row:1}}
-
-@container(max-width:325px){.runSplit{grid-template-columns:1fr;justify-items:center;gap:10px}.runSplit>div:last-child{width:100%}}
 #alise .hubOverviewNav :is(h3,#hubCrew){display:none}
 #hubChannels summary{padding:11px 13px;color:var(--dim);font:inherit;font-size:14px;letter-spacing:0;text-transform:none}
 #nextBrief .sheetReference{display:block;margin-top:14px}
@@ -170,3 +131,63 @@
 #nextBrief .sheetSubjects{padding-left:22px}
 #sheetDownloads{margin-top:15px;border-top:1px solid var(--edge)}
 #alise .hubCards button[data-sheet] img{object-position:center top}
+
+#alise.usageMode :is(#hubCounts,#hubNote){display:none}
+#usageDesk{--teal:#10a37f;--pale:#82d7c3;container-type:inline-size;font-variant-numeric:tabular-nums;font-size:15px}
+#usageDesk :is(h2,h3){margin:0 auto 0 0;color:var(--text)}
+#usageDesk h3,#usageDesk summary{font-size:18px;letter-spacing:-.02em;font-weight:700}
+.usageHead,.usageOptions,.usageLine,.usageAxis,.usageBars,.microBars,.usageSplit{display:flex;align-items:center}
+.usageHead,.usageAxis{justify-content:space-between;gap:10px}
+.usageHead{flex-wrap:wrap}
+#alise #usageDesk :is(button,select){font-size:14px;min-height:34px;border-radius:9px;padding:5px 12px;background:var(--surf);color:var(--text);border:1px solid var(--edge)}
+#alise #usageDesk select{padding-right:6px;max-width:100%;width:auto}
+#usageExport svg{margin-left:4px;vertical-align:middle}
+#alise #usageDesk #usageExport:hover{background:var(--tile)}
+.usageSummary{display:grid;grid-template-columns:minmax(0,2.5fr) minmax(0,1fr);margin-top:28px}
+.usageMain{padding-right:28px}
+.usageAmount{font-size:clamp(34px,5.5cqw,54px);line-height:1.2;font-weight:700;letter-spacing:-.045em}
+.usageAmount span{color:var(--dim);font-weight:400;font-size:.72em;vertical-align:8%}
+.usageOptions{padding:3px;background:var(--tile);border-radius:10px}
+#alise #usageDesk .usageOptions button{padding:4px 10px;border:0;border-radius:8px;background:none;color:var(--dim);min-height:28px;font-size:13px}
+#alise #usageDesk .usageOptions button[aria-pressed=true]{background:var(--surf);color:var(--text);box-shadow:0 1px 4px #0001;font-weight:700}
+.usageControls{margin:20px 0 10px}
+.chartReadout,.usageAxis,.usagePeriod,.usageLine span,#usageDesk details p{color:var(--dim);font-size:13px}
+.usageBars,.microBars{align-items:end;gap:clamp(1px,.32cqw,5px)}
+.usageBars{height:168px;background:repeating-linear-gradient(to top,var(--edge) 0 1px,transparent 1px 25%);margin:6px 0}
+#alise #usageDesk .usageBars button{display:flex;align-items:end;padding:0;min-width:0;flex:1;height:100%;border:0;background:transparent;border-radius:0}
+.usageBars i,.microBars i{display:block;width:100%;background:var(--teal);border-radius:3px 3px 0 0}
+.usageBars i{height:var(--bar)}
+#alise #usageDesk .usageBars button:is(:hover,:focus-visible){background:var(--tile)}
+.usageBars button:is(:hover,:focus-visible) i{background:#08795e}
+.usageAside{padding-left:28px;display:grid;grid-template-rows:1fr 1fr;border-left:1px solid var(--edge)}
+.usageAside>div+div{border-top:1px solid var(--edge);padding-top:25px}
+.usageAside b{display:block;font-size:clamp(17px,2.8cqw,29px);letter-spacing:-.035em}
+.microBars{height:70px;margin-top:15px;gap:2px}
+.microBars i{flex:1}
+.usageAside>div+div i{background:#7197eb}
+.usagePeriod{margin:15px 0 24px}
+.usageCosts,#usageDesk details{border-top:1px solid var(--edge);padding:22px 0}
+.usageSplit{height:10px;border-radius:10px;overflow:hidden;background:var(--pale);margin:14px 0}
+.usageSplit i{height:100%;background:var(--teal)}
+.usageLine{gap:14px;padding:6px 0}
+.usageLine b{min-width:82px}
+.usageLine b:before{content:'';display:inline-block;width:10px;height:10px;background:var(--teal);border-radius:3px;margin-right:9px}
+.usageLine+.usageLine b:before{background:var(--pale)}
+.usageLine strong{margin-left:auto}
+#usageDesk summary{color:var(--text);text-transform:none}
+#usageDesk table td{white-space:nowrap}
+@container(max-width:740px){
+  .usageSummary{grid-template-columns:1fr;margin-top:18px}
+  .usageMain{padding:0}
+  .usageAside{grid-template-columns:1fr 1fr;grid-template-rows:auto;border-left:0;padding:0;gap:14px;margin-top:24px}
+  .usageAside>div+div{border:0;padding:0}
+  .microBars{height:42px;gap:1px}
+  .usageBars{height:135px}
+  .usageAxis span:nth-child(2):not(:last-child){display:none}
+  .usageLine{gap:4px;font-size:14px}
+  .usageLine span{font-size:12px}
+  .usageLine b{min-width:68px}
+  .usageHead{gap:5px}
+  #alise #usageDesk :is(button,select){font-size:13px;padding:4px 8px}
+  #alise #usageDesk .usageOptions button{padding:4px 7px}
+}

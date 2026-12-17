@@ -73,6 +73,16 @@ def combined(progress, rows):
         if known >= base - 18 and total > known:
             entries.append(dict(start=max((w['end'] for w in frozen), default=end),
                                 end=end, seconds=total-known, checkpoint=NOTE))
+    # The director's continuous run includes the intervals between reports.
+    # Receipts describe work inside this run, never an additional charge.
+    receipts = entries
+    slots = studio['register'].get('maxParallel')
+    continuous = slots == 6 and len(progress['lanes']) == slots and bool(earlier)
+    if continuous:
+        first = min(row['start'] for row in earlier)
+        through = progress['asOf']
+        entries = [dict(agent=lane['agent'], start=first, end=through, seconds=through-first)
+                   for lane in progress['lanes']]
     seconds = sum(w['seconds'] for w in entries)
     hours = Decimal(seconds) / 3600
     model = dict(input=120000, output=30000, read=500, write=2500,
@@ -81,4 +91,5 @@ def combined(progress, rows):
         rate = (model['input'] * model[read] + model['output'] * model[write])
         model[suffix] = float((hours * rate / 1000000).quantize(Decimal('.01'), rounding=ROUND_HALF_UP))
     return dict(model, hours=float(hours), seconds=seconds, entries=entries,
+                receipts=receipts, slots=slots if continuous else None,
                 tokens=round(hours * (model['input'] + model['output'])))

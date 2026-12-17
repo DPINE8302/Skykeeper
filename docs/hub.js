@@ -349,6 +349,45 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
      seconds>=60?Math.floor(seconds/60)+'m '+seconds%60+'s':seconds+'s'
  }
  const runtimeNote=repo+'/issues/9#issuecomment-7773684458'
+
+ let checkpointRecord=null,checkpointRequestedAt=0,checkpointRequest=null
+ const checkpointEndpoint='https://api.github.com/repos/DPINE8302/Skykeeper/issues/comments/7773684458'
+ function parseStudioCheckpoint(payload){
+   if(payload?.id!==7773684458||typeof payload.body!=='string')return null
+   const stamp=payload.body.match(/^\*\*(\d{4}-\d{2}-\d{2} \d{2}:\d{2} ICT) \(\d{2}:\d{2} UTC\)\*\*/m)?.[1]
+   const elapsed=payload.body.match(/\*\*(\d{1,5}\.\d{2}) hours combined\*\*/)?.[1]
+   const cost=payload.body.match(/\*\*\$(\d{1,7}\.\d{2})–\$(\d{1,7}\.\d{2})\*\*/)?.slice(1)
+   if(!stamp||!elapsed||!cost||Number(cost[0])>Number(cost[1]))return null
+   const time=Date.parse(stamp.slice(0,16).replace(' ','T')+':00+07:00')
+   if(!Number.isFinite(time)||time>Date.now()+600000)return null
+   if(Math.abs(Number(elapsed)*2.16-Number(cost[0]))>.03||Math.abs(Number(elapsed)*3.72-Number(cost[1]))>.03)return null
+   return {stamp,elapsed,cost,time}
+ }
+ function showStudioCheckpoint(){
+   if(!$('usageCurrentCheckpoint'))return
+   const update=()=>{
+     const card=$('usageCurrentCheckpoint')
+     if(!card)return
+     const record=checkpointRecord
+     const stale=record&&Date.now()-record.time>2700000?'Last verified (older than 45 min) · ':''
+     card.textContent=record
+       ? stale+record.stamp+' · '+record.elapsed+' recorded sheet-hours · $'+record.cost[0]+'–$'+record.cost[1]+' modeled API-equivalent (not billed).'
+       : 'Open the GitHub record for the latest verified checkpoint; the published per-order snapshot is below.'
+   }
+   update()
+   if(checkpointRequest||Date.now()-checkpointRequestedAt<(checkpointRecord?300000:60000))return
+   checkpointRequestedAt=Date.now()
+   checkpointRequest=fetch(checkpointEndpoint,{credentials:'omit',cache:'no-store'})
+     .then(r=>r.ok?r.json():null)
+     .then(payload=>{const record=parseStudioCheckpoint(payload);if(record&&(!checkpointRecord||record.time>=checkpointRecord.time))checkpointRecord=record})
+     .catch(()=>{})
+     .finally(()=>{checkpointRequest=null;update()})
+ }
+ function currentCheckpointPanel(){
+   return '<section class="runPanel" aria-label="Latest verified production checkpoint"><div class="hubLine"><h3>Latest verified production checkpoint</h3><a href="'+runtimeNote+'">GitHub record ↗</a></div>'+
+     '<p class="hubFine" id="usageCurrentCheckpoint">Open the GitHub record for the latest verified checkpoint.</p>'+
+     '<p class="hubFine">Includes verified continuation windows. The per-order rows below show the published historical snapshot. Estimates are not actual API usage or a bill.</p></section>'
+ }
  const standardRateSource='https://developers.openai.com/api/docs/models/gpt-6.3-astra#pricing'
  const receiptNumber=(value,decimal=false)=>{
    if(decimal&&typeof value==='string'&&/^\d+(?:\.\d+)?$/.test(value))value=Number(value)
@@ -420,8 +459,8 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
  function simulate(){
    const box=$('usageDesk'),s=progress?.simulation
    const opened=$('usageTHBSimulator')?.open||false
-   const overview='<div class="hubLine"><h2>Runtime &amp; cost</h2></div>'+reportedUsage()
-   if(!s){box.innerHTML=overview+'<p class="hubFine">The separate THB simulator is unavailable in this snapshot.</p>';return}
+   const overview='<div class="hubLine"><h2>Runtime &amp; cost</h2></div>'+currentCheckpointPanel()+reportedUsage()
+   if(!s){box.innerHTML=overview+'<p class="hubFine">The separate THB simulator is unavailable in this snapshot.</p>';showStudioCheckpoint();return}
    const fields={input:'Input tokens / agent-hour',output:'Output tokens / agent-hour',read:'฿ / million input tokens',write:'฿ / million output tokens',hours:'Projected wall hours'}
    const defaults={...s,hours:8}
    const rows=[...progress.lanes,...(progress.retired||[]).map(l=>({...l,agent:l.agent+" (past)"}))].map(l=>({...l,h:(l.lastSignal-l.firstSignal)/3600}))
@@ -447,6 +486,7 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
    <p>Time spans the first and latest GitHub signals for each maker, including gaps. Estimated tokens equal combined agent hours × tokens per hour. Prices are fictional.</p>
    <div class=runFields>${Object.entries(fields).map(([k,label])=>`<label>${label}<input type=number min=0 max="${k==='hours'?8760:1e9}" step=any data-rate="${k}" value="${val(k)}" required></label>`).join('')}</div>
    <button id=runReset>Reset rates & shift</button></details></details>`
+   showStudioCheckpoint()
    function draw(){
      const input=val('input'),output=val('output'),rate=(input*val('read')+output*val('write'))/1e6
      const h=s.hours,f=6*val('hours'),cost=h*rate,share=cost?100*h*input*val('read')/1e6/cost:0

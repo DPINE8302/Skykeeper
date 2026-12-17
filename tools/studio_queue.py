@@ -75,7 +75,11 @@ def receipt(body):
             values["estimatedUSD"] = str(cost)
     started, through = (utc(field(body, label)) for label in TIME_FIELDS)
     if started and through and started <= through:
-        values["elapsedSeconds"] = int((through - started).total_seconds())
+        gross = int((through - started).total_seconds())
+        pause_text = field(body, "Paused production seconds")
+        paused = number(body, "Paused production seconds", COUNT_PATTERN) if pause_text else 0
+        # An explicit, malformed or impossible hold makes elapsed unknown; never silently count it.
+        values["elapsedSeconds"] = gross - int(paused) if paused is not None and paused <= gross else None
     else:
         values["elapsedSeconds"] = None
     renders = number(body, "Renders delivered", r"[0-9]{1,6}")

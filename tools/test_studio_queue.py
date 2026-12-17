@@ -74,6 +74,14 @@ class StudioQueueTests(unittest.TestCase):
         self.assertEqual(totals["estimatedUSD"], "3.35")
         self.assertEqual(totals["costUSD"], "0.13")
 
+    def test_explicit_production_hold_is_not_counted_as_elapsed(self):
+        body = ("Work started UTC: 2026-12-17T01:00:00Z\n"
+                "Reported through UTC: 2026-12-17T02:00:00Z\n")
+        self.assertEqual(receipt(body)["elapsedSeconds"], 3600)
+        self.assertEqual(receipt(body + "Paused production seconds: 1800\n")["elapsedSeconds"], 1800)
+        self.assertIsNone(receipt(body + "Paused production seconds: 3601\n")["elapsedSeconds"])
+        self.assertIsNone(receipt(body + "Paused production seconds: Unknown\n")["elapsedSeconds"])
+
     def test_incomplete_rates_and_invalid_timestamp_are_unknown(self):
         s = receipt("Input tokens: 100\nOutput tokens: 30\n"
                     "Input USD per million: 3\nReported through UTC: 2026-02-30T12:00:00Z\n"

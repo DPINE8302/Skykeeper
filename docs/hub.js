@@ -313,28 +313,80 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
    return seconds>=3600?Math.floor(seconds/3600)+'h '+Math.floor(seconds%3600/60)+'m':
      seconds>=60?Math.floor(seconds/60)+'m '+seconds%60+'s':seconds+'s'
  }
+ const runtimeNote=repo+'/issues/9#issuecomment-7773684458'
+ const standardRateSource='https://developers.openai.com/api/docs/models/gpt-6.3-astra#pricing'
+ const receiptNumber=(value,decimal=false)=>{
+   if(decimal&&typeof value==='string'&&/^\d+(?:\.\d+)?$/.test(value))value=Number(value)
+   return typeof value==='number'&&Number.isFinite(value)&&value>=0&&(decimal||Number.isSafeInteger(value))?value:null
+ }
+ function officialRuntimeRows(state){
+   const official=new Set((state?.register?.orders||[]).map(o=>o.key).filter(key=>/^ST-\d{2}$/.test(key)))
+   const started=new Set(['In progress','Cloud verified','Handed off'])
+   const rows=Object.entries(state?.orders||{}).filter(([key,r])=>
+     official.has(key)&&started.has(r?.state)&&Number.isSafeInteger(r.issue)&&r.issue>0&&r.telemetry)
+   const shares=new Map()
+   for(const [,r] of rows)shares.set(r.issue,(shares.get(r.issue)||0)+1)
+   return rows.filter(([,r])=>shares.get(r.issue)===1).sort(([a],[b])=>a.localeCompare(b))
+ }
+ function runtimeStamp(state){
+   const iso=state?.updated||(progress?.asOf?new Date(progress.asOf*1000):null)
+   if(!iso)return 'Snapshot timestamp unknown'
+   const date=new Date(iso)
+   return Number.isFinite(date.valueOf())?'Updated '+date.toLocaleString('en-GB',{
+     timeZone:'Asia/Bangkok',year:'numeric',month:'short',day:'numeric',hour:'2-digit',minute:'2-digit',hourCycle:'h23'
+   })+' Bangkok':'Snapshot timestamp unknown'
+ }
  function reportedUsage(){
-   const state=studio(), u=state?.usage
-   if(!u)return '<p>Waiting for sheet telemetry.</p>'
-   const known=(key,format)=>u.coverage?.[key]?`${format(u[key])} (${u.coverage[key]}/${u.ordersReported} orders)`:'Unknown'
-   const rows=Object.entries(state.orders).filter(([,r])=>r.telemetry).sort(([a],[b])=>a.localeCompare(b))
-   return `<p class=hubFine>${u.renders} delivered renders · ${u.handedOff} handed-off sheets${state.storage?' · '+state.storage.freeGB+' GB free reported':''}</p>
-   <p>Agent time ${known('agentSeconds',durationSeconds)} · Input tokens ${known('inputTokens',whole)} · Output tokens ${known('outputTokens',whole)}<br>
-   Estimated API cost ${known('estimatedUSD',usd)} · Provider-reported cost ${known('costUSD',usd)}</p>
-   <div class=scroll><table><thead><tr><th>Order</th><th>Maker</th><th>Elapsed</th><th>Agent time</th><th>Calls / responses / errors</th><th>Tokens in / out</th><th>API estimate</th><th>Reported cost</th></tr></thead>
-   <tbody>${rows.map(([key,r])=>{
+   const state=studio(),rows=officialRuntimeRows(state)
+   const get=(t,k)=>receiptNumber(t[k],k.endsWith('USD'))
+   const coverage=k=>{
+     const values=rows.map(([,r])=>get(r.telemetry,k)).filter(v=>v!==null)
+     return {count:values.length,value:values.length?values.reduce((a,v)=>a+v,0):null}
+   }
+   const elapsed=coverage('elapsedSeconds'),timed=elapsed.count
+   const hours=timed?elapsed.value/3600:null
+   const hr=x=>x.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})
+   const dollars=x=>'$'+hr(x)
+   const assumedInput=120000,assumedOutput=30000
+   const rate=(read,write)=>(assumedInput*read+assumedOutput*write)/1000000
+   const short=rate(8,40),long=rate(16,60)
+   const metrics=[
+     ['Sheet-window elapsed','elapsedSeconds',v=>hr(v/3600)+' h'],
+     ['API calls','apiCalls',whole],['API responses','apiResponses',whole],['API errors','apiErrors',whole],
+     ['Input tokens','inputTokens',whole],['Output tokens','outputTokens',whole],
+     ['Reported agent working time','agentSeconds',durationSeconds],['Reported bill (USD)','costUSD',usd]
+   ]
+   return '<section id="usageObserved" class="runPanel" aria-label="Observed runtime and API usage">'+
+   '<div class="hubLine"><h3>Observed · official studio sheets</h3><small>'+runtimeStamp(state)+'</small></div>'+
+   '<div class=runStats>'+metrics.map(([label,key,format])=>{
+     const x=coverage(key)
+     return '<div data-usage-field="'+key+'"><small>'+label+'</small><b>'+(x.value===null?'Unknown':format(x.value))+
+     '</b><small>'+x.count+'/'+rows.length+' started sheets reporting</small></div>'
+   }).join('')+'</div>'+
+   '<p class=hubFine>Confirmed, non-duplicate sheet windows only. Their elapsed time includes waits and can overlap; it is not wall-clock time, provider-active compute or a bill. GitHub reports are not provider API calls.</p></section>'+
+   '<section id="usageUSDModel" class="runPanel" aria-label="Modeled Standard API cost in USD">'+
+   '<div class=hubLine><h3>Modeled Standard API cost · USD</h3><span class=simPill>Not billed</span></div>'+
+   '<p><strong data-usage-usd-range>'+(hours===null?'Unknown · no confirmed timed windows':dollars(hours*short)+'–'+dollars(hours*long))+
+   '</strong> · '+timed+' timed window'+(timed===1?'':'s')+' · '+dollars(short)+'–'+dollars(long)+'/sheet-hour</p>'+
+   '<p class=hubFine>Assumes 120,000 uncached input and 30,000 output tokens per sheet-hour. Standard rates checked 16 Dec 2026: short $8/$40 per million; modeled all-long $16/$60 for requests over 272,000 input tokens. This is a scenario, not usage or billing. Excludes cache, tools, storage, image APIs, Fast, taxes and discounts.</p>'+
+   '<p class=hubFine><a href="'+runtimeNote+'">Runtime method and verified checkpoint ↗</a> · <a href="'+standardRateSource+'">Standard pricing ↗</a></p></section>'+
+   (rows.length?'<section class=runPanel><h3>Per-order receipts</h3><div class=scroll><table id=usageOrderReceipts><thead><tr>'+
+   '<th>Order</th><th>Maker</th><th>Elapsed</th><th>Agent time</th><th>Calls / responses / errors</th><th>Tokens in / out</th><th>API estimate</th><th>Reported cost</th>'+
+   '</tr></thead><tbody>'+rows.map(([key,r])=>{
      const t=r.telemetry
-     return `<tr><td><a href="${repo}/issues/${r.issue}">${esc(key)} ↗</a></td><td>${esc(r.owner||'—')}</td>
-     <td>${durationSeconds(t.elapsedSeconds)}</td><td>${durationSeconds(t.agentSeconds)}</td>
-     <td>${whole(t.apiCalls)} / ${whole(t.apiResponses)} / ${whole(t.apiErrors)}</td>
-     <td>${whole(t.inputTokens)} / ${whole(t.outputTokens)}</td>
-     <td>${usd(t.estimatedUSD)}</td><td>${usd(t.costUSD)}</td></tr>`
-   }).join('')}</tbody></table></div>
-   <p class=hubFine>Dash means unreported. Elapsed uses the reported start and checkpoint timestamps. Estimates use the order’s reported rates or estimate. <a href="${repo}/blob/main/coordination/STUDIO-SHEETS.md#art-gate-and-metering">Reporting fields ↗</a></p>`
+     return '<tr><td><a href="'+repo+'/issues/'+r.issue+'">'+esc(key)+' ↗</a></td><td>'+esc(r.owner||'Unknown')+
+     '</td><td>'+durationSeconds(get(t,'elapsedSeconds'))+'</td><td>'+durationSeconds(get(t,'agentSeconds'))+
+     '</td><td>'+['apiCalls','apiResponses','apiErrors'].map(k=>whole(get(t,k))).join(' / ')+
+     '</td><td>'+['inputTokens','outputTokens'].map(k=>whole(get(t,k))).join(' / ')+
+     '</td><td>'+usd(get(t,'estimatedUSD'))+'</td><td>'+usd(get(t,'costUSD'))+'</td></tr>'
+   }).join('')+'</tbody></table></div><p class=hubFine>Dash means unreported. A reported zero is shown as zero. '+
+   '<a href="'+repo+'/blob/main/coordination/STUDIO-SHEETS.md#art-gate-and-metering">Reporting fields ↗</a></p></section>':'<p class=hubFine>No confirmed per-order receipts in this snapshot.</p>')
  }
  function simulate(){
    const box=$('usageDesk'),s=progress?.simulation
-   if(!s){box.textContent='Waiting for a GitHub runtime snapshot…';return}
+   const opened=$('usageTHBSimulator')?.open||false
+   const overview='<div class="hubLine"><h2>Runtime &amp; cost</h2></div>'+reportedUsage()
+   if(!s){box.innerHTML=overview+'<p class="hubFine">The separate THB simulator is unavailable in this snapshot.</p>';return}
    const fields={input:'Input tokens / agent-hour',output:'Output tokens / agent-hour',read:'฿ / million input tokens',write:'฿ / million output tokens',hours:'Projected wall hours'}
    const defaults={...s,hours:8}
    const rows=[...progress.lanes,...(progress.retired||[]).map(l=>({...l,agent:l.agent+" (past)"}))].map(l=>({...l,h:(l.lastSignal-l.firstSignal)/3600}))
@@ -349,9 +401,7 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
    const pos=t=>span?100*(t-start)/(span*3600):0
    signals.forEach(t=>bins[Math.min(15,Math.floor(pos(t)*.16))]++)
    const clock=t=>stamp(t).slice(-5)
-   box.innerHTML=`<div class=hubLine><h2>Runtime & cost</h2></div>
-   ${reportedUsage()}
-   <details class=runPanel><summary>Runtime estimates · THB</summary>
+   box.innerHTML=overview+`<details class=runPanel id=usageTHBSimulator ${opened?'open':''}><summary>Hypothetical THB simulator</summary>
    <div class=runSub>Astra 6.3 Ultra · Six agents · ${stamp(progress.asOf)} Bangkok</div>
    <div id=runTotals></div>
    <section class=runPanel><div class=hubLine><h3>Parallel activity</h3><small>Bangkok · ${starts.length?clock(start)+' – '+clock(end):'—'}</small></div>

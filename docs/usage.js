@@ -1,6 +1,8 @@
 // Both the Pages export and the loopback hub supply the same cumulative ledger.
 const usageView = (() => {
-  let view = 'Combined', currency = 'USD', step = 3600, maker = ''
+  const params = new URLSearchParams(location.search)
+  let view = ({continuous:'6-agent projection',studio:'Studio sheets'})[params.get('scope')] || 'Combined'
+  let currency = params.get('currency') === 'USD' ? 'USD' : 'THB', step = 3600, maker = ''
   const number = n => Math.round(n).toLocaleString('en-US')
   const duration = s => {
     const minutes = Math.round(s/60)
@@ -69,6 +71,23 @@ const usageView = (() => {
     const money=n=>n.toLocaleString('en-US',{style:'currency',currency,currencyDisplay:'narrowSymbol'})
     const tokens=s=>s*(model.input+model.output)/3600
     const cost=s=>s*(model.input*inputRate+model.output*outputRate)/3600000000
+    // A span's endpoints describe calendar coverage. Only its seconds enter the model.
+    const span=(a,b)=>date(a,true)+' – '+date(b,true)+' ICT'
+    const rate=money(cost(3600))+'/h'
+    const basis=currency==='THB'?'THB planning':'USD Standard'
+    const phases=projected?[]:[
+      ['GitHub spans',entries.filter(e=>!e.order&&!e.checkpoint)],
+      ['Studio sheets',entries.filter(e=>e.order&&!e.revision)],
+      ['Continuations',entries.filter(e=>e.revision||e.checkpoint)]
+    ].filter(([,rows])=>rows.length)
+    const phaseTotals=phases.map(([,rows])=>rows.reduce((total,e)=>total+e.seconds,0))
+    const phaseMinutes=reconcile(phaseTotals.map(t=>t/60))
+    const phaseCosts=reconcile(phaseTotals.map(t=>cost(t)*100))
+    const coverage=phases.map(([name,rows],i)=>{
+      const from=Math.min(...rows.map(e=>e.start)),to=Math.max(...rows.map(e=>e.end))
+      return `<div class="usagePhase"><div><b>${name}</b><small>${span(from,to)}</small></div>
+        <span>${duration(phaseMinutes[i]*60)}</span><strong>${money(phaseCosts[i]/100)}</strong></div>`
+    }).join('')
     const peak=Math.max(...bins.map(bin=>bin.length),1)
     const increment=peak>50?10:peak>10?5:1
     const max=Math.ceil(peak/increment)*increment
@@ -108,11 +127,13 @@ const usageView = (() => {
         <select aria-label="Filter by maker" id="usageMaker"><option value="">All makers</option>${agents.map(a=>'<option '+(maker===a?'selected':'')+'>'+escape(a)+'</option>').join('')}</select>
         <button id="usageExport">Export <svg aria-hidden="true" height="15" width="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 1v9m-4-4 4 4 4-4M2 10v4h12v-4"/></svg></button>
       </div>
+      <div class="usageHead usagePeriod"><span>${span(first,last)}</span><a href="${repo}/issues/9#issuecomment-7773684458">GitHub</a></div>
       <div class="usageSummary">
         <div class="usageMain">
-          <div class="usageHead"><span>Total spend</span>${toggle('currency',['USD','THB'],currency)}</div>
+          <div class="usageHead"><span>${projected?'Continuous projection':'Modeled cost'}</span>${toggle('currency',['THB','USD'],currency)}</div>
           <div class="usageAmount"><span>≈</span> ${money(cost(seconds))}</div>
-          <div class="usageFormula">Astra 6.3 Ultra · ${projected?entries.length+' × ':''}${duration(last-first)} elapsed</div>
+          <div class="usageFormula">${projected?entries.length+' × '+duration(last-first)+' nonstop':duration(seconds)+' combined'} × ${rate}</div>
+          <div class="usageFormula">Astra 6.3 Ultra · ${basis} rates</div>
           ${projected?'':`<div class="usageHead usageControls"><h3>Activity</h3>
             <select aria-label="Time interval" id="usageStep"><option value="3600">1h</option><option value="86400" ${step===86400?'selected':''}>1d</option></select>
           </div>
@@ -125,10 +146,10 @@ const usageView = (() => {
         </div>
         <div class="usageAside">
           ${stat('Total tokens','≈ '+number(tokens(seconds)),number(splitTokens[0])+' in · '+number(splitTokens[1])+' out')}
-          ${stat('Agent time',duration(seconds),projected?'Continuous scenario':number(entries.filter(e=>e.order&&!e.revision).length)+' sheets')}
+          ${stat(projected?'Agent time':'Elapsed',duration(projected?seconds:last-first),projected?'Assumes no pauses':duration(seconds)+' agent time')}
         </div>
       </div>
-      <div class="usageHead usagePeriod"><span>${date(first,true)} – ${date(last,true)} ICT</span><a href="${repo}/issues/9#issuecomment-7773684458">GitHub</a></div>
+      ${coverage?`<div class="usageCosts"><h3>Time included</h3>${coverage}</div>`:''}
       <div class="usageCosts"><h3>Cost breakdown</h3>
         <div class="usageSplit" aria-hidden="true"><i style="width:${100*model.input*inputRate/(model.input*inputRate+model.output*outputRate)}%"></i></div>
         ${['Input','Output'].map((name,i)=>
@@ -139,17 +160,28 @@ const usageView = (() => {
         ${timeline}
       </div>
       <details ${detail?'open':''}><summary>Details</summary>
-        <p>${number(model.input)} input and ${number(model.output)} output tokens per hour at ${money(inputRate)} and ${money(outputRate)} per million. ${currency==='USD'?'Standard API rates.':'THB planning rates.'} Actual billing and token counts are unavailable. <a href="https://developers.openai.com/api/docs/models/gpt-6.3-astra#pricing">Pricing</a></p>
-        <p>${projected?'Assumes the current slots ran continuously from the first signal. This is a scenario.':(view==='Combined'?'Early GitHub spans include gaps. ':'')+'Signed sheet windows exclude reported pauses. Shared time is the unallocated balance of #9. Activity counts GitHub reports, sheet and revision starts and endpoints, and the latest continuation checkpoint. Empty bars mean no recorded events. These counts do not measure utilization. Totals use unrounded seconds.'}</p>
+        <p>${number(model.input)} input and ${number(model.output)} output tokens per hour at ${money(inputRate)} and ${money(outputRate)} per million. ${currency==='USD'?'Standard API rates.':'THB planning rates.'} These models use separate rates. The currency switch does not convert at an exchange rate. Actual billing and token counts are unavailable. <a href="https://developers.openai.com/api/docs/models/gpt-6.3-astra#pricing">Pricing</a></p>
+        <p>${projected?'Assumes uninterrupted use from the first signal through the snapshot, including all reporting gaps. Names identify current slots. This scenario is separate from the combined records.':(view==='Combined'?'Early GitHub spans include gaps. ':'')+'Signed sheet windows exclude reported pauses. Shared time is the unallocated balance of #9. Activity counts GitHub reports, sheet and revision starts and endpoints, and the latest continuation checkpoint. Empty bars mean no recorded events. These counts do not measure utilization. Totals use unrounded seconds.'}</p>
         <div class="scroll"><table id="usageOrderReceipts"><thead><tr><th>Work record</th><th>Maker</th><th>Runtime</th><th>Tokens</th><th>Cost</th></tr></thead><tbody>${sources}</tbody></table></div>
       </details>`
     const get=selector=>box.querySelector(selector)
     const redraw=selector=>{render(box,progress,repo);get(selector)?.focus({preventScroll:true})}
-    get('#usageScope').onchange=e=>{view=e.target.value;maker='';redraw('#usageScope')}
+    const setFilter=(key,value)=>{
+      const url=new URL(location.href)
+      if(value)url.searchParams.set(key,value)
+      else url.searchParams.delete(key)
+      history.replaceState(history.state,'',url)
+    }
+    get('#usageScope').onchange=e=>{
+      view=e.target.value
+      maker=''
+      setFilter('scope',view==='6-agent projection'?'continuous':view==='Studio sheets'?'studio':'')
+      redraw('#usageScope')
+    }
     box.querySelectorAll('[data-agent]').forEach(b=>b.onclick=()=>{maker=maker?'':b.dataset.agent;redraw('#usageMaker')})
     get('#usageMaker').onchange=e=>{maker=e.target.value;redraw('#usageMaker')}
     if(!projected)get('#usageStep').onchange=e=>{step=Number(e.target.value);redraw('#usageStep')}
-    box.querySelectorAll('[data-currency]').forEach(b=>b.onclick=()=>{currency=b.dataset.currency;redraw('[data-currency="'+currency+'"]')})
+    box.querySelectorAll('[data-currency]').forEach(b=>b.onclick=()=>{currency=b.dataset.currency;setFilter('currency',currency);redraw('[data-currency="'+currency+'"]')})
     const readout=get('.chartReadout')
     const types=['Report','Sheet','Revision','Checkpoint'].map(type=>[type,points.filter(p=>p.type===type).length])
     const reset=()=>{if(readout)readout.textContent=types.filter(([,count])=>count).map(([type,count])=>

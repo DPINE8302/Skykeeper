@@ -2,22 +2,35 @@
   window.inventoryStage = item => item.built ? 0 : item.state === 'Building' ? 1 : item.state === 'In review' ? 2 : 3
   const byId = id => document.getElementById(id)
   const hero = document.querySelector('.panorama')
+  const original = hero.querySelector('.scene')
+  const scene = original.querySelector('img')
+  const link = hero.querySelector('.scene-title a')
+  // Match the atlas camera plates, including the rim view of the Fracture.
   const destinations = [
-    ['Skykeeper', 'World atlas', '#atlas', 'horizon'],
-    ['Cloudwood', 'Explore region', '#district-C', 'view-1'],
-    ['The Crown', 'Explore region', '#district-K', 'view-2'],
-    ['Sunspire', 'Explore region', '#district-S', 'view-3']
+    ['Skykeeper', '#atlas', 'Arrival', scene.alt],
+    ['Lantern Isle', '#district-L', '01-Lantern-Isle-Overview'],
+    ['Bellwake Haven', '#district-B', '02-Bellwake-Haven-Overview'],
+    ['Cloudwood', '#district-C', '03-Cloudwood-Overview'],
+    ['Sunspire', '#district-S', '04-Sunspire-Overview'],
+    ['Moonreach', '#district-M', '05-Moonreach-Overview'],
+    ['The Crown', '#district-K', '06-The-Crown-Overview'],
+    ['The Fracture', '#district-R', 'Descent']
   ]
   let index = 0
   hero.querySelectorAll('button').forEach((button, i) => {
     button.onclick = () => {
       index = (index + (i ? 1 : -1) + destinations.length) % destinations.length
-      const [title, action, url, art] = destinations[index]
-      hero.classList.toggle('region', index !== 0)
-      hero.style.setProperty('--art', 'url("brand/' + art + '.webp")')
+      const [title, url, art, alt] = destinations[index]
+      const file = 'art/' + art + '.png'
+      const preview = 'preview/' + art + '.png.jpg'
+      original.href = file
+      original.setAttribute('aria-label', 'Open original artwork · ' + title)
+      scene.alt = alt || title + ' concept art'
+      scene.srcset = preview + ' 960w, ' + file + ' 1672w'
+      scene.src = preview
       hero.querySelector('h1').textContent = title
-      hero.querySelector('a').textContent = action
-      hero.querySelector('a').href = url
+      link.textContent = index ? 'Explore region' : 'World atlas'
+      link.href = url
     }
   })
 

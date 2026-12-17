@@ -57,6 +57,21 @@ class Usage(unittest.TestCase):
         self.progress['asOf'] += 3600
         self.assertEqual(combined(self.progress,self.rows)['projection']['hours'],294)
 
+    def test_december_17_continuous_snapshot(self):
+        from datetime import datetime
+        start = int(datetime.fromisoformat("2026-12-15T23:42:00+07:00").timestamp())
+        end = int(datetime.fromisoformat("2026-12-17T20:11:00+07:00").timestamp())
+        self.studio['register']['maxParallel'] = 6
+        self.progress.update(asOf=end, retired=[], lanes=[
+            dict(agent=name, signals=[start, start+16*3600+7*60])
+            for name in ['Finn', 'Theo', 'Kai', 'Sol', 'Aster', 'Fern']])
+        result = combined(self.progress, self.rows)
+        projection = result['projection']
+        self.assertEqual(projection['seconds'], 6 * (44*3600 + 29*60))
+        self.assertEqual(projection['tokens'], 40035000)
+        self.assertEqual(projection['thb'], 36031.50)
+        self.assertEqual(result['seconds'], 6 * (16*3600 + 7*60) + 5400)
+
     def test_current_checkpoint_math(self):
         from runtime import estimate
         history = estimate([dict(seconds=s) for s in (91*3600+23*60, 297504, 23256)])

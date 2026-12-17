@@ -29,3 +29,7 @@ The final chart uses dated reports and endpoints only. At the 20:05 ICT checkpoi
 
 ## Original artwork and cost coverage
 Codex · Cloud · work/skykeeper-original-art · Use the project's Arrival and region artwork on Overview. Reconcile the duration and price of the six-slot scenario with the date ranges covered by the Combined model. Website only, with no changes to order ownership or production files.
+
+Removed the five decorative navigation illustrations. The hero uses Arrival.png and the carousel uses the seven atlas camera references. Full-resolution originals open directly. Quick access uses four existing player plates. Usage now shows ICT dates, the hourly formula and the contributions of the initial spans, signed sheets and continuations. THB planning is the default. The continuous scenario remains separate.
+
+73 tests passed with python3 -m unittest discover -s tools, including a Dec 17 20:11 ICT regression for the six-slot calculation. Chromium checked eight slides against blueprint.json, four shortcuts, mobile and desktop layouts, currency and scope switches, CSV, event counts and cost reconciliation. Verify new URLs and snapshots after Pages publishes. No provider receipts were added.

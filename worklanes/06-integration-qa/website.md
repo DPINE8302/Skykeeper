@@ -10,3 +10,7 @@ Scope covers navigation, progress, references and reporting. Depends on the publ
 
 ## Runtime and cost
 Codex · Cloud · work/skykeeper-runtime · Director request for one combined estimate. Scope covers the public snapshot, local hub and Runtime & cost view. Uses the official studio register and the verified checkpoint on issue #9. No production assignments or delivery changes.
+
+The unified ledger includes earlier SK spans through their last pre-studio signals, signed ST windows net of pauses and the remaining continuation from the pinned #9 record. The frozen sheet baseline is counted once. USD uses the project’s standard $8/$40 per million scenario. THB uses its separate planning rates. These are estimates. No provider billing connection was added.
+
+Verified 69 Python tests, Chromium at 320–1440 px, maker and interval filters, currency switch and CSV download. Compare the published simulation with the latest checkpoint after deployment. If the source comment loses the timestamp or combined and pre-reset hour fields, the export falls back to available windows.

@@ -2,6 +2,7 @@
 from datetime import datetime
 import json, re
 import world
+from runtime import combined
 from queue_plan import generate
 from pathlib import Path
 
@@ -67,7 +68,7 @@ def task_id(t):
     m=re.match(r'[`* ]*([A-Z0-9]+-\d+(?:-RM-\d+)?)\b',t['text'],re.I)
     return m[1].upper() if m else None
 
-def summarize(rows,reviews,time):
+def summarize(rows,reviews,time,studio=None):
     orders=[]
     signals={agent:[] for agent in AGENTS}
     approved=set(reviews['assets']+reviews['houses']+reviews.get('rooms',[]))
@@ -155,19 +156,20 @@ def summarize(rows,reviews,time):
                           reports={k:sum(o['reports'][k] for o in group) for k in focus['reports']},
                           last=max(o['last'] for o in group),
                           **{k:sum(o[k] for o in group) for k in ('checks','tasks')}))
-    hours=sum(x['lastSignal']-x['firstSignal'] for x in lanes)/3600
     retired=[]
     if any(l['agent']=='Aster' for l in lanes):
         retired=[lanes[2]]
         lanes[2]=lanes.pop()
-    sim=dict(input=120000,output=30000,read=500,write=2500)
-    sim.update(hours=hours,tokens=round(hours*(sim['input']+sim['output'])),
-               thb=hours*(sim['input']*sim['read']+sim['output']*sim['write'])/1e6)
     desk=rows.get(9,{})
     checkpoint=max((minute(e['time']) for e in desk.get('events',[])
                     if e['text'].strip().split('\n',1)[0].strip()=='CHECKPOINT · Alise'),default=0)
-    return dict(held='production-hold' in desk.get('labels',[]),checkpoint=checkpoint,simulation=sim,plan=generate(items,approved|set(reviews.get("gates",[]))),asOf=minute(time),retired=retired,lanes=lanes,orders=orders,items=items,assets=len(approved.intersection(reviews.get('assets',[]))),
+    result=dict(held='production-hold' in desk.get('labels',[]),checkpoint=checkpoint,plan=generate(items,approved|set(reviews.get("gates",[]))),asOf=minute(time),retired=retired,lanes=lanes,orders=orders,items=items,assets=len(approved.intersection(reviews.get('assets',[]))),
                 buildings=len(approved.intersection(reviews.get('houses',[]))),rooms=len(approved.intersection(reviews.get('rooms',[]))))
+
+    if studio is not None:
+        result['studio']=studio
+    result['simulation']=combined(result,rows)
+    return result
 
 if __name__=='__main__':
     from hub import snapshot

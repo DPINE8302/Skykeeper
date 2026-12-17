@@ -19,3 +19,10 @@ Verified 69 Python tests, Chromium at 320–1440 px, maker and interval filters,
 Codex · Cloud · work/skykeeper-continuous · Director confirms six concurrent Astra sessions since the start. Model all six slots through the snapshot, retaining observed windows for drill-down without charging those hours twice.
 
 The continuous model supersedes the window-based estimate. Confirmed the first signal on Dec 15 at 16:42 UTC and capacity of six. All 35 orders lacked provider metering. Used the project's existing token assumptions and Astra Standard rates. Verified 70 unit tests, including 48 hours × 6 sessions, plus Chromium responsive, filter and CSV checks. Verify the deployed usage data and formula on Pages.
+
+## Usage records
+Codex · Cloud · work/skykeeper-usage-records · Reconcile earlier activity and subsequent verified #9 studio records into a single breakdown, with a separate optional continuous projection.
+
+Default Combined now reconciles seven early maker spans, 35 timed sheets and one unallocated continuation. Studio sheets and the six-agent projection are independent scopes. Details, CSV, activity, chart, maker and token breakdowns derive from the selected scope. 71 Python tests passed. Browser checks compared both currencies and CSV seconds in all three scopes, verified 800 signals, maker filters and layouts at 320–1440 px. Actual API metering was unavailable. Recheck totals on the published snapshot after deployment.
+
+The final chart uses dated reports and endpoints only. At the 20:05 ICT checkpoint, 800 reports plus 70 sheet events, 122 revision events and one checkpoint give 993 events. The chart does not infer utilization. The 61 attributable revisions reduce the shared remainder without changing total spend. Daily bins start at Bangkok midnight. The continuous scenario has no activity plot.

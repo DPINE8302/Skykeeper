@@ -38,8 +38,15 @@ const usageView = (() => {
       return
     }
     const agents=[...new Set(model.entries.map(e=>e.agent||'Shared'))].sort()
+    // Allow a fresh, fully staffed snapshot to advance between publications.
+    // Never project beyond one reporting cycle or across a known hold.
+    const now=Math.floor(Date.now()/60000)*60
+    const live=model.slots && !progress.previewSnapshot && !progress.held &&
+      !progress.studio.held && progress.studio.active===model.slots
+    const through=live?Math.max(progress.asOf,Math.min(now,progress.asOf+3600)):progress.asOf
     if(!agents.includes(maker))maker=''
     const entries=model.entries.filter(e=>!maker||(e.agent||'Shared')===maker)
+      .map(e=>model.slots?{...e,end:through,seconds:through-e.start}:e)
     const first=Math.min(...entries.map(e=>e.start)),last=Math.max(...entries.map(e=>e.end))
     const unit=Math.max(step,Math.ceil((last-first)/3600/180)*3600)
     const start=Math.floor(first/unit)*unit
@@ -60,7 +67,7 @@ const usageView = (() => {
       '<button type="button" data-'+name+'="'+o+'" aria-pressed="'+(current===o)+'">'+o+'</button>').join('')+'</div>'
     const labels=Array.from(new Set([0,Math.floor(bins.length/2),bins.length-1]))
     const detail=box.querySelector('details')?.open
-    const sources=entries.map(e=>{
+    const sources=(model.receipts||entries).filter(e=>!maker||e.agent===maker).map(e=>{
       const link=e.order?repo+'/issues/'+e.issue:e.checkpoint?repo+'/issues/9#issuecomment-'+e.checkpoint:repo+'/issues/10'
       const name=e.order|| (e.checkpoint?'Continuations':'Production')
       return '<tr><td><a href="'+link+'">'+escape(name)+'</a></td><td>'+escape(e.agent||'Shared')+'</td><td>'+duration(e.seconds)+'</td><td>'+number(tokens(e.seconds))+'</td><td>'+money(cost(e.seconds))+'</td></tr>'
@@ -74,6 +81,7 @@ const usageView = (() => {
         <div class="usageMain">
           <div class="usageHead"><span>Total spend</span>${toggle('currency',['USD','THB'],currency)}</div>
           <div class="usageAmount"><span>≈</span> ${money(cost(seconds))}</div>
+          ${model.slots?`<div class="usageFormula">Astra 6.3 Ultra · ${entries.length} ${maker?'agent':'agents'} × ${duration(last-first)}</div>`:''}
           <div class="usageHead usageControls">${toggle('metric',['Cost','Tokens','Runtime'],metric)}
             <select aria-label="Time interval" id="usageStep"><option value="3600">1h</option><option value="86400" ${step===86400?'selected':''}>1d</option></select>
           </div>
@@ -81,7 +89,7 @@ const usageView = (() => {
           <div class="usageBars" role="group" aria-label="${metric} by interval">${bins.map(bar).join('')}</div>
           <div class="usageAxis">${labels.map(i=>'<span>'+stamp(i)+'</span>').join('')}</div>
         </div>
-        <div class="usageAside">${spark('Total tokens','≈ '+number(tokens(seconds)))}${spark('Runtime',duration(seconds))}</div>
+        <div class="usageAside">${spark('Total tokens','≈ '+number(tokens(seconds)))}${spark('Agent time',duration(seconds))}</div>
       </div>
       <div class="usageHead usagePeriod"><span>${date(first,true)} – ${date(last,true)} UTC</span><a href="${repo}/issues/9#issuecomment-7773684458">GitHub</a></div>
       <div class="usageCosts"><h3>Cost breakdown</h3>
@@ -90,9 +98,9 @@ const usageView = (() => {
           '<div class="usageLine"><b>'+name+'</b><span>'+number(count*seconds/3600)+' tokens</span><strong>'+money(count*rate*seconds/3600000000)+'</strong></div>').join('')}
       </div>
       <details ${detail?'open':''}><summary>Details</summary>
-        <p>${number(model.input)} input and ${number(model.output)} output tokens per hour at ${money(inputRate)} and ${money(outputRate)} per million. ${currency==='USD'?'Standard API model.':'THB planning rates.'} Actual billing and token counts are unavailable.</p>
-        <p>Early agent spans include gaps. Sheet durations exclude reported pauses. The chart spreads elapsed time across each window. ${maker&&maker!=='Shared'?'Shared continuations appear under All makers.':'Continuations count once across the team.'}</p>
-        <div class="scroll"><table id="usageOrderReceipts"><thead><tr><th>Source</th><th>Maker</th><th>Runtime</th><th>Tokens</th><th>Cost</th></tr></thead><tbody>${sources}</tbody></table></div>
+        <p>${number(model.input)} input and ${number(model.output)} output tokens per hour at ${money(inputRate)} and ${money(outputRate)} per million. ${currency==='USD'?'Standard API rates.':'THB planning rates.'} Actual billing and token counts are unavailable. <a href="https://developers.openai.com/api/docs/models/gpt-6.3-astra#pricing">Pricing</a></p>
+        <p>${model.slots?'Continuous runtime from the first production signal. Maker filters follow the current six slots, including time before reassignment. The work records below fall within that time.':'Recorded work windows include shared continuations.'}</p>
+        <div class="scroll"><table id="usageOrderReceipts"><thead><tr><th>Work record</th><th>Maker</th><th>Runtime</th><th>Tokens</th><th>Cost</th></tr></thead><tbody>${sources}</tbody></table></div>
       </details>`
     const get=selector=>box.querySelector(selector)
     const redraw=selector=>{render(box,progress,repo);get(selector)?.focus({preventScroll:true})}

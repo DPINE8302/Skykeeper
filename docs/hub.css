@@ -150,6 +150,7 @@
 .usageOptions{padding:3px;background:var(--tile);border-radius:10px}
 #alise #usageDesk .usageOptions button{padding:4px 10px;border:0;border-radius:8px;background:none;color:var(--dim);min-height:28px;font-size:13px}
 #alise #usageDesk .usageOptions button[aria-pressed=true]{background:var(--surf);color:var(--text);box-shadow:0 1px 4px #0001;font-weight:700}
+.usageFormula{font-size:14px;color:var(--dim);margin-top:6px}
 .usageControls{margin:20px 0 10px}
 .chartReadout,.usageAxis,.usagePeriod,.usageLine span,#usageDesk details p{color:var(--dim);font-size:13px}
 .usageBars,.microBars{align-items:end;gap:clamp(1px,.32cqw,5px)}

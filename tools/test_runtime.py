@@ -38,3 +38,19 @@ class Usage(unittest.TestCase):
         self.studio['orders'].pop('ST-02')
         self.studio['orders']['ST-01']['telemetry']['elapsedSeconds'] = None
         self.assertEqual(combined(self.progress,self.rows)['hours'], 2)
+
+    def test_continuous_six_slots_for_two_days(self):
+        self.studio['register']['maxParallel'] = 6
+        start = self.progress['asOf'] - 48*3600
+        self.progress['retired'][0]['signals'] = [start, start+600]
+        self.progress['lanes'] = [dict(agent=name, signals=[start+60, start+120])
+                                  for name in ['Finn','Theo','Kai','Sol','Aster','Fern']]
+        result = combined(self.progress,self.rows)
+        self.assertEqual(len(result['entries']), 6)
+        self.assertEqual(result['hours'], 288)
+        self.assertEqual(result['tokens'], 43200000)
+        self.assertEqual(result['usd'], 622.08)
+        self.assertEqual(result['thb'], 38880)
+        self.assertEqual(result['receipts'][-1]['seconds'], 1800)
+        self.progress['asOf'] += 3600
+        self.assertEqual(combined(self.progress,self.rows)['hours'],294)

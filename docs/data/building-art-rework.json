@@ -272,7 +272,9 @@
       "name": "Orchard cottage",
       "sheet": "ST-23",
       "originalIssue": 619,
-      "status": "Revision required"
+      "status": "In revision",
+      "revisionStartedUTC": "2026-12-17T03:40:36Z",
+      "revisionOwner": "Sol"
     },
     {
       "id": "L-04",

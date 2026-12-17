@@ -167,6 +167,31 @@ def gate_state(workspace_attested=False):
                 (gates["workspace"] or workspace_attested))
 
 
+def art_rework(orders):
+    """Build a separate Director art overlay without altering historical handoffs."""
+    path = ROOT / "docs/data/building-art-rework.json"
+    state = json.loads(path.read_text())
+    valid = {o["key"]: {item["id"] for item in o["items"]} for o in orders if o["kind"] != "signature"}
+    good = {"Revision required", "In revision", "Pending independent review", "Art approved"}
+    rows = state["rows"]
+    seen = set()
+    for row in rows:
+        key, ident = row["sheet"], row["id"]
+        if (key not in valid or ident not in valid[key] or ident in seen
+                or ident in state.get("reuseExcluded", {})
+                or row["status"] not in good or not isinstance(row["originalIssue"], int)
+                or row["originalIssue"] <= 0):
+            raise ValueError("Invalid or double-counted art rework entry: " + ident)
+        if row["status"] == "Art approved" and (
+                not utc(row.get("approvedUTC") or "") or row.get("approvedBy") not in {"Director", "Alise independent review"}
+                or not re.fullmatch(r"[a-f0-9]{64}", row.get("nativeSHA256") or "")
+                or not isinstance(row.get("proofIssue"), int) or row["proofIssue"] <= 0):
+            raise ValueError("Art approval needs exact model and independent proof: " + ident)
+        seen.add(ident)
+    return dict(recordedUTC=state["recordedUTC"], rows=rows, total=len(rows),
+                pending=sum(row["status"] != "Art approved" for row in rows))
+
+
 def hub_snapshot(issues):
     """Use the same GitHub snapshot as the rest of Alise."""
     source = json.loads((ROOT / "docs/data/studio-sheet-register.json").read_text())
@@ -174,7 +199,8 @@ def hub_snapshot(issues):
     flags = {label["name"] for label in desk.get("labels", [])}
     held = "production-hold" in flags or not gate_state("studio-workspace-verified" in flags)
     reports = [i for i in issues if any(label["name"] == "studio-sheet" for label in i.get("labels", []))]
-    return dict(publish_status(source["orders"], reports, held), register=source)
+    return dict(publish_status(source["orders"], reports, held), register=source,
+                artRework=art_rework(source["orders"]))
 
 
 def read_github():

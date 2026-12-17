@@ -1,0 +1,467 @@
+{
+  "schema": 1,
+  "recordedUTC": "2026-12-17T03:14:35Z",
+  "scope": "Director art revision of previously technically handed-off buildings; original receipts are preserved.",
+  "signatureLandmarksTrackedSeparately": 7,
+  "reuseExcluded": {
+    "L-01": "L4",
+    "B-01": "B3"
+  },
+  "rows": [
+    {
+      "id": "L1",
+      "name": "Orchard irrigation walk",
+      "sheet": "ST-08",
+      "originalIssue": 605,
+      "status": "Revision required"
+    },
+    {
+      "id": "L2",
+      "name": "Twin arches and mill sluice",
+      "sheet": "ST-08",
+      "originalIssue": 605,
+      "status": "Revision required"
+    },
+    {
+      "id": "L3",
+      "name": "Orchard square cider press",
+      "sheet": "ST-08",
+      "originalIssue": 605,
+      "status": "Revision required"
+    },
+    {
+      "id": "L5",
+      "name": "River landing and store",
+      "sheet": "ST-09",
+      "originalIssue": 608,
+      "status": "Revision required"
+    },
+    {
+      "id": "L6",
+      "name": "Western mooring and cutter",
+      "sheet": "ST-09",
+      "originalIssue": 608,
+      "status": "Revision required"
+    },
+    {
+      "id": "B1",
+      "name": "Harbour cargo crane",
+      "sheet": "ST-10",
+      "originalIssue": 606,
+      "status": "Revision required"
+    },
+    {
+      "id": "B2",
+      "name": "Slipway and shipwright shed",
+      "sheet": "ST-10",
+      "originalIssue": 606,
+      "status": "Revision required"
+    },
+    {
+      "id": "B4",
+      "name": "Market arcade",
+      "sheet": "ST-10",
+      "originalIssue": 606,
+      "status": "Revision required"
+    },
+    {
+      "id": "B5",
+      "name": "Harbour boarding berth",
+      "sheet": "ST-11",
+      "originalIssue": 607,
+      "status": "Revision required"
+    },
+    {
+      "id": "B6",
+      "name": "Pass customs gate",
+      "sheet": "ST-11",
+      "originalIssue": 607,
+      "status": "Revision required"
+    },
+    {
+      "id": "C1",
+      "name": "Moss trail threshold",
+      "sheet": "ST-12",
+      "originalIssue": 609,
+      "status": "Revision required"
+    },
+    {
+      "id": "C2",
+      "name": "Palm conservatory",
+      "sheet": "ST-12",
+      "originalIssue": 609,
+      "status": "Revision required"
+    },
+    {
+      "id": "C3",
+      "name": "Cloudwood stone footbridge",
+      "sheet": "ST-12",
+      "originalIssue": 609,
+      "status": "Revision required"
+    },
+    {
+      "id": "C4",
+      "name": "Waterwheel and flume",
+      "sheet": "ST-13",
+      "originalIssue": 604,
+      "status": "Revision required"
+    },
+    {
+      "id": "C6",
+      "name": "Rim lookout",
+      "sheet": "ST-13",
+      "originalIssue": 604,
+      "status": "Revision required"
+    },
+    {
+      "id": "S1",
+      "name": "Mirror workshop",
+      "sheet": "ST-14",
+      "originalIssue": 610,
+      "status": "Revision required"
+    },
+    {
+      "id": "S2",
+      "name": "Lower reflector",
+      "sheet": "ST-14",
+      "originalIssue": 610,
+      "status": "Revision required"
+    },
+    {
+      "id": "S3",
+      "name": "Reflector trail relay",
+      "sheet": "ST-15",
+      "originalIssue": 611,
+      "status": "Revision required"
+    },
+    {
+      "id": "S5",
+      "name": "Glider launch shelf",
+      "sheet": "ST-15",
+      "originalIssue": 611,
+      "status": "Revision required"
+    },
+    {
+      "id": "M1",
+      "name": "Wisteria colonnade",
+      "sheet": "ST-16",
+      "originalIssue": 612,
+      "status": "Revision required"
+    },
+    {
+      "id": "M2",
+      "name": "Moonreach garden bridge",
+      "sheet": "ST-16",
+      "originalIssue": 612,
+      "status": "Revision required"
+    },
+    {
+      "id": "M4",
+      "name": "Armillary pavilion and transit observatory",
+      "sheet": "ST-17",
+      "originalIssue": 613,
+      "status": "Revision required"
+    },
+    {
+      "id": "M5",
+      "name": "Moonreach ferry jetty",
+      "sheet": "ST-17",
+      "originalIssue": 613,
+      "status": "Revision required"
+    },
+    {
+      "id": "K1",
+      "name": "Outer Forum",
+      "sheet": "ST-18",
+      "originalIssue": 614,
+      "status": "Revision required"
+    },
+    {
+      "id": "K2",
+      "name": "First Flight stairs",
+      "sheet": "ST-18",
+      "originalIssue": 614,
+      "status": "Revision required"
+    },
+    {
+      "id": "K3",
+      "name": "Mosaic pylons",
+      "sheet": "ST-19",
+      "originalIssue": 615,
+      "status": "Revision required"
+    },
+    {
+      "id": "K5",
+      "name": "Crown departure court",
+      "sheet": "ST-19",
+      "originalIssue": 615,
+      "status": "Revision required"
+    },
+    {
+      "id": "R1",
+      "name": "Broken aqueduct fall",
+      "sheet": "ST-20",
+      "originalIssue": 616,
+      "status": "Revision required"
+    },
+    {
+      "id": "R2",
+      "name": "Rim maintenance lodge",
+      "sheet": "ST-20",
+      "originalIssue": 616,
+      "status": "Revision required"
+    },
+    {
+      "id": "R3",
+      "name": "Fracture switchback",
+      "sheet": "ST-20",
+      "originalIssue": 616,
+      "status": "Revision required"
+    },
+    {
+      "id": "R5",
+      "name": "Underground mirror chamber",
+      "sheet": "ST-21",
+      "originalIssue": 617,
+      "status": "Revision required"
+    },
+    {
+      "id": "R6",
+      "name": "Inclined lift head",
+      "sheet": "ST-21",
+      "originalIssue": 617,
+      "status": "Revision required"
+    },
+    {
+      "id": "L-V01",
+      "name": "Orchard drying cottage",
+      "sheet": "ST-22",
+      "originalIssue": 618,
+      "status": "Revision required"
+    },
+    {
+      "id": "L-06",
+      "name": "Sluice keeper lodge",
+      "sheet": "ST-22",
+      "originalIssue": 618,
+      "status": "Revision required"
+    },
+    {
+      "id": "L-07",
+      "name": "Flour mill",
+      "sheet": "ST-22",
+      "originalIssue": 618,
+      "status": "Revision required"
+    },
+    {
+      "id": "L-03",
+      "name": "Cider press",
+      "sheet": "ST-22",
+      "originalIssue": 618,
+      "status": "Revision required"
+    },
+    {
+      "id": "L-09",
+      "name": "Harvest exchange",
+      "sheet": "ST-22",
+      "originalIssue": 618,
+      "status": "Revision required"
+    },
+    {
+      "id": "L-02",
+      "name": "Orchard cottage",
+      "sheet": "ST-23",
+      "originalIssue": 619,
+      "status": "Revision required"
+    },
+    {
+      "id": "L-04",
+      "name": "Picker kitchen",
+      "sheet": "ST-23",
+      "originalIssue": 619,
+      "status": "Revision required"
+    },
+    {
+      "id": "L-05",
+      "name": "Pruner house",
+      "sheet": "ST-23",
+      "originalIssue": 619,
+      "status": "Revision required"
+    },
+    {
+      "id": "L-08",
+      "name": "Bread oven",
+      "sheet": "ST-23",
+      "originalIssue": 619,
+      "status": "Revision required"
+    },
+    {
+      "id": "L-10",
+      "name": "Seed cooperative",
+      "sheet": "ST-24",
+      "originalIssue": 620,
+      "status": "Revision required"
+    },
+    {
+      "id": "L-11",
+      "name": "Wick maker cottage",
+      "sheet": "ST-24",
+      "originalIssue": 620,
+      "status": "Revision required"
+    },
+    {
+      "id": "L-12",
+      "name": "River store",
+      "sheet": "ST-24",
+      "originalIssue": 620,
+      "status": "Revision required"
+    },
+    {
+      "id": "L-13",
+      "name": "Net mender home",
+      "sheet": "ST-24",
+      "originalIssue": 620,
+      "status": "Revision required"
+    },
+    {
+      "id": "L-14",
+      "name": "Mooring office",
+      "sheet": "ST-25",
+      "originalIssue": 621,
+      "status": "Revision required"
+    },
+    {
+      "id": "L-15",
+      "name": "Weather shelter",
+      "sheet": "ST-25",
+      "originalIssue": 621,
+      "status": "Revision required"
+    },
+    {
+      "id": "L-16",
+      "name": "Hull wash house",
+      "sheet": "ST-25",
+      "originalIssue": 621,
+      "status": "Revision required"
+    },
+    {
+      "id": "B-04",
+      "name": "Sail loft",
+      "sheet": "ST-26",
+      "originalIssue": 622,
+      "status": "Revision required"
+    },
+    {
+      "id": "B-05",
+      "name": "Crane tender cabin",
+      "sheet": "ST-26",
+      "originalIssue": 622,
+      "status": "Revision required"
+    },
+    {
+      "id": "B-06",
+      "name": "Rope walk",
+      "sheet": "ST-26",
+      "originalIssue": 622,
+      "status": "Revision required"
+    },
+    {
+      "id": "B-V01",
+      "name": "Quay sail repair annex",
+      "sheet": "ST-26",
+      "originalIssue": 622,
+      "status": "Revision required"
+    },
+    {
+      "id": "B-03",
+      "name": "Shipwright shed",
+      "sheet": "ST-26",
+      "originalIssue": 622,
+      "status": "Revision required"
+    },
+    {
+      "id": "B-07",
+      "name": "Pitch house",
+      "sheet": "ST-27",
+      "originalIssue": 623,
+      "status": "Revision required"
+    },
+    {
+      "id": "B-08",
+      "name": "Rib yard",
+      "sheet": "ST-27",
+      "originalIssue": 623,
+      "status": "Revision required"
+    },
+    {
+      "id": "B-09",
+      "name": "Keel inspector office",
+      "sheet": "ST-27",
+      "originalIssue": 623,
+      "status": "Revision required"
+    },
+    {
+      "id": "B-10",
+      "name": "Signal school",
+      "sheet": "ST-27",
+      "originalIssue": 623,
+      "status": "Revision required"
+    },
+    {
+      "id": "B-11",
+      "name": "Timekeeper home",
+      "sheet": "ST-28",
+      "originalIssue": 624,
+      "status": "Revision required"
+    },
+    {
+      "id": "B-16",
+      "name": "Dockers bath",
+      "sheet": "ST-28",
+      "originalIssue": 624,
+      "status": "Revision required"
+    },
+    {
+      "id": "B-02",
+      "name": "Bonded warehouse",
+      "sheet": "ST-28",
+      "originalIssue": 624,
+      "status": "Revision required"
+    },
+    {
+      "id": "B-12",
+      "name": "Lake fish market",
+      "sheet": "ST-28",
+      "originalIssue": 624,
+      "status": "Revision required"
+    },
+    {
+      "id": "B-13",
+      "name": "Trade court",
+      "sheet": "ST-28",
+      "originalIssue": 624,
+      "status": "Revision required"
+    },
+    {
+      "id": "C-10",
+      "name": "Canopy archive",
+      "sheet": "ST-32",
+      "originalIssue": 628,
+      "status": "Revision required"
+    },
+    {
+      "id": "C-11",
+      "name": "Gorge watch",
+      "sheet": "ST-32",
+      "originalIssue": 628,
+      "status": "Revision required"
+    },
+    {
+      "id": "C-12",
+      "name": "Landing refuge",
+      "sheet": "ST-32",
+      "originalIssue": 628,
+      "status": "Revision required"
+    }
+  ]
+}

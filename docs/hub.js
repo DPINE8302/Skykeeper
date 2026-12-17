@@ -540,9 +540,11 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
  function paint(){
    $('alise').classList.toggle('usageMode',selected===-5)
    const desk=$('shiftEvidence')
+   const pendingArt=studio()?.artRework?.pending
+   const artLink=Number.isSafeInteger(pendingArt)&&pendingArt>0?`<p class=hubFine>${pendingArt} previously delivered entries need art revision · <a href="${repo}/blob/main/docs/data/building-art-rework.json">Revision register ↗</a></p>`:''
    if(desk){
      desk.hidden=selected!==0&&selected!==-3
-     if(!desk.hidden)desk.innerHTML=`<div class=hubLine><span>${esc(sheetDeskState())}</span><a href="${repo}/issues/9">Director’s desk ↗</a></div>`
+     if(!desk.hidden)desk.innerHTML=`<div class=hubLine><span>${esc(sheetDeskState())}</span><a href="${repo}/issues/9">Director’s desk ↗</a></div>${artLink}`
    }
    $('hubCounts').innerHTML=selected===0?summary():''
    $('hubNote').hidden=selected!==0||!local

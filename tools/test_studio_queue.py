@@ -50,6 +50,12 @@ class StudioQueueTests(unittest.TestCase):
         self.assertEqual(out["orders"]["ST-01"]["issue"], 600)
         self.assertEqual(len(out["register"]["orders"]), 44)
         self.assertEqual(len(out["register"]["portfolio"]), 9)
+        rework = out["artRework"]
+        self.assertEqual(rework["total"], 65)
+        self.assertEqual(rework["pending"], sum(r["status"] != "Art approved" for r in rework["rows"]))
+        self.assertEqual(len({r["id"] for r in rework["rows"]}), 65)
+        self.assertNotIn("L-01", {r["id"] for r in rework["rows"]})
+        self.assertNotIn("B-01", {r["id"] for r in rework["rows"]})
 
     def test_usage_observed_for_live_orders_and_separate_costs(self):
         body = BODY.replace("[x] Cloud", "[ ] Cloud").replace("API calls: 34", "API calls: 0") + (

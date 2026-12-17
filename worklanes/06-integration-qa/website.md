@@ -19,3 +19,6 @@ Verified 69 Python tests, Chromium at 320–1440 px, maker and interval filters,
 Codex · Cloud · work/skykeeper-continuous · Director confirms six concurrent Astra sessions since the start. Model all six slots through the snapshot, retaining observed windows for drill-down without charging those hours twice.
 
 The continuous model supersedes the window-based estimate. Confirmed the first signal on Dec 15 at 16:42 UTC and capacity of six. All 35 orders lacked provider metering. Used the project's existing token assumptions and Astra Standard rates. Verified 70 unit tests, including 48 hours × 6 sessions, plus Chromium responsive, filter and CSV checks. Verify the deployed usage data and formula on Pages.
+
+## Usage records
+Codex · Cloud · work/skykeeper-usage-records · Reconcile earlier activity and subsequent verified #9 studio records into a single breakdown, with a separate optional continuous projection.

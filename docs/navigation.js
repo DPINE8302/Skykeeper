@@ -1,7 +1,7 @@
 ;(()=>{
  const groups=[
   ['World',{atlas:'Atlas',terrain:'Unity views',slopes:'Slopes',river:'River',tiles:'Tiles',survey:'Surveys',places:'Scenes',play:'Story'}],
-  ['Library',{production:'Art sheets',towns:'Buildings',catalog:'Parts',materials:'Materials',assembly:'Assembly'}],
+  ['Library',{production:'Art sheets','first-light':'First Light',towns:'Buildings',catalog:'Parts',materials:'Materials',assembly:'Assembly'}],
   ['Roadmap',{pipeline:'World plan',orders:'Gameplay',studio:'3D Studio',desk:'Team guide',roles:'Roles',tech:'Unity',handoff:'Downloads'}],
   ['Production',{alise:'Board',activity:'Activity',renders:'Renders & QA',usage:'Runtime & cost','alise-next':'Work queue',inventory:'Inventory',batches:'Batches'}]
  ]

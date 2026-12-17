@@ -56,7 +56,7 @@ function loadAtlas() {
   return atlasReady ||= start()
 }
 function enterAtlas() {
-  if (!['', '#overview', '#activity'].includes(location.hash)) loadAtlas()
+  if (!['', '#overview', '#activity', '#first-light'].includes(location.hash)) loadAtlas()
 }
 window.addEventListener('hashchange', enterAtlas)
 enterAtlas()

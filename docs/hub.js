@@ -6,12 +6,13 @@
  const hints={ORDER:'Priority, deliverable, constraints, completion test and replaced order',ACK:'Call sign, session ID, branch, first proof and access gaps',UPDATE:'Part ID, measured result, evidence and next step',BLOCKED:'Impact, attempted fix and decision needed',HOLD:'Affected scope and conditions for resuming',HANDOFF:'Revision, PR, manifest, upload verification and defects',REVIEW:'Revision, independent test, decision and next owner'}
  const fmt=s=>new Date(s).toLocaleString([], {month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'})
  let jobs=[],data=null,selected=0,busy=false,stale=false,writing=false,tab='Tasks',pending=null
- let progress=null
+ let progress=null,lastSync=0
  const lane=n=>progress?.lanes[n-1]
  const order=n=>progress?.orders?.find(o=>o.issue===n)
- const agent=n=>names[n]||order(n)?.agent||jobs[n-1]?.agent||'Order #'+n
+ const sheetForIssue=n=>n>9?Object.keys(studio()?.orders||{}).find(k=>sheetReport(k)?.issue===n):undefined
+ const agent=n=>names[n]||sheetReport(sheetForIssue(n))?.owner||order(n)?.agent||jobs[n-1]?.agent||'Order #'+n
  const crew=i=>lane(i+1)?.agent||jobs[i].agent
- const issue=i=>lane(i+1)?.issue||i+1
+ const issue=i=>activeSheet(crew(i))?.report.issue||lane(i+1)?.issue||i+1
  const pct=(a,b)=>b?Math.round(1000*a/b)/10+'%':'—'
  const count=a=>a.filter(Boolean).length
  const reports=r=>Object.values(r.reports).reduce((a,b)=>a+b,0)
@@ -44,6 +45,11 @@
    return metrics.map(([value,total,label])=>`<div><span>${label}</span><b>${value==null||!total?'—':value+'/'+total}</b>${value==null||!total?'':bar(value,total)}</div>`).join('')
  }
  const filters={kind:'',state:'',agent:'',batch:'',search:'',page:0}
+ const stages=['Built','In progress','In review','Remaining']
+ $('totals').addEventListener('click',event=>{
+   const link=event.target.closest('[data-stage]')
+   if(link)Object.assign(filters,{state:stages[link.dataset.stage],page:0,search:'',agent:'',kind:'',batch:''})
+ })
  const kinds=['Asset','Building','Room']
  const itemLink=id=>{
    const item=progress.items.find(x=>x.id===id)
@@ -103,7 +109,7 @@ Approved sheet ${base}building-queue/${x.art}
 Reference SHA-256 ${x.sha256}
 ${base}?sheet=${x.key}#alise-next
 
-Read #9 and the owning order. Verify the release, shared disk, current session, model, tools, immutable reference and private workspace at claim. ACK on work/${x.key}. Keep this one sheet until handoff.
+Snapshot only. Confirm current release at ${repo}/issues/9 and assignment at ${r?.issue?repo+'/issues/'+r.issue:'the owning issue before starting'}. ${studio()?.held||progress.held?'HOLD. No production until release.':''} Verify the release, shared disk, current session, model, tools, immutable reference and private workspace at claim. ACK on work/${x.key}. Keep this one sheet until handoff.
 
 ${scopes}
 
@@ -112,7 +118,7 @@ Use mineral masonry with stone grain, matte roughness variation, real joints and
 
 If the current source is still local, revise it in a new revision. If the verified copy is already delivered and scratch has been retired, flag an art revisit and continue the next eligible sheet.
 
-Upload loose editable sources, exports, dependencies, materials, textures, renders and QA to private OneDrive. Verify fresh downloaded SHA-256 and native reopen. Record a durable receipt, renders and fresh shared free GB. Update the owning issue's cumulative API calls, API responses/errors, input/output tokens, active agent seconds, start and checkpoint UTC, estimated API USD and provider-reported USD. Use Unknown if unavailable. Summarize public-safe response outcomes in the issue thread and retain raw logs privately. Clear only verified redundant scratch, keeping shared assets in use and canonical sources. Handoff the complete sheet before taking the next. CORE records Unity approval.
+Stage the immutable revision with loose editable sources, exports, dependencies, materials, textures, renders and QA. Pass the manifest to Alise for private OneDrive upload via the authorized browser. Alise verifies fresh downloaded SHA-256 and native reopen. Record a durable receipt, renders and fresh shared free GB. Update the owning issue's cumulative API calls, API responses/errors, input/output tokens, active agent seconds, start and checkpoint UTC, estimated API USD and provider-reported USD. Use Unknown if unavailable. Summarize public-safe response outcomes in the issue thread and retain raw logs privately. Clear only verified redundant scratch, keeping shared assets in use and canonical sources. Handoff the complete sheet before taking the next. CORE records Unity approval.
 
 ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
  }
@@ -124,7 +130,7 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
    ${bar(r?.complete?.length||0,x.items.length)}
    <a class=sheetReference href="${root}building-queue/${esc(x.art)}" target="_blank" rel="noopener"><img src="${root}building-queue/${esc(x.art)}" alt="${esc(x.title)} studio views"></a>
    <ol class=sheetSubjects>${x.items.map(i=>`<li><a href="${esc(i.blueprint?.replace('../','')||'#site-'+i.site)}">${esc(i.id)} · ${esc(i.name)}</a>${i.reuse?' · Reuse '+esc(i.reuse):i.variantOf?' · Proposed variant':''}</li>`).join('')}</ol>
-   <div class=hubLinks><button type=button class=hubPrimary id=copyProposal>Copy prompt</button>${r?.issue?`<a href="${repo}/issues/${r.issue}">GitHub #${r.issue} ↗</a>`:''}${priorArtRevision(studio(),x.key,r?.issue)?'<small>Art · Prior revision · art rework</small>':r?.art?`<small>Art · ${esc(r.art)}</small>`:''}</div>
+   <div class=hubLinks><button type=button class=hubPrimary id=copyProposal>Copy prompt</button><button type=button id=sheetContext>Context JSON ↓</button>${r?.issue?`<a href="#thread-${r.issue}">Reports</a>`:''}${r?.issue?`<a href="${repo}/issues/${r.issue}">GitHub #${r.issue} ↗</a>`:''}${priorArtRevision(studio(),x.key,r?.issue)?'<small>Art · Prior revision · art rework</small>':r?.art?`<small>Art · ${esc(r.art)}</small>`:''}</div>
    <details><summary>Execution prompt</summary><pre id=sheetPrompt>${esc(sheetPrompt(x,r))}</pre></details>`
    return intro
  }
@@ -139,7 +145,7 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
     ${scope}
     <input id=queueQuery type=search placeholder="Search IDs, names or regions" aria-label="Search work queue" value="${esc(queueFilter.search)}"></div>
     <div id=nextChoices></div><div id=nextBrief></div>
-    ${proposals?`<p><a href="${root}next-work.zip" download>Download planning briefs ↓</a></p>`:sheetDownloads()}`
+    ${proposals?`<p><a href="https://dpine8302.github.io/Skykeeper/next-work.zip" download>Download planning briefs ↓</a></p>`:sheetDownloads()}`
  }
  function bindQueue(){
    if(!$('nextChoices'))return
@@ -163,6 +169,24 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
      const x=current
      if(!proposals){
        box.innerHTML=sheetDetail(x)
+       $('sheetContext').onclick=()=>{
+         const report=sheetReport(x.key)
+         const context={
+           schema:1, asOf:progress.asOf, held:progress.held||studio().held,
+           sheet:x, status:report||null, instructions:$('sheetPrompt').textContent,
+           reference:'https://dpine8302.github.io/Skykeeper/building-queue/'+x.art,
+           desk:repo+'/issues/9', thread:report?.issue?repo+'/issues/'+report.issue:null,
+           delivery:repo+'/blob/main/coordination/ONEDRIVE.md',
+           reporting:repo+'/blob/main/coordination/STUDIO-SHEETS.md',
+           verification:'python3 tools/sheet_context.py '+x.key+'-context.json --compare STAGED READBACK',
+           checks:['Verify #9 and the current assignment before work','Record the revision and dependency manifest','Verify individual uploads, readback hashes and native reopen']
+         }
+         const link=document.createElement('a')
+         link.href=URL.createObjectURL(new Blob([JSON.stringify(context,null,2)],{type:'application/json'}))
+         link.download=x.key+'-context.json'
+         link.click()
+         setTimeout(()=>URL.revokeObjectURL(link.href),30000)
+       }
        $('copyProposal').onclick=async()=>{
          try{await navigator.clipboard.writeText($('sheetPrompt').textContent);$('copyProposal').textContent='Copied'}
          catch{$('sheetPrompt').parentElement.open=true;getSelection().selectAllChildren($('sheetPrompt'))}
@@ -205,7 +229,7 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
    const batches=[...new Set(progress.orders.map(o=>o.batch))].reverse()
    return `<div class=hubLine><h2>${n===-1?'Production inventory':'Batch history'}</h2><a href="https://dpine8302.github.io/Skykeeper/progress.csv" download>Published CSV ↓</a></div>
      <p>${n===-1?'Select an ID to open its blueprint.':'Each batch keeps its own checklist history. Choose an order for its report and signoffs.'}</p>
-     <div class=hubFilters>${n===-1?options('kind','All types',kinds)+options('state','All states',['Unassigned','Assigned','Built','Not built','Approved','Pending approval','Blocked','Rejected']):''}
+     <div class=hubFilters>${n===-1?options('kind','All types',kinds)+options('state','All states',[...stages,'Unassigned','Assigned','Not built','Approved','Pending approval','Blocked','Rejected']):''}
        ${options('agent','All agents',[...jobs.map(j=>j.agent),'Aster'])}${options('batch','All batches',batches)}
        <input id=registerSearch type=search aria-label="Search records" placeholder="Search ID, name or site" value="${esc(filters.search)}"><button id=resetRegister>Reset</button></div>
      <div id=regResults></div>`
@@ -228,7 +252,7 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
        return
      }
      const list=progress.items.filter(it=>match(it)&&(!filters.kind||filters.kind===it.kind)&&(!filters.batch||String(it.batch)===filters.batch)&&
-       (!filters.state||({'Assigned':!!it.issue,'Unassigned':!it.issue,'Built':it.built,'Not built':!it.built,'Approved':it.approved,'Pending approval':it.built&&!it.approved,'Rejected':it.state==='Rejected','Blocked':it.state==='Blocked'})[filters.state])&&
+       (!filters.state||window.inventoryStage(it)===stages.indexOf(filters.state)||({'Assigned':!!it.issue,'Unassigned':!it.issue,'Built':it.built,'Not built':!it.built,'Approved':it.approved,'Pending approval':it.built&&!it.approved,'Rejected':it.state==='Rejected','Blocked':it.state==='Blocked'})[filters.state])&&
        [it.id,it.name,it.site,it.agent].join(' ').toLowerCase().includes(query))
      const pages=Math.max(1,Math.ceil(list.length/20))
      filters.page=Math.min(filters.page,pages-1)
@@ -267,7 +291,8 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
    })
    const items=d.items.filter(i=>i.kind==='Asset'||i.agent).map(i=>priorArtRevision(d.studio,null,i.issue,i.kind==='Asset'?null:i.id)?{...i,visualQA:'Prior revision',art:'Prior revision · art rework'}:i)
    const all=[...plates,...items], pics=all.filter(i=>i.render)
-   const preview=(i,thumb)=>root+(i.sheetRender?i.render:'renders/'+i.render+(thumb?'-sm':'')+'.webp')
+   const renderRoot=d.previewSnapshot?'https://dpine8302.github.io/Skykeeper/':root
+   const preview=(i,thumb)=>renderRoot+(i.sheetRender?i.render:'renders/'+i.render+(thumb?'-sm':'')+'.webp')
    const missing=i=>i.built&&!i.render
    const n=state=>pics.filter(i=>i.visualQA===state).length
    const assets=all.filter(i=>i.kind==='Asset')
@@ -451,6 +476,7 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
    $('runReset').onclick=()=>{scenario={};simulate();$('pricing').open=true}
    draw()
  }
+ const onOverview=()=>['','#overview','#activity'].includes(location.hash)
  const destinations={alise:0,usage:-5,renders:-4,'alise-next':-3,inventory:-1,batches:-2}
  function channelHash(n){
    return '#'+(Object.keys(destinations).find(k=>destinations[k]===n)||'thread-'+n)
@@ -458,6 +484,10 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
  function route(){
    const hash=location.hash.slice(1)
    const n=/^thread-[1-9][0-9]{0,7}$/.test(hash)?Number(hash.slice(7)):Object.hasOwn(destinations,hash)?destinations[hash]:null
+   if(n===-3){
+     const key=new URLSearchParams(location.search).get('sheet')
+     if(key&&key!==queueFilter.key)Object.assign(queueFilter,{mode:'sheets',key,search:'',stage:''})
+   }
    if(n!==-3&&new URLSearchParams(location.search).has('sheet')){
      const url=new URL(location.href)
      url.searchParams.delete('sheet')
@@ -465,17 +495,20 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
    }
    $('alise').hidden=n===null
    document.querySelector('main').hidden=n!==null
-   if(n===null)return
+   if(n===null){if(onOverview()&&jobs.length&&Date.now()-lastSync>60000)sync();return}
    if(!jobs.length){selected=n;return}
    if(selected!==n)select(n)
+   else paint()
    window.scrollTo(0,0)
-   if(!progress||!progress.asOf||Date.now()-progress.asOf*1000>60000)sync()
+   if(!progress||Date.now()-lastSync>60000)sync()
  }
  window.addEventListener('hashchange',route)
  route()
  const row=n=>data?.rows[n], who=agent
  const total=r=>r?.tasks.filter(t=>t.done).length||0
  function status(n){
+   const key=sheetForIssue(n)
+   if(key)return sheetReport(key).state
    if(order(n))return order(n).state
    const r=row(n)
    if(!r)return 'Brief'
@@ -531,9 +564,11 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
    if(n===-4)return '<div id=renderDesk>Reading renders…</div>'
    if(n===-3)return nextWork()
    if(n<0)return register(n)
-   const j=jobs[n-1],r=row(n),o=order(n)
+   const j=jobs[n-1],r=row(n),o=order(n),sheet=sheetForIssue(n)
    const buttons=['Tasks','Thread','Brief']
    const header=`<div class="hubLine"><h2>${who(n)}</h2><a href="${repo}/issues/${n}">GitHub #${n} ↗</a></div>
+    ${sheet?`<p><a href="${esc(sheetURL(sheet))}">${sheet} · ${esc(sheetOrder(sheet).title)} →</a></p>`:''}
+    ${sheet?`<p>${status(n)} · ${sheetReport(sheet).complete.length}/${sheetOrder(sheet).items.length} items checked · ${fmt(sheetReport(sheet).updated)}</p>`:''}
     ${j?`<p>${j.role}　·　${j.key}　·　${j.name}</p>`:''}
     ${o?`<p>Batch ${o.batch} · ${o.key} · ${status(n)}</p>${breakdown(n-1,o)}<p>${o.ids.map((id,i)=>`<span class="hubPart">${o.parts[i]?'✓':'○'} ${itemLink(id)}</span>`).join(' ')} · ${o.approved}/${o.ids.length} approved</p>${go(-2,'All orders →')}`:''}
     ${r&&!o?`<div class="hubLine"><b>${j?status(n)+' · ':''}${total(r)} of ${r.tasks.length} checked</b><span>${fmt(r.updated)}</span></div>${meter(n)}`:''}
@@ -542,6 +577,7 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
      <p>${esc(j.task)}</p><div class="hubPics">${j.refs.map(f=>`<button data-art="${f}"><img src="preview/${f}.jpg" alt="${f}"></button>`).join('')}</div>
      <ol>${j.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol><b>${esc(j.target)}</b><p>${esc(j.peer)}</p>
      <button type="button" id="copyHubPrompt">Copy prompt</button><details><summary>Full agent prompt</summary><pre id=hubPrompt>Loading…</pre></details>`:''
+   if(!r&&sheet)return header+'<a href="'+repo+'/issues/'+n+'">Read or post a report on GitHub ↗</a>'
    if(!r)return header+(brief||(o?'Open the public work thread for the full brief.':'')||'<p>Read team instructions and reports in the signed-in hub.</p>')
    const menu=`<div class=hubTabs>${buttons.map(t=>`<button data-tab="${t}" aria-pressed="${t===tab}">${t==='Thread'?t+' ('+r.events.length+')':t}</button>`).join('')}</div>`
    const tasks=r.tasks.map((t,i)=>`<button class=hubTask data-check="${i}" aria-pressed="${t.done}" ${stale?'disabled':''}><span>${t.done?'✓':' '}</span>${esc(t.text)}</button>`).join('')
@@ -581,6 +617,10 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
        }
      }).catch(()=>pre.textContent='Unavailable')
    }
+   if(sheetForIssue(selected)&&!drafts[selected]&&!$('hubText').value&&$('hubKind').value==='ORDER'&&$('hubForm').hidden){
+     $('hubKind').value='UPDATE'
+     $('hubKind').onchange()
+   }
    $('hubForm').hidden=!data||selected<=0||!row(selected)
    $('hubForm').querySelector('button').disabled=stale||writing
    $('hubRecipient').textContent=who(selected)+' · #'+selected
@@ -589,14 +629,14 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
    drafts[selected]={kind:$('hubKind').value,text:$('hubText').value}
    selected=n;tab=n===7?'Thread':'Tasks'
    $('hubText').value=drafts[n]?.text||''
-   $('hubKind').value=drafts[n]?.kind||(n===7?'UPDATE':n===8?'REVIEW':'ORDER')
+   $('hubKind').value=drafts[n]?.kind||(n===7?'UPDATE':n===8?'REVIEW':sheetForIssue(n)?'UPDATE':'ORDER')
    $('hubKind').onchange()
    $('hubFeedback').textContent=''
    paint()
    window.scrollTo(0,0)
  }
  async function sync(){
-   if($('hubDetail').querySelector('select:focus,input:focus')||$('renderZoom')?.open||$('renderSearch')?.matches(':focus')||busy||writing||$('hubConfirm').open)return
+   if((!onOverview()&&$('hubDetail').querySelector('select:focus,input:focus'))||$('renderZoom')?.open||$('renderSearch')?.matches(':focus')||busy||writing||$('hubConfirm').open)return
    busy=true;$('syncTeam').disabled=true
    $('syncInfo').textContent='Reading GitHub…'
    try{
@@ -605,20 +645,23 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
        if(!response.ok)throw Error()
        const next=await response.json()
        if(next.lanes?.length!==6||!next.items||!next.asOf)throw Error()
-       progress=next;stale=false
-       $('syncInfo').textContent='GitHub snapshot · '+fmt(progress.asOf*1000)
+       progress=next;stale=false;lastSync=Date.now()
+       window.dispatchEvent(new CustomEvent('skykeeper-progress',{detail:progress}))
+       $('syncInfo').textContent=(progress.previewSnapshot?'Preview snapshot · ':'GitHub snapshot · ')+fmt(progress.asOf*1000)
        return
      }
      const response=await fetch('/api/team',{headers:{'X-Skykeeper':'team'}})
      if(!response.ok)throw Error()
-     data=await response.json();progress=data.progress;stale=false
+     data=await response.json();progress=data.progress;stale=false;lastSync=Date.now()
+     window.dispatchEvent(new CustomEvent('skykeeper-progress',{detail:progress}))
      $('syncInfo').textContent='GitHub · '+fmt(data.time)
      $('hubNote').textContent='Updates every minute · Posts are public on GitHub.'
    }catch{
+     window.dispatchEvent(new Event('skykeeper-offline'))
      if(!local){$('syncInfo').textContent=progress?'Refresh failed · '+fmt(progress.asOf*1000):'Progress unavailable';return}
      stale=true;$('syncInfo').textContent='Offline'
      $('hubNote').textContent=(data?'Last sync '+fmt(data.time)+'. ':'')+'GitHub unavailable. Check gh authentication and refresh. Editing paused.'
-   }finally{busy=false;$('syncTeam').disabled=false;if(!$('hubConfirm').open)paint()}
+   }finally{busy=false;$('syncTeam').disabled=false;if(!$('hubConfirm').open&&!$('alise').hidden)paint()}
  }
  function confirmAction(title,body,action){
    pending=action;$('confirmTitle').textContent=title;$('confirmBody').textContent=body
@@ -629,7 +672,8 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
    e.preventDefault()
    const msg=$('hubText').value.trim()
    if(!msg||stale||writing||!selected||!data)return
-   const text=$('hubKind').value+' · '+(order(selected)&&['UPDATE','ACK','BLOCKED','HANDOFF'].includes($('hubKind').value)?who(selected)+' · ':'')+(order(selected)?.key||who(selected))+' · '+new Date().toISOString()+'\n'+msg
+   const key=sheetForIssue(selected)||order(selected)?.key
+   const text=$('hubKind').value+' · '+(key&&['UPDATE','ACK','BLOCKED','HANDOFF'].includes($('hubKind').value)?who(selected)+' · ':'')+(key||who(selected))+' · '+new Date().toISOString()+'\n'+msg
    confirmAction('Post to '+who(selected)+' · #'+selected+'?',text,{action:'comment',number:selected,text})
  }
  $('alise').onclick=e=>{
@@ -639,7 +683,7 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
    if(sheet&&sheetOrder(sheet)){
      Object.assign(queueFilter,{mode:'sheets',stage:'',search:'',key:sheet})
      history.pushState(null,'',sheetURL(sheet))
-     select(-3)
+     dispatchEvent(new HashChangeEvent('hashchange'))
      return
    }
    if(channel==='-2'||channel==='-1'){filters.search='';filters.agent=filters.batch=filters.state=filters.kind='';filters.page=0}
@@ -671,7 +715,7 @@ ${repo}/blob/main/coordination/STUDIO-SHEETS.md`
    $('syncInfo').textContent='Public briefs'
    $('hubNote').innerHTML='Build counts come from team reports. CORE verifies Unity separately. <a href="http://127.0.0.1:8769/#alise">Open local hub ↗</a> · <a href="'+repo+'/blob/main/coordination/HUB.md">Setup</a>'
  }
- try{jobs=await (await fetch('briefs/index.json')).json();paint();route()}
+ try{jobs=await (await fetch('briefs/index.json')).json();route()}
  catch{$('hubNote').textContent='Unable to load work orders. Reload the page.'}
- setInterval(()=>{if(!$('alise').hidden&&!document.hidden&&!$('hubText').matches(':focus')&&!$('registerSearch')?.matches(':focus')&&!$('queueQuery')?.matches(':focus')&&!$('hubDetail').querySelector('details[open]'))sync()},60000)
+ setInterval(()=>{if((onOverview()||!$('alise').hidden)&&!document.hidden&&!$('hubText').matches(':focus')&&!$('registerSearch')?.matches(':focus')&&!$('queueQuery')?.matches(':focus')&&!$('hubDetail').querySelector('details[open]'))sync()},60000)
 })()

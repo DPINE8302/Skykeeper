@@ -26,3 +26,10 @@ Codex · Cloud · work/skykeeper-usage-records · Reconcile earlier activity and
 Default Combined now reconciles seven early maker spans, 35 timed sheets and one unallocated continuation. Studio sheets and the six-agent projection are independent scopes. Details, CSV, activity, chart, maker and token breakdowns derive from the selected scope. 71 Python tests passed. Browser checks compared both currencies and CSV seconds in all three scopes, verified 800 signals, maker filters and layouts at 320–1440 px. Actual API metering was unavailable. Recheck totals on the published snapshot after deployment.
 
 The final chart uses dated reports and endpoints only. At the 20:05 ICT checkpoint, 800 reports plus 70 sheet events, 122 revision events and one checkpoint give 993 events. The chart does not infer utilization. The 61 attributable revisions reduce the shared remainder without changing total spend. Daily bins start at Bangkok midnight. The continuous scenario has no activity plot.
+
+## Original artwork and cost coverage
+Codex · Cloud · work/skykeeper-original-art · Use the project's Arrival and region artwork on Overview. Reconcile the duration and price of the six-slot scenario with the date ranges covered by the Combined model. Website only, with no changes to order ownership or production files.
+
+Removed the five decorative navigation illustrations. The hero uses Arrival.png and the carousel uses the seven atlas camera references. Full-resolution originals open directly. Quick access uses four existing player plates. Usage now shows ICT dates, the hourly formula and the contributions of the initial spans, signed sheets and continuations. THB planning is the default. The continuous scenario remains separate.
+
+73 tests passed with python3 -m unittest discover -s tools, including a Dec 17 20:11 ICT regression for the six-slot calculation. Chromium checked eight slides against blueprint.json, four shortcuts, mobile and desktop layouts, currency and scope switches, CSV, event counts and cost reconciliation. Verify new URLs and snapshots after Pages publishes. No provider receipts were added.

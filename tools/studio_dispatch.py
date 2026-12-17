@@ -4,10 +4,19 @@ from datetime import datetime, timedelta, timezone
 import json
 import subprocess
 
-from studio_queue import REPORT_FIELDS, TIME_FIELDS, ROOT, STATES, WORKERS, gate_state, publish_status, read_github
+from studio_queue import REPORT_FIELDS, TIME_FIELDS, ROOT, STATES, WORKERS, api, gate_state, publish_status, read_github
 
 REPO = "DPINE8302/Skykeeper"
 LIVE = "https://dpine8302.github.io/Skykeeper/#alise"
+
+
+REFILL_PAUSE_MARKER = "<!-- alise-refill-paused -->"
+
+
+def refill_is_paused():
+    """Block only automated reservations; a bounded manual art order can continue."""
+    desk = api(f"repos/{REPO}/issues/9")
+    return REFILL_PAUSE_MARKER in (desk.get("body") or "")
 
 
 def next_claims(queue, status, now):
@@ -77,6 +86,9 @@ if __name__ == "__main__":
     p.add_argument("--apply", action="store_true")
     p.add_argument("--seed", action="store_true")
     args = p.parse_args()
+    if refill_is_paused():
+        print("No new sheets: architecture art review has paused automated refill.")
+        raise SystemExit(0)
     queue = json.loads((ROOT/"docs/data/studio-sheet-register.json").read_text())
     issues, held, workspace = read_github()
     status = publish_status(queue["orders"], issues, held or not gate_state(workspace))
@@ -90,7 +102,9 @@ if __name__ == "__main__":
         print("No new sheets are eligible.")
     for order, worker in claims:
         if args.apply:
-            # Fresh lookup prevents a duplicate if manual dispatch happened after the initial read.
+            # Fresh lookup prevents a duplicate or a new reservation after an art hold.
+            if refill_is_paused():
+                break
             current, held_now, workspace_now = read_github()
             live = publish_status(queue["orders"], current, held_now)
             occupied = [e for e in live["orders"].values() if e["state"] != STATES[3]]

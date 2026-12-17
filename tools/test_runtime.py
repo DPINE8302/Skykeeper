@@ -46,11 +46,21 @@ class Usage(unittest.TestCase):
         self.progress['lanes'] = [dict(agent=name, signals=[start+60, start+120])
                                   for name in ['Finn','Theo','Kai','Sol','Aster','Fern']]
         result = combined(self.progress,self.rows)
+        self.assertEqual(result['entries'][-1]['seconds'], 1800)
+        self.assertNotEqual(result['hours'], result['projection']['hours'])
+        result = result['projection']
         self.assertEqual(len(result['entries']), 6)
         self.assertEqual(result['hours'], 288)
         self.assertEqual(result['tokens'], 43200000)
         self.assertEqual(result['usd'], 622.08)
         self.assertEqual(result['thb'], 38880)
-        self.assertEqual(result['receipts'][-1]['seconds'], 1800)
         self.progress['asOf'] += 3600
-        self.assertEqual(combined(self.progress,self.rows)['hours'],294)
+        self.assertEqual(combined(self.progress,self.rows)['projection']['hours'],294)
+
+    def test_current_checkpoint_math(self):
+        from runtime import estimate
+        history = estimate([dict(seconds=s) for s in (91*3600+23*60, 297504, 23256)])
+        self.assertEqual(history['seconds'], 649740)
+        self.assertEqual(history['tokens'], 27072500)
+        self.assertEqual(history['usd'], 389.84)
+        self.assertEqual(history['thb'], 24365.25)

@@ -12,20 +12,19 @@ main:has(#first-light:not([hidden])) #loading {display:none}
 #overview .first-light-link:hover {background:var(--surface)}
 #first-light {
   --fl-rule:var(--line);--fl-gold:#805e25;--fl-title:#162537;
-  --fl-book:Georgia,"Times New Roman",serif;
   padding:clamp(26px,5.4vw,72px) 0 60px;scroll-margin-top:80px;
 }
 html[data-theme=dark] #first-light {--fl-gold:#e9c78b;--fl-title:#f3efe3}
 #first-light :is(h1,h2,h3) {
-  margin:0;color:var(--fl-title);font-family:var(--fl-book);font-weight:400;
-  line-height:1.12;letter-spacing:-.04em;text-wrap:balance;
+  margin:0;color:var(--fl-title);font-family:inherit;font-weight:700;
+  line-height:1.15;letter-spacing:-.04em;text-wrap:balance;
 }
-#first-light h1 {font-size:clamp(55px,10vw,138px);line-height:.94;letter-spacing:-.06em}
-#first-light h2 {font-size:clamp(31px,4.7vw,61px)}
-#first-light h3 {font-size:clamp(25px,3vw,40px)}
+#first-light h1 {font-size:clamp(44px,5.4vw,76px);font-weight:800;line-height:1.12;letter-spacing:-.055em}
+#first-light h2 {font-size:clamp(29px,4vw,52px);font-weight:800}
+#first-light h3 {font-size:clamp(22px,2.5vw,34px)}
 #first-light p {margin:0;text-wrap:pretty}
 #first-light .fl-kicker {
-  display:block;color:var(--fl-gold);font-size:12px;font-weight:750;letter-spacing:.15em;
+  display:block;color:var(--fl-gold);font-size:12px;font-weight:700;letter-spacing:.12em;
   line-height:1.5;text-transform:uppercase;
 }
 #first-light :is(.fl-lead,.fl-heading) {display:grid;gap:13px}
@@ -49,7 +48,7 @@ html[data-theme=dark] #first-light {--fl-gold:#e9c78b;--fl-title:#f3efe3}
 .fl-ledger dl div {display:flex;flex-direction:column-reverse;gap:7px;border-inline-start:1px solid var(--fl-rule);padding-inline:clamp(9px,2.5vw,32px)}
 .fl-ledger dl div:first-child {border:0;padding-inline-start:0}
 .fl-ledger dt {font-size:14px;font-weight:650;color:var(--sub)}
-.fl-ledger dd {margin:0;font:400 clamp(34px,5.1vw,62px)/1 var(--fl-book);color:var(--fl-title);font-variant-numeric:tabular-nums}
+.fl-ledger dd {margin:0;font-family:inherit;font-size:clamp(32px,4.5vw,56px);font-weight:800;line-height:1.12;letter-spacing:-.04em;color:var(--fl-title);font-variant-numeric:tabular-nums}
 #first-light .fl-ledger p,#first-light .fl-footnote {max-width:79ch;font-size:14px}
 #first-light .fl-ledger p {margin-top:18px}
 #first-light .fl-heading {margin:clamp(24px,6vw,72px) 0 clamp(16px,3.2vw,37px)}

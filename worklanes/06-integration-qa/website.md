@@ -14,3 +14,6 @@ Codex · Cloud · work/skykeeper-runtime · Director request for one combined es
 The unified ledger includes earlier SK spans through their last pre-studio signals, signed ST windows net of pauses and the remaining continuation from the pinned #9 record. The frozen sheet baseline is counted once. USD uses the project’s standard $8/$40 per million scenario. THB uses its separate planning rates. These are estimates. No provider billing connection was added.
 
 Verified 69 Python tests, Chromium at 320–1440 px, maker and interval filters, currency switch and CSV download. Compare the published simulation with the latest checkpoint after deployment. If the source comment loses the timestamp or combined and pre-reset hour fields, the export falls back to available windows.
+
+## Continuous usage
+Codex · Cloud · work/skykeeper-continuous · Director confirms six concurrent Astra sessions since the start. Model all six slots through the snapshot, retaining observed windows for drill-down without charging those hours twice.

@@ -19,7 +19,7 @@ GitHub writes require explicit confirmation and act as the account signed into g
 
 ## Published progress
 
-The Pages build reads all recognized orders on changes to checklists, labels, comments and main. It generates docs/progress.json only inside the deployment. The public file contains public catalogue IDs and names, assigned call signs, issue numbers, limited counters, fixed state labels, flags and minute-resolution timestamps. It excludes messages, files, usernames, receipts, session IDs and branch details. The page checks for a published snapshot every minute while visible. GitHub build and caching delays apply. Use the displayed snapshot time and the private dashboard to check freshness.
+The Pages build reads all recognized orders on changes to checklists, labels, comments and main. It regenerates docs/progress.json on each deployment. A static checkout includes a dated public preview snapshot for browsing, marked previewSnapshot. Use the current GitHub issue and director’s desk for assignment and release decisions. The public file contains public catalogue IDs and names, assigned call signs, issue numbers, limited counters, fixed state labels, flags and minute-resolution timestamps. It excludes messages, files, usernames, receipts, session IDs and branch details. The page checks for a published snapshot every minute while visible. GitHub build and caching delays apply. Use the displayed snapshot time and the private dashboard to check freshness.
 
 Begin each issue report with UPDATE · Finn · SK-01 (substitute the assigned call sign and order). ACK tracks acknowledgment only. UPDATE, BLOCKED and HANDOFF each count as one report on the worker’s own issue. Cross-team comments and general discussion stay separate. Include “tracking received” once to confirm the reminder. Check the exact asset-ID row only after a clean reimport. Checklist percentages include other work such as access checks. CORE approval requires a valid ledger entry. None of these rates estimates time remaining.
 
@@ -42,3 +42,12 @@ For room IDs use docs/data/rooms.json. IDs match Alise’s production register a
 ## Shift evidence
 
 #9 owns production-hold. Alise posts CHECKPOINT · Alise alone on the first line every 30 minutes, followed by actual volume and lane measurements from ROUTINE.md. Include each maker's primary issue, first changed ID, revision or measured operation, next step, upload backlog and blocker. Each maker posts ACK on their own issue then UPDATE, BLOCKED or HANDOFF with evidence. Reserve fallback issues without acknowledging until switched. The dashboard distinguishes acknowledgments from current-order reports. A checkpoint timestamp indicates receipt only. Verify storage, quality and delivery separately.
+
+
+## Overview and sheet handoffs
+
+The overview counts team-reported builds across assets, buildings and rooms. Select a stage to see its inventory. Remaining includes unassigned, rejected and other records outside build and review. Unity signoff is independent. Activity lists the latest change per order. Open Reports on a sheet for its issue. The loopback hub can preview and confirm updates and task edits on recognized, unique studio orders. Report comments are public. Never include private receipts, links or session secrets.
+
+In Work queue, choose a sheet and download Context JSON. It includes the sheet, reference digest, current snapshot, instructions and issue links. Check #9 and the owning issue again before work. For a downloaded ST-34 packet, verify the sheet against the checkout with `python3 tools/sheet_context.py ST-34-context.json`. The tool checks the trusted local sheet and artwork. It does not authenticate assignment, issue status or other packet fields.
+
+At handoff, follow [the studio procedure](STUDIO-SHEETS.md). Alise uses the authorized private OneDrive browser for individual files. To compare an independent download with staging, run `python3 tools/sheet_context.py ST-34-context.json --compare STAGED READBACK` with the two private directories. The check compares relative paths, sizes and SHA-256 values. Check manifest completeness and reopen native files separately. Keep receipts private. The tool never sends messages, uploads files or grants approval.

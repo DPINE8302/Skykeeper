@@ -1,4 +1,4 @@
-<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><link rel="icon" href="preview/Continent.png.jpg"><title>Skykeeper · Watershed 9</title>
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><link rel="icon" href="brand/swift.svg"><title>Skykeeper · Watershed 9</title>
 <script>
 const appearance = matchMedia('(prefers-color-scheme: dark)')
 let themeChoice
@@ -20,7 +20,7 @@ appearance.addEventListener('change',applyTheme)
 nav{gap:clamp(10px,1.5vw,25px)}nav a:first-child{display:flex;align-items:center;gap:10px}nav a:first-child span{font:11px system-ui;letter-spacing:1px;color:#add1ce}nav button{padding:6px 12px;white-space:nowrap}nav a:hover,.jump a:hover{color:white}.jump{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;margin:18px 0 22px}.jump a{text-decoration:none;font-size:14px}.jump a b{font:23px Georgia;color:var(--g);margin-right:5px}.jump a:last-child{margin-left:auto}.chapter{font:italic 17px Georgia;color:#d6e5dc}#atlas{padding-top:32px}#atlas h1{margin-bottom:10px}#desk .box a,#detail a{display:inline-block;margin-right:12px}#desk .box h3{margin:5px 0 12px}#findBox{max-width:760px;margin:10vh auto;padding:24px;border-radius:6px}#finder{display:flex;align-items:center;gap:8px}#needle{flex:1;min-width:0;border:1px solid #4e6c70;padding:14px;background:#122f3a;color:white;font-size:17px}#matches{max-height:53vh;overflow:auto;margin-top:10px}#matches button{display:flex;width:100%;gap:12px;text-align:left;align-items:center;padding:13px;justify-content:space-between}#matches button span{font-size:12px;opacity:.85}#matches button+button{margin-top:4px}#matches button:focus{background:#f2d59b;color:#102333}#handoff{background:#14313c;padding:clamp(14px,2.5vw,36px);margin-top:22px}#handoff button.primary{background:var(--g);color:#182b34;font-weight:600}#handoff button:disabled{opacity:.6}#desk{padding-top:34px}.crumbs{display:flex;gap:15px;font-size:14px;flex-wrap:wrap;margin:14px 0}.crumbs button{padding:5px 9px}#desk table{min-width:710px}#roles table{min-width:670px}.hero aside{align-self:start}.hero aside p{font-size:15px}#roleGrid{margin:20px 0}#roleGrid a{white-space:nowrap}#production,#towns,#tech,#catalog{scroll-margin-top:10px}
 @media(max-width:820px){nav a:first-child{margin:0}nav{gap:14px}.jump a:last-child{margin:0}nav a:first-child span{display:none}nav button{position:sticky;left:0}#findBox{padding:12px}.jump{gap:6px 15px}#atlas h1{font-size:38px}}
 </style>
-<link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="hub.css?v=ring4"><link rel=stylesheet href="unified.css?v=desk4"><link rel="stylesheet" href="watershed.css?v=w9"><nav aria-label="Main"><a href="#atlas" class=wordmark>Skykeeper</a><div id=primary></div><button id=openFind>Find &nbsp; ⌘ K</button><button id="theme" aria-label="Switch appearance"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path class="moon" d="M21 13A9 9 0 1 1 11 3a7.5 7.5 0 0 0 10 10Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></g></svg></button><button id=more aria-expanded=false aria-controls=sections>Menu</button><div id=sections></div></nav>
+<link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="hub.css?v=ring4"><link rel=stylesheet href="unified.css?v=desk4"><link rel="stylesheet" href="watershed.css?v=w9"><link rel="stylesheet" href="skykeeper.css"><nav aria-label="Main"><a href="#overview" class=wordmark><img src="brand/swift.svg" alt="" width="39">Skykeeper</a><div id=primary></div><button id=openFind aria-label="Search" title="Search (⌘ K)"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg></button><button id="theme" aria-label="Switch appearance"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path class="moon" d="M21 13A9 9 0 1 1 11 3a7.5 7.5 0 0 0 10 10Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></g></svg></button><button id=more aria-expanded=false aria-controls=sections aria-label="All sections" title="All sections"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="6" cy="6" r="4"/><circle cx="18" cy="6" r="4"/><circle cx="6" cy="18" r="4"/><circle cx="18" cy="18" r="4"/></svg></button><div id=sections></div></nav>
 <script>
 applyTheme()
 document.getElementById('theme').onclick=()=>{
@@ -31,7 +31,7 @@ document.getElementById('theme').onclick=()=>{
 </script>
 <dialog id=findBox><small>Search Skykeeper</small><div id=finder><input id=needle type=search autocomplete=off placeholder="Search places, assets or workspaces" aria-label="Search Skykeeper"><button id=closeFind>Esc</button></div><div id=tally class=ax aria-live=polite></div><div id=matches></div></dialog>
 <div id="alise" hidden>
-<div class="hubhead"><div><h1>Alise</h1></div><div><span id="syncInfo" role="status"></span> <button id="syncTeam">Refresh</button></div></div>
+<div class="hubhead"><div><h1>Production</h1></div><div><span id="syncInfo" role="status"></span> <button id="syncTeam">Refresh</button></div></div>
 <select aria-label="Workspace or agent" id=workspacePick></select><div id="hubNote"></div><div id="shiftEvidence" hidden></div><div id="hubCounts"></div>
 <div class="hubGrid"><aside><div id="hubChannels"></div><h3>Agents</h3><div id="hubCrew"></div></aside>
 <div class="hubWork"><div id="hubDetail"></div>
@@ -42,7 +42,36 @@ document.getElementById('theme').onclick=()=>{
 </div></div></div>
 <dialog id="hubConfirm"><h3 id="confirmTitle"></h3><pre id="confirmBody"></pre><div class="hubLine"><button id="cancelHub">Cancel</button><button class="hubPrimary" id="sendHub">Confirm</button></div></dialog>
 
-<main><div id=localLinks></div><p id=loading role=status>Loading atlas and terrain…</p><section id="atlas"><small>Current terrain · Watershed 9</small>
+<main><div id=localLinks></div>
+<section id="overview">
+  <div class="panorama" aria-label="Featured destinations">
+    <div aria-live="polite"><h1>Skykeeper</h1><a href="#atlas">World atlas</a></div>
+    <div class="slide-controls">
+      <button aria-label="Previous destination"></button><button aria-label="Next destination"></button>
+    </div>
+  </div>
+  <div class="insights">
+    <div class="panel"><div class="cap"><h2>Production</h2><a href="#alise">View board</a></div>
+      <div id="totals" role="status">Loading progress…</div>
+    </div>
+    <div class="panel"><div class="cap"><h2>Activity</h2><a href="#activity">View all</a></div>
+      <div id="recent"></div>
+    </div>
+  </div>
+  <h2>Quick access</h2>
+  <div class="shortcuts">
+    <a href="#towns"><img src="brand/view-0.webp" alt="">Buildings</a>
+    <a href="#production"><img src="brand/view-1.webp" alt="">Art library</a>
+    <a href="#pipeline"><img src="brand/view-2.webp" alt="">Roadmap</a>
+    <a href="#alise-next"><img src="brand/view-3.webp" alt="">Work queue</a>
+  </div>
+  <div id="snapshot"></div>
+</section>
+<section id="activity" hidden><div class="cap"><h2>Activity</h2><a href="#alise">Production</a></div>
+  <input type="search" id="filterActivity" placeholder="Search orders, agents or status" aria-label="Filter activity">
+  <div id="timeline"></div>
+</section>
+<p id=loading role=status>Loading atlas and terrain…</p><section id="atlas"><small>Current terrain · Watershed 9</small>
 <div class="ws-lead"><div><h1>The Wounded Continent</h1><p>Trace the meltwater from the Crown past the Fracture to Lantern’s fields.</p></div>
 <a href="#terrain" class="ws-enter"><img src="watershed/w9/52.webp" width="1600" height="900" alt=""><span>Watershed 9<b>Explore Unity views →</b></span></a></div>
 <div class="ws-shortcuts"><a href="#slopes">Compare slopes</a><a href="#river">952 river sections</a><a href="#tiles">144 tiles</a><a href="#survey">Survey data</a><a href="lantern-plan/">Lantern Design Brief ↗</a></div>
@@ -66,11 +95,11 @@ document.getElementById('theme').onclick=()=>{
 <div id=jobs>Loading assignments…</div>
 </section>
 <section id=pipeline>
-<small>World production · Proposed sequence</small>
-<h2>From one door to the continent</h2>
-<p>Prove the kit in an occupied cottage. Test it again in a working cider press. Expand only after the player can enter, explore and return through the village.</p>
+<small>Proposed sequence</small>
+<h2>World roadmap</h2>
+<p>Start with the cottage and cider press. Expand after the player can enter, explore and return through the village.</p>
 <div class=row><a class=action href="https://github.com/DPINE8302/Skykeeper/issues/8">Integration tracker ↗</a><a href="https://github.com/DPINE8302/Skykeeper/blob/main/coordination/world/README.md">Team runbook ↗</a><a href="#orders">Gameplay tests ↓</a></div>
-<p class=thin>These are design requirements. Review summaries are public. Production files stay in private storage.</p>
+
 <div class=steps>
 <details open><summary>01　Cloud delivery</summary><p>Each <a href="#studio">producer</a> delivers editable source, GLBs, maps, renders, tests and a verified archive. Check the downloaded copy against its SHA-256 receipt. Flag any missing IDs or pending transfers.</p></details>
 <details><summary>02　Unity calibration</summary><p>Integration reimports each part into a clean URP scene. Check metre scale, forward axis, pivots, UVs, collisions, materials, LODs and a player-sized doorway. Approve individual revisions. Send failures back with a reproducible test.</p></details>
@@ -110,15 +139,15 @@ document.getElementById('theme').onclick=()=>{
 <div class=row><button class=primary id=allkit>Full developer pack ↓</button><button id=compact>Data and geometry only ↓</button><button id=masterjson>Combined JSON ↓</button></div><div role=status id=progress class=ax></div>
 <p class=thin><b>Checked at plan level</b> · 96 distinct floor and entrance arrangements, 316 rooms and 39 atlas points. The 492 entries describe intended parts. The 25 art sheets illustrate families. The shells have open doorways and no furnishings. Verify terrain clearance, collisions, camera movement and performance in Unity.</p>
 <div class=crumbs><a href="#tech">Individual terrain exports</a><a href="#production">Separate registers</a><a href="#assembly">Coordinate and mesh rules</a><a href="#roles">Review ownership</a></div></div></section>
-<section id=production><small>Production library &nbsp; / &nbsp; Watershed 9</small><h2>From region to room</h2>
-<p>Start with a visual family. Open the district to choose a parcel, inspect the door and download its shell. The parts register and the building schedule use separate IDs. Each row is a design request. Meshes, materials and scripts still require production.</p>
-<div class=row><button id=fulljson>↓ Production JSON</button><button id=partsCSV>↓ Asset CSV</button><button id=buildCSV>↓ Building CSV</button><button id=matCSV>↓ Material CSV</button><button id=allobj>↓ All 96 shells · OBJ</button><a href="#assembly">Assembly instructions →</a></div>
+<section id=production><small>Production library &nbsp; / &nbsp; Watershed 9</small><h2>Art library</h2>
+<p>Explore the original sheets, building plans and parts for each district.</p>
+<details><summary>Downloads and assembly</summary><div class=row><button id=fulljson>↓ Production JSON</button><button id=partsCSV>↓ Asset CSV</button><button id=buildCSV>↓ Building CSV</button><button id=matCSV>↓ Material CSV</button><button id=allobj>↓ All 96 shells · OBJ</button><a href="#assembly">Assembly instructions →</a></div></details>
 <div class=studio><div id=boardhero></div><div><small id=boardcode></small><h3 id=boardtitle></h3><p id=boardtxt></p><button id=saveboard>↓ Full sheet</button> <button id=linked>Open district</button><p class=thin>Read each row left to right. Object scale resets per vignette. Match hue and silhouette here, then fit against the plan and the player. Use the original player views for the saffron jacket, teal sash and charcoal trousers. Keep the split sun for civic and optical functions.</p><a href="#places">Original environment views →</a></div></div><div class=folio id=folio></div><div id=families style="scroll-margin-top:80px;margin-top:52px"><small>14 illustrated studies · 41 families</small><h2>Model families</h2><div class=studio><div id=familypic></div><div><select id=platePick aria-label="Choose a model family"></select><h3 id=familyName></h3><p>These studies show the visual vocabulary for three related kits at a time. Use the family buttons below to open their numbered briefs. The illustrations vary in order and include optional forms. Match an asset by function and ID, never by its position on the sheet.</p><div class=row id=familynav></div><button id=savefamily>↓ Save study</button><p class=thin>Keep only the forms listed in the register. Ignore decorative symbols, devices or extra characters that fall outside the regional design. Use the landmark shapes and hues. Character work belongs to Win separately.</p></div></div></div>
 </section>
-<section id=towns><small>Settlement plans &nbsp; / &nbsp; 96 occupied shells</small><h2>Street to threshold</h2><div class=row id=townnav></div><h3 id=townName></h3><p id=townWhy></p><div class=studio><div><div id=townmap></div><p class=thin>North up · 100 m grid. Select a numbered site for its parcels. Gold links show local progression, blue links show transport or a change of level. B5, M2 and R3 stay open for boarding, crossing and descent. The L3–L5 river path is optional and outside the story timing. Lines between hubs are planning connections. Shape the final streets around water and grades.</p><div class=row><button id=districtobj>↓ District OBJ</button><button id=townsvg>↓ District SVG</button><a id=townref>Shot references →</a></div></div><div><small>Door register</small><div class=scrollList id=houselist></div></div></div>
+<section id=towns><small>Settlement plans &nbsp; / &nbsp; 96 occupied shells</small><h2>Buildings</h2><div class=row id=townnav></div><h3 id=townName></h3><p id=townWhy></p><div class=studio><div><div id=townmap></div><p class=thin>North up · 100 m grid. Select a numbered site for its parcels. Gold links show local progression, blue links show transport or a change of level. B5, M2 and R3 stay open for boarding, crossing and descent. The L3–L5 river path is optional and outside the story timing. Lines between hubs are planning connections. Shape the final streets around water and grades.</p><div class=row><button id=districtobj>↓ District OBJ</button><button id=townsvg>↓ District SVG</button><a id=townref>Shot references →</a></div></div><div><small>Door register</small><div class=scrollList id=houselist></div></div></div>
 <div id=parcel><h3 id=buildingname></h3><p id=buildingnote></p><div class=grid><div><small id=hubname></small><div id=lotmap></div><p class=thin>Local north up · 10 m grid. The white dot marks the site. Each gold line connects the site to a door. Footprints show reserved ground space. Surrounding terrain is omitted at this scale.</p></div><div><small>Entry plan · 3 m grid</small><div id=floor></div><p id=rooms class=thin></p></div></div><div class=grid><div><small>Street elevation · massing study</small><div id=facade></div></div><div class=artbox id=shellline></div></div><div id=buildingdetails></div><div class=row><button id=oneobj>↓ Local shell OBJ</button><button id=frontSVG>↓ Elevation SVG</button><button id=planSVG>↓ Floor SVG</button><button id=plotSVG>↓ Parcel SVG</button><button id=recipe>↓ Recipe JSON</button><button id=focuspart>View feature asset →</button><a id=mapback>Locate in atlas →</a></div></div></section>
 <section id=catalog><small>Asset schedule &nbsp; / &nbsp; 41 families</small><h2>492 reusable parts</h2>
-<p>Search by object, material, site, owner or ID. Select a part for a measured envelope and its nearest style sheet. Envelopes are sizing guides. A family envelope reserves space for a class of parts before the individual object is modelled.</p>
+<p>Select a part for sizing guides, materials and art references.</p>
 <div class=row><input type=search placeholder="Find a part or material" id=search aria-label="Search parts"><select id=family aria-label="Family"></select><select id=kind aria-label="Discipline"></select><button id=clear>Clear filters</button><span id=count class=key></span></div>
 <div id=partDetail style="scroll-margin-top:80px"></div><div id=cards class=rack></div><div class=row><button id=backpage>← Previous</button><span id=pager></span><button id=nextpage>Next →</button></div></section>
 <section id=materials><small>Surface library &nbsp; / &nbsp; URP</small><h2>Materials and procedural wear</h2>
@@ -265,6 +294,6 @@ for each opening and street door:
 <tr><td>CORE</td><td>Integration, scene loading, save schema, Metal QA</td><td>Fresh boot, save reload, flight crossing and frame capture on target hardware.</td></tr><tr><td>ATLAS</td><td>Relief, shorelines, geology, traversal grades</td><td>One connected mainland, enclosed lakes, measured profiles and walkable paths.</td></tr><tr><td>AETHER</td><td>URP lighting, clouds, fog, water, optical effects</td><td>Same route under local lighting with GPU timings and readable goals.</td></tr><tr><td>IRIS</td><td>Wanderer, architecture, ship and prop kits</td><td>Scale sheet, silhouettes, pivots and tested collision proxies.</td></tr><tr><td>FORGE</td><td>Movement, camera, puzzles and recovery</td><td>Uncut input-driven traversal, failed jump recovery and repeatable puzzle reset.</td></tr><tr><td>MUSE</td><td>Story clues, camera beats, animation, music</td><td>Timed discovery sequence with audio transitions, captions and control handoff.</td></tr></table></div>
 <div class=three><div><h3>01 · Prove the opening</h3><p>In an isolated Unity URP scene, steer out of the storm. Record input through the reveal, check comfort during camera handoff and log target Mac frame times. Treat L4 as a provisional bearing.</p></div><div><h3>02 · Prove travel</h3><p>Keep a coarse continental mesh visible. Load nearby districts additively and preload the destination before flight. Keep the previous district until the next collider and spawn are ready. Test berth recall, aborted glides and save reloads at the cave lift.</p></div><div><h3>03 · Prove the look</h3><p>After flight and water tests, block out L1–L4 and R2–R5. Check the canal and the full descent before detailing the orchard slice. Review engine captures beside L-A and L-B. Profile a 10-minute run on M5 Pro at recorded resolution and quality. Target 60 fps, about 16.67 ms per frame. Report CPU, GPU, peak memory and p95 frame time. No performance result is implied.</p></div></div>
 <p><b>Review rule</b> · Record the site ID, old and new XYZ, supporting playtest and affected shots for each adjustment. If paintings disagree, preserve the continent silhouette and regional order, then test the local composition in Unity. Approve the playable route before repeating its assets across the world.</p></section>
-<footer><a href="#atlas">↑ Return to the continent</a> &nbsp; · &nbsp; Skykeeper Refresh &nbsp; / &nbsp; <a href="#survey">Watershed 9</a></footer></main>
+<footer><a href="#atlas">↑ Return to the continent</a> &nbsp; · &nbsp; Skykeeper &nbsp; / &nbsp; <a href="#survey">Watershed 9</a></footer></main>
 <dialog id=viewer><div class=row><span id=imgtitle></span><button class=tag id=savepic>Save original</button><button onclick="el('viewer').close()">Close ×</button></div><img id=large alt="Full scene reference" onclick="el('viewer').close()"></dialog>
-<script src="navigation.js?v=desk5"></script><script src="hub.js?v=desk9"></script><script src="studio.js"></script><script src="world.js"></script><script src="relief.js?v=w9"></script><script src="watershed.js?v=w9"></script><script src="load.js?v=w9"></script></html>
+<script src="navigation.js?v=overview"></script><script src="overview.js"></script><script src="hub.js?v=overview"></script><script src="studio.js?v=overview"></script><script src="world.js"></script><script src="relief.js?v=w9"></script><script src="watershed.js?v=w9"></script><script src="load.js?v=overview"></script></html>

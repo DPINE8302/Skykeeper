@@ -35,7 +35,7 @@ openStudio()
 const menu=document.getElementById('more')
 function menuState(expanded){menu.setAttribute('aria-expanded',String(expanded))}
 menu.onclick=()=>menuState(menu.getAttribute('aria-expanded')!=='true')
-document.addEventListener('click',event=>{if(event.target!==menu)menuState(false)})
+document.addEventListener('click',event=>{if(!menu.contains(event.target))menuState(false)})
 document.addEventListener('keydown',event=>{
  if(event.key==='Escape'&&menu.getAttribute('aria-expanded')==='true'){menuState(false);menu.focus()}
 })

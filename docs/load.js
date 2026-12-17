@@ -31,20 +31,46 @@ async function start() {
       throw Error('Mismatched terrain revision')
     }
     const script = document.createElement('script')
-    script.src = 'app.js?v=w9'
+    script.src = 'app.js?v=overview'
     await new Promise((resolve, reject) => {
       script.onload = resolve
       script.onerror = reject
       document.body.append(script)
     })
     status.remove()
+    if(document.getElementById('findBox').open)document.getElementById('needle').dispatchEvent(new Event('input'))
     showWorldPlan(window.master)
     const target = document.getElementById(location.hash.slice(1))
     if(target && !target.matches('main>section')) target.scrollIntoView()
     if(target?.matches('main>section'))window.scrollTo(0,0)
   } catch (error) {
     console.error(error)
+    document.getElementById('tally').textContent='Search unavailable. Reload to retry.'
     status.innerHTML = 'Could not load the atlas. <a href="">Try again</a>'
   }
 }
-start()
+
+// Keep terrain downloads and canvas work off the dashboard's critical path.
+let atlasReady
+function loadAtlas() {
+  return atlasReady ||= start()
+}
+function enterAtlas() {
+  if (!['', '#overview', '#activity'].includes(location.hash)) loadAtlas()
+}
+window.addEventListener('hashchange', enterAtlas)
+enterAtlas()
+const find = document.getElementById('openFind')
+find.onclick = () => {
+  document.getElementById('findBox').showModal()
+  document.getElementById('needle').focus()
+  document.getElementById('tally').textContent='Loading search…'
+  loadAtlas()
+}
+document.getElementById('closeFind').onclick = () => document.getElementById('findBox').close()
+window.addEventListener('keydown', e => {
+  if ((e.ctrlKey||e.metaKey) && e.key.toLowerCase()==='k') {
+    e.preventDefault()
+    if (!document.getElementById('viewer').open) find.click()
+  }
+})

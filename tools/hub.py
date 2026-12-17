@@ -31,6 +31,10 @@ def reviews():
     rooms=[k for k in world.room_ids if k in valid]
     return dict(assets=assets,houses=houses,rooms=rooms,stale=stale,
                 gates=[k for k in valid if k not in assets+houses+rooms])
+def sheet_threads(studio):
+    """Use the publisher's trusted issue, label, sheet ID and duplicate checks."""
+    return {r['issue'] for r in studio['orders'].values() if 'issue' in r}
+
 def snapshot():
     with concurrent.futures.ThreadPoolExecutor(4) as pool:
         issues=pool.submit(gh,'issues?state=all&per_page=100',all_pages=True)
@@ -39,10 +43,12 @@ def snapshot():
         branches=pool.submit(gh,'branches?per_page=100',all_pages=True)
         rows={}
         records=issues.result()
+        studio=hub_snapshot(records)
+        sheets=sheet_threads(studio)
         for x in records:
             n=x['number']
-            if 'pull_request' in x or x.get('author_association') not in ('OWNER','MEMBER','COLLABORATOR'): continue
-            if n>9 and not header(n,dict(title=x['title'],body=x.get('body') or '',labels=[a['name'] for a in x['labels']])):continue
+            if n not in sheets and ('pull_request' in x or x.get('author_association') not in ('OWNER','MEMBER','COLLABORATOR')): continue
+            if n>9 and n not in sheets and not header(n,dict(title=x['title'],body=x.get('body') or '',labels=[a['name'] for a in x['labels']])):continue
             body=x['body'] or ''
             rows[n]=dict(title=x['title'],body=body,updated=x['updated_at'],closed=x['state']=='closed',
                          labels=[a['name'] for a in x['labels']],events=[],
@@ -55,7 +61,7 @@ def snapshot():
                                          text=c['body'] or '',id=c['id']))
         stamp=datetime.datetime.now(datetime.timezone.utc).isoformat()
         progress=summarize(rows,metrics.result(),stamp)
-        progress['studio']=hub_snapshot(records)
+        progress['studio']=studio
         return dict(rows=rows,reviews=metrics.result(),progress=progress,
                     branches={b['name']:b['commit']['sha'][:8] for b in branches.result() if b['name'].startswith('work/SK-')},
                     time=stamp)
@@ -64,7 +70,14 @@ def write(data):
     if type(n)!=int or n<1:raise ValueError('Unknown issue')
     if n>9:
         x=gh('issues/'+str(n))
-        if not isinstance(x,dict) or 'pull_request' in x or not header(n,dict(title=x['title'],body=x.get('body') or '',labels=[a['name'] for a in x['labels']])):
+        if not isinstance(x,dict) or 'pull_request' in x:
+            raise ValueError('Not a team issue')
+        labels=[a['name'] for a in x['labels']]
+        if 'studio-sheet' in labels:
+            records=gh('issues?state=all&labels=studio-sheet&per_page=100',all_pages=True)
+            if n not in sheet_threads(hub_snapshot(records)):
+                raise ValueError('Unrecognized or duplicate studio order')
+        elif not header(n,dict(title=x['title'],body=x.get('body') or '',labels=labels)):
             raise ValueError('Not a team issue')
     path='issues/'+str(n)
     if data.get('action')=='comment':

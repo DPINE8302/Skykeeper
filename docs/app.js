@@ -312,6 +312,7 @@ el('swatches').innerHTML=M.map(m=>`<button id="mat${m.id}"><div class=sw style="
 M.forEach(m=>btn('mat'+m.id,()=>{filterBy('',m.id);location.hash='catalog'}));filter()
 
 const masterIndex=[]
+addRecord('§','Overview','Skykeeper','overview')
 const jobs=[
 ['Flight & ship','FORGE','Keep player control through the storm. Test sail, wing deployment, berthing and recall on one cutter.','play','Adventure'],
 ['World & geography','ATLAS','Check ridge continuity, grades, water levels and sightlines. Review cliff entrances separately from the surface mesh.','terrain','Terrain'],
@@ -357,7 +358,6 @@ function searchMaster(){
 btn('openFind',()=>{el('findBox').showModal();el('needle').value='';searchMaster();el('needle').focus()})
 btn('closeFind',()=>el('findBox').close());el('needle').oninput=searchMaster
 el('needle').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();el('matches').firstChild?.click()};if(e.key==='ArrowDown')el('matches').firstChild?.focus()}
-window.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();if(!el('viewer').open)el('openFind').click()}})
 const bundle={edition:'Skykeeper · Watershed 9',stage:'Surveyed terrain and planned architecture',world:{...D,story,order},production:T,workAreas:jobs,links:masterIndex.map(({text,...v})=>v)}
 btn('masterjson',()=>download('Skykeeper-W9.json',bundle))
 const utf=new TextEncoder(),crcTable=Uint32Array.from({length:256},(_,i)=>{for(let j=0;j<8;j++)i=(i>>>1)^((i&1)?0xedb88320:0);return i>>>0})

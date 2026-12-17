@@ -1,3 +1,9 @@
 # Skykeeper website
 Codex · Cloud · work/skykeeper-overview · Director request for website redesign
 Scope covers navigation, progress, references and reporting. Depends on the published progress schema and private hub. No changes to production orders, approvals or Unity.
+
+## Handoff
+- Reworked Overview, Activity, navigation, production and library views. The public snapshot comes from the existing Pages export. New navigation illustrations are decorative.
+- Added sheet context export, reference and readback checks, and authenticated local studio reporting. The private library remains separate.
+- Ran python3 -m unittest discover -s tools (66 tests). Tested Chromium at 360, 390, 768, 1024, 1360 and 1440 px, including search, inventory filters, sheet download, art, gallery, dark mode and mobile layouts. Tested report confirmation and cancellation with intercepted fixture requests. Compared an exported ST-34 packet with the register, then passed matching and rejected changed readback fixtures.
+- Integration review should confirm the generated snapshot and Pages visibility after merge. No live writes, OneDrive uploads or native Unity tests were performed as part of workflow testing.

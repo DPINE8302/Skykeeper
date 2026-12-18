@@ -156,6 +156,7 @@ const usageView = (() => {
     const span=(a,b)=>date(a,true)+' – '+date(b,true)+' ICT'
     const rate=money(cost(3600))+'/h'
     const basis=currency==='THB'?'THB planning':'USD Standard'
+    const headline=view==='Combined'&&!maker?model.sixDayScenario:null
     const phases=projected?[]:[
       ['GitHub spans',entries.filter(e=>!e.order&&!e.checkpoint)],
       ['Studio sheets',entries.filter(e=>e.order&&!e.revision)],
@@ -209,13 +210,16 @@ const usageView = (() => {
         <button id="usageExport">Export <svg aria-hidden="true" height="15" width="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 1v9m-4-4 4 4 4-4M2 10v4h12v-4"/></svg></button>
       </div>
       <div class="usageHead usagePeriod"><span>${span(first,last)}</span><a href="${repo}/issues/9#issuecomment-7773684458">GitHub</a></div>
-      ${model.sixDayScenario?`<div class="usageHead usagePeriod"><span>Six-day planning estimate: <strong>≈ ${moneyEstimate(model.sixDayScenario[currency.toLowerCase()],currency)}</strong></span><a href="?scope=six-day&currency=${currency}#usage" id="openSixDay">See six-day estimate</a></div>`:'' }
+
       <div class="usageSummary">
         <div class="usageMain">
-          <div class="usageHead"><span>${projected?'Continuous projection':'Modeled cost'}</span>${toggle('currency',['THB','USD'],currency)}</div>
-          <div class="usageAmount"><span>≈</span> ${money(cost(seconds))}</div>
-          <div class="usageFormula">${projected?entries.length+' × '+duration(last-first)+' nonstop':duration(seconds)+' combined'} × ${rate}</div>
-          <div class="usageFormula">Astra 6.3 Ultra · ${basis} rates</div>
+          <div class="usageHead"><span>${headline?'Modeled cost · six-day estimate':projected?'Continuous projection':'Modeled cost'}</span>${toggle('currency',['THB','USD'],currency)}</div>
+          <div class="usageAmount"><span>≈</span> ${headline?moneyEstimate(headline[currency.toLowerCase()],currency):money(cost(seconds))}</div>
+          ${headline?`<div class="usageFormula">${headline.agents} agents · ${headline.days} days · ${Math.round(headline.uptime*100)}% uptime · ${headline.activeAgentHours.toLocaleString('en-US')} active agent-hours</div>
+          <div class="usageFormula">${escape(headline.model)} · ${escape(headline.effort)} / ${escape(headline.speed)} · <a href="?scope=six-day&amp;currency=${currency}#usage" id="openSixDay">See estimate breakdown</a></div>
+          <div class="usageFormula">Historical modeled cost: ${money(cost(seconds))} · ${duration(seconds)} combined. The chart and records below are historical.</div>`:
+          `<div class="usageFormula">${projected?entries.length+' × '+duration(last-first)+' nonstop':duration(seconds)+' combined'} × ${rate}</div>
+          <div class="usageFormula">Astra 6.3 Ultra · ${basis} rates</div>`}
           ${projected?'':`<div class="usageHead usageControls"><h3>Activity</h3>
             <select aria-label="Time interval" id="usageStep"><option value="3600">1h</option><option value="86400" ${step===86400?'selected':''}>1d</option></select>
           </div>
@@ -227,12 +231,12 @@ const usageView = (() => {
           <div class="usageAxis">${labels.map(i=>'<span>'+stamp(i)+'</span>').join('')}</div>`}
         </div>
         <div class="usageAside">
-          ${stat('Total tokens','≈ '+number(tokens(seconds)),number(splitTokens[0])+' in · '+number(splitTokens[1])+' out')}
+          ${stat(headline?'Historical tokens':'Total tokens','≈ '+number(tokens(seconds)),number(splitTokens[0])+' in · '+number(splitTokens[1])+' out')}
           ${stat(projected?'Agent time':'Elapsed',duration(projected?seconds:last-first),projected?'Assumes no pauses':duration(seconds)+' agent time')}
         </div>
       </div>
       ${coverage?`<div class="usageCosts"><h3>Time included</h3>${coverage}</div>`:''}
-      <div class="usageCosts"><h3>Cost breakdown</h3>
+      <div class="usageCosts"><h3>${headline?'Historical cost breakdown':'Cost breakdown'}</h3>
         <div class="usageSplit" aria-hidden="true"><i style="width:${100*model.input*inputRate/(model.input*inputRate+model.output*outputRate)}%"></i></div>
         ${['Input','Output'].map((name,i)=>
           '<div class="usageLine"><b>'+name+'</b><span>'+number(splitTokens[i])+' tokens</span><strong>'+money(splitCosts[i]/100)+'</strong></div>').join('')}

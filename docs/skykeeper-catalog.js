@@ -29,7 +29,19 @@ function init(root){
     canvas.append(image);
     btn.append(canvas,element('strong','card-title',row.name),element('span','card-id',row.edition||row.collection));
     btn.onclick=()=>root.dispatchEvent(new CustomEvent('skykeeper:open-verified-render',{bubbles:true,detail:{id:row.id,ids:renderIds}}));
-    return btn;
+    if(!Array.isArray(card.views)||!card.views.length)return btn;
+    const entry=element('article','photo-tile');
+    const angles=element('div','photo-angle-strip');angles.setAttribute('role','group');angles.setAttribute('aria-label',row.name+' image angles');
+    for(const [i,v] of card.views.entries()){
+      if(!originImage(v.image))continue;
+      const open=element('button','photo-angle');open.type='button';open.setAttribute('aria-label','Open '+row.name+' · '+v.label);
+      const frame=element('img');frame.alt='';frame.loading='lazy';frame.decoding='async';frame.src=v.image;
+      frame.onerror=()=>{open.hidden=true;};
+      open.append(frame);
+      open.onclick=()=>root.dispatchEvent(new CustomEvent('skykeeper:open-verified-render',{bubbles:true,detail:{id:row.id,ids:renderIds,angleIndex:i+1}}));
+      angles.append(open);
+    }
+    entry.append(btn,angles);return entry;
   }
   function paint(scroll=false){
     const q=norm(field.value).split(/\s+/).filter(Boolean);
@@ -56,7 +68,7 @@ function init(root){
   async function load(){
     const request=++ticket;retry.hidden=true;status.textContent='Loading gallery…';
     try{
-      const file=await fetch(new URL('skykeeper-catalog.json',import.meta.url),{cache:'no-cache'});
+      const file=await fetch(new URL('skykeeper-catalog.json?v=native-wave-1',import.meta.url),{cache:'no-cache'});
       if(!file.ok)throw Error('catalog unavailable');
       const data=await file.json();
       if(data.schema!==1||!Array.isArray(data.entries)||data.summary?.count!==data.entries.length)throw Error('catalog invalid');

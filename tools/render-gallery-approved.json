@@ -651,6 +651,14 @@
     "sha256": "afb1e5904508bfed4dd71cfcc19234d1f80a8fc56824405808864bb7f86502c7",
     "source": "Native Blender asset render with archived production evidence"
   },
+  "art/verified-archive/B-01-RM-01.webp": {
+    "sha256": "41cff27178dd575d4cdc3464a4156b6c4a50999fa0842c637307daa9ed695657",
+    "source": "Original authored landmark interior matched to its registered room and native camera receipt"
+  },
+  "art/verified-archive/C-09-RM-01.webp": {
+    "sha256": "e524cba2c16d6e5eddfd122d18914fb5307b7940d890ace43b5a024b9bb8f868",
+    "source": "Original authored landmark interior matched to its registered room and native camera receipt"
+  },
   "art/verified-archive/FG01_BellwakeHoist.webp": {
     "sha256": "5c1c4b788f9ffd60d233a9519b4c36e7888212a5a868c9a54cdfceb1f390bb49",
     "source": "Native Blender asset render with archived production evidence"
@@ -663,13 +671,365 @@
     "sha256": "6f7a7e258dd9614fbf1bd99e53db33ec9b8235e27c1c241f0262994828013837",
     "source": "Native Blender asset render with archived production evidence"
   },
+  "art/verified-archive/FG02_HawserCoil.webp": {
+    "sha256": "60b4680d2b361eb9178af406959ca9a3e789b1bb641c4c774623a7d2f512518a",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG02_HornCleat.webp": {
+    "sha256": "c00f06a8c60b3fe7f8e972bca14b2fc5d7ffed87012036009dc1936a8c7503c7",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
   "art/verified-archive/FG03_CoopersTub.webp": {
     "sha256": "9d600047c4f5c7daed4a18e1aac1b1d3e85bd74418ebfad95cd0fa68930298b6",
     "source": "Native Blender asset render with archived production evidence"
   },
+  "art/verified-archive/FG03_IndigoSailBolt.webp": {
+    "sha256": "27095dea6b21582006aae0ffec67e05d3bff8541a38b46e18fd9ea1b2164412f",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG03_MerchantsCase.webp": {
+    "sha256": "e892579bd572cfb4f28a26721385f76c3615e43d67df299591602935102a83a3",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG03_NavigatorsStrongbox.webp": {
+    "sha256": "5c99b30b9301f50f35ebe6ec9bd8984e5a01d37eb7760c270626d9f1816ebfd5",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
   "art/verified-archive/FG03_QuartermastersCask.webp": {
     "sha256": "e5d5eb56006d872c1802f8b5613c9a045e43cbc2a4c2c7f34353108d56dd76ba",
     "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FG04_BeaconReductionWheel.webp": {
+    "sha256": "8c47f30eaab13ee97579dd1bd43758e016a159be2695de4b791b63a5a2958845",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG04_CloudglassTripod.webp": {
+    "sha256": "40f9b0726b1a332f66b5d3a4d0c8e49c029cba46c84a85c67d0ac6ffc54a6b73",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG04_DraftingLamp.webp": {
+    "sha256": "4419352d27d73525802e4835179550cdc7461c70a40768bd59198f977734ae99",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG04_MeridianQuadrant.webp": {
+    "sha256": "4413f251afe64ad9f7e190ca69f263b536e2d82f43e4a38039d3f67386a767f1",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG04_PocketStarCompass.webp": {
+    "sha256": "75b24d9fca6027a84a53210ff166c38c30ea235cd145169b99d3838a617ebb4c",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG04_SailorsAstrolabe.webp": {
+    "sha256": "a835b7da48f1aafa96f692517e95078284856cff0c806fc1e5b025f44c15a889",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG04_SolsticeArmillary.webp": {
+    "sha256": "5d8e780234a41a7086b0bfee20b37435a25b6bd811cc08e1f4ab95868a5779a9",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG04_SunspireHeliostat.webp": {
+    "sha256": "1edec7bd123ae2469eb4e54d79aa75f117468acb5efac7213502fdef6481ad23",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG04_SunspireOrrery.webp": {
+    "sha256": "5933bbdae699f760acefbe2edbe1418b39279b094e6b4be94f814aca9b176021",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG04_TideChronometer.webp": {
+    "sha256": "fbd6dbb168feec143cd447e92722d5757fc5ac221c63dd9187cf3889953b0361",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG05_AquaNetFloat.webp": {
+    "sha256": "2dd2ad52f40dc37065c09e5607e34dec955e16aab4d70e55eb50ef35d4337002",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG05_CanvasSlings.webp": {
+    "sha256": "8a177cbaaa5727fcf4e69d8ba8e3312366ae4bf1aad3d3c25f7f799d7ebf39a3",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG05_CargoSheave.webp": {
+    "sha256": "322908a07766b76d44132aa641207884d8cced341ca262a7a55e385ea990668b",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG05_CorbelLamp.webp": {
+    "sha256": "8b5814ef9aa9a8a0a6be629fb9b7261dc7aaba3ef66c8369d9e565d98d4176ba",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG05_HawserRack.webp": {
+    "sha256": "358764ad71d4513f5c745c0f90baa4dec539135a913665c45f58b274760a927b",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG05_MeridianLamp.webp": {
+    "sha256": "33e6dd65bd063c17646c54197d48506b1d469be7bb49429d4dbd7b15bec78a8d",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG05_MorningstarLantern.webp": {
+    "sha256": "df5434892384bc5dc22525eca8a0d75f96e83b7731e87fcf0dab9575e5f025e5",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG05_QuaysideDolly.webp": {
+    "sha256": "bf47b9f035f7c7411a8a1915f929e61d33a8a5b05f543fe7f5720d38ea3111a0",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG05_RiggersVise.webp": {
+    "sha256": "d34733abce32d9997853ac6932350ba0ee403232bebc1afe56b0dd933fb45b83",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG05_RopeBoundary.webp": {
+    "sha256": "25d8811d6811b40ae73458036c61e10ada1b99493347da6c03a41b610f21ce2a",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG06_BightSuspension.webp": {
+    "sha256": "d024385140dec2b48134754f2976ec454b617b235365fa344f1e42b699448138",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG06_BoardingLadder.webp": {
+    "sha256": "e37f5b27c2db97004b43a9dd6c0a649f4cb95532d5349539b39c92afdf676cde",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG06_CrossBracedBent.webp": {
+    "sha256": "82a4dca644d6c0c7b77fea646522830fd0cb20e9749a7168fbba55cb34c25d26",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG06_CustomsShade.webp": {
+    "sha256": "292fa04b6bded29305c66b2e7268c79cc77cb571865302a1ff2a9125c5c13dac",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG06_HandcartRamp.webp": {
+    "sha256": "ccbbcbdd80c7feea85b839eb3eed0bc663ed04ffcd5db9f70418becfe2824599",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG06_MarinersLanding.webp": {
+    "sha256": "6969e2a6f79b130003ab0f185ab96536f2db94dacab1c04f351abe61794d871f",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG06_MarinersRail.webp": {
+    "sha256": "1f0a0fd82d5965e568f25be9206068827fafb53217acebf5bf5cfd8b8670ae27",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG06_PlankBay.webp": {
+    "sha256": "e471b8a71e685c138466ff5b0be778d5d4cad18da540afed78084d908807d504",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG06_SunTideRule.webp": {
+    "sha256": "eca8ffb5e8ac044cf8106c199e04e8031f46c1ef0465e73512b9eb9e7c3f5c60",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG06_TideStair.webp": {
+    "sha256": "41c6e5e933dcd0c50679cd7040f084abe060748ead4caab64531625ea7fab619",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG07_ConchSpring.webp": {
+    "sha256": "b91181d5dbbaa7763b04c0f8c4248def6a525306cd131802578e23668a0085f8",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG07_CygnetBridge.webp": {
+    "sha256": "d54da30f9b6d20186b7ee33c7372392289cc237c6e0c690c98718be49e080cb4",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG07_GildedRunoff.webp": {
+    "sha256": "1423958bebb54688984f272641be624f2df70bc47e70dd656dee0988a792f583",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG07_HeronSteps.webp": {
+    "sha256": "3492f36d29a032347511c6f75aafec1465249b584b0aa6e32e27e1c308c574aa",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG07_LanternMilepost.webp": {
+    "sha256": "34e54ff3f6098858c96e7eaba12f57fcfdd9173db12f0d1445a081b68a66f335",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG07_OrchardBend.webp": {
+    "sha256": "5290232efa1689f313690e99f46ab89928d447a1f8154d7358e0b838c811c1db",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG07_PluvialGrate.webp": {
+    "sha256": "b5b96a46c82cb67a6e3d4e6bf081f553484665e76dde4b2b4771ed5509e2e444",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG07_QuarryLane.webp": {
+    "sha256": "8be039d8190144582279817d7c32be4855d431f0c217a71b925c6848c9f6dd3c",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG07_SeaGardenWall.webp": {
+    "sha256": "01d01acaf71450486c57a2bdd61f96e97eea5d61742358f81dc567aba5108f3e",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG07_SunDialCrossing.webp": {
+    "sha256": "8d563f75166638827c68fd47be572794661e52ed2914ebfdebd28b1172ae8919",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG08_AshOar.webp": {
+    "sha256": "081db7f5bf5be2228d0c32e6178be5aee4deddd4d04bf2ce4f75cf9267c8680e",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG08_BearingReader.webp": {
+    "sha256": "138767015f0704dbfc8629a82ba74b5ffdc25e52de7932b3fe25a8ebb8141e58",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG08_BellwakeSkiff.webp": {
+    "sha256": "627c2037a22b4a87b1e15144b407d85e08d46daa28af7629be9a9d5e5869bfca",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG08_DawnSail.webp": {
+    "sha256": "1c35b59766b438bff0d150fa7d341f65dbb7dd122ae4f483260f8512493ace4f",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG08_HarborPennant.webp": {
+    "sha256": "1f6259bd41f8cc0da8bfb65a23389d2131aef5bb16a56e1f3efa082605dd460a",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG08_JoinersPlane.webp": {
+    "sha256": "f623150badc836a5082a46500d83afd2b9ec8a4923ff802dc95400a6a9e5ee9b",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG08_ShipHourglass.webp": {
+    "sha256": "867bc571689445ca2c57024ab610375a51e0c3c2c169e14affc43aef4945989f",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG08_ShipwrightCaddy.webp": {
+    "sha256": "e8195384df6b234145df5c63b03bdb7a8cdecc41d92fbf32a8c29fc7bc615484",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG08_SwallowVane.webp": {
+    "sha256": "d3e07de87cdbd51b4e44c9294675c8736b7a12cb63db1a36be146d0bbea8fb17",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG08_WindGauge.webp": {
+    "sha256": "14ef6a1e42e977276931bbd28c0d2867718c514c25f74aafb302099042a762a1",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG09_CrownBeacon.webp": {
+    "sha256": "a6a46734f12a04f0a58d9a7102ad75bb548a2af0e33a0f07ec397d80559f87ac",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG09_FlyballGovernor.webp": {
+    "sha256": "266edd7f70e7a273fb864177769ac67704a728d9df8ca5e8650afcee1703caa9",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG09_IrisShutter.webp": {
+    "sha256": "5bce7654b1375bd4fa2c5db2e1882e33fe23f6f9c0ea453fc381d755841681f0",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG09_MeridianKey.webp": {
+    "sha256": "17f686f91219ce8c884bb1753418d91e36af233137b884ad3462b801a1fc05d5",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG09_RegulatorGate.webp": {
+    "sha256": "fb40c1a8f8e0ca63a6e1d1b9988b2d419e96fc99bbd5ab8124447682b1d6bb90",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG09_RelayCabinet.webp": {
+    "sha256": "7ad4cb895c5c408501f39bd74e77ca448fb651b72a371e3f84acb7192420ef0a",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG09_ServiceOiler.webp": {
+    "sha256": "d01a899457b128ffeb4cab733da771c37b09ce660f8a7b41ec72714d09f15832",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG09_SignalPrism.webp": {
+    "sha256": "d64c643436d1ff5c06e97bde6c61b1a60c202dde829d128638aa465168e3c800",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG09_SixWaySelector.webp": {
+    "sha256": "3637573caaa8bc23155532f4d4fbbd85fbf42289cdd7736d84654da7853a4e2c",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG09_StellarCell.webp": {
+    "sha256": "7a053b45d2d1c3b8c7789844bb391f860a5d5bd67caae0008bef9591acb51efb",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG10_BoughSwitch.webp": {
+    "sha256": "d51cbd3d4ab2782fffa7671d354707e67b393921780156d9fbec16ff4f1d13be",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG10_CoppiceTruss.webp": {
+    "sha256": "f09f10385010e93cbdc2d6fd7211839d1c5f59973dde5833f3f4794c8b28c21b",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG10_LeafShingleRest.webp": {
+    "sha256": "e663d548c94322d380748a8f43f3ca5157730655a45ad4f2dfc930f160b27390",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG10_PerchFan.webp": {
+    "sha256": "74f79d13122a4d199556bbe42ff65739bb6c46243dfbd82f1dc63b841dac9b5e",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG10_RootSaddle.webp": {
+    "sha256": "1dbd0b3b74849fdfa1f5ff404a190c54e15f3001a0e9dd69812c87f5fee49d79",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG10_StreamLantern.webp": {
+    "sha256": "f9a679bffbd4bb3f08a72c9da0c607e7147bb5a403dd7b6dd9a3a0a128d25964",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG10_ThicketGate.webp": {
+    "sha256": "7f7e2e2f04cb7bf365ab922e366654b83e90933d909111ae79de817380397609",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG10_TrunkNotch.webp": {
+    "sha256": "e5d5a49cbf601db9f3aa4ec421884bb7c4313d28d8bd6247bc2dbd5a9bc284fe",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG10_VaultApproach.webp": {
+    "sha256": "1cdecd6f5d8fbbd252bd6e4299f14b8bb328c18f6aac06a683fab957404a0018",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG10_WellspringQuartz.webp": {
+    "sha256": "f8078fdd8e12518f439cba0d2c25ef01a94e835670793de9e8cfc2918e379da2",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG11_LineSaddle.webp": {
+    "sha256": "0cad0fed20c6203279d1d28f788fe6ce295053a9385ce560a665651cb810a006",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG11_Nightcar.webp": {
+    "sha256": "211d295191482eda95f7e7b239b27dfb801df8d02e0b60190c5bcefb19c75239",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG11_OreSkep.webp": {
+    "sha256": "f0bd11fc007a4915ffb5b3ebf26cbb0e9898efec996f549aabd6e2d7d3e5d283",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG11_PassPunch.webp": {
+    "sha256": "da52653c8daffa24f3d22ae7df12cd8b752817d9214bc5151389d34bcd55f70f",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG11_PortersSleigh.webp": {
+    "sha256": "d4f18e039ad49f8727b4681001a81566ffea6b590d9d4ef1617dae7928c31455",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG11_ReturnBullwheel.webp": {
+    "sha256": "58d32267574af8ac6df4fa20ac0f72e7f0647f05e371f279da13d738851f62f4",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG11_SlopeSemaphore.webp": {
+    "sha256": "cde6d24cc67f2c1af3c8a44c8c0fe4f8bace845133b2f9ac83396259a4fd84d0",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG11_SummitLanding.webp": {
+    "sha256": "bd62e6c5d8d0f88d36f82ade8971752dd86a82e621dc59e5d050d7960c396890",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG11_TwinRunner.webp": {
+    "sha256": "a22bfedc4513eb059ba66a46210f0edc2cf7e415b1b0b09f2107024b63ba6386",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG11_WitnessTurnstile.webp": {
+    "sha256": "333cbe7887aee556db6a1a1a80c89cb53b0f95282b66d9f6cf4fd23281392b2b",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG12_ArcIntake.webp": {
+    "sha256": "e01b4afb30b5352c36eb5e402f2df3bfd571d2a3c1b3e3d93f1896b5a6a8bd10",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG13_FirstLightRing.webp": {
+    "sha256": "6d4b31a30edb2fb4c7f0c2aa4bcca02f27224d9d7d2b37638a2537d7b603a5a3",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG14_MaeraChime.webp": {
+    "sha256": "5f08d4645decdbe1b8428e923bdbf85dd1b685fbe70131ae0f1cb3173779a750",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
   },
   "art/verified-archive/FL001.webp": {
     "sha256": "0967981b9c05542613613c408fe33f777852ae590f33f2fa2f763891b8edfada",
@@ -1111,6 +1471,54 @@
     "sha256": "4fca5258ab4066f6b10246446655b554bd8053a165e2bec66160955fc6a57479",
     "source": "Native Blender asset render with archived production evidence"
   },
+  "art/verified-archive/IR03_AnsweringInnSign.webp": {
+    "sha256": "b8cf33e07d1679cb7a634efe45c56bd8b6d4a20b2165812256e25756f8a1007c",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR03_ChinaDresser.webp": {
+    "sha256": "99ad81747cc18544b554e2c6cd40ccbff075d262964b52ef3dcc83aae7bc16dc",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR03_CopperStool.webp": {
+    "sha256": "5b631fab1cd313e6e7fec7251a2bd5c78df4945aa0244be402be0d2efa1e943c",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR03_FestivalCounter.webp": {
+    "sha256": "197af21f13a62919ce76b73bb62a2362b8728fe9c3ad5fe3c130291458fa9149",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR03_GalleryRail.webp": {
+    "sha256": "7d5226aa28666212db7e514396ca4ba57892e517db86ee1f7d6ebf9044cbf5c5",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR03_GlazedEwer.webp": {
+    "sha256": "d741f3b5b05ac9e3a9085afe58aeeacf0a6cda271fe2f19b97c6a1f13c8e59f8",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR03_HarbourTable.webp": {
+    "sha256": "91c0b222474ca1492e8c0194fd4e753eed15f9bdb261cd66f59a0af16187c538",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR03_LarkChair.webp": {
+    "sha256": "e4b355b3afe13ae8cd687c3ea5b8755663761350875df8e1bc0536f8732d956f",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR03_NestedPlates.webp": {
+    "sha256": "cab55c780c19179ee4f6120075a9c4230cd85ff3d6b223cdeb613565fe24e37c",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR03_QuayFanlight.webp": {
+    "sha256": "8cebe7f57a75e7c30219a0cdd0f61822085c7c970a4adfcfee94eb2b072ff2f0",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR03_StarCrown.webp": {
+    "sha256": "499e37cbd91041b62e858a592710f9ccf456b28ea1951074f5c0544ea1c4e951",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR03_TeaForTwo.webp": {
+    "sha256": "31db115f863f604436d3520e99ff6452fcb609b785dbd78da4791388e3b2979a",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
   "art/verified-archive/IR11_CloudRose.webp": {
     "sha256": "636274ad33f37f0a99a1d69fb2d2ca30d794d17bb191db306267fedd37270511",
     "source": "Native Blender asset render with archived production evidence"
@@ -1118,6 +1526,14 @@
   "art/verified-archive/IR12_RestingTree.webp": {
     "sha256": "145eeff10173099ced1919b0ba66dabbbf40f06d29e29c22761c39471f56b451",
     "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/K-01-RM-03.webp": {
+    "sha256": "ff07cba0f03e1635f59506a9c0b4a8374848602cd0882aff7d496c955555524a",
+    "source": "Original authored landmark interior matched to its registered room and native camera receipt"
+  },
+  "art/verified-archive/R-01-RM-03.webp": {
+    "sha256": "ee5225a47b95980467e1647d7cf3971b675e4ed4efa0c3073b18a44b7c26ebf8",
+    "source": "Original authored landmark interior matched to its registered room and native camera receipt"
   },
   "art/verified-archive/REF-ST-29-B-14.webp": {
     "sha256": "ca4b758fcbb2a5f916c00fee767a73f5e28727fc1e4c8add74dbf1403d52846e",
@@ -1159,77 +1575,281 @@
     "sha256": "38e9b816aa1d013b2886e6892b434e19e439fd095cb6e8e20eec6336249cd21a",
     "source": "Native Blender asset render with archived production evidence"
   },
+  "building-queue/evidence/ST-01-L4-v002-front.webp": {
+    "sha256": "f273c947b6348a14a3a6596fe743fa32351c271506313c6791207d04ee7dcd4d",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-01-L4-v002-masonry.webp": {
+    "sha256": "1da8cbf869def6a1748983d8f3cf63a9cc0b8ab0fec334a939890b6fe9338de9",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-01-L4-v002-records.webp": {
+    "sha256": "5ab286483b18b5ee6c24a89a32c8f41483dbea0c60a485877751ae8302dd5ace",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-02-B3-v002-front.webp": {
+    "sha256": "ffebc04394051ffc21e2994147eefa223cf932f6ad765909443f45ce6e42086d",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-02-B3-v002-governor.webp": {
+    "sha256": "adc4d6bb624e3952c6a577e4539adfa91204f784b30ed3d0abd9c4af1f2b8d80",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-02-B3-v002-masonry.webp": {
+    "sha256": "be279409e751ab3b6ec605c0fd551afa3104db42acb2d2401ea3ef6b5ed83cb8",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-03-C5-v002-approach.webp": {
+    "sha256": "209b8a782cb79b188af18db64e061440b39223ffd9c5596c97eb24080c3c822f",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-03-C5-v002-records.webp": {
+    "sha256": "ec0031d6b5569771bb6b8f813b259b08680d948394708ddb9b012be2c9614a52",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-04-S4-v001-front.webp": {
+    "sha256": "e747430983d0deb52f5ada4f07d63f0c3145183c512117d75234c9d0f4c86acc",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-04-S4-v001-records.webp": {
+    "sha256": "6b0c2edaa84813873fcff922c93390deeb6e2ea1db1b42423ada85ece57d8953",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-05-M3-v003-aged-stone.webp": {
+    "sha256": "d78162da08eee0c868ac2eb0bc518f2a536e0defa10bc4c742f604cf24bb4456",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-05-M3-v003-closed-glass-v002-proof.webp": {
+    "sha256": "67be0f6c5b053877b0cd4a448deb932d25d0df9afcfd6a67ea2e52555f50834a",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-05-M3-v003-day-elevation-v002-proof.webp": {
+    "sha256": "44f1a46e0a711eda45d1738484614bc44b6c524304fec9b8e47772285ffce366",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-06-K4-v001-elevation.webp": {
+    "sha256": "033cdf684662380aa9452e899cb3eabef6c9755795b42141ed85713d3db95d59",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-06-K4-v001-regulator.webp": {
+    "sha256": "3cad0ed59d708045162da89b6b0b72215df1b1bef0c562a20c56dff015875a28",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-07-R4-v002-elevation.webp": {
+    "sha256": "91ec2d7c1c30bf14049eb2ac5b3188141cf85c6a93b6a0b3ac59dbaf590e0edd",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-07-R4-v002-records-return.webp": {
+    "sha256": "2f68c91b9f20fe3a028d928a1b9fb798b3be77ad22a48544a27a87e8f2d71d4e",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-07-R4-v002-weathered-spillway.webp": {
+    "sha256": "6dd8ae9e8bfe32d0b164a20e52256c4979caf4fe1e30aede24bd81414fe085fc",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-08-v001-L1-eye.webp": {
+    "sha256": "42bd36790bacc7cf2de9eacf71d56cf3a697e5c3095198c2c4feee5baa2d4b3c",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/ST-08-v001-L1-front.webp": {
     "sha256": "0a467611a5352c6c64061770a96072e0d4f982cb322654842ea5ed523c2f19b0",
     "source": "Original archived Blender building study; native proof on GitHub issue #605"
+  },
+  "building-queue/evidence/ST-08-v001-L2-eye.webp": {
+    "sha256": "d0a4a3ab83baeb99bd621e704d29262d66182d694414975898de237e75313098",
+    "source": "Exact native building or landmark view, original Git image bytes"
   },
   "building-queue/evidence/ST-08-v001-L2-front.webp": {
     "sha256": "b9025b8a2e5c78e61ce5979e72cd621f381ac0f329a413b901476e9fd8340ab1",
     "source": "Original archived Blender building study; native proof on GitHub issue #605"
   },
+  "building-queue/evidence/ST-08-v001-L3-eye.webp": {
+    "sha256": "cf9e17bc2c15a4537019c8d29ef0b3e98dd7e266239c9b50e4d447b5c44d5e15",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/ST-08-v001-L3-front.webp": {
     "sha256": "64773fb7403ea4a3a24d254ab33086e7240b64bb1d19f193b1cbfa5bf43edc32",
     "source": "Original archived Blender building study; native proof on GitHub issue #605"
+  },
+  "building-queue/evidence/ST-08-v001-L3-roof-plan.webp": {
+    "sha256": "423fec0ae28709b50e84c0ccd4471622f4b48f550d1d64eb0c552884b322e613",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-09-L5-v001-detail.webp": {
+    "sha256": "96536f463555d13dcb42578a639cea27784aa1eb49de7f5480645c72de3bea6b",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-09-L5-v001-eye.webp": {
+    "sha256": "46a4a531833e0547fca2a5f59c979914b52f1979f91c0b7d8e0113672343d21a",
+    "source": "Exact native building or landmark view, original Git image bytes"
   },
   "building-queue/evidence/ST-09-L5-v001-front.webp": {
     "sha256": "bf8a686dcf19769af1781b0678aa67996e6c75cdfc459b747cb8f9d83cb0d049",
     "source": "Original archived Blender building study; native proof on GitHub issue #608"
   },
+  "building-queue/evidence/ST-09-L6-v001-detail.webp": {
+    "sha256": "205fbda650dcf05d091fa0f4c73f5a8f84c93758193cee9c50326b0708665972",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-09-L6-v001-eye.webp": {
+    "sha256": "680f48bfc96bfc6151de6e88a66bbf9185ca67c5e978c5596e08cf15ef674149",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/ST-09-L6-v001-front.webp": {
     "sha256": "b8233b4a0775395c6b469c3665bd4f5bf63cd43ab709d2b4469c80498df546e3",
     "source": "Original archived Blender building study; native proof on GitHub issue #608"
+  },
+  "building-queue/evidence/ST-10-v006-B1-eye.webp": {
+    "sha256": "4826883076ede75b836193cb29e16e2a36343bc9d95b4ec7c4cf3bd795c67d7e",
+    "source": "Exact native building or landmark view, original Git image bytes"
   },
   "building-queue/evidence/ST-10-v006-B1-front.webp": {
     "sha256": "c1b1641fb412a36b3854c1550547f28f212f0289695f7f34ff8dbf0dab7848f1",
     "source": "Original archived Blender building study; native proof on GitHub issue #606"
   },
+  "building-queue/evidence/ST-10-v006-B1-windlass.webp": {
+    "sha256": "f9147da112d490dbccdeba87a5880bb3a232205ceb198b966d50d657a5c4773d",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-10-v006-B2-eye.webp": {
+    "sha256": "338664803772c589aaec72856431c4e059d69dbb0cf0c283159b7f2cf7f4ce96",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/ST-10-v006-B2-right.webp": {
     "sha256": "5fbdf4c3c366aa78cd7b918a26e218c352fef9e0b1959764ad57ecb6b4ad0dfe",
     "source": "Original archived Blender building study; native proof on GitHub issue #606"
+  },
+  "building-queue/evidence/ST-10-v006-B4-eye.webp": {
+    "sha256": "ac92c35ec442f9518b773e4eeafcf755a62846fc44ffae03ebd9db88dff63195",
+    "source": "Exact native building or landmark view, original Git image bytes"
   },
   "building-queue/evidence/ST-10-v006-B4-front.webp": {
     "sha256": "a88cb26b13892e36c2b321baf80312e85da1c42ba4aa87c924618ab2f5c1d0ed",
     "source": "Original archived Blender building study; native proof on GitHub issue #606"
   },
+  "building-queue/evidence/ST-11-v001-B5-eaves.webp": {
+    "sha256": "1c11c559131f7462cfd160d73de59fc07a7c051ea6438c0580dc6a0e941f0987",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-11-v001-B5-eye.webp": {
+    "sha256": "a6988c31627a1305a4add7c50089259a4a117a3a8845b478c7825938db5d4a7c",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-11-v001-B5-fender.webp": {
+    "sha256": "7cb87b7da3937f0fc21573955b1199191e355d4e014dc1bbaa1a78f9ca72ee36",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/ST-11-v001-B5-front.webp": {
     "sha256": "7715283b48ef0bfc9b3be199ad51922b2090910a5d98e0696f3667cd1329424a",
     "source": "Original archived Blender building study; native proof on GitHub issue #607"
+  },
+  "building-queue/evidence/ST-11-v001-B6-eaves.webp": {
+    "sha256": "a26b7dd13eece87ec4dda4192259b573c7717ed808755c87965cb52f9f0a6f33",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-11-v001-B6-eye.webp": {
+    "sha256": "e33f5954878ed40a3dda633844ac5ad3a8204a752c2a4330c84ec689f65a65b7",
+    "source": "Exact native building or landmark view, original Git image bytes"
   },
   "building-queue/evidence/ST-11-v001-B6-front.webp": {
     "sha256": "53d931fc9e6f4a509e71d976df21225dcb4cb784e2dad4a5974b9e1fb42ae17a",
     "source": "Original archived Blender building study; native proof on GitHub issue #607"
   },
+  "building-queue/evidence/ST-11-v001-B6-hanger.webp": {
+    "sha256": "4212f232c8cd989d135a9acc70fe76d40536504f79da424a0e7469b1b76dbecd",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/ST-12-v004.1-C1_Front.webp": {
     "sha256": "d1d3619fa0c0e2a65a9d2218d78b62b18b25ef1101764eda7291eae0a4de1ab9",
     "source": "Original archived Blender building study; native proof on GitHub issue #609"
+  },
+  "building-queue/evidence/ST-12-v004.1-C1_Survey_Desk.webp": {
+    "sha256": "f9d0eff1f09f67996cda8f69b934be6c5d470295e27a11b0ff04cf7e6a4db023",
+    "source": "Exact native building or landmark view, original Git image bytes"
   },
   "building-queue/evidence/ST-12-v004.1-C2_Front.webp": {
     "sha256": "1a57b7824fbe14d277955db2d9e5ffde12ef4d0e88f33539ae4cedd274b19006",
     "source": "Original archived Blender building study; native proof on GitHub issue #609"
   },
+  "building-queue/evidence/ST-12-v004.1-C2_Player_Eye.webp": {
+    "sha256": "38d9c21aed242d504f3f96e8aa53d85de696250ce046cf688374e8af329f1af8",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/ST-12-v004.1-C3_Front.webp": {
     "sha256": "32229de1eca90ec4ef100b000d413faec39b9ab6cdaf0c72d621db7fc6133aa2",
     "source": "Original archived Blender building study; native proof on GitHub issue #609"
+  },
+  "building-queue/evidence/ST-12-v004.1-C3_Log_Desk.webp": {
+    "sha256": "1698a0d01eb179e6d74755c7ec70c4ccfed8a844ef5c0e42dc194088234402ee",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-13-C4-v001-eye.webp": {
+    "sha256": "4d46aa1d152bf4793e3b979e40421e9cb45f4bed4b53e8fed62be620aa5da175",
+    "source": "Exact native building or landmark view, original Git image bytes"
   },
   "building-queue/evidence/ST-13-C4-v001-front.webp": {
     "sha256": "faf9ac5facae01d981acc1720741d6ba208b8a505fc789f72d5ed384e9b26bee",
     "source": "Original archived Blender building study; native proof on GitHub issue #604"
   },
+  "building-queue/evidence/ST-13-C4-v001-stone.webp": {
+    "sha256": "e44e4f1b0b5fb3e0f5a25f921e718c66abc00f3043008a1e521b167edceaf02a",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-13-C6-v001-eye.webp": {
+    "sha256": "12c2754e05a0b8a98e98f64e51e67d19ad10165712b2d90bb631429ffd55ab9b",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/ST-13-C6-v001-front.webp": {
     "sha256": "6962070c6374822fb6ad7bca14b1f4e4a4bdc81a021f56c13335d512f5952b35",
     "source": "Original archived Blender building study; native proof on GitHub issue #604"
+  },
+  "building-queue/evidence/ST-13-C6-v001-stone.webp": {
+    "sha256": "3a40b80232c2d0d39c517aaa3af80aa29fd0158563d46698c357034dd7cd9bfe",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-14-v002-S1-eye.webp": {
+    "sha256": "014f8584c5e74cf555421ee206bf03b2356591ef32a507a52e8170f29aa8a14d",
+    "source": "Exact native building or landmark view, original Git image bytes"
   },
   "building-queue/evidence/ST-14-v002-S1-front.webp": {
     "sha256": "32408d5da6248f9519d6d045629b763f0334761edfd0ffc9ab61d29adf759c0e",
     "source": "Original archived Blender building study; native proof on GitHub issue #610"
   },
+  "building-queue/evidence/ST-14-v002-S1-stone.webp": {
+    "sha256": "b89ae7586c721bad7d32237bbe23532c03657f2798e141b49d30b5567b25c2f4",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-14-v002-S2-eye.webp": {
+    "sha256": "720684141e9e380675f09b42b9d2da14470260b8283a11d6f18aef5f14ac3a0b",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/ST-14-v002-S2-front.webp": {
     "sha256": "43419a9d360a12ec83e9846add968f36bcd31b1d2fa67718c6ca11599e774015",
     "source": "Original archived Blender building study; native proof on GitHub issue #610"
   },
+  "building-queue/evidence/ST-14-v002-S2-mechanism.webp": {
+    "sha256": "f60d8a3002bde73e3883b75ea3a2ee085542c98ffb316cfbc63b0a22bd34e370",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-14-v002-S2-rearjoint.webp": {
+    "sha256": "ab9922c875f0ca70af44aaea0e8bd80c0e78284d83bf5bc1d8d0b859f674949e",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-15-v006-S3-eye.webp": {
+    "sha256": "d89c6a98184ac626e9f4794c1bde5affe8766dae7ce2a06526e7c480276daabd",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/ST-15-v006-S3-hero.webp": {
     "sha256": "4edb3c233bc73a4a05b5a398b12face044130aaea6487f7eca3a6557fe9ede45",
     "source": "Original archived Blender building study; native proof on GitHub issue #611"
+  },
+  "building-queue/evidence/ST-15-v006-S3-mortar.webp": {
+    "sha256": "8e42cca7dd10a844329f522f4dbbc3473002435cd17e1daf401adf194787106b",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-15-v006-S5-eye.webp": {
+    "sha256": "d106eeb2cf9e03b063d65161240b581491c824216cc90952a3bc07e4f1a0716b",
+    "source": "Exact native building or landmark view, original Git image bytes"
   },
   "building-queue/evidence/ST-15-v006-S5-hero.webp": {
     "sha256": "8bc69189a17d8ed883a390b83edef5836bd03380d72946a8702e9a3b9d971c9c",
@@ -1239,6 +1859,10 @@
     "sha256": "1ec6676c76beb8575bb05d23f186baa7ec8fe1acde0919e639867ac76c912e89",
     "source": "Original archived Blender building study; native proof on GitHub issue #612"
   },
+  "building-queue/evidence/ST-16-M1_Promenade.webp": {
+    "sha256": "9b705ef6aa76efc74953f41a6b7ffb1f01e7d0e77f48c8d9a75cdd27d381341c",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/ST-16-M2_Front.webp": {
     "sha256": "cc9f1ec444a16c174e673f30ebcd381c8116a58db7273a4df746a9b389bde982",
     "source": "Original archived Blender building study; native proof on GitHub issue #612"
@@ -1247,29 +1871,65 @@
     "sha256": "f7c1d965661feb9f3c3f0f61ae5474c71e464745d8903951db23f329bb2f27b1",
     "source": "Original archived Blender building study; native proof on GitHub issue #613"
   },
+  "building-queue/evidence/ST-17-M4_02.webp": {
+    "sha256": "adce010fde93e46866f675d68c9ec4f19ffbfbf8ce2543345ee415c1bd743c6b",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/ST-17-M5_01.webp": {
     "sha256": "d28268c19d3b3ece382293584c51b15e2fb7d3fc5259290ce7b2474c564b3729",
     "source": "Original archived Blender building study; native proof on GitHub issue #613"
+  },
+  "building-queue/evidence/ST-17-M5_02.webp": {
+    "sha256": "67c638efa165e7a6462ec09d5bde8714f862e459f7a8f30365830dde0f53b5a6",
+    "source": "Exact native building or landmark view, original Git image bytes"
   },
   "building-queue/evidence/ST-18-K1_Front.webp": {
     "sha256": "b0e8ec1a820b281d00f0d76f4657f20b6ce510eec9ec31a4bd3710be4e5e312f",
     "source": "Original archived Blender building study; native proof on GitHub issue #614"
   },
+  "building-queue/evidence/ST-18-K1_Room.webp": {
+    "sha256": "9e03ebd15eecb460c2c337f7ee2c823f94db4cff79cc51cb7db72fa69d3b2f13",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-18-K1_Stone.webp": {
+    "sha256": "89418bb32acec7212cc3efca4101037bfae1f317e6d228b7be029e5b72829bed",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/ST-18-K2_Hero.webp": {
     "sha256": "1021750ffcaa003e581b609ceca3c02af057d94cf074a2cdb3fecc5e9446161f",
     "source": "Original archived Blender building study; native proof on GitHub issue #614"
+  },
+  "building-queue/evidence/ST-18-K2_Room.webp": {
+    "sha256": "e1fd56edffed25087151f24ed58c43660c69e7d833bc81e27cc17f2072fc7639",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-19-K3-Eye.webp": {
+    "sha256": "6d488b89e3007e3c14674b7c7080adfa9006331f3f31b28b55eceffddf6d39f5",
+    "source": "Exact native building or landmark view, original Git image bytes"
   },
   "building-queue/evidence/ST-19-K3-Front.webp": {
     "sha256": "ddd46f70be44e13099a38bdd5bc6d67ce042eca645f8c8c1321b0ef1e316f6e5",
     "source": "Original archived Blender building study; native proof on GitHub issue #615"
   },
+  "building-queue/evidence/ST-19-K5-Eye.webp": {
+    "sha256": "a7007ab97e011cad17dc35a4984f2abf66e59d53fb90b70051ae8450a619a5bf",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/ST-19-K5-Front.webp": {
     "sha256": "f8c4f6395f662ef5504b34735168144896ddc2673fa8d06e4193df41e6f7b2d1",
     "source": "Original archived Blender building study; native proof on GitHub issue #615"
   },
+  "building-queue/evidence/ST-20_R1_06_900px_frame1.webp": {
+    "sha256": "ae3b8021f03a1ffaaf58ed9de893488e24368a569950532205b6728844c8abd5",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/ST-20_R1_08_1100px_frame1.webp": {
     "sha256": "1a50f6e6c4bf1efed2e97d86c98d39f120d4ef61be35025eee86f6f25aeae89d",
     "source": "Original archived Blender building study; native proof on GitHub issue #616"
+  },
+  "building-queue/evidence/ST-20_R2_06_900px_frame1.webp": {
+    "sha256": "668e5b0ee0be886539f9a30f7ac7f2169377d62f56a8f7fd66338d5ee656d41b",
+    "source": "Exact native building or landmark view, original Git image bytes"
   },
   "building-queue/evidence/ST-20_R2_08_1100px_frame1.webp": {
     "sha256": "f824dee8460b7da22618db3a2baeabf46fa0e380a894e752f34c93bfe8f25490",
@@ -1279,29 +1939,61 @@
     "sha256": "02794a0af82e73cc874e7f77d653898ac6c4c5bfe5ab4e7f624dde4e8dc90202",
     "source": "Original archived Blender building study; native proof on GitHub issue #616"
   },
+  "building-queue/evidence/ST-20_R3_09_900px_frame1.webp": {
+    "sha256": "c39720df12f8b1a806a00d2ee17c1ada719c6cf45c08b93bbc40e5647f03794a",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/ST-21_R5_Hero.webp": {
     "sha256": "98671aeaafcc6f6c7ecf307b6444788f14b37106f805a66bd73dd1fa9330b90b",
     "source": "Original archived Blender building study; native proof on GitHub issue #617"
+  },
+  "building-queue/evidence/ST-21_R5_Player_alignment.webp": {
+    "sha256": "9b816ad403d75c735aade05738f731f87e513193e73e10a90c8d59f9f210b543",
+    "source": "Exact native building or landmark view, original Git image bytes"
   },
   "building-queue/evidence/ST-21_R6_Hero.webp": {
     "sha256": "fce91a55ca09fc212ef0538c5045c8fb03889c57243ef63159b6fd2a46e7d803",
     "source": "Original archived Blender building study; native proof on GitHub issue #617"
   },
+  "building-queue/evidence/ST-21_R6_Player_maintenance.v002-exact-scene.webp": {
+    "sha256": "8a3a889449da38bc254dcdc58ca9e08c1658c4bea7b4a10229dce89a84401a75",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/ST-22-L-03-Eye.webp": {
+    "sha256": "2fb13bff0229c1310e3aa1891a917fd4e485b67dc4d450f22685301b60dd8b90",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/ST-22-L-03-Front.webp": {
     "sha256": "97ce11e3242c86055add965801efc21b78aedd3d3faf8666520252d1a8583ca0",
     "source": "Original archived Blender building study; native proof on GitHub issue #618"
+  },
+  "building-queue/evidence/ST-22-L-06-Eye.webp": {
+    "sha256": "9798268bfac37ba7d9110e3dc282d8428588d2e77fee50a667cc345585d77860",
+    "source": "Exact native building or landmark view, original Git image bytes"
   },
   "building-queue/evidence/ST-22-L-06-Front.webp": {
     "sha256": "4c9738f01a4be58992400842fbb3c90244e6f707a256e5ab8fd7328df0e303a3",
     "source": "Original archived Blender building study; native proof on GitHub issue #618"
   },
+  "building-queue/evidence/ST-22-L-07-Eye.webp": {
+    "sha256": "f34a10f51dd39484d87f28a8b09077cb84ca4fbe2b05eae8d0dc3d6511fe1109",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/ST-22-L-07-Front.webp": {
     "sha256": "3f0dead54dc07c1ef96f041fefff6e7b1cb0633d5d4ae92095b7ef340eb3ab1f",
     "source": "Original archived Blender building study; native proof on GitHub issue #618"
   },
+  "building-queue/evidence/ST-22-L-09-Eye.webp": {
+    "sha256": "baae5162934ce13d6f38d40c0d3519d5e4578ddc55f232a5800f2b1300fa8da1",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/ST-22-L-09-Front.webp": {
     "sha256": "3b40363a31887f2251bd843259a7d6e6e4dadacf71b416bf0a223ad4a5f88a5d",
     "source": "Original archived Blender building study; native proof on GitHub issue #618"
+  },
+  "building-queue/evidence/ST-22-L-V01-Eye.webp": {
+    "sha256": "97bcc662371c72e045c5267147e09fdb4253a4af63ab4a95bd367695f6ff00c3",
+    "source": "Exact native building or landmark view, original Git image bytes"
   },
   "building-queue/evidence/ST-22-L-V01-Front.webp": {
     "sha256": "549d08ac23b68ddbbe8dc4b3b595c9bdc1cdd9f0db814c65357d1bdcfc4554d9",
@@ -1311,57 +2003,149 @@
     "sha256": "402a236d8b52589afd2ac1e04c81b30e0188421bda87e7e3005befafda8a61e6",
     "source": "Original archived Blender building study; native proof on GitHub issue #619"
   },
+  "building-queue/evidence/st23-v001-l-02-02.webp": {
+    "sha256": "4663eb2be078c6597c526d4c9e00c436b77f58778f1bc7f08d796a42889925cc",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/st23-v001-l-02-03.webp": {
+    "sha256": "0d35a2eef6ff4f7d1153e250eefefbcca4af7fb20e8fa82a9337b0f1f658ba7f",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/st23-v001-l-02-04.webp": {
+    "sha256": "276e349bd0baba8a7109ffdb9647597c2c07bf6e2826c0f1a279734f1408ebe0",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/st23-v001-l-04-01.webp": {
     "sha256": "16a0e10a2c14543fe7c6252f845a8ad8991cca456f09e30e00873f0b8e8d33d3",
     "source": "Original archived Blender building study; native proof on GitHub issue #619"
+  },
+  "building-queue/evidence/st23-v001-l-04-02.webp": {
+    "sha256": "7dc69399b297f86efcc11b6ae0db2433396bde7f5d9ba18d1b3436a18d3d1788",
+    "source": "Exact native building or landmark view, original Git image bytes"
   },
   "building-queue/evidence/st23-v001-l-05-01.webp": {
     "sha256": "ec53bf79388cc3fd5d36a564e7e72764255d0484632ccfbc9952291f19ce45ed",
     "source": "Original archived Blender building study; native proof on GitHub issue #619"
   },
+  "building-queue/evidence/st23-v001-l-05-02.webp": {
+    "sha256": "ed7fd2e8112f51609f39086db0148909704be884e8fd2e93d8272fcb4bc4990c",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/st23-v001-l-08-01.webp": {
     "sha256": "0aa60484c9c10b782027a011b9e84a76be31362624680ad6b496f28b11eb3249",
     "source": "Original archived Blender building study; native proof on GitHub issue #619"
+  },
+  "building-queue/evidence/st23-v001-l-08-02.webp": {
+    "sha256": "a1d7b273ed576c96321e2412e1d19698fe1cb3e7f705a01e0e2f031751bfe15d",
+    "source": "Exact native building or landmark view, original Git image bytes"
   },
   "building-queue/evidence/st24-v001-l-10-front.webp": {
     "sha256": "27f3b327fd233f844814c81ddcaa14e1fe2e75d9e82cf370f7b4f81b0570bb3d",
     "source": "Original archived Blender building study; native proof on GitHub issue #620"
   },
+  "building-queue/evidence/st24-v001-l-10-interior.webp": {
+    "sha256": "bc8e0a60b7ad5ee9688bdc3c5eeee24d12b204da86d322e754f224e13810a3c5",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/st24-v001-l-10-masonryclose.webp": {
+    "sha256": "64a8578d4965df0b72dbde0d2715339154dc907b2b01c537692c75e83942fa9b",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/st24-v001-l-11-front.webp": {
     "sha256": "36494f5429414a4af3b26093231c1f2e19cb8534f33d6e63d110cfcf11951e72",
     "source": "Original archived Blender building study; native proof on GitHub issue #620"
+  },
+  "building-queue/evidence/st24-v001-l-11-interior.webp": {
+    "sha256": "e84a1f5cd97b6e220ee1acf411f08af18cc02528505ad7daadd887f5e14b25b5",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/st24-v001-l-11-masonryclose.webp": {
+    "sha256": "bffb785ca3abff0d4ae02119859447a1a1201a59d2b506475bcf19e8cb5894a8",
+    "source": "Exact native building or landmark view, original Git image bytes"
   },
   "building-queue/evidence/st24-v001-l-12-front.webp": {
     "sha256": "c87de0c5f348bd97eac806c82ee36133e73504b9df3b2150ad8d1f00948d25d8",
     "source": "Original archived Blender building study; native proof on GitHub issue #620"
   },
+  "building-queue/evidence/st24-v001-l-12-interior.webp": {
+    "sha256": "7fdb05b295c91410b9ce17e5842e5b13d734342024c5870ed2ead747ed6edf14",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/st24-v001-l-12-masonryclose.webp": {
+    "sha256": "1ca7491bc1806ba898693bede6dd548434cc0e290b550f92a40bcb6ab19e8005",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/st24-v001-l-13-front.webp": {
     "sha256": "800ff70721afbabdf9989c3a077fd3d1401027579dcb66b8ebc153a618571cae",
     "source": "Original archived Blender building study; native proof on GitHub issue #620"
+  },
+  "building-queue/evidence/st24-v001-l-13-interior.webp": {
+    "sha256": "0857cd3f8b7ee5c4c0fe6508d1df8e1441e9053f684c14d782b2201dff2b964a",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/st24-v001-l-13-masonryclose.webp": {
+    "sha256": "591b9ed1570ad234d3f38027c51fbedc826f08fd5ef11089f724770cd2855be7",
+    "source": "Exact native building or landmark view, original Git image bytes"
   },
   "building-queue/evidence/st25-v005-l-14-exterior.webp": {
     "sha256": "13907f96c9054ac33ba757ef2751293680a83a8fbab52396bf959c8863a39506",
     "source": "Original archived Blender building study; native proof on GitHub issue #621"
   },
+  "building-queue/evidence/st25-v005-l-14-occupied.webp": {
+    "sha256": "d5b227e18f1e8ee9ea1ef6d9f9cfab781cc384ecb46856c677c1ef2d1216ea4c",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/st25-v005-l-15-exterior.webp": {
     "sha256": "4b55fe7d1bac7714e3cc6ccb8c2c013680237ca86b3bc04eed49eb5e15a255e0",
     "source": "Original archived Blender building study; native proof on GitHub issue #621"
+  },
+  "building-queue/evidence/st25-v005-l-15-occupied.webp": {
+    "sha256": "03a176f144abe58de465b39dd335ac05f425a1cd58e0d78d743873873862c3c6",
+    "source": "Exact native building or landmark view, original Git image bytes"
   },
   "building-queue/evidence/st25-v005-l-16-exterior.webp": {
     "sha256": "8551d6a34f37bd40844e744e7ccfedf004dfe0685c2159ff8bd4c5e21259716a",
     "source": "Original archived Blender building study; native proof on GitHub issue #621"
   },
+  "building-queue/evidence/st25-v005-l-16-occupied.webp": {
+    "sha256": "72ec9dabb7ec7ca8bf155eb0ca2735051b09342b5faea3c7a92b798f9b32cfa1",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/st26-v0034-b-03-occupied-eye.webp": {
+    "sha256": "f01f8e0d2c6d2774690cd2cf0fcb0eb5c2b754d0d7cbbf0b090fa7d2499c8645",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/st26-v0034-b-03-wing-planes.webp": {
     "sha256": "b8184743a59e3d397fd73e7686f120245ccd966be2f67882ffd8f4d9e10cf4fd",
     "source": "Original archived Blender building study; native proof on GitHub issue #622"
+  },
+  "building-queue/evidence/st26-v0034-b-04-cutaway.webp": {
+    "sha256": "98d0c1d00deed1e40dc26e7133898486e6a941f9997caff952a6f5c934dbdd09",
+    "source": "Exact native building or landmark view, original Git image bytes"
   },
   "building-queue/evidence/st26-v0034-b-04-front.webp": {
     "sha256": "60b4a686f02132ba158f19ec945115fbe5c1af96abfd58f4b02a723e30c47f11",
     "source": "Original archived Blender building study; native proof on GitHub issue #622"
   },
+  "building-queue/evidence/st26-v0034-b-04-left.webp": {
+    "sha256": "85fdfd6e0a9cee16ccec23e2c2331f3741231395a0da6c0577f19cdbc0a9e715",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/st26-v0034-b-04-occupied-eye.webp": {
+    "sha256": "38c2c04766cfd5abb5fe4d4fd54aea8f69df0b5451eb47d2f263abc2c392c535",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/st26-v0034-b-05-eye.webp": {
+    "sha256": "282f49430a644bdfa5ac11db57b0f85b24e7d09f923e4a97b8024c9e14bf14d0",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/st26-v0034-b-05-front.webp": {
     "sha256": "e86cf4244535c5313b8b2ec63dc00abe0d10dff4c15201269a9e436f4283a109",
     "source": "Original archived Blender building study; native proof on GitHub issue #622"
+  },
+  "building-queue/evidence/st26-v0034-b-06-eye.webp": {
+    "sha256": "722bd5cdf66eddd784c053fd2c515a89efa46b82b2f2dd0b367a6fc1efaa198d",
+    "source": "Exact native building or landmark view, original Git image bytes"
   },
   "building-queue/evidence/st26-v0034-b-06-front.webp": {
     "sha256": "fdddc885629903f1510ff65677ed1512659c311e5e0f9fd15928d2303047ce9a",
@@ -1371,25 +2155,73 @@
     "sha256": "2ef3ac5a1194bbd9a3fb417ebef8436fedd4794ad58228b6a07b1eaa34b3886d",
     "source": "Original archived Blender building study; native proof on GitHub issue #622"
   },
+  "building-queue/evidence/st26-v0034-b-v01-rear.webp": {
+    "sha256": "8ebc9189f098e95bf881d8015748f3ebf670f7e9a36d34da5da3aabc6d3b3229",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/st26-v0034-b-v01-stock-eye.webp": {
+    "sha256": "63af0f016f643b718a877d5d64cc39bca4dd5164d924b0b13b18574ab25f550b",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/st27-v001-b07-front.webp": {
     "sha256": "0f89b898a2abaaaffc5512a8690f08159db552f3fe8b762583ecda32231eb27e",
     "source": "Original archived Blender building study; native proof on GitHub issue #623"
+  },
+  "building-queue/evidence/st27-v001-b07-room.webp": {
+    "sha256": "33c3d987873a877c5b903f565dfffbeebe8e312d32e3325529cc42add96c1ec9",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/st27-v001-b07-stone.webp": {
+    "sha256": "4bc132f47be0a9c164672f0cead1703a8eeddb40dd03956082d87eafe8010130",
+    "source": "Exact native building or landmark view, original Git image bytes"
   },
   "building-queue/evidence/st27-v001-b08-front.webp": {
     "sha256": "c4fa1497c3fcbf1990487f2d167148fcd4436c52a4267ffdb3d56ae784bacdb9",
     "source": "Original archived Blender building study; native proof on GitHub issue #623"
   },
+  "building-queue/evidence/st27-v001-b08-room.webp": {
+    "sha256": "4165ef101b83915a2e5d90a372f7b98f9c1357789eb0473e3c1149ec251f16ac",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/st27-v001-b08-stone.webp": {
+    "sha256": "60d88c93a7b093e4b9d4002bcc14f8b0a5a2027f48538f27e4136934b7c34e88",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/st27-v001-b09-front.webp": {
     "sha256": "466439e5f6f2edb4de40acd0555b0ab335abd062ab4ba98706f26b12369d75b7",
     "source": "Original archived Blender building study; native proof on GitHub issue #623"
+  },
+  "building-queue/evidence/st27-v001-b09-room.webp": {
+    "sha256": "659db9c00c2e8c03b21ef7560b328e21e0d779865d8ba70b2d75a6cc723b12ce",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/st27-v001-b09-stone.webp": {
+    "sha256": "5ff3715faf58a87ac398201db1a78916c7f7a0ebca1e2a9cd2f1bcccb6901a22",
+    "source": "Exact native building or landmark view, original Git image bytes"
   },
   "building-queue/evidence/st27-v001-b10-front.webp": {
     "sha256": "5ef6d408112a3d3999bba93caac2ae075c08b6f238f7e3312c70a0cb9fbfbcef",
     "source": "Original archived Blender building study; native proof on GitHub issue #623"
   },
+  "building-queue/evidence/st27-v001-b10-room.webp": {
+    "sha256": "9e50b44c2375a55018a1e3f19347a6060b6f9d0b4c413908d4c471fc27b5e374",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/st27-v001-b10-stone.webp": {
+    "sha256": "c403fb3fec9cea982f292ef9b81b4ba5ccfc4f96fb2a41f4200b0add07ff3d02",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/st28-v001-b02-eye.webp": {
+    "sha256": "7423280782ea015b901a43a78277f07617597d60d4ef327453b510f94b610de2",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/st28-v001-b02-front.webp": {
     "sha256": "2b05f9646bd53add3f640ff5ae5ea4d5bb0b7146c7dff69f7b82f52cc980690d",
     "source": "Original archived Blender building study; native proof on GitHub issue #624"
+  },
+  "building-queue/evidence/st28-v001-b02-seating.webp": {
+    "sha256": "dfd686da0fbb24ade2c6c6218df24f001396d7ec59f359b2ef97bc75dca76071",
+    "source": "Exact native building or landmark view, original Git image bytes"
   },
   "building-queue/evidence/st28-v001-b11-front.webp": {
     "sha256": "ce213ac68388d50b8236c82b68a19e736fbb4a29539a1e08dab928c85ac62578",
@@ -1399,6 +2231,14 @@
     "sha256": "bea87e2441782f269d5dc649f0d8ce7fa296bda461b7923ab25d43973513ac67",
     "source": "Original archived Blender building study; native proof on GitHub issue #624"
   },
+  "building-queue/evidence/st28-v001-b12-step-drain.webp": {
+    "sha256": "c1e4314fcea9710bbd85c60536769fc0f719ec63e998e158d3f2a71928f53465",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/st28-v001-b13-eye.webp": {
+    "sha256": "37cd8063a80f98ebf4cea89dd295dd0ff48ba27edb119cd9811788e55eae4548",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/st28-v001-b13-front.webp": {
     "sha256": "af36682f451c8703ee7d13b7b42863705b1127a44608a8b14e75dc5838e9d31f",
     "source": "Original archived Blender building study; native proof on GitHub issue #624"
@@ -1407,16 +2247,40 @@
     "sha256": "1c743d9a5593a764dbc11babe3e31da9f3a4fb0ca9f5a6ddb079858c7d777fdc",
     "source": "Original archived Blender building study; native proof on GitHub issue #624"
   },
+  "building-queue/evidence/st28-v001-b16-eyewater.webp": {
+    "sha256": "63542548566f82d85014cdd1f92e709e25b2f69b0bde9eaad4f7b01ab60ecf86",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/st28-v001-b16-landing.webp": {
+    "sha256": "464f9bb9e4b387103e1e9a38bed2296279dec3f188e00f3a972a5cd45b3d1a4f",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/st32-v001-c10-front.webp": {
     "sha256": "cdc40668d3129d70dd55ae70eec026fc4fe3533a72a6102259bf0f312f021004",
     "source": "Original archived Blender building study; native proof on GitHub issue #628"
+  },
+  "building-queue/evidence/st32-v001-c10-interior.webp": {
+    "sha256": "6d2b4bf6cd0c3f3f14247483561163ee2c7e97262883ba97f56517b80b85f3a1",
+    "source": "Exact native building or landmark view, original Git image bytes"
   },
   "building-queue/evidence/st32-v001-c11-front.webp": {
     "sha256": "860a0e0cdfb44e204914be9ed82b02ddccd44d7ac26117fee7ff608d488fb9b6",
     "source": "Original archived Blender building study; native proof on GitHub issue #628"
   },
+  "building-queue/evidence/st32-v001-c11-interior.webp": {
+    "sha256": "91f39fcb7a4ad1acfe0a4a4747ea917295b039233b25122b85b84ee98c15c240",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
   "building-queue/evidence/st32-v001-c12-front.webp": {
     "sha256": "04e2f4531ce05d283279509383472b18a40b26bc1b93aaa7e8e61543711bc3e0",
     "source": "Original archived Blender building study; native proof on GitHub issue #628"
+  },
+  "building-queue/evidence/st32-v001-c12-interior.webp": {
+    "sha256": "c812a3d04a362593c5e862a0865334b6b9d399ba094dc659ebdf7413e6e216c1",
+    "source": "Exact native building or landmark view, original Git image bytes"
+  },
+  "building-queue/evidence/st32-v001-c12-stone.webp": {
+    "sha256": "6f4dce851aef1c4a2d74c07bfc2eb62e0818e75d60ae6686b435f46b523b532b",
+    "source": "Exact native building or landmark view, original Git image bytes"
   }
 }

@@ -1,0 +1,21 @@
+.skc{scroll-margin-top:79px}.skc [hidden]{display:none!important}
+.skc-collections{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:16px 0 20px;list-style:none}
+.skc button{font:inherit;cursor:pointer}.skc button:disabled{opacity:.51;cursor:not-allowed}
+.skc-collections button,.skc-reset,.skc-pages button,.skc [data-retry]{min-height:44px;border:1px solid #aebdc4;background:#f0f5f7;color:#193f51;border-radius:12px;padding:.35rem .75rem;font-size:.86rem;font-weight:650}
+.skc-collections button[aria-pressed=true]{color:white;background:#18495d;border-color:#18495d}
+.skc button:focus-visible,.skc select:focus-visible,.skc input:focus-visible{outline:2px solid #095986;outline-offset:3px}
+.skc-toolbar{display:grid;grid-template-columns:1.3fr repeat(4,minmax(105px,1fr)) auto;align-items:end;gap:10px;margin:14px 0}
+.skc-toolbar label{display:grid;gap:4px;min-width:0;font-size:.84rem;font-weight:650}
+.skc-toolbar input,.skc-toolbar select{background:white;color:#182a31;border:1px solid #9eafb9;border-radius:9px;padding:0 10px;width:100%;min-height:44px;font:inherit;font-weight:500;min-width:0}
+.skc-grid{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0 22px;padding:0}
+.skc-row{border:1px solid #d0dadd;border-radius:12px;padding:14px;min-width:0;overflow-wrap:anywhere;background:#fff;display:grid;align-content:start;gap:5px}
+.skc-row h3{margin:0;font-size:1rem;line-height:1.24;letter-spacing:-.025em}
+.skc .skc-id{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.75rem;color:#465760}
+.skc .skc-details{font-size:.83rem;color:#2d4c57}.skc-status{font-size:.88rem;color:#334c57;font-weight:630;margin:15px 0}
+.skc-pages{display:flex;justify-content:center;align-items:center;gap:11px;margin:0 0 36px}.skc-pages span{font-size:.86rem;color:#334c57}
+@media(max-width:1050px){.skc-toolbar{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:685px){.skc-grid,.skc-toolbar{grid-template-columns:repeat(2,minmax(0,1fr))}.skc-toolbar label:first-child{grid-column:1/-1}}
+@media(max-width:365px){.skc-grid{grid-template-columns:1fr}}
+.skc .skc-render{justify-self:start;border:0;background:transparent;color:#125476;padding:0 2px;min-height:44px;text-decoration:underline;text-underline-offset:3px;font-size:.84rem;font-weight:650}
+#production-index details>summary{cursor:pointer;line-height:1.35;font-weight:650;padding:.65rem .15rem}
+#production-index details details{padding:0 .6rem}

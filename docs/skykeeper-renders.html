@@ -51,18 +51,421 @@ dialog{padding:0;border:1px solid #d5d5d7;border-radius:19px;background:white;co
 .original-grid .card-media{border-radius:12px;aspect-ratio:4/3;background:#d8d7d1}
 .original-grid .card-title{font-size:clamp(15px,1.75vw,23px)}
 .original-grid .card-id{font-size:12px;line-height:1.3}
-#interactive-landmarks{border-top:1px solid var(--hair);margin:clamp(45px,7vw,85px) 0 0;padding-top:clamp(26px,4vw,48px)}
+#first-light-models{border-top:1px solid var(--hair);margin:clamp(45px,7vw,85px) 0 0;padding-top:clamp(26px,4vw,48px)}
 .model-jumps{display:flex;flex-wrap:wrap;gap:9px 15px;margin:16px 0 32px}
 .model-jumps a{font-size:13px;color:#174f68;border:1px solid #c8d4d8;background:#f4f8f8;border-radius:90px;padding:9px 11px;font-weight:640}
 .model-jumps a:hover{background:#dceaf0}
 @media(max-width:760px){.original-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:550px){.original-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:23px 12px}.nav-line{gap:8px}.nav nav{gap:9px;font-size:12px}.wordmark{font-size:18px}.model-jumps a{padding:8px;font-size:12px}}
-</style></head>
-<body><a class="skip" href="#browse">Skip to the library</a><header class="nav"><div class="wrap"><div class="nav-line"><a class="wordmark" href="#top">Skykeeper</a><nav aria-label="Main navigation"><a href="#first-light-models">42 models</a><a href="#interactive-landmarks">3D landmarks</a><a href="#browse">Browse</a></nav></div></div></header>
-<main class="wrap" id="top"><section aria-labelledby="title"><div class="hero-copy"><h1 id="title">First Light</h1><p class="tagline">The original low-poly world of Skykeeper.</p><div class="cta-pair"><a class="cta" href="#first-light-models">See all 42 original models ↓</a><a class="cta" href="#interactive-landmarks">Explore the 13 landmarks in 3D</a></div></div>
+.cta.secondary-cta{font-size:.875rem;color:var(--sub);text-decoration:underline;text-underline-offset:.2em}
+</style><link rel="stylesheet" href="skykeeper-catalog.css"></head>
+<body><a class="skip" href="#browse">Skip to the library</a><header class="nav"><div class="wrap"><div class="nav-line"><a class="wordmark" href="#top">Skykeeper</a><nav aria-label="Main navigation"><a href="#studio-landmarks">3D landmarks</a><a href="#first-light-models">First Light models</a><a href="#asset-catalog">Asset catalog</a></nav></div></div></header>
+<main class="wrap" id="top"><section aria-labelledby="title"><div class="hero-copy"><h1 id="title">First Light</h1><p class="tagline">The original low-poly world of Skykeeper.</p><div class="cta-pair"><a class="cta" href="#studio-landmarks">Explore the 13 landmarks in 3D ↓</a><a class="cta secondary-cta" href="#first-light-models">First Light model collection</a></div></div>
 <figure class="hero-shot"><button type="button" class="hero-media" id="openHero" aria-label="View Moonreach Observatory"><img id="heroImage" alt="Moonreach Observatory, the original First Light landmark rendered against a neutral studio background" fetchpriority="high"></button><figcaption><span>Moonreach Observatory</span><span>First Light · Eye-level render</span></figcaption></figure></section>
-<section class="library" id="studio-landmarks" aria-labelledby="first-light-model-title"><div id="first-light-models"><h2 id="first-light-model-title">42 original First Light models.</h2><p class="intro">Individual renders of the original 3D models, isolated from the scene. The village buildings, natural details, and landscape parts are shown separately.</p><nav class="model-jumps" aria-label="Jump within the original models"><a href="#model-group-village">Houses &amp; structures · 10</a><a href="#model-group-nature">Nature &amp; details · 21</a><a href="#model-group-environment">Landscape &amp; sky · 11</a><a href="#interactive-landmarks">13 interactive landmarks ↓</a></nav><section class="model-shelf" id="model-group-village" aria-labelledby="original-heading-village"><h3 id="original-heading-village">Houses, structures and built details</h3><p class="shelf-note">Original architecture, route structures and individual components. · 10 renders</p><div class="original-grid" id="original-grid-village"></div></section><section class="model-shelf" id="model-group-nature" aria-labelledby="original-heading-nature"><h3 id="original-heading-nature">Nature &amp; details</h3><p class="shelf-note">The individual source models used for the scene’s trees, plants, stones and fallen wood. · 21 renders</p><div class="original-grid" id="original-grid-nature"></div></section><section class="model-shelf" id="model-group-environment" aria-labelledby="original-heading-environment"><h3 id="original-heading-environment">Landscape &amp; sky</h3><p class="shelf-note">Authored terrain, water and sky geometry, shown as isolated components. · 11 renders</p><div class="original-grid" id="original-grid-environment"></div></section></div><div id="interactive-landmarks"><h2 id="studio-title">Landmarks from ground level.</h2><p class="intro">Thirteen landmarks from standing eye level. Open the still at full size or explore the landmark in 3D. Try the cutaway to see the rooms inside.</p><h3>First Light <span>6 landmarks</span></h3><div class="grid studio-grid" id="studio-first"></div><h3>Refresh <span>7 landmarks</span></h3><div class="grid studio-grid" id="studio-refresh"></div></div></section><section class="library" id="collections" aria-labelledby="browse"><h2 id="browse">Browse the verified renders.</h2><p class="intro">55 images from the original 3D geometry: 42 isolated First Light models and 13 interactive landmark stills. Search by name or filter by asset type.</p><div class="toolbar"><select class="field" id="collection" aria-label="Collection"><option value="">All editions</option><option value="First Light">First Light</option><option value="Refresh">Refresh landmarks</option></select><select class="field" id="kind" aria-label="Asset type"><option value="">All asset types</option><option>Village models</option><option>Nature &amp; details</option><option>Landscape &amp; sky</option><option>Landmarks</option></select><label class="search field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.7" cy="10.7" r="6.3"/><path d="m15.5 15.5 4.35 4.35"/></svg><input type="search" id="search" aria-label="Search by name or asset ID" placeholder="Search by name or asset ID" autocomplete="off"></label></div><p class="count" id="count" aria-live="polite"></p>
-<div class="grid" id="grid"></div><p class="blank" id="empty" hidden>No images match that search.</p><nav class="paging" aria-label="Gallery pages" id="paging"><button class="quiet" id="previous">Previous</button><span class="pg" id="pg"></span><button class="quiet" id="next">Next</button></nav><footer class="footer"><span>Skykeeper · Render collection</span><a href="#top">Back to top ↑</a></footer></section></main>
+<section class="library" id="studio-landmarks" aria-labelledby="studio-title"><div id="interactive-landmarks"><h2 id="studio-title">Landmarks from ground level.</h2><p class="intro">Thirteen landmarks from standing eye level. Open the still at full size or explore the landmark in 3D. Try the cutaway to see the rooms inside.</p><h3>First Light <span>6 landmarks</span></h3><div class="grid studio-grid" id="studio-first"></div><h3>Refresh <span>7 landmarks</span></h3><div class="grid studio-grid" id="studio-refresh"></div></div><div id="first-light-models"><h2 id="first-light-model-title">42 original First Light models.</h2><p class="intro">Individual renders of the original 3D models, isolated from the scene. The village buildings, natural details, and landscape parts are shown separately.</p><nav class="model-jumps" aria-label="Jump within the original models"><a href="#model-group-village">Houses &amp; structures · 10</a><a href="#model-group-nature">Nature &amp; details · 21</a><a href="#model-group-environment">Landscape &amp; sky · 11</a></nav><section class="model-shelf" id="model-group-village" aria-labelledby="original-heading-village"><h3 id="original-heading-village">Houses, structures and built details</h3><p class="shelf-note">Original architecture, route structures and individual components. · 10 renders</p><div class="original-grid" id="original-grid-village"></div></section><section class="model-shelf" id="model-group-nature" aria-labelledby="original-heading-nature"><h3 id="original-heading-nature">Nature &amp; details</h3><p class="shelf-note">The individual source models used for the scene’s trees, plants, stones and fallen wood. · 21 renders</p><div class="original-grid" id="original-grid-nature"></div></section><section class="model-shelf" id="model-group-environment" aria-labelledby="original-heading-environment"><h3 id="original-heading-environment">Landscape &amp; sky</h3><p class="shelf-note">Authored terrain, water and sky geometry, shown as isolated components. · 11 renders</p><div class="original-grid" id="original-grid-environment"></div></section></div></section><section class="library" id="collections" aria-labelledby="browse"><h2 id="browse">Browse the verified renders.</h2><p class="intro">55 images from the original 3D geometry: 42 isolated First Light models and 13 interactive landmark stills. Search by name or filter by asset type.</p><div class="toolbar"><select class="field" id="collection" aria-label="Collection"><option value="">All editions</option><option value="First Light">First Light</option><option value="Refresh">Refresh landmarks</option></select><select class="field" id="kind" aria-label="Asset type"><option value="">All asset types</option><option>Village models</option><option>Nature &amp; details</option><option>Landscape &amp; sky</option><option>Landmarks</option></select><label class="search field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.7" cy="10.7" r="6.3"/><path d="m15.5 15.5 4.35 4.35"/></svg><input type="search" id="search" aria-label="Search by name or asset ID" placeholder="Search by name or asset ID" autocomplete="off"></label></div><p class="count" id="count" aria-live="polite"></p>
+<div class="grid" id="grid"></div><p class="blank" id="empty" hidden>No images match that search.</p><nav class="paging" aria-label="Gallery pages" id="paging"><button class="quiet" id="previous">Previous</button><span class="pg" id="pg"></span><button class="quiet" id="next">Next</button></nav></section><section class="library skc" id="asset-catalog" data-enable-verified-render-action aria-labelledby="skc-title">
+ <h2 id="skc-title">Complete asset catalog.</h2>
+ <p class="intro">1,258 catalog entries. Search by name or ID, or filter by collection, edition, type, and category.</p>
+ <ul class="skc-collections" aria-label="Filter by collection" data-collections hidden></ul>
+ <div class="skc-toolbar" data-toolbar hidden>
+  <label>Search<input type="search" data-search autocomplete="off" placeholder="Asset name, category, or ID"></label>
+  <label>Collection<select data-filter="collection"></select></label>
+  <label>Edition<select data-filter="edition"></select></label>
+  <label>Asset type<select data-filter="kind"></select></label>
+  <label>Category<select data-filter="category"></select></label>
+  <button class="skc-reset" type="button" data-reset>Clear filters</button>
+ </div>
+ <p role="status" aria-live="polite" aria-atomic="true" class="skc-status" data-status>Loading catalog…</p>
+ <button type="button" data-retry hidden>Retry loading catalog</button>
+ <ul class="skc-grid" data-results aria-label="Asset entries"></ul>
+ <nav class="skc-pages" aria-label="Asset catalog pagination" data-pages hidden>
+  <button type="button" data-prev>Previous</button><span data-page></span><button type="button" data-next>Next</button>
+ </nav>
+ <noscript><p>Turn on JavaScript to search and filter the catalog. The verified render collections above remain available.</p></noscript>
+</section>
+<section class="library skc" id="production-index" aria-labelledby="production-index-title"><details><summary id="production-index-title">Refresh register · 376 entries without renders</summary><p class="intro">Buildings and rooms in the production register, separate from the render catalog.</p>
+<details><summary>Buildings · 88</summary><ul class="skc-grid">
+<li class="skc-row" data-register-id="L-01"><h3>Lantern Lighthouse</h3><span class="skc-id">L-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-05"><h3>Pruner house</h3><span class="skc-id">L-05</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-07"><h3>Flour mill</h3><span class="skc-id">L-07</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-08"><h3>Bread oven</h3><span class="skc-id">L-08</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-09"><h3>Harvest exchange</h3><span class="skc-id">L-09</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-10"><h3>Seed cooperative</h3><span class="skc-id">L-10</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-11"><h3>Wick maker cottage</h3><span class="skc-id">L-11</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-12"><h3>River store</h3><span class="skc-id">L-12</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-13"><h3>Net mender home</h3><span class="skc-id">L-13</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-14"><h3>Mooring office</h3><span class="skc-id">L-14</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-16"><h3>Hull wash house</h3><span class="skc-id">L-16</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-01"><h3>Mechanical bell tower</h3><span class="skc-id">B-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-04"><h3>Sail loft</h3><span class="skc-id">B-04</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-05"><h3>Crane tender cabin</h3><span class="skc-id">B-05</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-06"><h3>Rope walk</h3><span class="skc-id">B-06</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-07"><h3>Pitch house</h3><span class="skc-id">B-07</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-08"><h3>Rib yard</h3><span class="skc-id">B-08</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-09"><h3>Keel inspector office</h3><span class="skc-id">B-09</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-10"><h3>Signal school</h3><span class="skc-id">B-10</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-11"><h3>Timekeeper home</h3><span class="skc-id">B-11</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-12"><h3>Lake fish market</h3><span class="skc-id">B-12</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-13"><h3>Trade court</h3><span class="skc-id">B-13</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-14"><h3>Pilot inn</h3><span class="skc-id">B-14</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-15"><h3>Cooper workshop</h3><span class="skc-id">B-15</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-16"><h3>Dockers bath</h3><span class="skc-id">B-16</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-17"><h3>Pass customs</h3><span class="skc-id">B-17</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-18"><h3>Courier dormitory</h3><span class="skc-id">B-18</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-19"><h3>Departure house</h3><span class="skc-id">B-19</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-01"><h3>Palm conservatory</h3><span class="skc-id">C-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-02"><h3>Seed library</h3><span class="skc-id">C-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-04"><h3>Potting house</h3><span class="skc-id">C-04</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-05"><h3>Trail station</h3><span class="skc-id">C-05</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-06"><h3>Ranger cottage</h3><span class="skc-id">C-06</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-07"><h3>Water sampler hut</h3><span class="skc-id">C-07</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-08"><h3>Flume shop</h3><span class="skc-id">C-08</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-09"><h3>Root sanctuary</h3><span class="skc-id">C-09</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-10"><h3>Canopy archive</h3><span class="skc-id">C-10</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-11"><h3>Gorge watch</h3><span class="skc-id">C-11</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-12"><h3>Landing refuge</h3><span class="skc-id">C-12</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-01"><h3>Prism tower</h3><span class="skc-id">S-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-02"><h3>Mirror workshop</h3><span class="skc-id">S-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-03"><h3>Calibration court</h3><span class="skc-id">S-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-04"><h3>Optics laboratory</h3><span class="skc-id">S-04</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-05"><h3>Reflector service bay</h3><span class="skc-id">S-05</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-06"><h3>Alloy forge</h3><span class="skc-id">S-06</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-07"><h3>Relay station</h3><span class="skc-id">S-07</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-08"><h3>Rest pavilion</h3><span class="skc-id">S-08</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-09"><h3>Lens vault</h3><span class="skc-id">S-09</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-10"><h3>Chief engineer lodge</h3><span class="skc-id">S-10</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-11"><h3>Wing hangar</h3><span class="skc-id">S-11</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-12"><h3>Wind school</h3><span class="skc-id">S-12</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-01"><h3>Celestial library</h3><span class="skc-id">M-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-02"><h3>Armillary pavilion</h3><span class="skc-id">M-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-03"><h3>Astronomer villa</h3><span class="skc-id">M-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-04"><h3>Index house</h3><span class="skc-id">M-04</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-05"><h3>Garden lodge</h3><span class="skc-id">M-05</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-06"><h3>Reflection bath</h3><span class="skc-id">M-06</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-07"><h3>Scribe hall</h3><span class="skc-id">M-07</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-08"><h3>Transit observatory</h3><span class="skc-id">M-08</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-09"><h3>Instrument case shop</h3><span class="skc-id">M-09</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-10"><h3>Lake keeper boathouse</h3><span class="skc-id">M-10</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-11"><h3>Night ferry office</h3><span class="skc-id">M-11</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-12"><h3>Silence chapel</h3><span class="skc-id">M-12</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-01"><h3>Everlight sanctuary</h3><span class="skc-id">K-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-02"><h3>Gate of measures</h3><span class="skc-id">K-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-03"><h3>Assembly hall</h3><span class="skc-id">K-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-04"><h3>Council chamber</h3><span class="skc-id">K-04</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-05"><h3>Petition office</h3><span class="skc-id">K-05</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-06"><h3>Imperial granary</h3><span class="skc-id">K-06</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-07"><h3>House of names</h3><span class="skc-id">K-07</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-08"><h3>Stair stewards lodge</h3><span class="skc-id">K-08</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-09"><h3>Mosaic workshop</h3><span class="skc-id">K-09</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-10"><h3>Public cistern</h3><span class="skc-id">K-10</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-11"><h3>Eastern control hall</h3><span class="skc-id">K-11</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-12"><h3>Western control hall</h3><span class="skc-id">K-12</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-13"><h3>Imperial archive</h3><span class="skc-id">K-13</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-14"><h3>Sun chamber</h3><span class="skc-id">K-14</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-15"><h3>Departure observatory</h3><span class="skc-id">K-15</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-16"><h3>Imperial hangar</h3><span class="skc-id">K-16</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-17"><h3>Last watch house</h3><span class="skc-id">K-17</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-01"><h3>Blue arch gate</h3><span class="skc-id">R-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-02"><h3>Cliff maintenance lodge</h3><span class="skc-id">R-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-03"><h3>Incline station</h3><span class="skc-id">R-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-04"><h3>Mirror chamber</h3><span class="skc-id">R-04</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-05"><h3>Aqueduct office</h3><span class="skc-id">R-05</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-06"><h3>Rescue hut</h3><span class="skc-id">R-06</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-07"><h3>Silt trap</h3><span class="skc-id">R-07</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-08"><h3>Mechanic refuge</h3><span class="skc-id">R-08</span><span class="skc-details">Unassigned</span></li>
+</ul></details>
+<details><summary>Rooms · 288</summary><ul class="skc-grid">
+<li class="skc-row" data-register-id="L-01-RM-01"><h3>Lantern Lighthouse / Vestibule</h3><span class="skc-id">L-01-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-01-RM-02"><h3>Lantern Lighthouse / Records</h3><span class="skc-id">L-01-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-01-RM-03"><h3>Lantern Lighthouse / Lens room</h3><span class="skc-id">L-01-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-05-RM-01"><h3>Pruner house / Vestibule</h3><span class="skc-id">L-05-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-05-RM-02"><h3>Pruner house / Records</h3><span class="skc-id">L-05-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-05-RM-03"><h3>Pruner house / Tool room</h3><span class="skc-id">L-05-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-07-RM-01"><h3>Flour mill / Grinding floor</h3><span class="skc-id">L-07-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-07-RM-02"><h3>Flour mill / Supply</h3><span class="skc-id">L-07-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-07-RM-03"><h3>Flour mill / Repair</h3><span class="skc-id">L-07-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-08-RM-01"><h3>Bread oven / Oven room</h3><span class="skc-id">L-08-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-08-RM-02"><h3>Bread oven / Supply</h3><span class="skc-id">L-08-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-08-RM-03"><h3>Bread oven / Repair</h3><span class="skc-id">L-08-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-09-RM-01"><h3>Harvest exchange / Receiving</h3><span class="skc-id">L-09-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-09-RM-02"><h3>Harvest exchange / Supply</h3><span class="skc-id">L-09-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-09-RM-03"><h3>Harvest exchange / Weighing hall</h3><span class="skc-id">L-09-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-10-RM-01"><h3>Seed cooperative / Seed bins</h3><span class="skc-id">L-10-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-10-RM-02"><h3>Seed cooperative / Supply</h3><span class="skc-id">L-10-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-10-RM-03"><h3>Seed cooperative / Repair</h3><span class="skc-id">L-10-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-11-RM-01"><h3>Wick maker cottage / Wax kettle</h3><span class="skc-id">L-11-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-11-RM-02"><h3>Wick maker cottage / Pantry</h3><span class="skc-id">L-11-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-11-RM-03"><h3>Wick maker cottage / Sleeping</h3><span class="skc-id">L-11-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-12-RM-01"><h3>River store / Supply</h3><span class="skc-id">L-12-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-12-RM-02"><h3>River store / Receiving</h3><span class="skc-id">L-12-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-12-RM-03"><h3>River store / Repair</h3><span class="skc-id">L-12-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-12-RM-04"><h3>River store / Loading bay</h3><span class="skc-id">L-12-RM-04</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-13-RM-01"><h3>Net mender home / Hearth</h3><span class="skc-id">L-13-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-13-RM-02"><h3>Net mender home / Pantry</h3><span class="skc-id">L-13-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-13-RM-03"><h3>Net mender home / Repair table</h3><span class="skc-id">L-13-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-14-RM-01"><h3>Mooring office / Vestibule</h3><span class="skc-id">L-14-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-14-RM-02"><h3>Mooring office / Records</h3><span class="skc-id">L-14-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-14-RM-03"><h3>Mooring office / Berth desk</h3><span class="skc-id">L-14-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-14-RM-04"><h3>Mooring office / Service</h3><span class="skc-id">L-14-RM-04</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-16-RM-01"><h3>Hull wash house / Rinse trough</h3><span class="skc-id">L-16-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-16-RM-02"><h3>Hull wash house / Records</h3><span class="skc-id">L-16-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="L-16-RM-03"><h3>Hull wash house / Service</h3><span class="skc-id">L-16-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-01-RM-01"><h3>Mechanical bell tower / Vestibule</h3><span class="skc-id">B-01-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-01-RM-02"><h3>Mechanical bell tower / Records</h3><span class="skc-id">B-01-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-01-RM-03"><h3>Mechanical bell tower / Bell drive</h3><span class="skc-id">B-01-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-04-RM-01"><h3>Sail loft / Cutting floor</h3><span class="skc-id">B-04-RM-01</span><span class="skc-details">Rejected</span></li>
+<li class="skc-row" data-register-id="B-04-RM-02"><h3>Sail loft / Supply</h3><span class="skc-id">B-04-RM-02</span><span class="skc-details">Rejected</span></li>
+<li class="skc-row" data-register-id="B-04-RM-03"><h3>Sail loft / Repair</h3><span class="skc-id">B-04-RM-03</span><span class="skc-details">Rejected</span></li>
+<li class="skc-row" data-register-id="B-05-RM-01"><h3>Crane tender cabin / Brake station</h3><span class="skc-id">B-05-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-05-RM-02"><h3>Crane tender cabin / Supply</h3><span class="skc-id">B-05-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-05-RM-03"><h3>Crane tender cabin / Repair</h3><span class="skc-id">B-05-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-06-RM-01"><h3>Rope walk / Receiving</h3><span class="skc-id">B-06-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-06-RM-02"><h3>Rope walk / Supply</h3><span class="skc-id">B-06-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-06-RM-03"><h3>Rope walk / Twisting bed</h3><span class="skc-id">B-06-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-07-RM-01"><h3>Pitch house / Sealant vat</h3><span class="skc-id">B-07-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-07-RM-02"><h3>Pitch house / Records</h3><span class="skc-id">B-07-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-07-RM-03"><h3>Pitch house / Service</h3><span class="skc-id">B-07-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-07-RM-04"><h3>Pitch house / Reading</h3><span class="skc-id">B-07-RM-04</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-08-RM-01"><h3>Rib yard / Steam box</h3><span class="skc-id">B-08-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-08-RM-02"><h3>Rib yard / Supply</h3><span class="skc-id">B-08-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-08-RM-03"><h3>Rib yard / Repair</h3><span class="skc-id">B-08-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-09-RM-01"><h3>Keel inspector office / Vestibule</h3><span class="skc-id">B-09-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-09-RM-02"><h3>Keel inspector office / Records</h3><span class="skc-id">B-09-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-09-RM-03"><h3>Keel inspector office / Gauge bench</h3><span class="skc-id">B-09-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-10-RM-01"><h3>Signal school / Vestibule</h3><span class="skc-id">B-10-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-10-RM-02"><h3>Signal school / Records</h3><span class="skc-id">B-10-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-10-RM-03"><h3>Signal school / Practice bells</h3><span class="skc-id">B-10-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-10-RM-04"><h3>Signal school / Service</h3><span class="skc-id">B-10-RM-04</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-11-RM-01"><h3>Timekeeper home / Clock bench</h3><span class="skc-id">B-11-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-11-RM-02"><h3>Timekeeper home / Pantry</h3><span class="skc-id">B-11-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-11-RM-03"><h3>Timekeeper home / Sleeping</h3><span class="skc-id">B-11-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-12-RM-01"><h3>Lake fish market / Supply</h3><span class="skc-id">B-12-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-12-RM-02"><h3>Lake fish market / Receiving</h3><span class="skc-id">B-12-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-12-RM-03"><h3>Lake fish market / Repair</h3><span class="skc-id">B-12-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-12-RM-04"><h3>Lake fish market / Cold counter</h3><span class="skc-id">B-12-RM-04</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-13-RM-01"><h3>Trade court / Vestibule</h3><span class="skc-id">B-13-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-13-RM-02"><h3>Trade court / Records</h3><span class="skc-id">B-13-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-13-RM-03"><h3>Trade court / Arbitration hall</h3><span class="skc-id">B-13-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-14-RM-01"><h3>Pilot inn / Chart room</h3><span class="skc-id">B-14-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-14-RM-02"><h3>Pilot inn / Pantry</h3><span class="skc-id">B-14-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-14-RM-03"><h3>Pilot inn / Sleeping</h3><span class="skc-id">B-14-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-15-RM-01"><h3>Cooper workshop / Supply</h3><span class="skc-id">B-15-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-15-RM-02"><h3>Cooper workshop / Receiving</h3><span class="skc-id">B-15-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-15-RM-03"><h3>Cooper workshop / Hoop station</h3><span class="skc-id">B-15-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-15-RM-04"><h3>Cooper workshop / Repair</h3><span class="skc-id">B-15-RM-04</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-16-RM-01"><h3>Dockers bath / Heated pool</h3><span class="skc-id">B-16-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-16-RM-02"><h3>Dockers bath / Supply</h3><span class="skc-id">B-16-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-16-RM-03"><h3>Dockers bath / Repair</h3><span class="skc-id">B-16-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-17-RM-01"><h3>Pass customs / Inspection lane</h3><span class="skc-id">B-17-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-17-RM-02"><h3>Pass customs / Supply</h3><span class="skc-id">B-17-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-17-RM-03"><h3>Pass customs / Repair</h3><span class="skc-id">B-17-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-18-RM-01"><h3>Courier dormitory / Hearth</h3><span class="skc-id">B-18-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-18-RM-02"><h3>Courier dormitory / Pantry</h3><span class="skc-id">B-18-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-18-RM-03"><h3>Courier dormitory / Sleeping</h3><span class="skc-id">B-18-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-18-RM-04"><h3>Courier dormitory / Dispatch wall</h3><span class="skc-id">B-18-RM-04</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-19-RM-01"><h3>Departure house / Mast control</h3><span class="skc-id">B-19-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-19-RM-02"><h3>Departure house / Records</h3><span class="skc-id">B-19-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="B-19-RM-03"><h3>Departure house / Service</h3><span class="skc-id">B-19-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-01-RM-01"><h3>Palm conservatory / Supply</h3><span class="skc-id">C-01-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-01-RM-02"><h3>Palm conservatory / Receiving</h3><span class="skc-id">C-01-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-01-RM-03"><h3>Palm conservatory / Propagation beds</h3><span class="skc-id">C-01-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-02-RM-01"><h3>Seed library / Vestibule</h3><span class="skc-id">C-02-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-02-RM-02"><h3>Seed library / Records</h3><span class="skc-id">C-02-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-02-RM-03"><h3>Seed library / Cold drawers</h3><span class="skc-id">C-02-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-02-RM-04"><h3>Seed library / Service</h3><span class="skc-id">C-02-RM-04</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-04-RM-01"><h3>Potting house / Soil bench</h3><span class="skc-id">C-04-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-04-RM-02"><h3>Potting house / Records</h3><span class="skc-id">C-04-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-04-RM-03"><h3>Potting house / Service</h3><span class="skc-id">C-04-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-05-RM-01"><h3>Trail station / Survey desk</h3><span class="skc-id">C-05-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-05-RM-02"><h3>Trail station / Supply</h3><span class="skc-id">C-05-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-05-RM-03"><h3>Trail station / Repair</h3><span class="skc-id">C-05-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-06-RM-01"><h3>Ranger cottage / Hearth</h3><span class="skc-id">C-06-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-06-RM-02"><h3>Ranger cottage / Pantry</h3><span class="skc-id">C-06-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-06-RM-03"><h3>Ranger cottage / Sleeping</h3><span class="skc-id">C-06-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-06-RM-04"><h3>Ranger cottage / Drying racks</h3><span class="skc-id">C-06-RM-04</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-07-RM-01"><h3>Water sampler hut / Hearth</h3><span class="skc-id">C-07-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-07-RM-02"><h3>Water sampler hut / Pantry</h3><span class="skc-id">C-07-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-07-RM-03"><h3>Water sampler hut / Test basin</h3><span class="skc-id">C-07-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-08-RM-01"><h3>Flume shop / Joinery floor</h3><span class="skc-id">C-08-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-08-RM-02"><h3>Flume shop / Supply</h3><span class="skc-id">C-08-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-08-RM-03"><h3>Flume shop / Repair</h3><span class="skc-id">C-08-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-09-RM-01"><h3>Root sanctuary / Records</h3><span class="skc-id">C-09-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-09-RM-02"><h3>Root sanctuary / Vestibule</h3><span class="skc-id">C-09-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-09-RM-03"><h3>Root sanctuary / Viewing hall</h3><span class="skc-id">C-09-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-10-RM-01"><h3>Canopy archive / Vestibule</h3><span class="skc-id">C-10-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-10-RM-02"><h3>Canopy archive / Records</h3><span class="skc-id">C-10-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-10-RM-03"><h3>Canopy archive / Tree ring wall</h3><span class="skc-id">C-10-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-10-RM-04"><h3>Canopy archive / Service</h3><span class="skc-id">C-10-RM-04</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-11-RM-01"><h3>Gorge watch / Lookout bench</h3><span class="skc-id">C-11-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-11-RM-02"><h3>Gorge watch / Records</h3><span class="skc-id">C-11-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-11-RM-03"><h3>Gorge watch / Service</h3><span class="skc-id">C-11-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-11-RM-04"><h3>Gorge watch / Reading</h3><span class="skc-id">C-11-RM-04</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-12-RM-01"><h3>Landing refuge / Pantry</h3><span class="skc-id">C-12-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-12-RM-02"><h3>Landing refuge / Hearth</h3><span class="skc-id">C-12-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-12-RM-03"><h3>Landing refuge / Sleeping</h3><span class="skc-id">C-12-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="C-12-RM-04"><h3>Landing refuge / Harness rack</h3><span class="skc-id">C-12-RM-04</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-01-RM-01"><h3>Prism tower / Records</h3><span class="skc-id">S-01-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-01-RM-02"><h3>Prism tower / Vestibule</h3><span class="skc-id">S-01-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-01-RM-03"><h3>Prism tower / Prism cradle</h3><span class="skc-id">S-01-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-02-RM-01"><h3>Mirror workshop / Polishing table</h3><span class="skc-id">S-02-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-02-RM-02"><h3>Mirror workshop / Supply</h3><span class="skc-id">S-02-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-02-RM-03"><h3>Mirror workshop / Repair</h3><span class="skc-id">S-02-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-03-RM-01"><h3>Calibration court / Shadow scale</h3><span class="skc-id">S-03-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-03-RM-02"><h3>Calibration court / Records</h3><span class="skc-id">S-03-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-03-RM-03"><h3>Calibration court / Service</h3><span class="skc-id">S-03-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-04-RM-01"><h3>Optics laboratory / Focus bench</h3><span class="skc-id">S-04-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-04-RM-02"><h3>Optics laboratory / Supply</h3><span class="skc-id">S-04-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-04-RM-03"><h3>Optics laboratory / Repair</h3><span class="skc-id">S-04-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-05-RM-01"><h3>Reflector service bay / Tilt gears</h3><span class="skc-id">S-05-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-05-RM-02"><h3>Reflector service bay / Supply</h3><span class="skc-id">S-05-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-05-RM-03"><h3>Reflector service bay / Repair</h3><span class="skc-id">S-05-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-06-RM-01"><h3>Alloy forge / Receiving</h3><span class="skc-id">S-06-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-06-RM-02"><h3>Alloy forge / Supply</h3><span class="skc-id">S-06-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-06-RM-03"><h3>Alloy forge / Casting floor</h3><span class="skc-id">S-06-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-07-RM-01"><h3>Relay station / Beam shutter</h3><span class="skc-id">S-07-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-07-RM-02"><h3>Relay station / Supply</h3><span class="skc-id">S-07-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-07-RM-03"><h3>Relay station / Repair</h3><span class="skc-id">S-07-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-08-RM-01"><h3>Rest pavilion / Shade court</h3><span class="skc-id">S-08-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-08-RM-02"><h3>Rest pavilion / Supply</h3><span class="skc-id">S-08-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-08-RM-03"><h3>Rest pavilion / Repair</h3><span class="skc-id">S-08-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-09-RM-01"><h3>Lens vault / Supply</h3><span class="skc-id">S-09-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-09-RM-02"><h3>Lens vault / Receiving</h3><span class="skc-id">S-09-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-09-RM-03"><h3>Lens vault / Cold mounts</h3><span class="skc-id">S-09-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-10-RM-01"><h3>Chief engineer lodge / Hearth</h3><span class="skc-id">S-10-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-10-RM-02"><h3>Chief engineer lodge / Pantry</h3><span class="skc-id">S-10-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-10-RM-03"><h3>Chief engineer lodge / Drawing room</h3><span class="skc-id">S-10-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-11-RM-01"><h3>Wing hangar / Receiving</h3><span class="skc-id">S-11-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-11-RM-02"><h3>Wing hangar / Supply</h3><span class="skc-id">S-11-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-11-RM-03"><h3>Wing hangar / Rigging floor</h3><span class="skc-id">S-11-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-12-RM-01"><h3>Wind school / Trim platform</h3><span class="skc-id">S-12-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-12-RM-02"><h3>Wind school / Records</h3><span class="skc-id">S-12-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="S-12-RM-03"><h3>Wind school / Service</h3><span class="skc-id">S-12-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-01-RM-01"><h3>Celestial library / Records</h3><span class="skc-id">M-01-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-01-RM-02"><h3>Celestial library / Vestibule</h3><span class="skc-id">M-01-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-01-RM-03"><h3>Celestial library / Rotunda</h3><span class="skc-id">M-01-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-02-RM-01"><h3>Armillary pavilion / Axis platform</h3><span class="skc-id">M-02-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-02-RM-02"><h3>Armillary pavilion / Supply</h3><span class="skc-id">M-02-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-02-RM-03"><h3>Armillary pavilion / Repair</h3><span class="skc-id">M-02-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-03-RM-01"><h3>Astronomer villa / Hearth</h3><span class="skc-id">M-03-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-03-RM-02"><h3>Astronomer villa / Pantry</h3><span class="skc-id">M-03-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-03-RM-03"><h3>Astronomer villa / Study</h3><span class="skc-id">M-03-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-03-RM-04"><h3>Astronomer villa / Sleeping</h3><span class="skc-id">M-03-RM-04</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-04-RM-01"><h3>Index house / Catalogue stacks</h3><span class="skc-id">M-04-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-04-RM-02"><h3>Index house / Records</h3><span class="skc-id">M-04-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-04-RM-03"><h3>Index house / Service</h3><span class="skc-id">M-04-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-05-RM-01"><h3>Garden lodge / Trellis bench</h3><span class="skc-id">M-05-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-05-RM-02"><h3>Garden lodge / Pantry</h3><span class="skc-id">M-05-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-05-RM-03"><h3>Garden lodge / Sleeping</h3><span class="skc-id">M-05-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-06-RM-01"><h3>Reflection bath / Receiving</h3><span class="skc-id">M-06-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-06-RM-02"><h3>Reflection bath / Supply</h3><span class="skc-id">M-06-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-06-RM-03"><h3>Reflection bath / Still pool</h3><span class="skc-id">M-06-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-07-RM-01"><h3>Scribe hall / Copy desks</h3><span class="skc-id">M-07-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-07-RM-02"><h3>Scribe hall / Records</h3><span class="skc-id">M-07-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-07-RM-03"><h3>Scribe hall / Service</h3><span class="skc-id">M-07-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-07-RM-04"><h3>Scribe hall / Reading</h3><span class="skc-id">M-07-RM-04</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-08-RM-01"><h3>Transit observatory / Meridian slit</h3><span class="skc-id">M-08-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-08-RM-02"><h3>Transit observatory / Records</h3><span class="skc-id">M-08-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-08-RM-03"><h3>Transit observatory / Service</h3><span class="skc-id">M-08-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-09-RM-01"><h3>Instrument case shop / Supply</h3><span class="skc-id">M-09-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-09-RM-02"><h3>Instrument case shop / Receiving</h3><span class="skc-id">M-09-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-09-RM-03"><h3>Instrument case shop / Felt table</h3><span class="skc-id">M-09-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-09-RM-04"><h3>Instrument case shop / Repair</h3><span class="skc-id">M-09-RM-04</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-10-RM-01"><h3>Lake keeper boathouse / Vestibule</h3><span class="skc-id">M-10-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-10-RM-02"><h3>Lake keeper boathouse / Records</h3><span class="skc-id">M-10-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-10-RM-03"><h3>Lake keeper boathouse / Launch cradle</h3><span class="skc-id">M-10-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-10-RM-04"><h3>Lake keeper boathouse / Service</h3><span class="skc-id">M-10-RM-04</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-11-RM-01"><h3>Night ferry office / Route desk</h3><span class="skc-id">M-11-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-11-RM-02"><h3>Night ferry office / Records</h3><span class="skc-id">M-11-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-11-RM-03"><h3>Night ferry office / Service</h3><span class="skc-id">M-11-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-11-RM-04"><h3>Night ferry office / Reading</h3><span class="skc-id">M-11-RM-04</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-12-RM-01"><h3>Silence chapel / Acoustic chamber</h3><span class="skc-id">M-12-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-12-RM-02"><h3>Silence chapel / Records</h3><span class="skc-id">M-12-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="M-12-RM-03"><h3>Silence chapel / Service</h3><span class="skc-id">M-12-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-01-RM-01"><h3>Everlight sanctuary / Records</h3><span class="skc-id">K-01-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-01-RM-02"><h3>Everlight sanctuary / Vestibule</h3><span class="skc-id">K-01-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-01-RM-03"><h3>Everlight sanctuary / Regulator dais</h3><span class="skc-id">K-01-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-02-RM-01"><h3>Gate of measures / Vestibule</h3><span class="skc-id">K-02-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-02-RM-02"><h3>Gate of measures / Records</h3><span class="skc-id">K-02-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-02-RM-03"><h3>Gate of measures / Counterweight bay</h3><span class="skc-id">K-02-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-02-RM-04"><h3>Gate of measures / Service</h3><span class="skc-id">K-02-RM-04</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-03-RM-01"><h3>Assembly hall / Public benches</h3><span class="skc-id">K-03-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-03-RM-02"><h3>Assembly hall / Records</h3><span class="skc-id">K-03-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-03-RM-03"><h3>Assembly hall / Service</h3><span class="skc-id">K-03-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-03-RM-04"><h3>Assembly hall / Reading</h3><span class="skc-id">K-03-RM-04</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-04-RM-01"><h3>Council chamber / Witness gallery</h3><span class="skc-id">K-04-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-04-RM-02"><h3>Council chamber / Supply</h3><span class="skc-id">K-04-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-04-RM-03"><h3>Council chamber / Repair</h3><span class="skc-id">K-04-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-05-RM-01"><h3>Petition office / Records</h3><span class="skc-id">K-05-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-05-RM-02"><h3>Petition office / Vestibule</h3><span class="skc-id">K-05-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-05-RM-03"><h3>Petition office / Records counter</h3><span class="skc-id">K-05-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-06-RM-01"><h3>Imperial granary / Receiving</h3><span class="skc-id">K-06-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-06-RM-02"><h3>Imperial granary / Supply</h3><span class="skc-id">K-06-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-06-RM-03"><h3>Imperial granary / Ration bins</h3><span class="skc-id">K-06-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-07-RM-01"><h3>House of names / Memorial wall</h3><span class="skc-id">K-07-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-07-RM-02"><h3>House of names / Records</h3><span class="skc-id">K-07-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-07-RM-03"><h3>House of names / Service</h3><span class="skc-id">K-07-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-07-RM-04"><h3>House of names / Reading</h3><span class="skc-id">K-07-RM-04</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-08-RM-01"><h3>Stair stewards lodge / Winch room</h3><span class="skc-id">K-08-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-08-RM-02"><h3>Stair stewards lodge / Pantry</h3><span class="skc-id">K-08-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-08-RM-03"><h3>Stair stewards lodge / Sleeping</h3><span class="skc-id">K-08-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-09-RM-01"><h3>Mosaic workshop / Supply</h3><span class="skc-id">K-09-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-09-RM-02"><h3>Mosaic workshop / Receiving</h3><span class="skc-id">K-09-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-09-RM-03"><h3>Mosaic workshop / Pattern table</h3><span class="skc-id">K-09-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-09-RM-04"><h3>Mosaic workshop / Repair</h3><span class="skc-id">K-09-RM-04</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-10-RM-01"><h3>Public cistern / Outlet gate</h3><span class="skc-id">K-10-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-10-RM-02"><h3>Public cistern / Supply</h3><span class="skc-id">K-10-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-10-RM-03"><h3>Public cistern / Repair</h3><span class="skc-id">K-10-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-11-RM-01"><h3>Eastern control hall / Return bus</h3><span class="skc-id">K-11-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-11-RM-02"><h3>Eastern control hall / Records</h3><span class="skc-id">K-11-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-11-RM-03"><h3>Eastern control hall / Service</h3><span class="skc-id">K-11-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-12-RM-01"><h3>Western control hall / Brake train</h3><span class="skc-id">K-12-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-12-RM-02"><h3>Western control hall / Records</h3><span class="skc-id">K-12-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-12-RM-03"><h3>Western control hall / Service</h3><span class="skc-id">K-12-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-13-RM-01"><h3>Imperial archive / Records</h3><span class="skc-id">K-13-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-13-RM-02"><h3>Imperial archive / Vestibule</h3><span class="skc-id">K-13-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-13-RM-03"><h3>Imperial archive / Charter vault</h3><span class="skc-id">K-13-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-14-RM-01"><h3>Sun chamber / Daylight dial</h3><span class="skc-id">K-14-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-14-RM-02"><h3>Sun chamber / Supply</h3><span class="skc-id">K-14-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-14-RM-03"><h3>Sun chamber / Repair</h3><span class="skc-id">K-14-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-15-RM-01"><h3>Departure observatory / Horizon room</h3><span class="skc-id">K-15-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-15-RM-02"><h3>Departure observatory / Records</h3><span class="skc-id">K-15-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-15-RM-03"><h3>Departure observatory / Service</h3><span class="skc-id">K-15-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-15-RM-04"><h3>Departure observatory / Reading</h3><span class="skc-id">K-15-RM-04</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-16-RM-01"><h3>Imperial hangar / Supply</h3><span class="skc-id">K-16-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-16-RM-02"><h3>Imperial hangar / Receiving</h3><span class="skc-id">K-16-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-16-RM-03"><h3>Imperial hangar / Ship cradle</h3><span class="skc-id">K-16-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-17-RM-01"><h3>Last watch house / Records</h3><span class="skc-id">K-17-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-17-RM-02"><h3>Last watch house / Vestibule</h3><span class="skc-id">K-17-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="K-17-RM-03"><h3>Last watch house / Signal desk</h3><span class="skc-id">K-17-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-01-RM-01"><h3>Blue arch gate / Vestibule</h3><span class="skc-id">R-01-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-01-RM-02"><h3>Blue arch gate / Records</h3><span class="skc-id">R-01-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-01-RM-03"><h3>Blue arch gate / Intake gallery</h3><span class="skc-id">R-01-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-02-RM-01"><h3>Cliff maintenance lodge / Line rack</h3><span class="skc-id">R-02-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-02-RM-02"><h3>Cliff maintenance lodge / Pantry</h3><span class="skc-id">R-02-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-02-RM-03"><h3>Cliff maintenance lodge / Sleeping</h3><span class="skc-id">R-02-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-03-RM-01"><h3>Incline station / Supply</h3><span class="skc-id">R-03-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-03-RM-02"><h3>Incline station / Receiving</h3><span class="skc-id">R-03-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-03-RM-03"><h3>Incline station / Lift drum</h3><span class="skc-id">R-03-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-03-RM-04"><h3>Incline station / Repair</h3><span class="skc-id">R-03-RM-04</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-04-RM-01"><h3>Mirror chamber / Supply</h3><span class="skc-id">R-04-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-04-RM-02"><h3>Mirror chamber / Receiving</h3><span class="skc-id">R-04-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-04-RM-03"><h3>Mirror chamber / Reflection pool</h3><span class="skc-id">R-04-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-05-RM-01"><h3>Aqueduct office / Vestibule</h3><span class="skc-id">R-05-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-05-RM-02"><h3>Aqueduct office / Records</h3><span class="skc-id">R-05-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-05-RM-03"><h3>Aqueduct office / Span plans</h3><span class="skc-id">R-05-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-06-RM-01"><h3>Rescue hut / Hearth</h3><span class="skc-id">R-06-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-06-RM-02"><h3>Rescue hut / Pantry</h3><span class="skc-id">R-06-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-06-RM-03"><h3>Rescue hut / Sleeping</h3><span class="skc-id">R-06-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-06-RM-04"><h3>Rescue hut / Rescue racks</h3><span class="skc-id">R-06-RM-04</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-07-RM-01"><h3>Silt trap / Settling trough</h3><span class="skc-id">R-07-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-07-RM-02"><h3>Silt trap / Supply</h3><span class="skc-id">R-07-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-07-RM-03"><h3>Silt trap / Repair</h3><span class="skc-id">R-07-RM-03</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-08-RM-01"><h3>Mechanic refuge / Writing desk</h3><span class="skc-id">R-08-RM-01</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-08-RM-02"><h3>Mechanic refuge / Pantry</h3><span class="skc-id">R-08-RM-02</span><span class="skc-details">Unassigned</span></li>
+<li class="skc-row" data-register-id="R-08-RM-03"><h3>Mechanic refuge / Sleeping</h3><span class="skc-id">R-08-RM-03</span><span class="skc-details">Unassigned</span></li>
+</ul></details>
+</details></section>
+<footer class="footer"><span>Skykeeper · Render collection</span><a href="#top">Back to top ↑</a></footer></main>
 <dialog id="detail" aria-labelledby="detailName"><div class="detail-bar"><div><div class="detail-name" id="detailName"></div><small class="detail-code" id="detailCode"></small></div><form method="dialog"><button class="quiet detail-close" aria-label="Close image" autofocus>×</button></form></div><div class="detail-photo" id="detailPhoto"></div><div class="detail-nav" id="detailNav"><button class="quiet" id="detailPrev">← Previous</button><button class="quiet" id="detailNext">Next →</button></div></dialog>
 <dialog class="lm-dialog" id="lm3dDialog" aria-labelledby="lm3dTitle" aria-describedby="lm3dHelp">
  <header><div><p class="lm-kicker" id="lm3dEdition">Skykeeper · Interactive model</p><h2 id="lm3dTitle">Landmark</h2></div><button type="button" class="lm-icon" id="lm3dClose" aria-label="Close 3D model">×</button></header>
@@ -85,7 +488,7 @@ dialog{padding:0;border:1px solid #d5d5d7;border-radius:19px;background:white;co
 "use strict";
 const $=id=>document.getElementById(id);
 const {cards,hero,heroName,heroId,studio,originalModels,feature:spotlights}=JSON.parse($('data').textContent);
-const feature=['FL-MODEL-LANTERN-BROOK-COTTAGE','FL-MODEL-LANTERN-BROOK-MARKET-STALL','FL-MODEL-LANTERN-BROOK-WINDMILL','FL-MODEL-LANTERN-BROOK-STONE-BRIDGE'];
+const feature=studio.map(row=>row.id);
 const order=new Map(feature.map((id,i)=>[id,i]));
 const inventory=[...cards].sort((a,b)=>(order.get(a.id)??99)-(order.get(b.id)??99));
 const SIZE=36;let page=0, result=inventory, viewing=-1, previousFocus;
@@ -187,4 +590,8 @@ for(const item of spotlights){
 kind.addEventListener('change',()=>{page=0;display()});
 field.addEventListener('input',()=>{page=0;display()});selector.addEventListener('change',()=>{page=0;display()});
 $('previous').onclick=()=>{page--;display(true)};$('next').onclick=()=>{page++;display(true)};display();
-</script></body></html>
+document.addEventListener('skykeeper:open-verified-render',event=>{
+ const row=cards.find(card=>card.id===event.detail?.id);
+ if(row)showImage(row,-1);
+});
+</script><script type="module" src="skykeeper-catalog.js"></script></body></html>

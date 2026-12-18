@@ -1023,12 +1023,380 @@
     "sha256": "e01b4afb30b5352c36eb5e402f2df3bfd571d2a3c1b3e3d93f1896b5a6a8bd10",
     "source": "Native model, original Blender material bindings and official runtime model checksum verified"
   },
+  "art/verified-archive/FG12_AuricScrew.webp": {
+    "sha256": "baf86ea87149b791a8ddcae3cc5e01c2ff55f53a0311f01df68e028619c071bd",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG12_FactorsBalance.webp": {
+    "sha256": "d5ee323a0f2c21f54e55c03315d14f96d5cc47fd5bf9e75a1ed7ea666f9098d0",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG12_FlumeShoe.webp": {
+    "sha256": "ed3fdc3786b6f06c98cc69d056b2be56c7b6446fc4d96eb0e18053abf05b6c95",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG12_HarvestQuern.webp": {
+    "sha256": "e4f53277a78f210657be40f7b79d314f9e27d4da4f72145f4ecb013402987ec5",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG12_HighBend.webp": {
+    "sha256": "b2995b1d4041a905d651038eb41d998f109b3722bbbd63eb19584882edf140df",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG12_RaceWheel.webp": {
+    "sha256": "acb5984e6f746056366bb094a8e34ae4493daff50c29c6329d93b3a5d5a9db8a",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG12_RaiseGate.webp": {
+    "sha256": "512316524eacac219f235ae58d5c1813d94a6f75bce66d62841c8ad032027056",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG12_ScrewBed.webp": {
+    "sha256": "d9e150c78804c58c4ac75a96c330be21dd9996fe30c4ae9029db57708dc55a50",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG12_SplitWeir.webp": {
+    "sha256": "8ba1e7af5eb927bd673dda35885c8cd697aef42055d04941174e0184331d1629",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG13_BoardingStirrup.webp": {
+    "sha256": "e502aa0f467d773f770034b58f572adff5c56259ca1e36fc3caf2e7820f55f63",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG13_CorkMantle.webp": {
+    "sha256": "710f5127f2346f461288056efead9bee509a6d85f8cd80fe0531f82da1691bd7",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG13_DayShapeRack.webp": {
+    "sha256": "fa281df5e409059801dd6d1b0c9867f35c2b779c9d519475a06d58eb66db32f3",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
   "art/verified-archive/FG13_FirstLightRing.webp": {
     "sha256": "6d4b31a30edb2fb4c7f0c2aa4bcca02f27224d9d7d2b37638a2537d7b603a5a3",
     "source": "Native model, original Blender material bindings and official runtime model checksum verified"
   },
+  "art/verified-archive/FG13_FogChoir.webp": {
+    "sha256": "b07f17b742dfb51d73ceecd9450393b0a06a1b0ab86fd3283894dcca5e97aa53",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG13_HeavePouch.webp": {
+    "sha256": "af279e8a2ad6459960ccc33067ad9097c15b11d1adfcd953d09862e3ced08aae",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG13_OverboardNet.webp": {
+    "sha256": "3487461462788c0b7040a33387b87a303db56be697dcd486ba43e929cbb735e0",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG13_RollerCheek.webp": {
+    "sha256": "f2006c4f4dc5ecad3e15eb80d04e63caaef56f22ea820dc624e5357000086c11",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG13_TransferCradle.webp": {
+    "sha256": "828ed1920af0fd5e75626eb1f4f6b2cb637d930ebf91722202f66523c50aaf25",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG13_WatchCradle.webp": {
+    "sha256": "df4ce444cb0c6505f30e97045e9d08cab821404a59b85b3e191a062837c89a94",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG14_DewBars.webp": {
+    "sha256": "8eea817af871b91df60b947128862bfb001f195ac23bff286c2d76340e30b2c0",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG14_GrovePlayer.webp": {
+    "sha256": "ddbdbb1c74b317b91a15acb4480c29318272964e973a298a3200176b894de8ac",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG14_GroveThumb.webp": {
+    "sha256": "dc2cf9b540e6bd0394c63561bb4e4ae2e571ffd4b2da270b4d51e4d4ef82ce3b",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG14_IvyLute.webp": {
+    "sha256": "888fa0805b7904b0ece0a9e096cfce9a6793294594f5f309c37b6fd5c8a3b067",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG14_LeafConcertina.webp": {
+    "sha256": "666a1df698ae3e2f8a5dace5a097a6cc87f91e4b0b52b09311221ca3ce722d48",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
   "art/verified-archive/FG14_MaeraChime.webp": {
     "sha256": "5f08d4645decdbe1b8428e923bdbf85dd1b685fbe70131ae0f1cb3173779a750",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG14_ReedChorus.webp": {
+    "sha256": "28c7c1802a7c7f579d58da2f482900eb422ef4f4bc81c56bbc250d0ef3d6e3e3",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG14_StaveDrum.webp": {
+    "sha256": "0ebb3c0eeef1e53b4fb886684198f931714ab018974bc69f9db5bca382123197",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG14_ValePipes.webp": {
+    "sha256": "cb83b9f52c73cae1cfb55da03a32002a0be81b801f7132cdbbdcb445e220c9a1",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG14_Windstring.webp": {
+    "sha256": "fd4d483f7f84ef199accef1f36a06154cff77d5ffcdf2ed0e56b03f7befa2cec",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG15_CornerCramp.webp": {
+    "sha256": "562a2760b1cd32bdbd6093e4b902ce6f9cfb27741cb9641970276f81bbeff3cb",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG15_FlaxWheel.webp": {
+    "sha256": "d1c8ef7115f1e3267c1dec5663ca26560fefe7ca877d3ddcf97abbd17d31fed3",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG15_FoldingRule.webp": {
+    "sha256": "e341e6cb5fd72541df37d66d24fda13226246650c65437dab73a04cd0200e67d",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG15_HoopFormer.webp": {
+    "sha256": "0aa29e86f365e4a20d3176472ea9d634042847b99751ab67963fef83d25f6e5a",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG15_JoinersBrace.webp": {
+    "sha256": "0e7eaaed4c174089ef8d0e18f32d91d4f3660a771f811bbd7e9c6019d255c332",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG15_KeeperLathe.webp": {
+    "sha256": "99f2716b424c6a36a280205252d7a1d0ffaa39f26a5f245224f2510cfdafe38c",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG15_LayoutRail.webp": {
+    "sha256": "66bb431ba44c11214c5fdeae312d690fec05cc68a70e80d823238af258e9272b",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG15_StitchHorse.webp": {
+    "sha256": "9d1b3b8763f6327efade3bd8a0bffaf6de8f4391c05495e1d8cdf383e7b12416",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG15_TreadleStone.webp": {
+    "sha256": "d119cc02fb3886c50e17f8c204b49af863e69e78acb466d0a5fdecd501d7ac9a",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG15_YarnSwift.webp": {
+    "sha256": "46ed8abae1d484ec540bbc75873e25dddf9b48537ad590bd486a50bcdaec9be5",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG16_BerthSight.webp": {
+    "sha256": "c55f8e08048992f8789bbc30a5284c4b904821384e8cc0bd3f40a5ba7668b7c9",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG16_BoardingLeaf.webp": {
+    "sha256": "708659373ff2aff65f288a08b042ffff47c88981788b31100e65e3ea615ba2c6",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG16_BowSpindle.webp": {
+    "sha256": "15d16bb7d90707042c81538d2305937dd1076215123587586c5cfdd3c0b3a669",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG16_CaptureShoe.webp": {
+    "sha256": "7801eae144e80f5e9f0f0f010bfeec6e30147beedbbe40b7c05eadd0d86f6f9f",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG16_HarborHinge.webp": {
+    "sha256": "054522c188f8fba2a6f0f047471c0ac1079db6b79a014282fe69b456ee0393f0",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG16_KeelApron.webp": {
+    "sha256": "520e4b0bb38d6c5efeb141624ab9a17f989948556fdf979e09df59b3a3bcce68",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG16_LacedFender.webp": {
+    "sha256": "ba1a4561eac8b4493eb709e8b19445d475fcf8dc26bd1bf03c871924cc6a42a9",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG16_ReleaseQuadrant.webp": {
+    "sha256": "157c794716ec5533b2b0880d1992dcb88b766037fdcc8f835b9c72e302f521f9",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG16_ScissorGuard.webp": {
+    "sha256": "f83db65f1a1ebb2d158f3cb0b655b09b0d4f0331e47ef4d3608f9ff36cd6aa60",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG16_StrainDial.webp": {
+    "sha256": "edb355124686b37f8ab0c97855e08b58a23a53ff28aeb692f0168e5d467dfdf5",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG17_AirLetter.webp": {
+    "sha256": "0439297cd5426ecc1e7d3d698a7543586636e916158f01f6e90b6c9eb06cbe55",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG17_BellSorter.webp": {
+    "sha256": "92dbe8ec74bb9aea5bda83071533390e0cbe3097e5073fcdfbb45b2029ee84d3",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG17_BoughPocket.webp": {
+    "sha256": "578fc4aebd1178658257c52dae3eaf2872811d1a989256afa586039f6da55ff1",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG17_CrownChute.webp": {
+    "sha256": "ff8ada396324c830086bd44c4e51cc239d0d1dfdbb36cf7c07ed213d5e1b5788",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG17_GoldenEmboss.webp": {
+    "sha256": "0bf1faa52b9da25864941d010a9965459c8de6a3e98d88d8981d925f2a6cfa35",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG17_LacFire.webp": {
+    "sha256": "e6a9be6a514fde5d1bd094e2cf86f03b269d1aeb12cb1387b1c5870076c25816",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG17_LanternMail.webp": {
+    "sha256": "724f672eff814740500fc985921f8f35665b7f185bdd251d2e88c1829165d7b9",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG17_ParcelParasol.webp": {
+    "sha256": "40d7d07aab5f32c98a43ece71534aee22aefecc605ad6c6580146036e96443a3",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG17_RelayCase.webp": {
+    "sha256": "c0fa9bc328afaee198669d94b5c75015e2d83a7d34f86254cdfc734bc793cae8",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG17_WinterPannier.webp": {
+    "sha256": "4fb127c5927e2a2b490c4fb1486e18c5ad3e8ecc0bc355155560936ffbc52c52",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG18_AccordBoard.webp": {
+    "sha256": "9d254b4dd8dffa64e96530814d8318887dade857e09161f3efd60df21b43a906",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG18_Chronotype.webp": {
+    "sha256": "deb29cde598d572fc5cdfe9127efdf10042c74459507d25db07e48c4d32d0028",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG18_CloudAtlas.webp": {
+    "sha256": "af149b2dbd387e377a70fc8a11d657832c80a6ddcfb8a65d65518a24abe875e2",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG18_EchoCradle.webp": {
+    "sha256": "7c8503122561ad08d952c0176fd92433f371a0d30e52101eab6c7cc994f1857f",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG18_FolioComb.webp": {
+    "sha256": "524fa54bc1c6e62904ebc700169a4d45634e45d47eaa9e5c95022c25d215cb99",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG18_ListeningBow.webp": {
+    "sha256": "9c65edd6964a625d763468385954ecd44cab6929ebdc9efc99d9c4793efe7bb9",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG18_MemoryAmber.webp": {
+    "sha256": "49833f86c9d1e189886b24b628d11f61bc8d21991656eea7aacf78980135ca36",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG18_StarPantograph.webp": {
+    "sha256": "a191ccf200ca0998b1c5d75ef66c2ea85f3c04cc1a7b4dfe9516e69b312fcf2f",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG18_WitnessStrip.webp": {
+    "sha256": "9ec30722f9960253d0b2fd6f776117ecd806f39cd4f70d0d26d0a257f57a5bdf",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG18_WitnessTempo.webp": {
+    "sha256": "61eb094c948298849ca877f583886ee0b3234d0b5066f33371dfd25dfa5c4e02",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG19_BootScraper.webp": {
+    "sha256": "a7d19223d2df18474420d6dfd882d30d06caa84c298055f6f83fd8eff81b42d7",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG19_BrassDipper.webp": {
+    "sha256": "a43bf5e591829fb54fdcde6a6fdd8d25277ba68418e85d716d1cbe4a7db30222",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG19_CourtyardBarrow.webp": {
+    "sha256": "de778148f5c202929f234af1c660315b7e426cef8cc450dca0c2567567166cef",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG19_HarbourLines.webp": {
+    "sha256": "f0623e4a0e78d70597ea1e275efbef16e1afe6fc786ce48f049e1c42629dfc27",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG19_PressRollers.webp": {
+    "sha256": "04254f70ceebce0c528931b92b77ce4e7a4ee3fc3a8a309bc08ac9ccad44eab4",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG19_RibbedBoard.webp": {
+    "sha256": "03798d61e741268612c7171887edbc1fd223f25232020e35d427d17839960d57",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG19_RinseStone.webp": {
+    "sha256": "6eef6115dfa48e78a4df496d19de2006bb535c4c4c6de3ab43dbe981460cb200",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG19_SoapCrock.webp": {
+    "sha256": "d97fd86d1ada42d3e2635de716aa51118ce4f7c20451d4fecf8d7959cd647419",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG19_TidePump.webp": {
+    "sha256": "35e3bfaf5df509a790535857a37865cf7baa4785c6f36e95a321b3e0d524dcf4",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG19_WaveDrain.webp": {
+    "sha256": "03e6b618e6404ffd78e940849285dc8935f4837246d9e15b332a2e0d7d828f24",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG20_ApricotLattice.webp": {
+    "sha256": "93e4152c5ed3b43329832c2719ca4fddac87cb50e6681011e739329ac45f0464",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG20_BranchPicker.webp": {
+    "sha256": "23be2d94e6ecd2b56c521ad097c077f887922f1d94349881d6eecdf2464d8c84",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG20_Clarifier.webp": {
+    "sha256": "66d8592c86fd6578cdd6b910c0ec781b4b8f0b5b295ce109571ddc184ee37343",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG20_GrapePress.webp": {
+    "sha256": "eb7273d09a3f332c53a11ef68a7ce8d3b8c4cbb57fb8d6e851e675d4848ef924",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG20_JuiceTray.webp": {
+    "sha256": "1095bf920157a31a1567c7c7a174702b329cd760f8f3a85acc11922486335ead",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG20_OrchardCrusher.webp": {
+    "sha256": "96049aa668c45585e32df9ab7eff9b947663bcfacd164a49ba37d2034b767b01",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG20_OrchardHopper.webp": {
+    "sha256": "b7afcaa85471dd65ebe44ccab48cd5e6fee8b15a9feccc58004e20c3b7f1f8bc",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG20_SizeTable.webp": {
+    "sha256": "8b593bbc847714883b825bd57150cbd8a4225c6fc59ef664514dc8629a51f159",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG20_SolarBasket.webp": {
+    "sha256": "d3bbf11f0859185385a036930d2b43ded4ed89667dcba4111708c00f23ea5c51",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG20_SunDryer.webp": {
+    "sha256": "3567892677b4cfc4d14db41fecd1eee0b31095575cf771f3794b2159282bf833",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG21_BirchSnowshoe.webp": {
+    "sha256": "19162c620b51c2ddbdc8435137a2b413e632b005b9aae2d9baa38c4958e63879",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG21_DriftScreen.webp": {
+    "sha256": "23e76ff7e8714c7061ff8d4fbe407d908bd57e33c105b000d455e1f49b549423",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG21_MoonChain.webp": {
+    "sha256": "79f2133e767b9c73c62dc952625a10c4a2952a2c94eff6955e40fee8b926557f",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG21_RimeCornice.webp": {
+    "sha256": "86dd4f8423f26c0b165413d939004c2a05e1ffdce3dbeb76d750094485cac639",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/FG21_ThawBasin.webp": {
+    "sha256": "d3c8119f15aa3de4dfa62369ce975a78678ed1eac068659af6d8633b530ec1e1",
     "source": "Native model, original Blender material bindings and official runtime model checksum verified"
   },
   "art/verified-archive/FL001.webp": {
@@ -1519,6 +1887,38 @@
     "sha256": "31db115f863f604436d3520e99ff6452fcb609b785dbd78da4791388e3b2979a",
     "source": "Native model, original Blender material bindings and official runtime model checksum verified"
   },
+  "art/verified-archive/IR04_BirchDesk.webp": {
+    "sha256": "840824d8569c92f6868fb29d62f6d6f1f97700250698935230b29720a1300d8a",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR04_KeepersBed.webp": {
+    "sha256": "b4a0e0816a7ddbbf2dfab3816e4b87212aa2ed2d492851e9633397c08fbe1bee",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR04_TideNightstand.webp": {
+    "sha256": "ce0a3fdd1a366be959017a96512a0ae0f5c295c794f841d53523d81b2180b986",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR04_WallLibrary.webp": {
+    "sha256": "f37877c03988fa26d7555aaa5df797fcae7b1adeb5307899af512856f36e3d34",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR05_AtriumPaving.webp": {
+    "sha256": "b6ea14beb6ea1d9435f2120baaae009f33a6ce072b28768b33218d4be7f22f7d",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR05_AzimuthDais.webp": {
+    "sha256": "c1782fa2eb5d8a4b0046e072011d5edf38b0589dfa92553a01033e237c59643d",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR05_FlutedPier.webp": {
+    "sha256": "780e2cb1ab8ad2dcc693410e3a23741b6227fbb714d12ece1f45af0abdd34125",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR05_GoldenNoon.webp": {
+    "sha256": "08ed1370826f0ac2c1f86cdcc3ba7fd51d15a968de8658d98ff0b109a4d4a90c",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
   "art/verified-archive/IR11_CloudRose.webp": {
     "sha256": "636274ad33f37f0a99a1d69fb2d2ca30d794d17bb191db306267fedd37270511",
     "source": "Native Blender asset render with archived production evidence"
@@ -1581,6 +1981,10 @@
   },
   "art/verified-archive/fl-0048aa1c8213033f6f898a25.webp": {
     "sha256": "edb7c20b305b7422a51dc0705dff93a8ee3c6306a2d6dcf24be74f8d62ddbee2",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-00dde6c1f9127036e5daabe2.webp": {
+    "sha256": "6b2d2a3c58c358ce1d77d9ddf3cd46c859116dbad08331b988c8236898a3ed23",
     "source": "Original Blender camera image from signed native-model release"
   },
   "art/verified-archive/fl-00f8e95a696f4910e8641686.webp": {
@@ -1803,6 +2207,10 @@
     "sha256": "dd551962f00add036f23160695364e27df8e4cd5b62d9bdec21df48b7147f3eb",
     "source": "Original Blender camera image from signed native-model release"
   },
+  "art/verified-archive/fl-1c237f85960b06f426229564.webp": {
+    "sha256": "09694bf0f67cb2843177e71d283009652034e7119ba1ff04ea4fd068be9d2d70",
+    "source": "Original Blender camera image from signed native-model release"
+  },
   "art/verified-archive/fl-1cad63598e4d23841e003111.webp": {
     "sha256": "4f29a0db433b387e1c6a0b6f7f612d76bfc85f34d94dca7288ae6f8791393d80",
     "source": "Original Blender camera image from signed native-model release"
@@ -1981,6 +2389,10 @@
   },
   "art/verified-archive/fl-384194ec57ad4302b7d5225b.webp": {
     "sha256": "b113cef1ea49b7caa695fdacba0e6504412b70dd8f740faddd9d9679dc37c25c",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-386395893a044783274ad3b0.webp": {
+    "sha256": "9865ef16a735003d4072dae665d860fae9487907375f54bb6e73c91e67031499",
     "source": "Original Blender camera image from signed native-model release"
   },
   "art/verified-archive/fl-38d837b382d77ce9ad5de72b.webp": {
@@ -2983,6 +3395,10 @@
     "sha256": "e8ee9eaa7698784f36718af0bfaaaff92115607931b0af3561d371f9622b72f5",
     "source": "Original Blender camera image from signed native-model release"
   },
+  "art/verified-archive/fl-c4a327c5fa1b217cdfa50e05.webp": {
+    "sha256": "e9cc87e4e7aa5bfde6e6c1db50e23897fb3988c71b02336eac853c68abc5869e",
+    "source": "Original Blender camera image from signed native-model release"
+  },
   "art/verified-archive/fl-c642108df045f177bbf72048.webp": {
     "sha256": "ff9ab840ed0fa2437e1d9687021be2b6d6cec8c44e30b54e4539d515b51989da",
     "source": "Original Blender camera image from signed native-model release"
@@ -2993,6 +3409,10 @@
   },
   "art/verified-archive/fl-c6cded7e5e5d16b213a57898.webp": {
     "sha256": "17ea749c87e2fc36f0ad152a38d0309d4fff195304336239d6014ed9ff205f0a",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-c6d12a6d5435c50151e3021c.webp": {
+    "sha256": "a151743cd427c859f4ccd061298e127443d972f838c2eca3994a2fd998b92410",
     "source": "Original Blender camera image from signed native-model release"
   },
   "art/verified-archive/fl-c79a2f6689a40a810b6b2d83.webp": {
@@ -3127,6 +3547,10 @@
     "sha256": "1e57eb691764dd9a3a66b3a1cbf549ca0e55adf4db257bb97b6e8b83c857e2c4",
     "source": "Original Blender camera image from signed native-model release"
   },
+  "art/verified-archive/fl-db7c7f8b26437843c8177d93.webp": {
+    "sha256": "2499e345b953613a8c21dc13d846c465b39f5920186d538b5b72c926c8403b52",
+    "source": "Original Blender camera image from signed native-model release"
+  },
   "art/verified-archive/fl-dda4a93caae06d40096d0899.webp": {
     "sha256": "78a699c60ef77caf87e32a7992480b40b8c849e7781f105e4df4e22cb66d6f40",
     "source": "Original Blender camera image from signed native-model release"
@@ -3177,6 +3601,10 @@
   },
   "art/verified-archive/fl-e318d2271ebef476b8f9bd9e.webp": {
     "sha256": "79a62b50934c54ac31a7742936c1b44e29eff5e3c38b858cfa9c312493a746dc",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-e331a8407e42f5202fb2c29e.webp": {
+    "sha256": "8f122ca007ac5b0b5ac13b61fb535eede8688906ee6d97f524b2c825ca70b684",
     "source": "Original Blender camera image from signed native-model release"
   },
   "art/verified-archive/fl-e40c17a2a96f11a21fb747ef.webp": {
@@ -3241,6 +3669,10 @@
   },
   "art/verified-archive/fl-ee564290f39e99ae009ff507.webp": {
     "sha256": "86e7d294981994349549f5a8e9618a12cb867766e5be5cbb655a70bbed97f3a0",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-eee48f56edc43def17656caa.webp": {
+    "sha256": "359ae507e63b0146fd72f538ab74c2a3bb44dd442c101784ad5a57e0944a56e7",
     "source": "Original Blender camera image from signed native-model release"
   },
   "art/verified-archive/fl-ef7f9243df58a9a41e095cb2.webp": {
@@ -3365,6 +3797,550 @@
   },
   "art/verified-archive/fl-ff4deefdfab6edc4b3829361.webp": {
     "sha256": "db4ec568c458278cfdb67818bfa670afa2a8bb93eed71b7019ad8a1494787d91",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-ff72ac46dcfe306bb5e0ec2a.webp": {
+    "sha256": "1839f2e426067a1ff26a399a2d12b39e39f081df6a269055d6654c4cb3bf354d",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-agr-06-rings-a454eb59.webp": {
+    "sha256": "61a42b518456f421c356f03bcee98a98245ce422bf15c97353bc7897dd0f199c",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-agr-09-agr-09-detail-5532bd1c.webp": {
+    "sha256": "e2687f5c3b94244f6696d63be8776019586b71208d088011ea76aac88163a454",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-agr-09-agr-09-front-bcb87774.webp": {
+    "sha256": "7486ea83c74e0613b45300e0feb6ce4d7ad878e6869adc2bd16f8fb605754dd3",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-agr-09-agr-09-rear-beda1707.webp": {
+    "sha256": "c0fb11cab2ca16b930e6e519731d94e8f2fbdcf08a9107bd598d7bedd523a9fd",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-agr-09-agr-09-side-15d446ac.webp": {
+    "sha256": "46c007d50fb3310c3997e02e0ae57c9e1514f0130b24438a07a86c4bbee57e68",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-agr-10-agr-10-detail-1980cf20.webp": {
+    "sha256": "47af12e3388e4760181ae6372286b7af2abaa9167e75fdd97e904c94807511c0",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-agr-10-agr-10-front-6dbf55fb.webp": {
+    "sha256": "b602d474f2818220306b6318ef18ad166097a3be16f7e1ffd81756a4362b385d",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-agr-10-agr-10-invert-82444af7.webp": {
+    "sha256": "c89edaa226262ec09b0b6f2efb2ef6333ba04ca58361e4512ed0c5e075a46501",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-agr-10-agr-10-rear-913d9467.webp": {
+    "sha256": "6c4aee21472157f13d7684108e6aac9b5000962a3354d45aa577857f35069c3d",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-agr-10-agr-10-side-3fcb886a.webp": {
+    "sha256": "35641e59650db21be6dc66735b4da0a2038b7fb7f39d5226eac4d5ba208dd096",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-agr-12-agr-12-detail-042dcb3f.webp": {
+    "sha256": "0691bf590b1e0a9b1d2ccc5cc89bcd61ce8664a67aa4e13c955b1169679c92f9",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-agr-12-agr-12-front-84c22b43.webp": {
+    "sha256": "c1f281ea2ff0d4cf90f5daa4527208103b096dd72b1f373745230c8933d1bbdc",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-agr-12-agr-12-raised-6e6986b6.webp": {
+    "sha256": "b34e965631afe6cf927a6f8087f29a2524e601d874b31fb36c1d270bebcff212",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-agr-12-agr-12-rear-21e59e5f.webp": {
+    "sha256": "6e0300b13b89427d0864d70d900c1a48d4b35328066b97a2def93cfb20fb83df",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-agr-12-agr-12-side-b5ee3331.webp": {
+    "sha256": "9ada19465427dc7801bd0c637d2fcca2cf0854f60ca154074fc4acc8da5a0038",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-ast-03-beauty-e9d94192.webp": {
+    "sha256": "5176b08f4c2d6b574bc9fcde0f6d67672b048a5e450ee242e07a1cb278fc42b3",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-ast-04-04beauty-0bc2f632.webp": {
+    "sha256": "a4202ee309d1abde0453c173b5c644ad66ddb0c3e72f066d0d92dd611182790d",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-ast-06-06beauty-fe56da7d.webp": {
+    "sha256": "160a6092b4f887d373f4d11a417917bae395a34e09d2a0abb9527d12a90fc64e",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-ast-07-07beauty-79ae6b6b.webp": {
+    "sha256": "72a2a97f5f537950af03578e9a8be6aa9bbffd1c4bc7834db314043cfbe480ec",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-ast-09-09beauty-0634b8d0.webp": {
+    "sha256": "935deefca7aa1a9c434841e7e9bfd561d5d2edc9ecb9ef29020f416fdb2eb0bd",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-brg-02-brg-02-detail-1e8a4439.webp": {
+    "sha256": "cee17bbae2f2f9a38a8faab2f8b91f30248f4e8861fa63ef40192b2ee06a511c",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-brg-02-brg-02-front-2f55b679.webp": {
+    "sha256": "eefe04a6c206b133c6831fdd950f15f95fd94635dde23d01657b94ba39ee5c3b",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-brg-02-brg-02-rear-8c8f6f34.webp": {
+    "sha256": "6d6f931602144fa133d653bf7e6dce1f2f485248c7341ff69dc6a0b0f09cea22",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-brg-02-brg-02-side-9aa69e8f.webp": {
+    "sha256": "9529e48e4bd70f0dc0f7991077cff2f51dd4c62344a9e11b8ceac8ec3e76d8ce",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-brg-02-brg-02-soffit-294f2f19.webp": {
+    "sha256": "f021faf80b54091b9d8df1a0e276ef787f491c46514b98dd7513d5245ffef485",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-brg-04-brg-04-detail-59bea08b.webp": {
+    "sha256": "980a0f979ad14b825b0c2f087ddec0dae6e4afdfbdf4cf60572a0b8d7021c2a8",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-brg-04-brg-04-front-6a991a02.webp": {
+    "sha256": "399ffbfd6c46698e1671890b51b4ec177d9cf77d4dc6d71c319605dee11dba1d",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-brg-04-brg-04-rear-28fcb94f.webp": {
+    "sha256": "ef27ac423bb3d49720bf3b9a09ba084e2153ca38c35388875a2c230346941eaa",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-brg-04-brg-04-side-ffaeecfb.webp": {
+    "sha256": "c4b9b8a1803a8fcec304715c74e406ae6c3ae7f06c770f99c3742765905c0e8d",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-brg-04-brg-04-soffit-9678516c.webp": {
+    "sha256": "6f46aed3e69e0dac1af9dc28fff050b17bd68382efa2378a46314016539e7c67",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-brg-06-brg-06-detail-3d899165.webp": {
+    "sha256": "0b6b65a42d0c3bbeafc333cf91a83cde7ad1212d66bcd698273b94879b63bf3c",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-brg-06-brg-06-front-1dbbbd97.webp": {
+    "sha256": "8bc892d3207f5f55b58b5c6d992fa9a1cc8037b1244b8653d938e9973140439f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-brg-06-brg-06-rear-e2274544.webp": {
+    "sha256": "5b21351b7fdad3871820b618f8de6548d2bdc6ab96164b8d37a2ea908d759f9a",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-brg-06-brg-06-side-ba6a57ed.webp": {
+    "sha256": "4ee36665bbf0f23de0454ced4d33113ba2d6e2705bec26714120c05bfb75ae48",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-brg-06-brg-06-soffit-6819aec7.webp": {
+    "sha256": "ba5f1feb8dbd22a908e379cd83be9aadb8016fe180d9e987e780aa0914515375",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-brg-07-brg-07-detail-5a6cfa46.webp": {
+    "sha256": "13900b1a21a606cc80f9daa1029bb06cc774dbcfb436ea2fbbfd417124c2b49d",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-brg-07-brg-07-front-61cc5925.webp": {
+    "sha256": "bbb81c47f46efd6af81f7a2ac3ab9597ba325d65919f77008651d34a2e596c48",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-brg-07-brg-07-rear-ad052c79.webp": {
+    "sha256": "e0391e9406de2dcc6f303991dfe41a7637d7ed4d6db429d068d60aa79074dce2",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-brg-07-brg-07-side-da8d0e95.webp": {
+    "sha256": "00992057583459a1ace170856970c6a077dd6b36e06f19ff3c197a61ed7beeee",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-brg-07-brg-07-soffit-454103c2.webp": {
+    "sha256": "5b768cfe468493f26d9c7c7798bc39bf81ec7959f7b254a57070ba923c700def",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-brg-11-brg-11-detail-c595f7ee.webp": {
+    "sha256": "bfc172f29ce7ebcf9d4c1f0e2fd3abea412dfaba522d07a44075d14619f4b561",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-brg-11-brg-11-front-dfe97508.webp": {
+    "sha256": "a21eb66f2ecac0119cab2eba85066b873d6b01178e39b61cb38f9025eb41c320",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-brg-11-brg-11-rear-f310f386.webp": {
+    "sha256": "5111bf9ae0b535475217819b92c1f06466c0d02a80fc03951f3d4a4fe42588f8",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-brg-11-brg-11-side-54454670.webp": {
+    "sha256": "546e45ba09abbd2a2265b65fcbd5cc752708f14abfc9e56090d0edb1aab92f38",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-brg-11-brg-11-soffit-aaa32de0.webp": {
+    "sha256": "74e4d4e57e4e97aa821591d1ed6cf0ba4957057c9ac6fc31cc01908c9ef3dc3f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-brg-12-brg-12-detail-8657c3b0.webp": {
+    "sha256": "f9e85ae3b9cd2c137ebd5963c16d7074fc2bb32ed23d01c36b19ce2c5e0e943f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-brg-12-brg-12-front-cedd06f1.webp": {
+    "sha256": "d32dede219eb07b8cbb24fe9ed9e75271b40325c04842ff6a748a677868696a9",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-brg-12-brg-12-rear-3c7d1cec.webp": {
+    "sha256": "16541a789fe6454dc4db11d38a6322e0f2f8db84c29609a85ec57a1f28c2d43e",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-brg-12-brg-12-side-430f914a.webp": {
+    "sha256": "6173b94dff17057a28aa859bf8d11d8805cd77a16448b0ed38ac9101bc9ee900",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-brg-12-brg-12-soffit-b7422665.webp": {
+    "sha256": "14ed64122819cb4de20278416811bac0f369c7d2f0af401e3e3f7d597dcade83",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-fur-02-weave-1a81a7c7.webp": {
+    "sha256": "78c3c092c7690dea2dd229931d1ccb0708bea8f82efb4d5e777ad2aa08cc7dd1",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-gld-01-sparfront-1f623261.webp": {
+    "sha256": "05c3a718a99865c10963aa3f1365160b57ce3c79ba5e5346dffaadf4c9895820",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-gld-01-sparheel-5cfa8396.webp": {
+    "sha256": "a07baf37bbd50a1f51f8eee9042f91c424b7b7dca7512796f0bb0e7f34ef3373",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-gld-01-sparnested-e5c83db0.webp": {
+    "sha256": "be97d5dd13b0ee2d9c140694569e37ab570756c3b6a91ede45002e3b6968203f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-gld-01-sparperspective-d37ce735.webp": {
+    "sha256": "6b23325fc359fb05041e77cff6ddf1ca1babed5a065a03cc9018826b6f9478bf",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-gld-01-sparrear-df3ebe73.webp": {
+    "sha256": "96d0a85503a5976daf78848c5c32a6d573c77d7d3c28d3f982780bd61e80727b",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-gld-01-sparside-cdede9fa.webp": {
+    "sha256": "255cdec9ded1db2e01519370ad71e94a18b3c68a6d7f84e5dc9fef638fd4d690",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-gld-02-ribfront-a142ea16.webp": {
+    "sha256": "45043c31b3ef1c49d7f1795a27be6f853193c6fa292ce53779b05f4e278fd0c4",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-gld-02-ribheel-d10a17bc.webp": {
+    "sha256": "9569fc0e273c9065869760f24730ac0709757520265050d0d292937cb56f6c44",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-gld-02-ribnested-ddeac840.webp": {
+    "sha256": "026c7a30c84d6a2c62ba1dd85c90280990139bc8905a859ecb229bffa88b18c6",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-gld-02-ribperspective-a3af3acb.webp": {
+    "sha256": "c53304bd2541ed748f772f902cb6b73dbd4ec9679398933eb2bb73a827f2f924",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-gld-02-ribrear-c0664501.webp": {
+    "sha256": "bf894945477c41670fded916bc92f449cea5d65f3b47ceca5b666c66dbc84a06",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-gld-02-ribside-42ec9860.webp": {
+    "sha256": "0aa5954f4ed6b5ce4a83b8f72e8183e1e95d14bd73b285e2efc9bfc40d944428",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-gld-10-packdetail-95900419.webp": {
+    "sha256": "27a571f862377dbf67ab5bdfdc2749bd32b9186da71f90329248c5743d04e7c3",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-gld-10-packfront-d2b8025f.webp": {
+    "sha256": "58b8c9cd6e0e9ffd4c2ba3971d9e83c8589215da04a8bc30f4dedebc66c70861",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-gld-10-packperspective-d0e3e845.webp": {
+    "sha256": "34fe1a901f59f3f3c873ca6c9f77aa270e51c4fdbf021816f6bf78f0c430691f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-gld-10-packrear-536ddce2.webp": {
+    "sha256": "9fea5de5372da2236bddcdb6e6f47cda73f323d61e1e860ad0738a5e51243143",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-gld-10-packside-af040b52.webp": {
+    "sha256": "634b023cc23851af1c20af6839b94663860bb809ba801a2ec42319e778d9af61",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-hom-04-basin-bf9d3dbf.webp": {
+    "sha256": "98fbbbdeb88b3505506f8fd845a54d430e29ed285a4557bc1c86281bb86c36a9",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-hom-05-boot-784bed58.webp": {
+    "sha256": "04807aaa16e9314402274591522991e543e06cf1de0f01d11bca8821b1e129dc",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-hom-06-hook-94d775ed.webp": {
+    "sha256": "989a3bd097416a734b701af86d0b59ac0a03c4ce627b9deae426580385be677a",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-kit-02-crumb-22062751.webp": {
+    "sha256": "e03c6403c9eac15daf10aceff441fb4abd7ab15ed2b20d096364fd3c95c4f0d6",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-kit-02-seal-62dd0feb.webp": {
+    "sha256": "794e04928a51935548a1be895949ba53bf585e9f632617c5795845be5ee61592",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-kit-04-slip-cb6187c9.webp": {
+    "sha256": "21a8010f7fd99a37d45d38c98397d593878aa17994df15d2ebc9a78bf592c2bb",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-kit-05-glaze-07b88a2e.webp": {
+    "sha256": "9f238f4f1175a8c1ea718184872623d88e6fc46676f5b9873efe75f6238406f2",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-kit-05-mouth-3e16e4d0.webp": {
+    "sha256": "329a5b7f3417ad693aea57b9f7cd0f51660ba0ece12d263b88ed8285c175786d",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-opt-02-02-beauty-4149dca4.webp": {
+    "sha256": "64d785f5ad44735318ce7c54701638fc21b4a6089141b78892bcc99324378993",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-opt-04-04-beauty-dbee0d76.webp": {
+    "sha256": "a1a40c13dc1f315336874cc5c268c00cda06848251f65f655d05fde60ef1adaf",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-qua-01-qua-01-detail-05e8423c.webp": {
+    "sha256": "8e4c89fde5bb24f3d96998e1fb1288df8c1dc1b71d4957a7ded3051ee0abde87",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-qua-01-qua-01-front-ede87dec.webp": {
+    "sha256": "503cf71925645b671e5549f5f750ea7d8fd2d9e73f77ce06aec3c05d8c8c3230",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-qua-01-qua-01-rear-8772bf42.webp": {
+    "sha256": "1cb1c422aaf3c7180d0c584c0631bfa50537e40c76e3f56fb576a9d31acf7c54",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-qua-01-qua-01-side-9ca2afa1.webp": {
+    "sha256": "84985b7d89d19d5eac552a4e64bb5669a961798507649f78cf32d5caff878d65",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-qua-02-qua-02-front-3c8fe74d.webp": {
+    "sha256": "040e86294d883b6d378b1539232a1f8392bc502fb08622da48929c5e99e6645e",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-qua-02-qua-02-rear-73949721.webp": {
+    "sha256": "40460e2812c57fc0eb12397936c65f9d4c19fed8746ad086bddf1f3f016625e5",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-qua-02-qua-02-side-6f5ea120.webp": {
+    "sha256": "df48e19377119889c1f7517670668387a92f15fb96e1d894e07616c3c719551d",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-qua-03-qua-03-front-c37b6839.webp": {
+    "sha256": "c202a393a5a0d0a690b048f9b84337e30bf242802e7eaa86d82628994ae0f647",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-qua-03-qua-03-rear-536e9b9b.webp": {
+    "sha256": "e2c8b7e1c7bd93e87beeadf4992681b906b9574462d0b9f1129b13aa4ed3bae4",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-qua-03-qua-03-side-579eba7b.webp": {
+    "sha256": "3d41608f219d40ebd3b68fff951112c9597d4ba6004daea96980f2d880bdfcc9",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-qua-04-qua-04-detail-d233f887.webp": {
+    "sha256": "eb0869dcd2944838ae575bc1ca7f9f0f0fec5e2b8d28a63ce41bbc373bc9fc43",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-qua-04-qua-04-front-d4722beb.webp": {
+    "sha256": "b5f933500bd27475adf5f5ef53be955388daf99ba0ec5843765616c3b77ecfd5",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-qua-04-qua-04-rear-1de7f5d9.webp": {
+    "sha256": "b2d54e30fdc46f478e835e074f4dbf71a3c48935771be756bb4802ec7c822d54",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-qua-04-qua-04-side-fa44764b.webp": {
+    "sha256": "0380f5c8ee182d721b2b3cfb19d4653bd441b8eaf1b31c2a9f0b227bd4e6f329",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-qua-04-qua-04-under-b0c62c58.webp": {
+    "sha256": "2072ef69bcb27abbf72d83a3c72307e3221d144d511230157f7f5d8fd326cce6",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-qua-05-item05-brass-1d4e87e3.webp": {
+    "sha256": "0da418c63916092bd2e056be42e74330432384cc99970f08b248069162c01e70",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-qua-05-item05-detail-628c6a80.webp": {
+    "sha256": "3970641886a0d184a8ebc46fb977e1e3d04d48945ebfa689f17961252e3ce36c",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-qua-05-item05-front-4055e642.webp": {
+    "sha256": "f96e84288c68943e54bfe4f605bd8c1cfa1d2179606b38b14d871db1220f47b3",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-qua-05-item05-rear-2c2f08b0.webp": {
+    "sha256": "3cd3d55879868cc14f19de8f337ca41fbcd096cc8598f08a9d033b8d05b91e6b",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-qua-05-item05-side-c0c223f3.webp": {
+    "sha256": "4b3f5afdcc9a90e4d97e246285df769b10fef7d80dcd35e7d7a31ba2ee12d94a",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-qua-10-item10-brass-1c4e7203.webp": {
+    "sha256": "71a50b6c11589e5d19a0ab230e4d59bd198337e8932fba23933a925efb42dbfe",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-qua-10-item10-detail-05b45be5.webp": {
+    "sha256": "8cb89390ddf1a48499d95b858279eb6cfc0014a290b27951ccbbca41d8f0e117",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-qua-10-item10-front-82fa0b39.webp": {
+    "sha256": "167778522a7293066fda910e39d6b309b8ebdbb4b7bbdb64934ba58d896f58f8",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-qua-10-item10-rear-ff66d7ea.webp": {
+    "sha256": "406e4831ab6987d36211f8cad43fbd889ffba903793ce61e13c3a5910cfeb84d",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-qua-10-item10-side-3631d040.webp": {
+    "sha256": "ef8c178ccd598b0928583d858cdcc475091ae95280c4edf320b134d110b6e366",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-04-mastfront-ee1878bd.webp": {
+    "sha256": "27ffedba8fca5af694854ee6df160d31efbf9d8ecc86d42d14433c55035e9934",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-04-mastfull-a6bf8702.webp": {
+    "sha256": "28b16ca93e7077452f50876b0d29b0d0cdc1c4bab9bc89e7c6c581ba7336eb14",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-04-mastperspective-16747124.webp": {
+    "sha256": "21715924e914423576ba0f820f6f8e92aabbef0f095ad8948480d751ca17850c",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-04-mastrear-76389169.webp": {
+    "sha256": "4a35b93c49b255faa6791b423377caae7efa99baffe617d314ad2e075db5b4f2",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-04-mastside-f5c286a4.webp": {
+    "sha256": "c9839f6ebe2083d92ca8e58b2cd998c096d4c1597f1d4dd4522034cd1a43701e",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-05-reef1-5405ca49.webp": {
+    "sha256": "d3394f9c42f290b4daba98b9b5deebe931cdf3519001c3ea2cc061cfe8794463",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-05-reef31-88498fd8.webp": {
+    "sha256": "2da42ad36de0d3af3e3562ede9b56e33bcafee35608ec0c0af379d6571961372",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-05-reef61-3b864991.webp": {
+    "sha256": "2bc61380b6503ab8803b96fc293a817ccbcbcf5c90adcd03c39667b764e70f62",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-05-sailfront-540e8f38.webp": {
+    "sha256": "49b9ef615694e6347e794f5ebab28df4671840302761eb812f64d171bb3a5654",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-05-sailperspective-0480ba9b.webp": {
+    "sha256": "a700e643606f2b8225b8755375e766c74c27ee017e92229081ba26fdf6a5b3c9",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-05-sailrear-afbc80a7.webp": {
+    "sha256": "7e35e7deb7d6f9eb2627a5845907e3008d81b58c2e004b206077fe54390a1624",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-05-sailside-e2cccc1d.webp": {
+    "sha256": "452fef47fbbf41c95491792591ce35b8dafa23f567b84964c9c1d45892bd6e39",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-08-rudderdetail-b23121e8.webp": {
+    "sha256": "4adb2a3de2f577af34c283f6959b5f9b4d4f35fbc2e4dea28f2bdf3632582e71",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-08-rudderfront-55e6009f.webp": {
+    "sha256": "4bbd0f4c80bb247e218402a6acd68a6ae62ab86e06dc5343caadea3d5097203a",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-08-rudderperspective-4f7ad0f7.webp": {
+    "sha256": "8325efbd4a63d42389c46094b84e8955b362195dd715b37996ff710f304c093a",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-08-rudderrear-3b09364c.webp": {
+    "sha256": "4d15ca2a20e2e084e5eb861bbfa8bb4726b55c8821c13742bc634eceea048e56",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-08-rudderside-5d80995e.webp": {
+    "sha256": "ddcd42179916bb88bf4d275527792035631054240adc5b28ff0c418748a38e2b",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-09-helmfront-e958f965.webp": {
+    "sha256": "fb654929d9f4ec341f28c0d61b9735b33413787787aff68d79cf417d0d35f0f8",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-09-helmperspective-c90f0fa7.webp": {
+    "sha256": "23a05da3a7660b2b95d1cf2f1ecb793175fac090448f4b673bde2a1c3e50f0ea",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-09-helmrear-380eba0e.webp": {
+    "sha256": "f53e7c186bc513aac806a43626950ca657a0db5b2890122b80979f9608ce0250",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-09-helmside-8b2b30f7.webp": {
+    "sha256": "4fda3f42655fab6afb1adeeab2cb6ddf11cdb01cc9d0f91221ac4bbc2979af4e",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-10-deploy1-b9a73519.webp": {
+    "sha256": "d60822be6a820ed2f19cef76a9ef86ac3b2fbca7deb2411bc0a425ac4a0410b8",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-10-deploy31-cb8956fb.webp": {
+    "sha256": "bfbb33d4cbeb43c47887cdde4fa28e6e3a2b0d0008cfc2bb00d9cc8d2f5f5e86",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-10-deploy61-baee21f0.webp": {
+    "sha256": "40c94dc4ab1fc5948a75bbf2ddc8f1b05efc8d39a013a6c94d157278d817b339",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-10-front-9888e9e4.webp": {
+    "sha256": "7f1ffcac325fbccc71850bdb9747899871785af78704d1cb982465551ea495a6",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-10-perspective-8b4a2e65.webp": {
+    "sha256": "9006d0fb651faa2294647c4028b1cecf734a53a99ba9529d7eb95baba7b9401c",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-10-rear-91237cdb.webp": {
+    "sha256": "78b37352a2f85520afb4980750a1b5093235fcf88c716df667cf91e5af39853f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-10-side-6af611e1.webp": {
+    "sha256": "49dd234556b33b560514e3cb27c794acd631f297c941fe56a3798f114d327e04",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-12-lampfront-7d0ec1a0.webp": {
+    "sha256": "6d76bfc8123cebcf5bf146926b148a9b85a281a4aeb34bec8e09aa462cc1a69d",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-12-lampperspective-9e2f03f3.webp": {
+    "sha256": "26c3f745b494e69c28fa286230a6f7a621f6a114f80b6ad561311928534d3dc3",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-12-lamprear-01a99799.webp": {
+    "sha256": "28b1798d7fb0e68a6e6da8f87d81d730652b8f384a9096b46a0708fc8ea0d9b5",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/refresh-angle-shp-12-lampside-583d9b7c.webp": {
+    "sha256": "a6185af11af5ec007e8fc2bc35d5d13819ba39a75bc1713d95e6b69035f4b3e6",
     "source": "Original Blender camera image from signed native-model release"
   },
   "building-queue/evidence/ST-01-L4-v002-front.webp": {

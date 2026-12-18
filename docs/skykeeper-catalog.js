@@ -55,7 +55,7 @@ function init(root){
     const lo=page*limit,hi=Math.min(total,lo+limit),fragment=document.createDocumentFragment();
     for(const r of rows.slice(lo,hi))fragment.append(tile(r,renderIds));
     grid.replaceChildren(fragment);
-    status.textContent=total?format(lo+1)+'–'+format(hi)+' of '+format(total)+' · '+format(renderIds.length)+' images':'No matching assets.';
+    status.textContent=total?format(lo+1)+'–'+format(hi)+' of '+format(total):'No matching assets.';
     nav.hidden=pages<=1;prev.disabled=page===0;next.disabled=page>=pages-1;
     pageLabel.textContent='Page '+format(page+1)+' of '+format(pages);
     if(scroll)root.scrollIntoView({block:'start'});
@@ -68,7 +68,7 @@ function init(root){
   async function load(){
     const request=++ticket;retry.hidden=true;status.textContent='Loading gallery…';
     try{
-      const file=await fetch(new URL('skykeeper-catalog.json?v=native-angles-1',import.meta.url),{cache:'no-cache'});
+      const file=await fetch(new URL('skykeeper-catalog.json?v=native-wave-2',import.meta.url),{cache:'no-cache'});
       if(!file.ok)throw Error('catalog unavailable');
       const data=await file.json();
       if(data.schema!==1||!Array.isArray(data.entries)||data.summary?.count!==data.entries.length)throw Error('catalog invalid');

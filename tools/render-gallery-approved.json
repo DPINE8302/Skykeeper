@@ -2211,6 +2211,18 @@
     "sha256": "66df042e16dc83276ccb4f4975534869db7d658cea3e58382360c0aaa9a5dc9a",
     "source": "Native model, original Blender material bindings and official runtime model checksum verified"
   },
+  "art/verified-archive/IR09_AlternatorSeat.webp": {
+    "sha256": "3ca9ced055b65291a48eec78320e6989570813fd7852334db6727adce1c82685",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR09_BrassGalleryRail.webp": {
+    "sha256": "6664bf913920b7abbb682bf2afe57b2748bd468e81916259d0ac558fd05eedab",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR09_CeilingDrive.webp": {
+    "sha256": "2469f6e5eb781eac18fa0ddc6a4b06f27bb9e1fcf6b3b7b402a5c015a66571a6",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
   "art/verified-archive/IR09_CrownNewel.webp": {
     "sha256": "7eae437bbb44793b5fc7a1920cbe7e3a81e7f26380a34e983e9282bb861b20f7",
     "source": "Native model, original Blender material bindings and official runtime model checksum verified"
@@ -2233,6 +2245,14 @@
   },
   "art/verified-archive/IR09_GalleryOriel.webp": {
     "sha256": "670926641102d0b241608f4b1393a6a36d76cde583745dfe4666ded91a098cd3",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR09_ListeningDesk.webp": {
+    "sha256": "83a220952b2c09b7ddd91e54e6bd7dad2cb40f1ae23dee7ca5113290a3f43eda",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR09_MaerasInstructions.webp": {
+    "sha256": "1d49798f82314dec17f16d1c16dbcf1fcfb8f66e5cf8d16d74dd32e3e4a3ee94",
     "source": "Native model, original Blender material bindings and official runtime model checksum verified"
   },
   "art/verified-archive/IR09_Nightcap.webp": {
@@ -2259,6 +2279,14 @@
     "sha256": "3a222469e41d5b563d79636adb4b0f5f672e66277d9ca17fe7e3ccebcdc2ee9d",
     "source": "Native model, original Blender material bindings and official runtime model checksum verified"
   },
+  "art/verified-archive/IR09_StarbackChair.webp": {
+    "sha256": "d5690112afcd62a79eaa5d6c0877d19b8df171cf35834c294a840967638cfcd7",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR09_StudyCarpet.webp": {
+    "sha256": "67d488df78448478f3885e708ab4a5c2d66de698972a7a021851529638471366",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
   "art/verified-archive/IR09_ThresholdLink.webp": {
     "sha256": "2fc452fa053a5a0f970bbbdb8483938143772800efb6aa67e1a071fac5df4d83",
     "source": "Native model, original Blender material bindings and official runtime model checksum verified"
@@ -2275,8 +2303,32 @@
     "sha256": "66e3f57b956a1fc048ba570e9bab36b5a8883065f26ff70e5c28f13aa955d28f",
     "source": "Native model, original Blender material bindings and official runtime model checksum verified"
   },
+  "art/verified-archive/IR09_WheelCoupler.webp": {
+    "sha256": "37cb1b7173722e20b8bfd973d1a0af6bfcef75b6237dee78167389412d9957ac",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
   "art/verified-archive/IR10_DairyStool.webp": {
     "sha256": "c77f1c23bff0b2f37a4098319cb95c7d57f2aab616b5c283fd322ef357090ed7",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR10_DriedHeather.webp": {
+    "sha256": "0618cf23bcbdedfdefd20c793e18396aa4b5837b881944332baf86214db5320f",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR10_DriedSage.webp": {
+    "sha256": "bea011edb2e14e5e68891942fd6e7407d5611ea32871a9fb9c11eed053cf4533",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR10_DryingRack.webp": {
+    "sha256": "a47f5a626df13e41332a3757152911cb3a44d99bdfba949b1430cc03d70ba3fa",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR10_FieldNotes.webp": {
+    "sha256": "530b051f7ab20b5362ef31c2e991fa7f93b08256eb55b55db095abc918573157",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR10_GardenSideboard.webp": {
+    "sha256": "28a8b0e5542e6600ede75773208c0c78697b10e38d04b56553eaf0765ef8cff8",
     "source": "Native model, original Blender material bindings and official runtime model checksum verified"
   },
   "art/verified-archive/IR10_HerbLadder.webp": {
@@ -2287,16 +2339,52 @@
     "sha256": "749ef2f146fb52a616e4f6646d652ed8b3981ef7565a3afcbe1299090b8b0113",
     "source": "Native model, original Blender material bindings and official runtime model checksum verified"
   },
+  "art/verified-archive/IR10_HessianSack.webp": {
+    "sha256": "18c30f855cda4b39e249e64b1fb3f92c91450aef5cb2bf8dea3d87195b266168",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR10_JuniperJar.webp": {
+    "sha256": "0bcab3f4b5caedc0b7b062e69f62316c9e3275de36ebbcc6333d7c2f2939a979",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR10_LastSeedCage.webp": {
+    "sha256": "3348d9a5027f378b2fdcce4ba4e08414b3ddd591196fcb8d6542b1ccf46eb19d",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR10_MeasuringScoop.webp": {
+    "sha256": "c4bdde81b047443f16df28ac4450d31aaeb005247c6478db740acd18dd30d082",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
   "art/verified-archive/IR10_NightGardenMat.webp": {
     "sha256": "1c57ed664c3b7c022c4362eb5aec4e77e28115474c195d290942fd5f46015d40",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR10_PlantingTag.webp": {
+    "sha256": "d882491ac29e00b53ff93b013c33f47901939e32e33ed3dd1bf105020fca105d",
     "source": "Native model, original Blender material bindings and official runtime model checksum verified"
   },
   "art/verified-archive/IR10_RootstockPress.webp": {
     "sha256": "30675cda2289dde29cc18ca6cb5ce159deda74d02bfaae5b1068ce906b9fb7b7",
     "source": "Native model, original Blender material bindings and official runtime model checksum verified"
   },
+  "art/verified-archive/IR10_RuePitcher.webp": {
+    "sha256": "8bc3c2828677f3bea5725ee6851d1839644cbe3d917dce260ec40e6a0de65fb1",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
   "art/verified-archive/IR10_SageFall.webp": {
     "sha256": "0dc443e77165cd0a17c263a6b891b1ceedaac979c395a0921e30e49519df5281",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR10_StoneMortar.webp": {
+    "sha256": "198005eba29960665578c76382d6fa0919d61c3cdfc43b2448978bc15c62bf3e",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR10_StonePestle.webp": {
+    "sha256": "7f4a65aa3afca22dd8b68029f7236782e04ad1ce7e63c8574727e335b5d88ed2",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR10_WillowHod.webp": {
+    "sha256": "590a6d00de5558afbf78aa4ed6f7ed4b4f48db3b9ffce80f7a8b8b796ba2182b",
     "source": "Native model, original Blender material bindings and official runtime model checksum verified"
   },
   "art/verified-archive/IR11_BlueEaves.webp": {
@@ -2319,13 +2407,225 @@
     "sha256": "b8462807972f9c60d545b6eadf573206135a301d9bf1abecaa76ae4ed1de0e1b",
     "source": "Native model, original Blender material bindings and official runtime model checksum verified"
   },
+  "art/verified-archive/IR11_HerbFlue.webp": {
+    "sha256": "e4973e92df537fadd2b6b0fde2beb7f7fc8901c7082f12938ff0f2a3ed6923ec",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR11_RingingDoor.webp": {
+    "sha256": "5b4f6a7e4351aec9120503dc33e4ab2b33698535b008404e870ab76b89a2cb0c",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
   "art/verified-archive/IR11_RootSettle.webp": {
     "sha256": "8be7c1ac62c5d2075939751efaf21e5f58533b4133a459660164a894d58836a7",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR11_SeedGable.webp": {
+    "sha256": "8fa336b12959e500a3c2dd69ba439d807aba31454832139bb9cf85bf636d6c51",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR11_SummerCandles.webp": {
+    "sha256": "13568ad29c17476848b668d25f711809be7b144e37a89d4d518c14613b730f4a",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR12_DayCloud.webp": {
+    "sha256": "c2d479afcf30310345761976d4067395646385bd6b067954f3a0b36f0c432d88",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR12_FoldingPetal.webp": {
+    "sha256": "524eed738fda6da7ff60104b1dd0d20057fb22cd53877fe3adede5ee24a581f6",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR12_MoonVigils.webp": {
+    "sha256": "6c6218c31ad1a7ff18fbd1fd26d35c61c9a370e8c0e375b5c8144038e5b2f1cf",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR12_PetalSteps.webp": {
+    "sha256": "4b9fa0deceff7c1658eac2b222127d65f2e126530d95f97c8565bb6880085626",
     "source": "Native model, original Blender material bindings and official runtime model checksum verified"
   },
   "art/verified-archive/IR12_RestingTree.webp": {
     "sha256": "145eeff10173099ced1919b0ba66dabbbf40f06d29e29c22761c39471f56b451",
     "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/IR12_SlipperRail.webp": {
+    "sha256": "d8f923aa8bffe340daa60a4c52f3fae7cde1bc1959fd6fc1dda518bb36169d4a",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR12_SongTerrace.webp": {
+    "sha256": "e3e184870c86f726f632ed563769236055532b8c4f57a9489d3fe23fe33afe45",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR12_ThresholdOfLeaves.webp": {
+    "sha256": "550c4ea515194c60a51f83f7f515967f7ba591248c979c7cd6bdba89b396d738",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR12_TwelveSeasons.webp": {
+    "sha256": "9c2117984d1be0bbcd6b0cd1a2d127e1fadb601c738a1485250af7df6a5b9bfa",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR12_WaitingSpring.webp": {
+    "sha256": "018b53c7a01ccad307f2df21afbe533c277863afb278a7a194be4531a44bbfaf",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR13_AnswerFlag.webp": {
+    "sha256": "a67ecbf600e48c69b2d03cddcfd83a4c7c380f7b0a0f0948516412a315b15e89",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR13_BraidCaddy.webp": {
+    "sha256": "b8d7323250f35235f32b3dcaea420f2d4efa71e838b1d9a0a4e003d396f341d0",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR13_FixingBench.webp": {
+    "sha256": "3d8a9a8565589f425f4afe578f52c0c6a985c8f393ebb6f8ee5e942383dcb5b2",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR13_HarborBalance.webp": {
+    "sha256": "aee9213b1adfe164ec5e32a4e4f8a93efe05b1013f9e20e54c15596e53deca7c",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR13_KeelPattern.webp": {
+    "sha256": "69f1df47e86777475d36ef61694ebf2afb10d538837e45bd0cd5fa45e3d1bcce",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR13_LampwrightCabinet.webp": {
+    "sha256": "bf11554d1f866b49b11cf9229121e9434eaaf62818e25c4db68ccde18eb0ef5e",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR13_OilGlass.webp": {
+    "sha256": "baddfeb2835e9ef26f969f7e48195268f97fde1b0cbea77b0d1d4b369088a664",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR13_PlaneWall.webp": {
+    "sha256": "0e634d75d3a59bf26a758cb6cd25695b3392f31aba956d635bbc0988356c25d3",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR13_ReceivingCurve.webp": {
+    "sha256": "429a9e2af5263617593742b1f4f9f0029f6c4e0a7792c77c806a5cac28c645a6",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR13_SailLockers.webp": {
+    "sha256": "95133f3d10948f84200609da45f3125c812e65cb740c8ba7403f2dc700ac2711",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR14_BargeDoor.webp": {
+    "sha256": "d708e0b55a4e3bc3976130ed079095792c0fd24c6a45f54026a53d64b9c30051",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR14_CooperFloor.webp": {
+    "sha256": "d5812c7c2024c4f2c96b7dcd9e28e5fecb624426c2bdb0add1466430dcc63082",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR14_CountingLoft.webp": {
+    "sha256": "6f4f63fc22dfb971a5fda6629c49ec7949103735ec2cb4e64de2eb5df2108985",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR14_ForkWindow.webp": {
+    "sha256": "4ab48c388c1d6218082423270ef0421cd67078c10c421fd59e3d6e2c1dfe99d8",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR14_GableBay.webp": {
+    "sha256": "d0858a3f5fba3aaa3a2fdfdf4f0cff124d95155da250e2f2af924ef416370dda",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR14_HarborArch.webp": {
+    "sha256": "2c544a13fb494ee007e26d901604506cc434a1331ec9e6795cd538012f6d2580",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR14_IndigoFlight.webp": {
+    "sha256": "64e089cca3aacd69733095ce2df9405cdd363f082a25c920a91f389ce817a957",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR14_LiftGate.webp": {
+    "sha256": "fabaffdb2fbc24129124056fa1d86e079b80824b0f11df66bb12f23665aabf07",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR14_LongSlatePitch.webp": {
+    "sha256": "acf67bbcb44ba4e5d3051054e4e5e955f8c79473fe64d27b5187db9a64833309",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR14_StrongWall.webp": {
+    "sha256": "be5ecdd0473c04eea383b4beee74c9634dc547db8bf1d6cb4a1cf84e967197c6",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR15_ButlerSink.webp": {
+    "sha256": "e30f39a76308d76c65148906355b41ac9db24b89443b03c700b8905327105143",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR15_CobaltDresser.webp": {
+    "sha256": "501f27563517c5264335bafd97c0f694d9e63b33387ddc95acd3b56e33cfdff5",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR15_CrockGantry.webp": {
+    "sha256": "c6aebfa13c34fe3c801f4524a4939bc5ea562fc599d19e2c92e5d74671324589",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR15_HoneyJar.webp": {
+    "sha256": "836289262edcc93f5e8da06e98156b5a278e106957ac62daa94c339391fa9ad6",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR15_LiddedMarmite.webp": {
+    "sha256": "b2354b5d6a63ebed3cee0f053edeae9cc125a3f6bc77aff6abef57d8be1caf62",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR15_RussetBushel.webp": {
+    "sha256": "5fa1cc554917f21eb7177eb49b104b20309f70ff3cc382adc608cb1c3043191a",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR15_SkilletTree.webp": {
+    "sha256": "2f40c21bd1c944a6a2d282dc0751cb0054e324c45ba4f0754a599aad32a90000",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR15_SwanMixer.webp": {
+    "sha256": "4988412f881c2081fe4ac269a96c32343d7c59a548ad478fd56bb38c7f11143d",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR15_TideSkillet.webp": {
+    "sha256": "a7fc8dd5ad0ed60df56ee645d498e6eda828d5d6ab47458b1a335ccff5802622",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR15_WinterLoaf.webp": {
+    "sha256": "fb1b0c32a864793ced32eca5e67210f16d6d45e7bb45dd70afb6f4983a4c0d2c",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR16_DaylongFlight.webp": {
+    "sha256": "5a8dcd7aa922e7c399921dad43c17506bcc8faa4b1cebe6ad0cb9eeab62782af",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR16_HourBridge.webp": {
+    "sha256": "61044de74be78f134c24c3e19569cc0303c3a374aeb50168da64fd07618b0abb",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR16_LaurelRail.webp": {
+    "sha256": "71b9fe025d580afae006702e05c0975ac845803843121dea16f650eea17c2c74",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR16_LensCloister.webp": {
+    "sha256": "5606720de27d4e4beb9d08616afcfcac343e8728a18508396480c4685d03ae06",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR16_MeridianGate.webp": {
+    "sha256": "73f09dcc7c7f0f21ac3897be8645cde4e03d14c75a01c45082dd81eeb06721a4",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR16_NoonButtress.webp": {
+    "sha256": "e3f50216bd4b82a7a686136af60aa71e758ac46ea682de90b480c828d0087b07",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR16_NoonCupola.webp": {
+    "sha256": "a7e2ae07ae081f5f6990f7d88111a2a08f8063c0057dba72d74fa5f7b7d73c65",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR16_SundialTerrace.webp": {
+    "sha256": "906a37dec87f4a93c9672f7acd695a0984e8c1829ccb847f943a2f42f5e6ee5b",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR16_SunstepSweep.webp": {
+    "sha256": "415c353b5373ad7f0b273902043237c6cc1638ca0796fbb2ecb51a0ecaaf2431",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
+  },
+  "art/verified-archive/IR16_WatchRotunda.webp": {
+    "sha256": "d1bc69f2489315653b93e15e2c7a2aef47b2384f764699bd667deaa6e967b626",
+    "source": "Native model, original Blender material bindings and official runtime model checksum verified"
   },
   "art/verified-archive/K-01-RM-03.webp": {
     "sha256": "ff07cba0f03e1635f59506a9c0b4a8374848602cd0882aff7d496c955555524a",
@@ -2643,6 +2943,10 @@
     "sha256": "a1b77253feb50c340608d2957e1b9418c41be252e1a9fad7f1ae6a484ced28f1",
     "source": "Original Blender camera image from signed native-model release"
   },
+  "art/verified-archive/fl-1ef7f2f582f3964f8bb46401.webp": {
+    "sha256": "db2e185ad4078cd59da42233ea990d0d476d3c866708d74160b5fff0c2ab9e84",
+    "source": "Original Blender camera image from signed native-model release"
+  },
   "art/verified-archive/fl-1f1ecd99ee765aeb1962936e.webp": {
     "sha256": "2172dc1d1e1f48b3cdce0a978dfeb3ef0009121e94ec07d4aa77048d4ae18b4d",
     "source": "Original Blender camera image from signed native-model release"
@@ -2713,6 +3017,10 @@
   },
   "art/verified-archive/fl-28a361a6fc50c977a8761935.webp": {
     "sha256": "5352bf9b2b3bee4e787eaac3b88cfd2fcd6b0aa58375a30ae6b44c2e9982b2ae",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-29276ba07c43c6d179a26bf1.webp": {
+    "sha256": "5b5bfe5c7470d87139a738903d3b4cc1b07539f25c4a75443d505dcf976292e9",
     "source": "Original Blender camera image from signed native-model release"
   },
   "art/verified-archive/fl-2a47da2ad6182d10a6c6e628.webp": {
@@ -2817,6 +3125,10 @@
   },
   "art/verified-archive/fl-386395893a044783274ad3b0.webp": {
     "sha256": "9865ef16a735003d4072dae665d860fae9487907375f54bb6e73c91e67031499",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-38702ce51fd422399cacda9b.webp": {
+    "sha256": "38794244c756ca55afc82693daaba163bd5640ab20e9d281bcbe6a9ef8b11439",
     "source": "Original Blender camera image from signed native-model release"
   },
   "art/verified-archive/fl-38d837b382d77ce9ad5de72b.webp": {
@@ -3019,6 +3331,10 @@
     "sha256": "7312ef6c3d7e9f0b6f389a27a33a7cf6a251c487b2b40347863b766e4fcf9dfa",
     "source": "Original Blender camera image from signed native-model release"
   },
+  "art/verified-archive/fl-523a4d69df6eb7bc1caf806d.webp": {
+    "sha256": "7c4354d87060a89f1a46dc5bc9fa017c217cf7cf18c5ec8111ec9cc8ccec4cf1",
+    "source": "Original Blender camera image from signed native-model release"
+  },
   "art/verified-archive/fl-5265507ec7b91e8b698ac192.webp": {
     "sha256": "4601cb7679d27bfe26d0975402d909c53d30d41e38bd1f0bf1d4795794a9d862",
     "source": "Original Blender camera image from signed native-model release"
@@ -3065,6 +3381,10 @@
   },
   "art/verified-archive/fl-577e3a061c06a18c6b575fd4.webp": {
     "sha256": "5dfcc7c1612c45ac46fc8f59b9345e01e4ee83e1e02c736d584df31bde3a3472",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-5794fea146f08606b9019c14.webp": {
+    "sha256": "001f8387c03c758e5068d2ea5860d3e84b6913b76de1dbb0eb71b189faafb1b9",
     "source": "Original Blender camera image from signed native-model release"
   },
   "art/verified-archive/fl-58760e4cfe26f2925ef18398.webp": {
@@ -3275,6 +3595,10 @@
     "sha256": "136705f9daacc34aa23a55cca841e81cfd6c246710f5c651178305c7bbb005cf",
     "source": "Original Blender camera image from signed native-model release"
   },
+  "art/verified-archive/fl-749646dc1b117a7d1ba06a2e.webp": {
+    "sha256": "4353bd964fa1ea2172ffc10b40d8e2fd8ab86209ac9a3c98ecf06b47a7d3a5af",
+    "source": "Original Blender camera image from signed native-model release"
+  },
   "art/verified-archive/fl-755d875e1fc7725a3f65790c.webp": {
     "sha256": "9a8077af2769bfe92ee4b819ef0ca14bb7ce69654ac630cc0df69508e1196b2e",
     "source": "Original Blender camera image from signed native-model release"
@@ -3441,6 +3765,10 @@
   },
   "art/verified-archive/fl-89db3fd61c20af30352f402e.webp": {
     "sha256": "488c84b7ef8239b3f4b93111a6f15c17a6c4480d4ef236b8a217780a87b2dd6f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-8a4dcad61ca17ac60316443b.webp": {
+    "sha256": "5d769d61dc1463df6557c3a75b08bfa67e3dcef5b5770bc8d9eef9280d988b1f",
     "source": "Original Blender camera image from signed native-model release"
   },
   "art/verified-archive/fl-8a9587575bc5c7cd7e9aaed0.webp": {
@@ -3643,6 +3971,10 @@
     "sha256": "8f151373418f9748401b41d31035e7d105f0a825b44320781a1854501470c3bd",
     "source": "Original Blender camera image from signed native-model release"
   },
+  "art/verified-archive/fl-a97f6e702b77fb3410a9e2ee.webp": {
+    "sha256": "f5304f7d8bff649f3085f27c69e1fe9751aa30db6dbfc56cda08346aa4c7b5cb",
+    "source": "Original Blender camera image from signed native-model release"
+  },
   "art/verified-archive/fl-a9ed41cd0b82265a928a9968.webp": {
     "sha256": "d7616cddd58b2cc2a22df33c3813ff35ad08512bf6709d38dbd6d73e21c28da3",
     "source": "Original Blender camera image from signed native-model release"
@@ -3709,6 +4041,10 @@
   },
   "art/verified-archive/fl-b2c54aa22caf6b2193c3940d.webp": {
     "sha256": "5c9c0de1eceb5a2e55fcb6e3d3e5ac8163c1a8bf9204d27c5725c0937f61e8de",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-b2ce5894bb4fd733e7d6cc67.webp": {
+    "sha256": "c7207d2186fe6f69064239ef8094111d3395cf09bfb264db25559c2b31507998",
     "source": "Original Blender camera image from signed native-model release"
   },
   "art/verified-archive/fl-b2f073047d18571ec85dbf14.webp": {
@@ -4015,6 +4351,10 @@
     "sha256": "efa408b448517e4a2085fc48c4a1577083a5511cb5a2fc20c580c0c947be1891",
     "source": "Original Blender camera image from signed native-model release"
   },
+  "art/verified-archive/fl-e05ecb786d088eacd6a6e915.webp": {
+    "sha256": "9ca4d2896fe384dbc1e4aa4efdee1bf19feea9f86e1a9280747c45c699c37354",
+    "source": "Original Blender camera image from signed native-model release"
+  },
   "art/verified-archive/fl-e0f655fcf1b6a25bbd33b969.webp": {
     "sha256": "4ce7febc71f075f48b9e578ca72427d339a202146ee4945f82813de6197a0ac8",
     "source": "Original Blender camera image from signed native-model release"
@@ -4095,6 +4435,10 @@
     "sha256": "ff6aab3527bf15ddc3d6c7c2226b27179352d0ee2b1c25f259842d9e25e8ab48",
     "source": "Original Blender camera image from signed native-model release"
   },
+  "art/verified-archive/fl-ec36074f517c431a5e13833b.webp": {
+    "sha256": "6f0ea99f7e72a89ba08ea518e52616d03bb272f0c3270ac07b98ce6ead4b3665",
+    "source": "Original Blender camera image from signed native-model release"
+  },
   "art/verified-archive/fl-ec6649c8185666684d8695c1.webp": {
     "sha256": "926874e82bb610fe7ae5eeb92c6f7cf68f4de14420ce1a5cc23f052c9e3cb86e",
     "source": "Original Blender camera image from signed native-model release"
@@ -4171,6 +4515,10 @@
     "sha256": "41f5a501f25110e63a27e9bf2abdcaf77650b5acf595e8b6a99ba43f357bc44f",
     "source": "Original Blender camera image from signed native-model release"
   },
+  "art/verified-archive/fl-f9271a9fcbce12746f94e3ea.webp": {
+    "sha256": "88f1177221e2e231fe4f29cd9a36fa024aa975dc9c8f597bcefeec0bb714a897",
+    "source": "Original Blender camera image from signed native-model release"
+  },
   "art/verified-archive/fl-f98ce3b207b007e9ea4a008f.webp": {
     "sha256": "73de49e01dad3e782a156568978703719c615c9d7f00c102e6b373e0d9dbb9bb",
     "source": "Original Blender camera image from signed native-model release"
@@ -4193,6 +4541,10 @@
   },
   "art/verified-archive/fl-fc39d4590b511276062f64f3.webp": {
     "sha256": "03644aacef8d1db76bbffb21004be0cda60e1c5534b2ec8b4218c34f844c06b8",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-fc87320906c6fdac05b66643.webp": {
+    "sha256": "03491f02bf3003bec86ec18e1652ad02f68121282a93f4d10c6fdd9b3ccd070d",
     "source": "Original Blender camera image from signed native-model release"
   },
   "art/verified-archive/fl-fd1ae0697580daeb4b89a366.webp": {

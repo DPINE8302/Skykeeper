@@ -71,7 +71,7 @@ class RenderGalleryProvenanceTest(unittest.TestCase):
         catalog = json.loads((ROOT / "docs" / "skykeeper-catalog.json").read_text())
         self.assertEqual({r["id"] for r in catalog["entries"] if r["verifiedRender"]}, set(gallery))
         self.assertEqual(len(catalog["entries"]), 1263)
-        self.assertEqual(len(gallery), 1188)
+        self.assertEqual(len(gallery), 1263)
         self.assertEqual(len(production), 528)
         self.assertEqual({r["browseCategory"] for r in d["cards"]}, {"landmarks", "buildings", "assets", "vegetation"})
         self.assertLess(html.index('id="studio-landmarks"'), html.index('id="asset-catalog"'))

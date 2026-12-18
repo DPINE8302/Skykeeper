@@ -20,17 +20,12 @@ function init(root){
   }
   function tile(row,renderIds){
     const card=row.render;
-    if(!card){
-      const item=element('div','photo-entry photo-text');
-      item.dataset.assetId=row.id;
-      item.append(element('strong','card-title',row.name),element('span','card-id',row.id),element('span','photo-pending','No render yet'));
-      return item;
-    }
+
     const btn=element('button','card photo-entry');btn.type='button';btn.dataset.assetId=row.id;
     btn.setAttribute('aria-label','Open '+row.name);
     const canvas=element('span','card-media');
     const image=document.createElement('img');image.alt=row.name;image.loading='lazy';image.decoding='async';image.src=card.thumb||card.image;
-    image.onerror=()=>{if(card.thumb&&image.getAttribute('src')===card.thumb){image.src=card.image;return;}canvas.textContent='Image unavailable';canvas.dataset.unavailable='true';};
+    image.onerror=()=>{if(card.thumb&&image.getAttribute('src')===card.thumb){image.src=card.image;return;}btn.hidden=true;};
     canvas.append(image);
     btn.append(canvas,element('strong','card-title',row.name),element('span','card-id',row.edition||row.collection));
     btn.onclick=()=>root.dispatchEvent(new CustomEvent('skykeeper:open-verified-render',{bubbles:true,detail:{id:row.id,ids:renderIds}}));
@@ -72,7 +67,11 @@ function init(root){
         seen.add(r.id);
         const c=images.get(r.id),render=approved(c)?c:null;
         return {...r,i,render,group:group(r,c),words:norm([r.id,r.name,r.edition,r.collection,r.kind,r.category].join(' '))};
-      }).sort((a,b)=>Number(Boolean(b.render))-Number(Boolean(a.render))||a.i-b.i);
+      }).filter(r=>r.render);
+      const ranks={landmarks:0,buildings:1,assets:2,vegetation:3};
+      records.sort((a,b)=>ranks[a.group]-ranks[b.group]||
+        (a.group==='buildings'?Number(b.id.startsWith('FL-MODEL-'))-Number(a.id.startsWith('FL-MODEL-')):0)||a.i-b.i);
+      if(records.length!==[...images.values()].filter(approved).length)throw Error('render catalog mismatch');
       const names=[...new Set(records.map(r=>r.edition).filter(Boolean))].sort();
       edition.replaceChildren(new Option('All editions',''),...names.map(n=>new Option(n,n)));
       paint();

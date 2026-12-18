@@ -77,6 +77,14 @@ class RenderGalleryProvenanceTest(unittest.TestCase):
         self.assertNotIn("Verified renders.", html)
         self.assertNotIn("Complete asset catalog.", html)
         self.assertEqual(html.count("data-group="), 4)
+        chips = re.findall(
+            r'data-group="(landmarks|buildings|assets|vegetation)"[^>]*><span>([^<]+)</span>', html
+        )
+        self.assertEqual(chips, [("landmarks","Landmarks"),("buildings","Buildings"),("assets","Assets"),("vegetation","Vegetation")])
+        self.assertIn('<template id="production-register-data">', html)
+        grid = (ROOT / "docs" / "skykeeper-catalog.js").read_text()
+        self.assertIn(".filter(r=>r.render)", grid)
+        self.assertNotIn("No render yet", grid)
         self.assertNotIn("42 original First Light models.", html)
         self.assertEqual(len(d["originalModels"]), 42)
         self.assertEqual(len(d["studio"]), 13)

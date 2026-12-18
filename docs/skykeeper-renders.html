@@ -174,14 +174,14 @@ h2{font-size:clamp(34px,4.85vw,65px);letter-spacing:-.059em;line-height:1.02;fon
 </style></head>
 <body><a class="skip" href="#studio-landmarks">Skip to the landmarks</a><header class="nav"><div class="wrap"><div class="nav-line"><a class="wordmark" href="#top">Skykeeper</a><nav aria-label="Main navigation"><a href="#studio-landmarks">Landmarks</a><a href="#asset-catalog">Gallery</a></nav></div></div></header>
 <main class="wrap" id="top"><section class="hero-layout" aria-labelledby="title"><div class="hero-copy"><p class="hero-eyebrow">The Skykeeper gallery</p><h1 id="title">Skykeeper, up close.</h1><p class="tagline">Explore the original landmarks in 3D and browse the gallery.</p><div class="cta-pair"><a class="cta" href="#studio-landmarks">Explore landmarks</a><a class="cta secondary-cta" href="#browse">Browse renders</a></div></div><figure class="hero-shot"><button type="button" class="hero-media" id="openHero" aria-label="View Moonreach Observatory"><img id="heroImage" alt="Moonreach Observatory, the original First Light landmark rendered against a neutral studio background" fetchpriority="high" decoding="async"></button><figcaption><span>Moonreach Observatory</span><span>First Light · Eye-level render</span></figcaption></figure></section>
-<section class="library" id="studio-landmarks" aria-labelledby="studio-title"><div id="interactive-landmarks"><h2 id="studio-title">Landmarks from ground level.</h2><p class="intro">Thirteen landmarks from standing eye level. Open the still at full size or explore the landmark in 3D. Try the cutaway to see the rooms inside.</p><h3>First Light <span>6 landmarks</span></h3><div class="grid studio-grid" id="studio-first"></div><h3>Refresh <span>7 landmarks</span></h3><div class="grid studio-grid" id="studio-refresh"></div></div></section><section class="library skc image-catalog" id="asset-catalog" aria-label="Gallery" data-enable-verified-render-action>
+<section class="library" id="studio-landmarks" aria-labelledby="studio-title"><div id="interactive-landmarks"><h2 id="studio-title">Landmarks</h2><p class="intro">Thirteen landmarks from standing eye level. Open the still at full size or explore the landmark in 3D. Try the cutaway to see the rooms inside.</p><h3>First Light <span>6 landmarks</span></h3><div class="grid studio-grid" id="studio-first"></div><h3>Refresh <span>7 landmarks</span></h3><div class="grid studio-grid" id="studio-refresh"></div></div></section><section class="library skc image-catalog" id="asset-catalog" aria-label="Gallery" data-enable-verified-render-action>
 <span class="anchor-alias" id="browse" aria-hidden="true"></span><span class="anchor-alias" id="first-light-models" aria-hidden="true"></span>
 <div class="photo-toolbar">
 <label class="photo-search"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.7" cy="10.7" r="6.3"/><path d="m15.5 15.5 4.35 4.35"/></svg><input type="search" data-search aria-label="Search gallery by name or ID" placeholder="Search gallery" autocomplete="off"></label>
 <select data-edition aria-label="Filter by edition"><option value="">All editions</option></select>
 </div>
 <div class="render-segments photo-categories" role="group" aria-label="Gallery categories">
-<button type="button" data-group="landmarks" aria-pressed="false"><span>Featured landmarks</span><span data-total></span></button>
+<button type="button" data-group="landmarks" aria-pressed="false"><span>Landmarks</span><span data-total></span></button>
 <button type="button" data-group="buildings" aria-pressed="false"><span>Buildings</span><span data-total></span></button>
 <button type="button" data-group="assets" aria-pressed="false"><span>Assets</span><span data-total></span></button>
 <button type="button" data-group="vegetation" aria-pressed="false"><span>Vegetation</span><span data-total></span></button>
@@ -191,7 +191,7 @@ h2{font-size:clamp(34px,4.85vw,65px);letter-spacing:-.059em;line-height:1.02;fon
 <div class="grid photo-grid" data-results aria-label="Gallery entries"></div>
 <nav class="paging photo-pages" aria-label="Gallery pages" data-pages hidden><button class="quiet" type="button" data-prev>Previous</button><span data-page></span><button class="quiet" type="button" data-next>Next</button></nav>
 </section>
-<section class="library skc" id="production-index" aria-labelledby="production-index-title"><details><summary id="production-index-title">Refresh register · 376 entries without renders</summary><p class="intro">Buildings and rooms in the production register, separate from the render catalog.</p>
+<template id="production-register-data"><section class="library skc" id="production-index" aria-labelledby="production-index-title"><details><summary id="production-index-title">Refresh register · 376 entries without renders</summary><p class="intro">Buildings and rooms in the production register, separate from the render catalog.</p>
 <details><summary>Buildings · 88</summary><ul class="skc-grid">
 <li class="skc-row" data-register-id="L-01"><h3>Lantern Lighthouse</h3><span class="skc-id">L-01</span><span class="skc-details">Unassigned</span></li>
 <li class="skc-row" data-register-id="L-05"><h3>Pruner house</h3><span class="skc-id">L-05</span><span class="skc-details">Unassigned</span></li>
@@ -572,7 +572,7 @@ h2{font-size:clamp(34px,4.85vw,65px);letter-spacing:-.059em;line-height:1.02;fon
 <li class="skc-row" data-register-id="R-08-RM-02"><h3>Mechanic refuge / Pantry</h3><span class="skc-id">R-08-RM-02</span><span class="skc-details">Unassigned</span></li>
 <li class="skc-row" data-register-id="R-08-RM-03"><h3>Mechanic refuge / Sleeping</h3><span class="skc-id">R-08-RM-03</span><span class="skc-details">Unassigned</span></li>
 </ul></details>
-</details></section>
+</details></section></template>
 <footer class="footer"><span>Skykeeper · Render collection</span><a href="#top">Back to top ↑</a></footer></main>
 <dialog id="detail" aria-labelledby="detailName"><div class="detail-bar"><div><div class="detail-name" id="detailName"></div><small class="detail-code" id="detailCode"></small></div><form method="dialog"><button class="quiet detail-close" aria-label="Close image" autofocus>×</button></form></div><div class="detail-photo" id="detailPhoto"></div><div class="detail-nav" id="detailNav"><button class="quiet" id="detailPrev">← Previous</button><button class="quiet" id="detailNext">Next →</button></div></dialog>
 <dialog class="lm-dialog" id="lm3dDialog" aria-labelledby="lm3dTitle" aria-describedby="lm3dHelp">

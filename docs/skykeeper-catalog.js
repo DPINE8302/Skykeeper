@@ -1,96 +1,85 @@
-const catalog=document.getElementById('asset-catalog');
-if(catalog) install(catalog);
-
-function install(root){
- const find=q=>root.querySelector(q);
- const collections=find('[data-collections]'),toolbar=find('[data-toolbar]'),search=find('[data-search]');
- const status=find('[data-status]'),retry=find('[data-retry]'),list=find('[data-results]'),nav=find('[data-pages]');
- const previous=find('[data-prev]'),next=find('[data-next]'),pageLabel=find('[data-page]'),reset=find('[data-reset]');
- const keys=['collection','edition','kind','category'];
- const selects=Object.fromEntries(keys.map(k=>[k,find('[data-filter="'+k+'"]')]));
- const blanks={collection:'All collections',edition:'All editions',kind:'All asset types',category:'All categories'};
- const unknown='Not recorded',limit=36,numbers=new Intl.NumberFormat('en-US');
- const normalize=s=>s.normalize('NFKD').replace(/\p{M}+/gu,'').toLowerCase().trim();
- const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
- const dataUrl=new URL('skykeeper-catalog.json',import.meta.url);
- let rows=[],page=0,epoch=0;
- const val=(r,k)=>r[k]===null?unknown:r[k];
- function option(v,title){const o=el('option',title);o.value=v;return o;}
- function initControls(){
-  for(const k of keys){
-   const vals=[...new Set(rows.map(r=>val(r,k)))].sort((a,b)=>a.localeCompare(b,'en'));
-   selects[k].replaceChildren(option('',blanks[k]),...vals.map(v=>option(v,v)));
+const gallery=document.getElementById('asset-catalog');
+if(gallery) init(gallery);
+function init(root){
+  const find=s=>root.querySelector(s), field=find('[data-search]'), edition=find('[data-edition]'), grid=find('[data-results]');
+  const status=find('[data-status]'), retry=find('[data-retry]'), nav=find('[data-pages]'), prev=find('[data-prev]'), next=find('[data-next]'), pageLabel=find('[data-page]');
+  const chips=[...root.querySelectorAll('[data-group]')], number=new Intl.NumberFormat('en-US');
+  const format=n=>number.format(n), norm=s=>String(s??'').normalize('NFKD').replace(/\p{M}+/gu,'').toLowerCase().trim();
+  const limit=36; let records=[], page=0, category='', ticket=0;
+  const payload=JSON.parse(document.getElementById('data').textContent);
+  const images=new Map(payload.cards.map(card=>[card.id,card]));
+  const originImage=value=>typeof value==='string'&&/^(?:art\/(?:first-light\/models|landmark-stills|verified-archive)|building-queue\/evidence|renders)\/[A-Za-z0-9_.-]+\.webp$/.test(value);
+  const approved=card=>card&&originImage(card.image)&&(!card.thumb||originImage(card.thumb));
+  const element=(name,cls,text)=>{const e=document.createElement(name);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;};
+  function group(entry,card){
+    if(approved(card)&&['landmarks','buildings','assets','vegetation'].includes(card.browseCategory))return card.browseCategory;
+    if(entry.kind==='Landmarks')return 'landmarks';
+    if(/building|interior/i.test(entry.kind))return 'buildings';
+    if(/plant|vegetation/i.test(entry.kind))return 'vegetation';
+    return 'assets';
   }
-  const preferred=['First Light','Refresh','Buildings','Landmarks'];
-  const actual=new Map();
-  for(const r of rows)actual.set(r.collection,(actual.get(r.collection)||0)+1);
-  collections.replaceChildren();
-  const pill=(name,v,count)=>{
-   const li=el('li'),b=el('button',name+' · '+numbers.format(count));b.type='button';b.dataset.collection=v;
-   b.addEventListener('click',()=>{selects.collection.value=v;page=0;paint();});
-   li.append(b);collections.append(li);
-  };
-  pill('All assets','',rows.length);
-  for(const name of [...preferred,...[...actual.keys()].filter(v=>!preferred.includes(v))])if(actual.has(name))pill(name,name,actual.get(name));
- }
- function card(r){
-  const li=el('li',undefined,'skc-row');
-  li.append(el('h3',r.name),el('span',r.id,'skc-id'),
-   el('span',r.collection===r.kind?r.kind:r.collection+' · '+r.kind,'skc-details'),
-   el('span',r.category,'skc-details'));
-  if(r.edition===null||r.edition!==r.collection)li.append(el('span',r.edition===null?'Edition not recorded':r.edition,'skc-details'));
-  if(r.verifiedRender===true&&root.hasAttribute('data-enable-verified-render-action')){
-   const action=el('button','View render','skc-render');
-   action.type='button';action.setAttribute('aria-label','View verified render of '+r.name);
-   action.onclick=()=>root.dispatchEvent(new CustomEvent('skykeeper:open-verified-render',{bubbles:true,detail:{id:r.id}}));
-   li.append(action);
+  function tile(row,renderIds){
+    const card=row.render;
+    if(!card){
+      const item=element('div','photo-entry photo-text');
+      item.dataset.assetId=row.id;
+      item.append(element('strong','card-title',row.name),element('span','card-id',row.id),element('span','photo-pending','No render yet'));
+      return item;
+    }
+    const btn=element('button','card photo-entry');btn.type='button';btn.dataset.assetId=row.id;
+    btn.setAttribute('aria-label','Open '+row.name);
+    const canvas=element('span','card-media');
+    const image=document.createElement('img');image.alt=row.name;image.loading='lazy';image.decoding='async';image.src=card.thumb||card.image;
+    image.onerror=()=>{if(card.thumb&&image.getAttribute('src')===card.thumb){image.src=card.image;return;}canvas.textContent='Image unavailable';canvas.dataset.unavailable='true';};
+    canvas.append(image);
+    btn.append(canvas,element('strong','card-title',row.name),element('span','card-id',row.edition||row.collection));
+    btn.onclick=()=>root.dispatchEvent(new CustomEvent('skykeeper:open-verified-render',{bubbles:true,detail:{id:row.id,ids:renderIds}}));
+    return btn;
   }
-  return li;
- }
- function paint(){
-  const terms=normalize(search.value).split(/\s+/).filter(Boolean);
-  const filtered=rows.filter(r=>keys.every(k=>!selects[k].value||selects[k].value===val(r,k))&&terms.every(t=>r.keywords.includes(t)));
-  const pages=Math.ceil(filtered.length/limit);
-  page=Math.max(0,Math.min(page,pages-1));
-  const first=page*limit,last=Math.min(first+limit,filtered.length);
-  const partial=document.createDocumentFragment();
-  for(const r of filtered.slice(first,last))partial.append(card(r));
-  list.replaceChildren(partial);
-  const n=v=>numbers.format(v);
-  status.textContent=filtered.length?'Showing '+n(first+1)+'–'+n(last)+' of '+n(filtered.length)+(filtered.length===rows.length?' entries.':' matching entries ('+n(rows.length)+' total).'):'No matching entries. Clear a filter or try a different search.';
-  const current=selects.collection.value;
-  for(const button of collections.querySelectorAll('button'))button.setAttribute('aria-pressed',String(button.dataset.collection===current));
-  nav.hidden=pages<2;previous.disabled=page<=0;next.disabled=page>=pages-1;
-  pageLabel.textContent='Page '+n(page+1)+' of '+n(pages||1);
- }
- function changed(){page=0;paint();}
- search.addEventListener('input',changed);
- for(const k of keys)selects[k].addEventListener('change',changed);
- reset.addEventListener('click',()=>{for(const k of keys)selects[k].value='';search.value='';changed();search.focus();});
- previous.addEventListener('click',()=>{if(previous.disabled)return;page--;paint();if(previous.disabled)next.focus({preventScroll:true});});
- next.addEventListener('click',()=>{if(next.disabled)return;page++;paint();if(next.disabled)previous.focus({preventScroll:true});});
- async function load(){
-  const ticket=++epoch;
-  retry.hidden=true;status.textContent='Loading catalog…';
-  try{
-   const response=await fetch(dataUrl,{cache:'no-cache',credentials:'same-origin'});
-   if(!response.ok)throw new Error('HTTP '+response.status);
-   const data=await response.json();
-   if(data.schema!==1||!Array.isArray(data.entries)||data.summary?.count!==data.entries.length)throw new Error('Unexpected data');
-   const index=new Set();const fields=['id','name','category','collection','kind'];
-   rows=data.entries.map(r=>{
-    if(!r||fields.some(k=>typeof r[k]!=='string'||!r[k]||r[k].length>190)||r.edition!==null&&typeof r.edition!=='string'||index.has(r.id))throw new Error('Invalid record');
-    index.add(r.id);return {...r,keywords:normalize(fields.map(k=>r[k]).concat(r.edition??unknown).join(' '))};
-   });
-   if(ticket!==epoch)return;
-   initControls();toolbar.hidden=false;collections.hidden=false;paint();
-  }catch(e){
-   if(ticket!==epoch)return;
-   toolbar.hidden=true;collections.hidden=true;nav.hidden=true;list.replaceChildren();
-   status.textContent='The asset catalog couldn’t load. The verified renders above are still available.';
-   retry.hidden=false;
+  function paint(scroll=false){
+    const q=norm(field.value).split(/\s+/).filter(Boolean);
+    const matching=records.filter(r=>(!edition.value||edition.value===r.edition)&&q.every(x=>r.words.includes(x)));
+    const counts=new Map();
+    for(const r of matching){const n=counts.get(r.group)||{all:0,withImage:0};n.all++;if(r.render)n.withImage++;counts.set(r.group,n);}
+    for(const b of chips){b.setAttribute('aria-pressed',String(category===b.dataset.group));b.querySelector('[data-total]').textContent=format(counts.get(b.dataset.group)?.all||0);}
+    const rows=category?matching.filter(r=>r.group===category):matching;
+    const renderIds=rows.filter(r=>r.render).map(r=>r.id);
+    const total=rows.length,pages=Math.max(1,Math.ceil(total/limit));page=Math.max(0,Math.min(page,pages-1));
+    const lo=page*limit,hi=Math.min(total,lo+limit),fragment=document.createDocumentFragment();
+    for(const r of rows.slice(lo,hi))fragment.append(tile(r,renderIds));
+    grid.replaceChildren(fragment);
+    status.textContent=total?format(lo+1)+'–'+format(hi)+' of '+format(total)+' · '+format(renderIds.length)+' images':'No matching assets.';
+    nav.hidden=pages<=1;prev.disabled=page===0;next.disabled=page>=pages-1;
+    pageLabel.textContent='Page '+format(page+1)+' of '+format(pages);
+    if(scroll)root.scrollIntoView({block:'start'});
   }
- }
- retry.addEventListener('click',load);
- load();
+  const reset=()=>{page=0;paint();};
+  for(const b of chips)b.onclick=()=>{category=category===b.dataset.group?'':b.dataset.group;reset();};
+  field.addEventListener('input',reset);edition.addEventListener('change',reset);
+  prev.onclick=()=>{if(!prev.disabled){page--;paint(true);if(prev.disabled&&!next.disabled)next.focus({preventScroll:true});}};
+  next.onclick=()=>{if(!next.disabled){page++;paint(true);if(next.disabled&&!prev.disabled)prev.focus({preventScroll:true});}};
+  async function load(){
+    const request=++ticket;retry.hidden=true;status.textContent='Loading gallery…';
+    try{
+      const file=await fetch(new URL('skykeeper-catalog.json',import.meta.url),{cache:'no-cache'});
+      if(!file.ok)throw Error('catalog unavailable');
+      const data=await file.json();
+      if(data.schema!==1||!Array.isArray(data.entries)||data.summary?.count!==data.entries.length)throw Error('catalog invalid');
+      if(request!==ticket)return;
+      const seen=new Set();
+      records=data.entries.map((r,i)=>{
+        if(typeof r.id!=='string'||typeof r.name!=='string'||seen.has(r.id))throw Error('invalid record');
+        seen.add(r.id);
+        const c=images.get(r.id),render=approved(c)?c:null;
+        return {...r,i,render,group:group(r,c),words:norm([r.id,r.name,r.edition,r.collection,r.kind,r.category].join(' '))};
+      }).sort((a,b)=>Number(Boolean(b.render))-Number(Boolean(a.render))||a.i-b.i);
+      const names=[...new Set(records.map(r=>r.edition).filter(Boolean))].sort();
+      edition.replaceChildren(new Option('All editions',''),...names.map(n=>new Option(n,n)));
+      paint();
+    }catch(e){
+      if(request!==ticket)return;
+      grid.replaceChildren();nav.hidden=true;status.textContent='The gallery couldn’t load.';retry.hidden=false;
+    }
+  }
+  retry.onclick=load;load();
 }

@@ -172,25 +172,24 @@ h2{font-size:clamp(34px,4.85vw,65px);letter-spacing:-.059em;line-height:1.02;fon
 #detailPhoto img {width:auto;height:auto;max-width:100%;max-height:clamp(80px,calc(100dvh - 10rem),1000px);display:block;}
 .detail-close {min-width:44px;min-height:44px;}
 </style></head>
-<body><a class="skip" href="#studio-landmarks">Skip to the landmarks</a><header class="nav"><div class="wrap"><div class="nav-line"><a class="wordmark" href="#top">Skykeeper</a><nav aria-label="Main navigation"><a href="#studio-landmarks">Landmarks</a><a href="#browse">Renders</a><a href="#asset-catalog">Catalog</a></nav></div></div></header>
-<main class="wrap" id="top"><section class="hero-layout" aria-labelledby="title"><div class="hero-copy"><p class="hero-eyebrow">The Skykeeper gallery</p><h1 id="title">Skykeeper, up close.</h1><p class="tagline">Explore the original landmarks in 3D and browse the verified renders.</p><div class="cta-pair"><a class="cta" href="#studio-landmarks">Explore landmarks</a><a class="cta secondary-cta" href="#browse">Browse renders</a></div></div><figure class="hero-shot"><button type="button" class="hero-media" id="openHero" aria-label="View Moonreach Observatory"><img id="heroImage" alt="Moonreach Observatory, the original First Light landmark rendered against a neutral studio background" fetchpriority="high" decoding="async"></button><figcaption><span>Moonreach Observatory</span><span>First Light · Eye-level render</span></figcaption></figure></section>
-<section class="library" id="studio-landmarks" aria-labelledby="studio-title"><div id="interactive-landmarks"><h2 id="studio-title">Landmarks from ground level.</h2><p class="intro">Thirteen landmarks from standing eye level. Open the still at full size or explore the landmark in 3D. Try the cutaway to see the rooms inside.</p><h3>First Light <span>6 landmarks</span></h3><div class="grid studio-grid" id="studio-first"></div><h3>Refresh <span>7 landmarks</span></h3><div class="grid studio-grid" id="studio-refresh"></div></div></section><section class="library" id="collections" aria-label="Gallery"><span class="anchor-alias" id="first-light-models" aria-hidden="true"></span><span class="anchor-alias" id="browse" aria-hidden="true"></span><div class="render-segments" id="renderSegments" role="group" aria-label="Render category"><button type="button" data-render-category="landmarks" aria-pressed="false"><span>Featured landmarks</span><span class="render-segment-count"></span></button><button type="button" data-render-category="buildings" aria-pressed="false"><span>Buildings</span><span class="render-segment-count"></span></button><button type="button" data-render-category="assets" aria-pressed="false"><span>Assets</span><span class="render-segment-count"></span></button><button type="button" data-render-category="vegetation" aria-pressed="false"><span>Vegetation</span><span class="render-segment-count"></span></button></div><div class="toolbar"><label class="search field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.7" cy="10.7" r="6.3"/><path d="m15.5 15.5 4.35 4.35"/></svg><input type="search" id="search" aria-label="Search by name or asset ID" placeholder="Search by name or asset ID" autocomplete="off"></label><select class="field" id="collection" aria-label="Collection"><option value="">All editions</option><option value="First Light">First Light</option><option value="Refresh">Refresh landmarks</option></select><button class="quiet render-reset" id="renderReset" type="button" hidden>Clear category</button></div><p class="count" id="count" aria-live="polite"></p>
-<div class="grid" id="grid"></div><p class="blank" id="empty" hidden>No images match that search.</p><nav class="paging" aria-label="Gallery pages" id="paging"><button class="quiet" id="previous">Previous</button><span class="pg" id="pg"></span><button class="quiet" id="next">Next</button></nav></section><section class="library skc" id="asset-catalog" data-enable-verified-render-action aria-labelledby="skc-title">
- <h2 id="skc-title">Complete asset catalog.</h2>
- <p class="intro">1,258 catalog entries. Search by name or ID, or filter by collection, edition, type, and category.</p>
- <div class="skc-toolbar" data-toolbar hidden><label class="skc-search">Search<input type="search" data-search autocomplete="off" placeholder="Asset name, category, or ID"></label><details class="skc-more"><summary>Filters</summary><div class="skc-facets"><label>Collection<select data-filter="collection"></select></label>
-  <label>Edition<select data-filter="edition"></select></label>
-  <label>Asset type<select data-filter="kind"></select></label>
-  <label>Category<select data-filter="category"></select></label>
-  </div></details><button class="skc-reset" type="button" data-reset aria-label="Clear filters">Clear</button></div>
-<ul class="skc-collections" aria-label="Filter by collection" data-collections hidden></ul>
- <p role="status" aria-live="polite" aria-atomic="true" class="skc-status" data-status>Loading catalog…</p>
- <button type="button" data-retry hidden>Retry loading catalog</button>
- <ul class="skc-grid" data-results aria-label="Asset entries"></ul>
- <nav class="skc-pages" aria-label="Asset catalog pagination" data-pages hidden>
-  <button type="button" data-prev>Previous</button><span data-page></span><button type="button" data-next>Next</button>
- </nav>
- <noscript><p>Turn on JavaScript to search and filter the catalog. The verified render collections above remain available.</p></noscript>
+<body><a class="skip" href="#studio-landmarks">Skip to the landmarks</a><header class="nav"><div class="wrap"><div class="nav-line"><a class="wordmark" href="#top">Skykeeper</a><nav aria-label="Main navigation"><a href="#studio-landmarks">Landmarks</a><a href="#asset-catalog">Gallery</a></nav></div></div></header>
+<main class="wrap" id="top"><section class="hero-layout" aria-labelledby="title"><div class="hero-copy"><p class="hero-eyebrow">The Skykeeper gallery</p><h1 id="title">Skykeeper, up close.</h1><p class="tagline">Explore the original landmarks in 3D and browse the gallery.</p><div class="cta-pair"><a class="cta" href="#studio-landmarks">Explore landmarks</a><a class="cta secondary-cta" href="#browse">Browse renders</a></div></div><figure class="hero-shot"><button type="button" class="hero-media" id="openHero" aria-label="View Moonreach Observatory"><img id="heroImage" alt="Moonreach Observatory, the original First Light landmark rendered against a neutral studio background" fetchpriority="high" decoding="async"></button><figcaption><span>Moonreach Observatory</span><span>First Light · Eye-level render</span></figcaption></figure></section>
+<section class="library" id="studio-landmarks" aria-labelledby="studio-title"><div id="interactive-landmarks"><h2 id="studio-title">Landmarks from ground level.</h2><p class="intro">Thirteen landmarks from standing eye level. Open the still at full size or explore the landmark in 3D. Try the cutaway to see the rooms inside.</p><h3>First Light <span>6 landmarks</span></h3><div class="grid studio-grid" id="studio-first"></div><h3>Refresh <span>7 landmarks</span></h3><div class="grid studio-grid" id="studio-refresh"></div></div></section><section class="library skc image-catalog" id="asset-catalog" aria-label="Gallery" data-enable-verified-render-action>
+<span class="anchor-alias" id="browse" aria-hidden="true"></span><span class="anchor-alias" id="first-light-models" aria-hidden="true"></span>
+<div class="photo-toolbar">
+<label class="photo-search"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.7" cy="10.7" r="6.3"/><path d="m15.5 15.5 4.35 4.35"/></svg><input type="search" data-search aria-label="Search gallery by name or ID" placeholder="Search gallery" autocomplete="off"></label>
+<select data-edition aria-label="Filter by edition"><option value="">All editions</option></select>
+</div>
+<div class="render-segments photo-categories" role="group" aria-label="Gallery categories">
+<button type="button" data-group="landmarks" aria-pressed="false"><span>Featured landmarks</span><span data-total></span></button>
+<button type="button" data-group="buildings" aria-pressed="false"><span>Buildings</span><span data-total></span></button>
+<button type="button" data-group="assets" aria-pressed="false"><span>Assets</span><span data-total></span></button>
+<button type="button" data-group="vegetation" aria-pressed="false"><span>Vegetation</span><span data-total></span></button>
+</div>
+<p role="status" aria-live="polite" aria-atomic="true" class="photo-count" data-status>Loading gallery…</p>
+<button type="button" data-retry hidden>Retry</button>
+<div class="grid photo-grid" data-results aria-label="Gallery entries"></div>
+<nav class="paging photo-pages" aria-label="Gallery pages" data-pages hidden><button class="quiet" type="button" data-prev>Previous</button><span data-page></span><button class="quiet" type="button" data-next>Next</button></nav>
 </section>
 <section class="library skc" id="production-index" aria-labelledby="production-index-title"><details><summary id="production-index-title">Refresh register · 376 entries without renders</summary><p class="intro">Buildings and rooms in the production register, separate from the render catalog.</p>
 <details><summary>Buildings · 88</summary><ul class="skc-grid">
@@ -600,8 +599,8 @@ const {cards,hero,heroName,heroId,studio,originalModels,feature:spotlights}=JSON
 const feature=studio.map(row=>row.id);
 const order=new Map(feature.map((id,i)=>[id,i]));
 const inventory=[...cards].sort((a,b)=>(order.get(a.id)??99)-(order.get(b.id)??99));
-const SIZE=36;let page=0, result=inventory, viewing=-1, previousFocus;
-const grid=$('grid'), selector=$('collection'), field=$('search'), detail=$('detail');
+let result=inventory, viewing=-1, previousFocus;
+const detail=$('detail');
 const create=(tag,cls,txt)=>Object.assign(document.createElement(tag),{className:cls??'',textContent:txt??''});
 const norm=s=>s.normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f]/g,'');
 const keys=Object.fromEntries(inventory.map(r=>[r.id,norm([r.id,r.name,r.category,r.collection,r.kind].join(' '))]));
@@ -622,52 +621,6 @@ detail.addEventListener('keydown',event=>{if(['ArrowLeft','ArrowRight'].includes
 detail.addEventListener('click',event=>{if(event.target===detail){const b=detail.getBoundingClientRect(); if(event.clientX<b.left||event.clientX>b.right||event.clientY<b.top||event.clientY>b.bottom)detail.close()}});
 detail.addEventListener('close',()=>{if(previousFocus?.isConnected)previousFocus.focus();viewing=-1});
 
-const segmentButtons=[...$('renderSegments').querySelectorAll('button[data-render-category]')];
-let selectedSegment='';
-function renderCategory(row){
- const explicit=norm(String(row.browseCategory||row.browseGroup||row.segment||'')).replace(/[^a-z]/g,'');
- if(explicit==='featuredlandmarks'||explicit==='landmarks'||explicit==='landmark')return 'landmarks';
- if(explicit==='buildings'||explicit==='building')return 'buildings';
- if(explicit==='assets'||explicit==='asset')return 'assets';
- if(explicit==='vegetation'||explicit==='plants'||explicit==='plant')return 'vegetation';
- const kind=norm(String(row.kind||'')),cat=norm(String(row.category||''));
- if(/landmark/.test(kind))return 'landmarks';
- if(/building|interior|architecture|village model/.test(kind))return 'buildings';
- if(/plant|vegetat|flora/.test(kind))return 'vegetation';
- if(kind==='nature & details'&&!/rock|fallen log|log model/.test(norm(row.name)))return 'vegetation';
- if(/first light plants|herbarium/.test(cat))return 'vegetation';
- return 'assets';
-}
-const renderCategories=new Map(inventory.map(row=>[row.id,renderCategory(row)]));
-for(const b of segmentButtons)b.addEventListener('click',()=>{selectedSegment=selectedSegment===b.dataset.renderCategory?'':b.dataset.renderCategory;page=0;display()});
-$('renderReset').onclick=()=>{selectedSegment='';page=0;display();segmentButtons[0].focus({preventScroll:true})};
-
-function display(go=false){
-  const q=norm(field.value.trim()).split(/\s+/).filter(Boolean);
-  const matching=inventory.filter(x=>(!selector.value||x.collection===selector.value)&&q.every(k=>keys[x.id].includes(k)));
-  const subtotals=new Map();
-  for(const row of matching){const group=renderCategories.get(row.id);subtotals.set(group,(subtotals.get(group)||0)+1)}
-  for(const button of segmentButtons){const group=button.dataset.renderCategory;button.setAttribute('aria-pressed',String(group===selectedSegment));button.querySelector('.render-segment-count').textContent=(subtotals.get(group)||0).toLocaleString()}
-  $('renderReset').hidden=!selectedSegment;
-  result=selectedSegment?matching.filter(row=>renderCategories.get(row.id)===selectedSegment):matching;
-  if(!selectedSegment&&!q.length){
-   // Landmarks already lead the interactive section; show other art first in the unfiltered photographic grid.
-   result.sort((a,b)=>Number(renderCategories.get(a.id)==='landmarks')-Number(renderCategories.get(b.id)==='landmarks'));
-  }
-  const pages=Math.max(1,Math.ceil(result.length/SIZE));page=Math.max(0,Math.min(page,pages-1));
-  const start=page*SIZE,end=Math.min(start+SIZE,result.length);
-  $('count').textContent=result.length.toLocaleString()+' '+(result.length===1?'render':'renders')+(result.length>SIZE?' · '+(start+1)+'–'+end:'');
-  $('pg').textContent=(page+1)+' of '+pages;$('previous').disabled=page===0;$('next').disabled=page+1>=pages;
-  $('paging').hidden=pages<2;$('paging').style.display=pages<2?'none':'';
-  $('empty').hidden=!!result.length;
-  const frag=document.createDocumentFragment();
-  for(let i=start;i<end;i++){const row=result[i],card=create('button','card'),media=create('span','card-media');
-    card.type='button';card.setAttribute('aria-label','View '+row.name+' ('+row.id+')');
-    imgIn(media,row,true);card.append(media,create('span','card-title',row.name),create('span','card-id',row.collection));
-    card.onclick=()=>showImage(row,i);frag.append(card)}
-  grid.replaceChildren(frag);
-  if(go)$('browse').scrollIntoView({block:'start'});
-}
 let viewerModulePromise=null, viewerOpenSerial=0;
 const lazyDialog=$('lm3dDialog');
 const lazyStatus=$('lm3dFeedback');
@@ -719,10 +672,12 @@ for(const item of spotlights){
  imgIn(art,row,true);btn.append(art,create('span','card-title',row.name));
  btn.onclick=()=>showImage(row,-1);$('selectedGrid').append(btn);
 }
-field.addEventListener('input',()=>{page=0;display()});selector.addEventListener('change',()=>{page=0;display()});
-$('previous').onclick=()=>{page--;display(true)};$('next').onclick=()=>{page++;display(true)};display();
 document.addEventListener('skykeeper:open-verified-render',event=>{
- const row=cards.find(card=>card.id===event.detail?.id);
- if(row)showImage(row,-1);
+ const index=new Map(cards.map(card=>[card.id,card]));
+ const row=index.get(event.detail?.id);
+ if(!row)return;
+ result=Array.isArray(event.detail?.ids)?event.detail.ids.map(id=>index.get(id)).filter(Boolean):[row];
+ const i=result.findIndex(card=>card.id===row.id);
+ showImage(row,i);
 });
 </script><script type="module" src="skykeeper-catalog.js"></script></body></html>

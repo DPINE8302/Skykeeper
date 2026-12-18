@@ -36,7 +36,7 @@ function install(root){
  function card(r){
   const li=el('li',undefined,'skc-row');
   li.append(el('h3',r.name),el('span',r.id,'skc-id'),
-   el('span',r.collection+' · '+r.kind,'skc-details'),
+   el('span',r.collection===r.kind?r.kind:r.collection+' · '+r.kind,'skc-details'),
    el('span',r.category,'skc-details'));
   if(r.edition===null||r.edition!==r.collection)li.append(el('span',r.edition===null?'Edition not recorded':r.edition,'skc-details'));
   if(r.verifiedRender===true&&root.hasAttribute('data-enable-verified-render-action')){

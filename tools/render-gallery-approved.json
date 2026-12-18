@@ -218,5 +218,945 @@
   "art/landmark-stills/ST-07.webp": {
     "sha256": "56e19b120dd44ee8c2fd6c3f0f84ff90a592e8da06df7f35428eb13e672eeb18",
     "source": "Original Skykeeper landmark, Blender camera render"
+  },
+  "art/verified-archive/AT01_LanternHydrangea.webp": {
+    "sha256": "226508005ef62a1694ddfdf7e7d15b2360bb619af5b4655fafcafdb54dc25372",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT02_MoorsongLavender.webp": {
+    "sha256": "a1d408c52ad2d1775da9b170de9318df562c6f70153dff4bff8a692e0bdfc6c8",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT03_BellwallIvy.webp": {
+    "sha256": "4ed96aa56b1ccc8fa5176983efb3d15f48bdc31379960240627c47f2fb4e21bc",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT04_Sunberry.webp": {
+    "sha256": "cc4145d033fd384b4a800e4595b2290812238ef7ab484da68ce1ab76bbdf23f7",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT05_Wisteria.webp": {
+    "sha256": "31a36ab6f7195cb56bbcaa7afefb60fab99812e3b44e8662309343abdf16416a",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT06_PondStar.webp": {
+    "sha256": "f7246b7d4cc144b7046fe132ca15a1e592fb46e05b27f78b7477fb1dbd2c608b",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT07_ReedMace.webp": {
+    "sha256": "36d22b4458dbf2dfef2d1c7ce6fc13d54179fb690b0246243345ce4c915b0ebe",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT08_AzureAgave.webp": {
+    "sha256": "4f753383c60069e3703ab0a104a312a7391d98aee716d974d23389b0dcde4278",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT09_Mosswater.webp": {
+    "sha256": "d05af1ab13a1516fcc62d02af3512f6a1e4bac8d02dce165b3152d87cc8937dd",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT100_RimeSnag.webp": {
+    "sha256": "cb9099295dae6eb50e618f118490ff24b38d68c14486fedbd253310f1e66829b",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT101_VaultRaceme.webp": {
+    "sha256": "0e67d8a6b35de3a566244080a58272ac841e93454ff98a556bb2244fc38c916a",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT102_WindWindow.webp": {
+    "sha256": "c7d7e5b6281a8b1246274047c9a25a102f8d15d9b45cb98e9bca1d76ffda521c",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT103_TableSpur.webp": {
+    "sha256": "17c7c8d1373e42abd561686736857c31d7d98a7588ba6b8ab228b777730d7d76",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT104_FallsFlute.webp": {
+    "sha256": "ad35a1e5521beb068bb4b595a1763fba1b262b662fdbac1abff445f6c00f8ccc",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT105_SummerLupin.webp": {
+    "sha256": "6e3dbe028fc037c4f10ec7e7ae16b33614be00f4e7a92d89b08a79497fc3b2dc",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT106_IvoryArum.webp": {
+    "sha256": "4b12073c3d226ae6a96a7d90d895d992f5c0139ec432f51fc15945bedc77c313",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT107_PineDrift.webp": {
+    "sha256": "4a459a14e5926e6da8a99a07e46602374e9fd6c692a965c7addcb406dc03b90f",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT108_OrchardGold.webp": {
+    "sha256": "92250251117c0696d451931bc301c8a3fa2776101233df09db79ceaa5ccdf4c0",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT10_FrostBrow.webp": {
+    "sha256": "b816f1ead908ffd475c38dcb7c43762a02928f50de0cba39616ce3e420b0c0b1",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT11_Goldfall.webp": {
+    "sha256": "aa7e190bca6f2b04cb2e152ecd95a2d91cab4bfa2f8c3c18e5e49535eeb83a66",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT12_BellspireRift.webp": {
+    "sha256": "05790012dea94a7e701a5a5b7435b0799609a606196ebc4ac610de5d36c0b59d",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT13_Oathstone.webp": {
+    "sha256": "f4ae457ed9f1e11bdb34dd2a53207b1ef624b2e7bb748943713699815b69d7f7",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT14_KeelArch.webp": {
+    "sha256": "ccb80c0ce4d5421f114f0ca886ec9ec3b5856bdf49304a0a81ae454992975ac2",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT15_Mistral.webp": {
+    "sha256": "3fed112069184853ffd2d39dc429f5fb40557ba2fee2144d4e6b273cd2cfc35f",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT16_DawnDaisy.webp": {
+    "sha256": "a887811fb7755ef4c99d42e4af01effc385dc793a27787eecb71ea023f926196",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT17_Goldseed.webp": {
+    "sha256": "537c9a242e6af61a1b5ac01e30bfa8a7c6398f343139dafd951c29d033e20617",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT18_Brightwort.webp": {
+    "sha256": "90ce69d83ec25e97c62aa781934f0d72097dfcdef0466849a3d372729b5da5f2",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT19_CrownFir.webp": {
+    "sha256": "ab2793bdf0b600a508f602dff6621c3749f65f2551ccb438ef5f2b44bd541693",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT20_Cloudpine.webp": {
+    "sha256": "32a962924387fa30bcfea4c1869ef666490730abaff8b3abd1adfd38a947bef9",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT21_CrimsonHaw.webp": {
+    "sha256": "3ce7b1a23c2474dc82d4e53d5c9dd18da834f7276efa187bfedf2e0d23987993",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT22_WatchFern.webp": {
+    "sha256": "9dae80c04df3190c260bcf3ccd66727bb254a6aab151cb2bf512589f808baeb6",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT23_MeadowTuft.webp": {
+    "sha256": "c4348e51e2affbcb9c4b0b6ee2b938e2af95d3d3347d31d5ff0c013984482b86",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT24_SummerOat.webp": {
+    "sha256": "51f12580bbb3be50f6a2bbf84af287bf54b2f6a5fadb4b0c389bb9b14d2ff7ce",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT25_Tapestry.webp": {
+    "sha256": "902dd6d919372118daa3864c22463363a9fe87b764905ec296a3a94795744665",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT26_ThimbleBox.webp": {
+    "sha256": "39101ef6276016b1671f27a4c66065799b1c454703dc8ff09a229888a84f4afd",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT27_TeaRose.webp": {
+    "sha256": "77c98644596334e80dc4455023be27834f3fbae5f343f028aeadc801c4bcd38c",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT28_SunCypress.webp": {
+    "sha256": "6944dd2c811ef544eec65227027608f5c6a5be66c5834478f26d662ac1dd4be1",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT29_PennantBirch.webp": {
+    "sha256": "1a88e11c484d6b2c9a8c2bc8588a3f7f25f93bc3b47a2e4ab9f59a6636d37704",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT30_RibbonFig.webp": {
+    "sha256": "ee2daba0fe34c592335dfa4a3d2254c20f1537bfb1c9c7ca9e985d71b6f04cd0",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT31_SaffronMaple.webp": {
+    "sha256": "dc08924652e4dc530977a05ae71adbd013da4dfcd13bc103ce847fd23cb001b7",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT32_RainWillow.webp": {
+    "sha256": "ea67c02916c7e863850a09da96369dd4243c023ba2305d8209cedb0d8676df81",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT33_OldListener.webp": {
+    "sha256": "2b1c5732be7fe618ffa18b2a6ccbf6d69616ddeaf055c2f13d2b0dd3b6c61aa7",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT34_RootVault.webp": {
+    "sha256": "7c0b21abe77957c488d893dce459db2190c441a52621bb5d5eb50ebabdd9f7c3",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT35_WindThyme.webp": {
+    "sha256": "660586edfbf29e404868ab1522787462ced650afd3077bd05f2e6fc9616dbb69",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT36_SilverEar.webp": {
+    "sha256": "50efd255db92bb1c6124e6ac468108584e187a34b14682c6c1dd11b1e15c60e7",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT37_SunSedum.webp": {
+    "sha256": "ff8a7298d4224d6cb3631c34a178bedc14ff134fe3f9c3bd345cd51efd3acf33",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT38_SunThistle.webp": {
+    "sha256": "25a0fce20421bbeddb27ad31fa18b3dae6c1b301fb8f17b9db9031bca2a04803",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT39_AmberJuniper.webp": {
+    "sha256": "3bd49c5cfb74f67df3cd4026a9f0919ca20d8b0492c5e5cfc1f59cd93948ba7f",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT40_Crowberry.webp": {
+    "sha256": "ec7b1142c4a9f9e78f1213e949a5281dcf316d98d0ffae0d908b13c1ac49b5d0",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT41_WhiteShield.webp": {
+    "sha256": "e23bccbb6e55036cb8c2c1c033adf9a692c2b3eb64b37da34cc8755bfeda86dc",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT42_CatkinWillow.webp": {
+    "sha256": "66f82f120046b3615179624d0f1959cc82f0faed3bd5d4adc6c5db1b23d22766",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT43_RoseCushion.webp": {
+    "sha256": "91ed62130713d6900633d5bae8baa5413fcc49f4e3b78ffd50141dc2e9eed597",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT44_Snowbell.webp": {
+    "sha256": "f751d456d997feecda7d8b97a93451c0e72c0158dafbdf26a3c91ce036cddf20",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT45_WindSedge.webp": {
+    "sha256": "3fa4400402f6652a676412b86c8e839386faef9673b154067d3ca200331f0bca",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT46_AmberOat.webp": {
+    "sha256": "c5f3358725db187b7377f61f22d8e821879189097e42418632ddf412135383ea",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT47_BellOak.webp": {
+    "sha256": "315227c7d9330d5322854fe67600e4e75353f1c19b4f9239e681b5e8b9686ccd",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT48_PetalCrown.webp": {
+    "sha256": "70679a4825aef0f7475b6e91463d02a7dadf3bfa15f92bd2460757868e299c68",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT49_ValleyPine.webp": {
+    "sha256": "a6a6bbf832745d925a888d4fe962bf04909b412ff7b030d443eb40ea1036298f",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT50_CliffBend.webp": {
+    "sha256": "de84711ec71bc1005b10ba112fd8a6a9ec20b7d9e1483d2b66868ddbcddb0952",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT51_SunRamp.webp": {
+    "sha256": "605493f01cb6d7fa61f8dffda14a4ded1a7e0cb6b2bd1c67453448f023646dab",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT52_StoneBench.webp": {
+    "sha256": "d1f606cc4d5f90831c2e50da3a52df1af7604ddbce3aaa43ffbce8d9e4507c6b",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT53_Talus.webp": {
+    "sha256": "18b8815366c1caee599f5598533b678a85ee29c906140c1ed20075175327d2fb",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT54_IceTongue.webp": {
+    "sha256": "1fd34d6c62c2de281b2a2481be44414ccb95adfdd891be161ca1ec2159a081a0",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT55_Mycena.webp": {
+    "sha256": "ca91b9176b8c18d781b36717c27c302aad3a8a7e20be30b3974d91f16ce7e8a4",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT56_LanternGills.webp": {
+    "sha256": "68827dd032eb95d17f0a9244a319b4ea79e5df465944aa7eedf0b28e1d44df96",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT57_SkyCoral.webp": {
+    "sha256": "0ecb0e7d8e4e9f9da9a5ce97a1c00a8c902734c472fe319e9abc5b9c701ea35f",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT58_NurseryLog.webp": {
+    "sha256": "9e9451ae37892baaadf0bcdd458ae552cb0d0843b83185e0564b9a0aa5b41cb0",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT59_RootPlate.webp": {
+    "sha256": "eef06bcdc7aaa3c0718818f1ca7263a3b14e34e2dcc2ed794ad3a09ea9f16551",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT60_Pincushion.webp": {
+    "sha256": "d16260b0d17a744178b0f7ddcf8fe279d5edeafc25b2f95a86f9b794a6a0d055",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT61_LichenBough.webp": {
+    "sha256": "51bbc70e7382cd60295687f3d56f953e3968e46041f2a909d040736047cfb57f",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT62_HoneyShelf.webp": {
+    "sha256": "b4932e03f4ca1dd53ad5e038f5e3d7727a78490f0bb0e3d5f15e969fd6ee23d8",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT63_SpiralSnag.webp": {
+    "sha256": "b5caf7341010c7c28a4445557a9031c274cfefa0a9dd292ce73e16e5af197507",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT64_MossLip.webp": {
+    "sha256": "3f525817b6395292d6ba8835a7a27ab8d194409d88e86c573a5da44480652141",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT65_BranchCrook.webp": {
+    "sha256": "a73b0302a0d6f6b84d37c24b4b1076b9cc2a80cafcda9ac3d2b8de5c0d45cba0",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT66_HumusWedge.webp": {
+    "sha256": "7c6c7bc59ad1b89e40853ddddad616e7566fe1ba6e17f9c305c731fc9562018a",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT67_SunCanopy.webp": {
+    "sha256": "b0d24322493e8e87af7c2fa314e7a3f97f7578514f4604459ff8400692cfd9ae",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT68_Riffle.webp": {
+    "sha256": "6c0788a1eb5cdf7ab442a0f9d70a651f0838104b8450691dec602875d10b4857",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT69_WeirLip.webp": {
+    "sha256": "1212125c7dd33473add2340c588868f25b3638a57a90a9045012ab4381d9d7af",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT70_BankRoot.webp": {
+    "sha256": "93c07003f158dbcac0cab7d3d0edfc631fde29297d063ec9e698b445641451d4",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT71_RiverIris.webp": {
+    "sha256": "d78c33462feade1cbc3193391273fbf68c46df78f27deb5aa3b48a06d4bd8576",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT72_Arrowhead.webp": {
+    "sha256": "3f5a48d046631d48a68d8254aade9074076cac19ef000ad414af7444404314cf",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT73_CreekSpeedwell.webp": {
+    "sha256": "b5b2517ba958de9a73c94f004e7f67507a5dd8eadb525d009f48513c4e7aca57",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT74_PointShingle.webp": {
+    "sha256": "7baa54a6b88f47a20ca66cbe77e43a7c4c9b93c40c29675e2dfbd39c66b02c5b",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT75_BridgeShoulder.webp": {
+    "sha256": "66719daddc59ea091e8f966cb16fa9aed9595d5364ebc2e278805f297c4598f2",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT76_DaisyBank.webp": {
+    "sha256": "8f9c7a11d90bd0e08e75b9777f0fea70d6dd3e8ecd7381898d8d0fb53ecd9147",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT77_SilkPlume.webp": {
+    "sha256": "217ea05e3b79dec9ac74497aa0b7fc3b860c6112c84b307c12abaf0c3baed13f",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT78_Crowfoot.webp": {
+    "sha256": "ac9b8c208f8463466d3cfe01be1f45a83d8dba412ac1b22a386729e79f8cafc0",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT79_DriftFork.webp": {
+    "sha256": "893df13e2442ad21a522dedf577c45ae2d9b2db1c78e6a16832ed6998eac4d74",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT80_RiverRibbon.webp": {
+    "sha256": "5f67e5dfe5bb1cc9c929e5cdaeabeef9d9579e815b79c8ae3e5e6f046295a68c",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT81_ArchLinden.webp": {
+    "sha256": "db32fe5e07112aad90ae7e01b103917d8e3e61e3de8e55195959e78b4829fa4f",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT82_CloudAlyssum.webp": {
+    "sha256": "d8c2d2bd5e951ae2e73f5f787b9f1dd09c4d22ae25669c1c703d0125281045a2",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT83_WindComb.webp": {
+    "sha256": "fdddac365d7bac61c1d75a7e79ce898ff9d9d06441c17c75cf354d8b9c813b00",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT84_CloudEaves.webp": {
+    "sha256": "a6be247fb98d6ed792bbba0a1730b6b017ec2170a7b468ac3c01cc10ffcbce59",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT85_SkyRoot.webp": {
+    "sha256": "5d8103675e77b90a2613c8cecec07dc55b5bc36b789ebcba7e69a29a46bebb1d",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT86_GalePine.webp": {
+    "sha256": "76c8163f62d6025478e36947250ed9e99e36e3fa3916abfabcc16c6710819162",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT87_KeelFang.webp": {
+    "sha256": "8352f6cb8dee9d63a3dff8e9b661b1f4b0101fcb64638a2a77ae80f1a4947c20",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT88_EddyCove.webp": {
+    "sha256": "56d715b922b479aa5b5a5e7890be6381a2da0cf35a2e234c66dbc15337a38f17",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT89_SnowNose.webp": {
+    "sha256": "9bbae57d13571ea355d38686fbec87e0a6abf2b579750e4021701ee6cfdda701",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT90_SunBlade.webp": {
+    "sha256": "bba86c33ffd30b2c1c05f709a69345c0e45778c7145232757e1ac1ed7ce0db0a",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT91_Maidenhair.webp": {
+    "sha256": "56653b4b320ea2cc8391168d81ce65ce12208af7b1e1841148d0b217e3f699a2",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT92_CopperTrapa.webp": {
+    "sha256": "a7b0716b4d2b66f299cd40a6cce95460703ef0a86edfdc85231a56340eb11096",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT93_MarshGold.webp": {
+    "sha256": "a9b54bc47ef9030c55751a54f41778708e9e2143dcb58389b1acb1bbd6750e71",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT94_EdgeRush.webp": {
+    "sha256": "810d66f702e561adb17e1a0ee6f16c677b069feae867aebc4ec8b171d8d94623",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT95_AutumnWrack.webp": {
+    "sha256": "38b26c84a9c64c350d1e11579ad507f543d6cc3aaf19741fe0d06d557e55cffe",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT96_BlackAlder.webp": {
+    "sha256": "37cf2da070d7c657e39bd650a478aaab52f2bc4a833a5579856816f4559010f9",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT97_KneeCypress.webp": {
+    "sha256": "88b5ca13a8c7bd399920126fb3464639a3fe234fc366917303a6e3ec35f9c5bf",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT98_SunOlive.webp": {
+    "sha256": "84b48b3ab383045057b86af32b830a8250001efdccad8c7bc55e9d3ab7ab2165",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/AT99_MossWard.webp": {
+    "sha256": "afb1e5904508bfed4dd71cfcc19234d1f80a8fc56824405808864bb7f86502c7",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FG01_BellwakeHoist.webp": {
+    "sha256": "5c1c4b788f9ffd60d233a9519b4c36e7888212a5a868c9a54cdfceb1f390bb49",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FG02_BellwakeCapstan.webp": {
+    "sha256": "f0b725064feee050d07c85b9faf346508003495a9a46d124ffc98a15ceb8a040",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FG02_DoubleMooringBitts.webp": {
+    "sha256": "6f7a7e258dd9614fbf1bd99e53db33ec9b8235e27c1c241f0262994828013837",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FG03_CoopersTub.webp": {
+    "sha256": "9d600047c4f5c7daed4a18e1aac1b1d3e85bd74418ebfad95cd0fa68930298b6",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FG03_QuartermastersCask.webp": {
+    "sha256": "e5d5eb56006d872c1802f8b5613c9a045e43cbc2a4c2c7f34353108d56dd76ba",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL001.webp": {
+    "sha256": "0967981b9c05542613613c408fe33f777852ae590f33f2fa2f763891b8edfada",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL002.webp": {
+    "sha256": "292f0808f357e905e543447cda02ede323fdc935b584f06e8ce02b5a519d8882",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL003.webp": {
+    "sha256": "729ec68c8133d8e04c9e70079c1598c35f9942716969a83a280e70c6dbe707a7",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL004.webp": {
+    "sha256": "ae4eb61ae97f696e9ed85ac331d6c20a180396b54048dbdb750e8a948a20edff",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL005.webp": {
+    "sha256": "564c65c1f9a71b2de142321d16d3eae18972d19542453bdf17f6cdba531b95f2",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL006.webp": {
+    "sha256": "bb2122e8ed93874a25c9b1cacf6cc6916d2b109d3dfc51256ac59a18903531a4",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL007.webp": {
+    "sha256": "6414fcd82049f8ee23e76482de5f4410e2079f85c066d7ac2b0099001da513a9",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL008.webp": {
+    "sha256": "dcacbf2b596491dfd27aed2ecafd6800674e77f6d890eb738d79d5b0cf333370",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL009.webp": {
+    "sha256": "0174d289e9e3d0ee32fee7f5b9845b65e796f04424d8d5817da742e2f9808d08",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL010.webp": {
+    "sha256": "a628d335c99e260d772dd7ddb00e7c995ed014af4896c2e045483abb88f2bc56",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL011.webp": {
+    "sha256": "edb8914a29dd1c8d10ac4f7e929da0a00e286d93b0afd553528b58a4170ca47b",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL012.webp": {
+    "sha256": "99da707962efb9649f097c6c488ad09c65e130a107180d0fffc9d376dbb7b173",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL013.webp": {
+    "sha256": "fb17dbc88d425af00ab91601f65a980d45ddfeb7405e3c3a0ece537b9dff70ce",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL014.webp": {
+    "sha256": "ce69e428d3ff20aa2e60c7444debaac3975090568d704ed85d3f21670a7510cd",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL015.webp": {
+    "sha256": "dc4b8671f02bb12567716a99ce7559112cf12162d535bfdcdc9df8489686ad21",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL016.webp": {
+    "sha256": "e93cf4dd616f9a6344e37fb4485a957da64c78da15334d1ce6dece51d1ea2b47",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL017.webp": {
+    "sha256": "28d7f3692035f182964edfe85bd3d599839e3feb2c241aa4abbc8c22015e9932",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL018.webp": {
+    "sha256": "03ca320b29e27c370cb54841b378345681964b7d677f6d766265450705fc5454",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL019.webp": {
+    "sha256": "1864fc164c5d598ad639858138ddb688f10f5a3b68236a776cf87c505248ac1c",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL020.webp": {
+    "sha256": "4ebc61915099f610ab28f240afa06196bbbc9533817a20384c8c92eafe02d50d",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL021.webp": {
+    "sha256": "89cd8d3806ac674c92df06baaeb8dafe5a00d6bd95cb84e743a2c2796bda8826",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL022.webp": {
+    "sha256": "b50bc49240b5ec84055f3a62b321d1f85c1846ead4ae4ca261cb83416fab9af9",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL023.webp": {
+    "sha256": "61676ebce06f2c74ca354deca94fb4339829c2619268266762b1c784df3a4e07",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL024.webp": {
+    "sha256": "277bbf64ee6bad2d339566c378a78bb252b7041e0bfa804c23bd7eec1e014ed7",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL025.webp": {
+    "sha256": "7e34778c4c02e520cecd261b659e838a40ecf8fc8fcc41376bb1eb1f0d5c8755",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL026.webp": {
+    "sha256": "19488b30db55237e6c7e66ef3f623075bdcd8ff97930d724c53daad9dddd8c97",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL027.webp": {
+    "sha256": "add960d234c3b9e9951e383690ad18bafcf6174e449bfc30fa77d96b6e7ab4a3",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL028.webp": {
+    "sha256": "9d33c309b2091dfb9fd963d4a68d4395c881177352760934e87f480196d8866f",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL029.webp": {
+    "sha256": "d12bc73246bdc0984c18489da5598421c8262c67e74b9592918ce9e87489c834",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL030.webp": {
+    "sha256": "cddd6c96b3eeb2381156b66db15a70f7b150897b7800dedc46394351d75c2b8f",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL031.webp": {
+    "sha256": "3218ffec630661afe5fee1b892715f291e29a444ff0a10471102c30c5370a5ad",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL032.webp": {
+    "sha256": "8ea1678bfef45240b54e54a76515b5bbe3d4e19e8b92c66b54f959b921f2901d",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL033.webp": {
+    "sha256": "5fbacdb99b8e3c296eb002ca8c4a3fdc3a29c293ebf5ff65fe66af3fbf107ce0",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL034.webp": {
+    "sha256": "06caae695bdad3dfbc01b3e0f4c96a5feb7e6b98412e9a0aa6cba7cccc55b1ae",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL035.webp": {
+    "sha256": "49c17cfb5948e0eac1a7e88cbd996c52c77d4aae2304884f66d30370993ca145",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL036.webp": {
+    "sha256": "ab391e031982a121f500d942ec3240ab6701e0a8a13fc45e2d3d2256e589a748",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL037.webp": {
+    "sha256": "643fbf61bf89abb557c2c6a06c89e15e7ebfa550460ec98c00083dca2bd1cd4b",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL038.webp": {
+    "sha256": "32f23b299a0e9a51cc4b6e8141ddcdc8cf3a29a5adc4b846099f3a71684779c3",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL039.webp": {
+    "sha256": "d0c053996ebc0c4084fb161e2e5ccd942477f845a86631da6fe5bf1cd43aa301",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL040.webp": {
+    "sha256": "c1bb8f0e3c88db7ffdc255dbac8e1eac3fbb75f1849216162d3651845766bb3c",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL041.webp": {
+    "sha256": "1ccc9aa45abaa18a8909a738f626b88eb44be8f6bf138082e5f0a358bb8334cc",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL042.webp": {
+    "sha256": "477deb802648fa75d89221ddfbd9ac1476c010af8be7c8b9fd82582a536e4fa9",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL043.webp": {
+    "sha256": "df9e1f6edc01514d749e0ef42c69a10c7bcd54454ac3b56f9c4d0c25c0d4c2cc",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL044.webp": {
+    "sha256": "e5d2f86ea7334f3219fec97fcf4d66ce01b41bdd64572f8b7f07a0d82541f8eb",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL045.webp": {
+    "sha256": "8ef6ac243652dfa26a5b36ac0f6cca64cc91119dcb49ac348535f405d0ad94f7",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL046.webp": {
+    "sha256": "0a7547afc15ca32fb2687374f11a0cb2bf57e6cef6d47441b0d195358e635abc",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL047.webp": {
+    "sha256": "136ecb2d0b146b13cf82fc2332cfe4412653169c65b6271f9fd9fb4ced9db625",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL048.webp": {
+    "sha256": "1d248fd2daa26ea0c1b8e8e2456df14242d80cf015ca6fa8338f61b95a4e591e",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL049.webp": {
+    "sha256": "113743d90252fc433838476d671c31edd3ee1b028f34cbf038721d4bc334faf5",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL050.webp": {
+    "sha256": "b5adce97bd063313b623ce0c3eb23e85ec2c008651a1bd4fba912491250497fb",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL051.webp": {
+    "sha256": "ad6a498f8a658a37745c47885886268509ce77c9b702d76d3beb224151832845",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL052.webp": {
+    "sha256": "36a4cecc92d7bdad704cd50a412fbca388bea6de7b1c66507e307c55cde7a0a7",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL053.webp": {
+    "sha256": "2e94d233b6376439b4db2ed525039764b4cf3a74912199189e862db232d127f5",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL054.webp": {
+    "sha256": "73c81295d11d014002a306af4fd06a5d4d3b5e5494d1d2f48fd93d828584ffc1",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL055.webp": {
+    "sha256": "a1dcdae86f47086f2ec21414a6d1bdca4ba0c29c0a801a4d9c4131d728621f33",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL056.webp": {
+    "sha256": "93341ce09f931716e2c87c046665b1c2a70b108ae69704122b7da75a056a53dd",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL057.webp": {
+    "sha256": "011697d7c188f9500eed6d6fc9e0b42006b3fbf92d1b076b7564604067554a28",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL058.webp": {
+    "sha256": "69119513e4087484c6abb12d363884018601627f319dec1c8873cf6ba1157d15",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL059.webp": {
+    "sha256": "d9b45b9f8c514965b417a571adb0f532bf9607aaabfd67a070d1c9010361edcd",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL060.webp": {
+    "sha256": "fa1271df6adc4b2418405de5f1006703578a77f303256cd235f90b156aad3033",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL061.webp": {
+    "sha256": "7ea174dacf22c8eb896a6230c8484f32e3debe986f3a89dc5f2a44f4c8e12aa8",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL062.webp": {
+    "sha256": "254eb62caf074bb5320e1cf9c59bbe9fbdfa1a66d53eb536c142b81c86efa8f6",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL063.webp": {
+    "sha256": "a456a2df730df15dcab0ee173db5ddaec0e76ad7834a7864366cba2fcb8d8d6d",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL064.webp": {
+    "sha256": "d29acb2438013806269435de8cd19e16f9c34a154742f8d0f9207ceddeb7b1eb",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL065.webp": {
+    "sha256": "5a669f5252ac6b58b9bec64e24b73694ac164ebd65a1c298712a840b4e7ae20e",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL066.webp": {
+    "sha256": "67238705172d37c3376d21343c4c11481386dd4e77eb5cd61b0a45f195ad1511",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL067.webp": {
+    "sha256": "82c7a004b48a19c635af7d33410b6e415db728e64ca220e7d55ef6be264f0fa0",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL068.webp": {
+    "sha256": "7c86837ee18529ff825cf9e084a56b08e09fc700a31a044eb99141e368dc6ca4",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL069.webp": {
+    "sha256": "15d87bfa2e8e922b81412086e24caffcae963f48e6a082684983046db6cee9e1",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL070.webp": {
+    "sha256": "66e0121cf15411ec8e43c61088bad732edec1d0f9ef2012abe75bcc01a4fa1f2",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL071.webp": {
+    "sha256": "a0add0c92663f4f27a7f7645ca578ffdaa216082cef2e69d6d3b6715007aa5bf",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL072.webp": {
+    "sha256": "bc02875b24f97eb1842ca8c6c5db9be2895b8c962213f01567d4f8c1019ecca3",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL073.webp": {
+    "sha256": "daae12d35413bc1bdcb3852b8e2375099ecaf2cf587047e12a060faba58d1430",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL074.webp": {
+    "sha256": "7c7ef655830e7b6074d5aa2153fc18dc5a389fa71962dcb0015bacf34e62a727",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL075.webp": {
+    "sha256": "37ddefcbc38b664ea4575354901b5b33238ff1942d02a31b4b113cfbe1181b0d",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL076.webp": {
+    "sha256": "ce275dad71b43415ee0968ab101a1f51e52a4d7973481a05e6abd451bf6eef4e",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL077.webp": {
+    "sha256": "2165a56c4fc29b876483e7c1edcd3d85a39d80178db95d8ddf40df4e26851baf",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL078.webp": {
+    "sha256": "14e3a454b62537cce2471bfc5ba1ffe6732e071fe526146aeb002307ed54d9a9",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL079.webp": {
+    "sha256": "cbc164847bfe73d225f8e9161ac28e9f0d8d768fb8aafa0f7890fa7828373867",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL080.webp": {
+    "sha256": "4ea4a11a6005c31ab3c7358a7ce7a109fb06da3b95b4fb4b82fb9acc3a3075c5",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL081.webp": {
+    "sha256": "2481080516c6d6398cc5535971c72757146598398a99f049c582de0ffa09f0be",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL082.webp": {
+    "sha256": "6aa93a39bdd2716c200aa72980f1db139014ea0ebc2d4700824f88cabb7ec670",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL083.webp": {
+    "sha256": "f054203df3c0a6dccc7304798262094278ed28f1fc321492299b3cfa027dc805",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL084.webp": {
+    "sha256": "401da253097d108c33d271e2b8527ee250a1250ad00bb137049abd245b77b20c",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL085.webp": {
+    "sha256": "e8dc9d7a468825259a856bdc9c8ea4a6d5e9f6fadbc91a2a7b13123c5a6999ec",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL086.webp": {
+    "sha256": "d35f9caa944cabb28aaf79a7b5a84a9e5af290ac4f7d161c7b2f493612f3d048",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL087.webp": {
+    "sha256": "189c3824e218172000b14449a20e37d843e9f832744d2bf42ebaf9e2218f9c02",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL088.webp": {
+    "sha256": "908e866186861f6cf4b535b8f673ea875e237370dddb734ff40117ba3fe7c818",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL089.webp": {
+    "sha256": "9c8d617290c6523271d2ffae133c92d7ae1308a148f881a8c568b299e4eadb84",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL090.webp": {
+    "sha256": "b955d261c4c4be62501616957171afa11e3f2dd21e54d919349596bf8e39e7e2",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL091.webp": {
+    "sha256": "7aae9e5a68e1c560a9f594795059f29ffeb1853b134a4968aeba650023a39aba",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL092.webp": {
+    "sha256": "23ec826169cc778aafd6a26629bc396286b46318257a69c6f997a071a0928a5d",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL093.webp": {
+    "sha256": "a9fd38a56838487c3873034ac7dc3f7d4f0bb65bba1ed24c5f90d19b45216ecd",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL094.webp": {
+    "sha256": "5bcf8ee77ec12858298f9c848989fd15507c61c9505ba9d5a4e0c97c4ee6ed19",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL095.webp": {
+    "sha256": "1e2a74ff1ef5fbf947cc03abbcc05f1ebff344e658be43fd3663124ed13be108",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL096.webp": {
+    "sha256": "6fd37b5bcc9aceb089a48368fb0d9d664c3de19d95e19f9373d8fdc9b5e269c0",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL097.webp": {
+    "sha256": "15d1a9b77cc826270fe00bb7bb94431b1b3fd5349ae7240c8d4303d032b8fda8",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL098.webp": {
+    "sha256": "1b49d870a4703f34daea57bb6c2656a6fc4904b54c73c246ee771efc8ddde2ba",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL099.webp": {
+    "sha256": "4849c277d5b54c0b9ce2ebfd977fb4ae1d20b4a5144658f05ba96b5ba8c8accd",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/FL100.webp": {
+    "sha256": "6a935f5b0f18d0e0f86dd74d6ee610f1244045d23d335d623b0bd9a69ec7ee3e",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/IR01_FiresideChair.webp": {
+    "sha256": "45b8e89d91ec3211332363c6e7e40a04014ff5725814f086c77a2c455c67387f",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/IR01_SundialSettee.webp": {
+    "sha256": "0b53178e2a0a4e983d191f84b26d13c2b262806384d8789ea8fc3f9a618f0e57",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/IR01_TravellersTable.webp": {
+    "sha256": "03674ee9a6e6b5ecaf538bb8104c0f8767fe9a5cecf5452584aa75cd87bd4f13",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/IR01_WayfinderRug.webp": {
+    "sha256": "34e0782479b66532d0ec851f877898ef6dc497e9bddd3de930a5cca765a679d9",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/IR02_AnsweringBell.webp": {
+    "sha256": "149c14e840c6a985e11b3554df979c1c2204ca650873d8b6201125d32017abcb",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/IR02_BellwakeFrame.webp": {
+    "sha256": "6a7e992b46c6c0973b4a3c75d34dcf3e28b88646b010a7fff80f68aeb470fe2b",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/IR02_DryMoonFont.webp": {
+    "sha256": "420dd90a9f3b6de3991d1544af07e2467b2486541d05250669b9a56167eabad6",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/IR02_HarborCanopy.webp": {
+    "sha256": "60dd272b438a6ac1370e836280771808739549fdeeaeb036b007136e10ec7a1b",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/IR02_TideEnsign.webp": {
+    "sha256": "163c6f55706e96d223eba892b16459a30aeae2d4937cf0c2c1b8c4f0e7a88b7d",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/IR02_TruthClapper.webp": {
+    "sha256": "4fca5258ab4066f6b10246446655b554bd8053a165e2bec66160955fc6a57479",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/IR11_CloudRose.webp": {
+    "sha256": "636274ad33f37f0a99a1d69fb2d2ca30d794d17bb191db306267fedd37270511",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/IR12_RestingTree.webp": {
+    "sha256": "145eeff10173099ced1919b0ba66dabbbf40f06d29e29c22761c39471f56b451",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/REF-ST-29-B-14.webp": {
+    "sha256": "ca4b758fcbb2a5f916c00fee767a73f5e28727fc1e4c8add74dbf1403d52846e",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/REF-ST-29-B-15.webp": {
+    "sha256": "b2e7484e60673d66d435a16eb79ebe3c2340fc75406fd878c3dac5bcdd1f9fd0",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/REF-ST-29-B-17.webp": {
+    "sha256": "a89277f799ad0e7e162e06050f822fdf9b65f08b8b53a00f3d4a9a19232b86ff",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/REF-ST-29-B-18.webp": {
+    "sha256": "e86b8c79741208ac84bc125a0237c0f84f92ac396d8559037190621ec45f828a",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/REF-ST-29-B-19.webp": {
+    "sha256": "66e75ec18a9a51c385d6729d9cd7bb973862d82febf0e99c2142d091d53989a0",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/REF-ST-31-C-07.webp": {
+    "sha256": "d375298fff0a19d2ff98ef1981b0fcb5569d116ea17ff3524458ad24ef99f358",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/REF-ST-31-C-08.webp": {
+    "sha256": "7287853ff7ae93c9ba0a267ad40854b2bc365238e44c9349b939a34fc63131fe",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/REF-ST-34-S-10.webp": {
+    "sha256": "0141c73fd5300ac000d20209148c164c3c601e001c154321bd520ef3ae045cdd",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/REF-ST-35-S-11.webp": {
+    "sha256": "741528ca0f7ec8e842570a0f9d33e8870ad1b66dc7c8d062254ff16c913822a3",
+    "source": "Native Blender asset render with archived production evidence"
+  },
+  "art/verified-archive/REF-ST-35-S-12.webp": {
+    "sha256": "38e9b816aa1d013b2886e6892b434e19e439fd095cb6e8e20eec6336249cd21a",
+    "source": "Native Blender asset render with archived production evidence"
   }
 }

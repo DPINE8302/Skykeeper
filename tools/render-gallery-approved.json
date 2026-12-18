@@ -1575,6 +1575,1798 @@
     "sha256": "38e9b816aa1d013b2886e6892b434e19e439fd095cb6e8e20eec6336249cd21a",
     "source": "Native Blender asset render with archived production evidence"
   },
+  "art/verified-archive/fl-000a457dec72263c5a2303d3.webp": {
+    "sha256": "2dee00a34979602cd4cf197ca47b9e57387afdacf31c8704c0e8f285d8e99996",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-0048aa1c8213033f6f898a25.webp": {
+    "sha256": "edb7c20b305b7422a51dc0705dff93a8ee3c6306a2d6dcf24be74f8d62ddbee2",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-00f8e95a696f4910e8641686.webp": {
+    "sha256": "24f00d307807a66e912f9734fcf01245c830e53280fd61ba4e4b58851d06c39b",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-01600b34a49bed57bd8ae472.webp": {
+    "sha256": "399cac0228ea2ac0bd7596b2759846dc8aaecdb6ec535e6f64ba94d6cf43c2a0",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-01ec369150b8aa22fb519d11.webp": {
+    "sha256": "c6c5c6db251ffd4160a760c1501bb79baad1579930dd9f04c1736a6d115cbceb",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-0228427a30ca196b8a942c3b.webp": {
+    "sha256": "6dc501d0f25be47cc18710b30d2b14170c25c5007f01162b6fbf9abc0474bdd5",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-034c8037df0a018caff0ce7d.webp": {
+    "sha256": "6d274a067dc1b36f43c0891ea07d7bb55e2966bf9d97a3e10f296c528257f5af",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-045cd78d08504a9902050bb9.webp": {
+    "sha256": "4027eda1d6b4ea0e6a6fcc8032269c6630ad980e856ad0631858d30282979310",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-0469d19ea1aa1d93046c4466.webp": {
+    "sha256": "4fe8cbdfdf3ea4ab83a7c1a8ab45e12983a76b4bfffd5cb775f4af63e5dacf04",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-05234696e2da5a835f4b016b.webp": {
+    "sha256": "d0167c889ca0cfe9974e33e308a40da25571113bc3a4d0baaff130c43d82c0e0",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-0579b679fccbe798f3efde1b.webp": {
+    "sha256": "44cc6f1f1285af0250859913f7186543d75a05e8b2eab5b0b554c78ae4f57774",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-06954f53b6cefe7a03b70e2b.webp": {
+    "sha256": "c4bbad0738589ce8334896a11237fb98f6bcc374d9143454f7933dd25cb35539",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-06ce76401150453b1433ab25.webp": {
+    "sha256": "d967cd86b8cf958a62c9785ad47e28fa98f2d6361fe7a68ddf17087802525e0e",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-071b5a58f24209770b937054.webp": {
+    "sha256": "5cfec9e9aebd1ec427011e466925b395ab2c6c7f107fa576c84b6b97e498f618",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-0763050e38745ca3cda25035.webp": {
+    "sha256": "454ec685c64bd655f46d88a1dc9e4767e253dc30c2b2acad141d9cbf0d205729",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-07a75d33dde08e0689ad575b.webp": {
+    "sha256": "e83bb1091426dfbeffa00263794a0a294ea5657bad02a2d0b974136e37a836cd",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-0809711953f300164f083339.webp": {
+    "sha256": "60f1b75ddeeb9200a35a66af801929bad2491194e781409f8ab7811dda05f68c",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-08420ef043dfdb9599e9307d.webp": {
+    "sha256": "b81a8072ef0460f672a17d33624a287e5d610da4cd09aa5b7525d4609aa2c756",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-0880b70413e7184b38d69c9b.webp": {
+    "sha256": "9a446587506bde350a8985fc2553d541cc030848f2819d2216253f11428cbd25",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-08af20d96b198301cd17b2f2.webp": {
+    "sha256": "325966d08ffdf643d4abdafbf4fa1cd49bedd71cfe6d9c22b93a10c5eca4c860",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-09926043aa1d148c23e5fb7b.webp": {
+    "sha256": "3265b355905bea345a24c921a1f237c48927b359663af92dc5b426179702cb32",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-0a58c2f7907277cab6bc23fa.webp": {
+    "sha256": "377eeeefa1fd708933d33849f0eecb65641ae0c441d494c2393697ffe031c571",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-0adabde0e7f5b4ef3f2befcd.webp": {
+    "sha256": "8449389e0cd962b0a8695f5f8830da3e78fb9233d82db60702c9296d32466860",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-0b340ef1a9bd0e28c95e824b.webp": {
+    "sha256": "3b563f96d23ac9c17256cf85cec97b663434a6539131354301d91adf61e0a1ad",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-0caaf2204a8a712e2e71c613.webp": {
+    "sha256": "088be85dc37eb1308d19f2ba3ef0bde0a0632ffdc19af5578d1064afba514698",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-0cd9852c0e679e475bef3c00.webp": {
+    "sha256": "3e97bd45a4affb0655f7deaddb034ac429663d1a7496197c04c782bda6f54814",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-0d0e9bdc8e5135d3842ded32.webp": {
+    "sha256": "9e5dafcf9356d27178c189eb5c7e41e0cc3d106a193b4654838430e180dc527e",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-0d7cdcbb736a03e99b4d3e35.webp": {
+    "sha256": "4ecc878961437b0bda4f065adb7eaa271e3e76e182bd5600e53cc6c4caf8d451",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-0d9590a8569fc8b44139db4d.webp": {
+    "sha256": "127393465bdff5659b378ffd2f68d53bb210942f32d67d6c5b0d2d92403dbca3",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-0d9948f7052c2dfef5273408.webp": {
+    "sha256": "e782c698fc9ec0af01bd2409a8a1496d2119ec1d9c3e8ff93c7f2d5be929057d",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-0dc4bdb5e89f2db259a7f308.webp": {
+    "sha256": "b757cc9d03ccd5d9bd1bee6f33fcfd5ab14a73c7f408b37418c6ce4b978c6d09",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-0f43985f69b8fbda805aab0d.webp": {
+    "sha256": "847a8ca93cb938c6ebef66f5fece735960c8a0672c21bd4ba69c77224e1c29c2",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-0ff621e5fac53ff599f59504.webp": {
+    "sha256": "1e74d2be1d6693bd06da50b4c46f1fd7082b983912eaf9540076d7f67b9c7fa2",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-1060a3bad5164827d8d22aad.webp": {
+    "sha256": "86a4cb2a8c6e29672fe07010affd9ded36fb70cf39615f331e2ff6b7f562c051",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-10753c0ecee46f4e4be00f6b.webp": {
+    "sha256": "988d47acfb8b9bace4545eeefe2ff364d7f9f18474544e1503bd27e9d8aa2bd8",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-1165e397638827f8d3eed705.webp": {
+    "sha256": "aa61982a77619aecafe5de5cc6e271b358873adadafdffc29898fb1a39c689c4",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-11d1d33355fe43ae12d71aac.webp": {
+    "sha256": "9dbac15956933cda204e9757a78d0801e38b84d0b406633a59090f74d976e80d",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-131c2cfda97e22275e9a6c46.webp": {
+    "sha256": "af02c3ceb6beec22771e9e7a6099311b7bd14abe8f22cd94c8a9acad4db2bb8a",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-140dcc930158ce3bb513ad96.webp": {
+    "sha256": "c909adef086ef637c50671249d67baa7d1b30edd36d1740d2bf89f3f3fc9aea4",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-1488a30b26064d52c1b42980.webp": {
+    "sha256": "c1bad6208d95876c947bdb4309a23ddfa78f656c7f99e35ce2e599b9b6a81dde",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-148bf572d42b7b7763661beb.webp": {
+    "sha256": "566ae844baaac10931eccc75f2cb27806e042fae9c75b1e130780e46587bdb50",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-157c483bf0724c44359d06aa.webp": {
+    "sha256": "04a7be6e9fe907a74f11f92c895018d3870a2d85cf9c39aed6e2b58ea70b4ed2",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-1591d28ed289afb86fbc93a3.webp": {
+    "sha256": "c2d7abd1c25126afb0e33ce02b44de614a7c8e2bd2ddaaf36d04eb8be3566eb8",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-15e3abfb5ab9cbeaaae57d93.webp": {
+    "sha256": "2b73ab8096e0044e330cd99c9695d48176f94963559df21e26b3f80018dedaea",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-15f9ad4a1277734b2c340f93.webp": {
+    "sha256": "8c1f15d7d86d6fff8d392449943b5ee1f9ec4461afedd71a711c53f596d67704",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-162f13298d039d2cd817e387.webp": {
+    "sha256": "ca9405a3cbdf483ac5109d4931a15d284cbe15e36a2dd19a222a7d9ccd411554",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-166ab61ff09aa575fa327eb8.webp": {
+    "sha256": "aa3de131cb04d6975f916b4d53c0f63c9bc10d2a11154116d8493fee7e45d54e",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-16af810e98366d084f7beb1a.webp": {
+    "sha256": "fe97acb4c219f166a08090c19ed539be4fbf57f51fc6255a52c8e719452ca9e1",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-1866475196632be9dce2b741.webp": {
+    "sha256": "1a21500e62feefb10c53fea13a1056558558f5b00858f4226f31000221af03a9",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-1884fdf6b61a608b661cb04d.webp": {
+    "sha256": "98cc987260e3db40b7999d7dc6c0a1540bc03ebfc90e7700eadc60e29d858792",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-1887f2ca916166785de53031.webp": {
+    "sha256": "b03d57a02152564e33643238d27a8da651cd6d5756f4703773d9504a336965c1",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-18fd2b279f69176dd61ab4f0.webp": {
+    "sha256": "153c135896d99446cb863bf2db2a315a4f6c46c467f99e245883dcb217065d1a",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-1946b6f5a10f419a79d662c6.webp": {
+    "sha256": "de20cdf045686ac3f98006b7dfd74cd25588294237ca0cb24b7876f1271cf02c",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-1abc537237a080bf32eca5b4.webp": {
+    "sha256": "4f1cd19d1d8ff1b5a6f3aff8dd7c9e8320e52986831452aa16ff9b57c8d265c0",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-1ad5c39d895fd751a5300ee3.webp": {
+    "sha256": "4cba39771a30eb61323e479d38dc29754ecb6fe327b4a591cb59e22ad7c92fb2",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-1b5008bc3b01bab4c3155881.webp": {
+    "sha256": "81a74eba7e134871420073c3b5161b038f43530c3ece170f538eba9c859ef960",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-1b85af58784ae7a7ea2e5694.webp": {
+    "sha256": "dd551962f00add036f23160695364e27df8e4cd5b62d9bdec21df48b7147f3eb",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-1cad63598e4d23841e003111.webp": {
+    "sha256": "4f29a0db433b387e1c6a0b6f7f612d76bfc85f34d94dca7288ae6f8791393d80",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-1d5373ecd2504bc3557d4b2a.webp": {
+    "sha256": "a1b77253feb50c340608d2957e1b9418c41be252e1a9fad7f1ae6a484ced28f1",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-1f1ecd99ee765aeb1962936e.webp": {
+    "sha256": "2172dc1d1e1f48b3cdce0a978dfeb3ef0009121e94ec07d4aa77048d4ae18b4d",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-1f39a6b717d25c84e8087e19.webp": {
+    "sha256": "6791405a742573bafe7361f0a7e039b458d41c825e2f5c3c8ad6dca8de86a6f1",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-1fdc782f49164ad4bb1a4226.webp": {
+    "sha256": "821cb520d52917dbec7b2d41aac66d3be17deefea74c727b926ad6006f7a4c17",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-214f0d79714f49446b1d4e72.webp": {
+    "sha256": "35f8d236f02bd74e3b0e660b5fd3b2f448c123a15afc31bfb1fbfb5dfe5834ac",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-2183c32fed27a30268066f25.webp": {
+    "sha256": "5fa381a3442cf6e51ae3e98b326a75b9050aea8b8e28781abd00037eb39a6fbc",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-21cc3945d3dcb841ad807874.webp": {
+    "sha256": "3a1df25283fbabd11484ad2fe89836bf9e3e00e2d8353712381fefa5bbb90471",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-228b20ab5debb2786ee224e0.webp": {
+    "sha256": "60cfd2d69751ca38c14e4043071a4f7b9f84d6e82b5ad8100b5095e5907152ec",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-2373eb4b4a210577d34ee2be.webp": {
+    "sha256": "8fad331e3c381399d30f212d19e841452f494ba7efe9ec5da1eb31a67e4830ab",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-23c3ce5f96d1f6f487c5d40b.webp": {
+    "sha256": "f85e3f3a3f61556f068195da9455b24ae4eda2cc5f0713e21cd8acb4229e2f95",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-23c9158e8ea0096fd6e07eae.webp": {
+    "sha256": "71d7d8a67e619e4288f589a5c42752db5fee6f0968b2ade1f779ce47604e1eee",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-23fa7adc8843063bb94ba8b6.webp": {
+    "sha256": "6f1c4167d5939cfbb180d23496b895d3b30c335d3a784172f3b7c164983da420",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-26bc7203d05c3596eb541ab3.webp": {
+    "sha256": "8a74db6e73f23bf8d58550fb6f7485c4f30ca9d53407a47dbd566c407b47d62f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-272380760aeb0cb506e7698a.webp": {
+    "sha256": "7ac33a485feb66bc4eb9ecf97dd7f54d664246ee1354995d236390cc23ecaa0e",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-272847e88f5b35dd9c7f6325.webp": {
+    "sha256": "2c034148ce6941a2102443d41481c6475a0853274d8d545342bff5676f0a58d4",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-28080a14b618593835b56d8d.webp": {
+    "sha256": "17d12f6889f9546e3624a1f05e8b690925ed0d257fc6b0a44e865144bafd2d0f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-284062b4012e106233f63d22.webp": {
+    "sha256": "d8aaf65434d2ed7acd80693288b270fbe683df50dbf2d91e85fe424fe88b1a85",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-289b79a684d6d797ee8cd242.webp": {
+    "sha256": "9388f7b308fe510989b1dc7138d2f1676e74e129852cda1aa2614623e29af441",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-28a361a6fc50c977a8761935.webp": {
+    "sha256": "5352bf9b2b3bee4e787eaac3b88cfd2fcd6b0aa58375a30ae6b44c2e9982b2ae",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-2a47da2ad6182d10a6c6e628.webp": {
+    "sha256": "17632b4c70096dca4ceb650ae37f323dda71cb8116d630d23b1644af633c16a8",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-2a643f3211c776fd5f6c20d7.webp": {
+    "sha256": "736b90a93b7f75ac9c4c3d7eb4f803e27a6ba21da3f28e075073efb158af6008",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-2ab0d517e860147c2b25fad9.webp": {
+    "sha256": "90e44aadefb4312bbdcf060cf26ba5e363dd17335603edcb31bf400c714674be",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-2ac288888a9c8140dcfab5c5.webp": {
+    "sha256": "f0131dc7aaa66c2e35d806b3db96e07009229240f2efa909924f23457de814dc",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-2ae5bfd22112488b033e1893.webp": {
+    "sha256": "8f6e551e7e6ab0de4a8b085e65026119d0e004014e493d58db8b585948298469",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-2b27c25672f9c100c402e76e.webp": {
+    "sha256": "a46eef1b614c273ef07a56120bcb07be12dec0f4092ea72d88e0a6482d56389a",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-2c22cc48bedcd5918ac77cf9.webp": {
+    "sha256": "8b636e04c13275fc0aedec29745729edf04767ede5aad753648bbeb8f44da57b",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-2c988334f90fab7ca39a5655.webp": {
+    "sha256": "3d896bad4c6d312eaba71e248c65dc6408c830545065727442614e8a7b0f2e56",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-2cc89dc2fe2c953f5b6ccc83.webp": {
+    "sha256": "54c5f30734da51137e1a2b76bc9494bd0eeae5bc7ca244ef0ef716f83fd5f171",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-2d63980efbf84e345592f089.webp": {
+    "sha256": "a50fb07b23abbcb776f1efcc22b223742519152aa24af168dc77448738eb03bc",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-2d724fb7534fcb52fea7fd6c.webp": {
+    "sha256": "e187554285368d282f26683faed5b0ac759c5ff6d0dbd1f765a68354a2d98bb0",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-2e02f5544d2b409ba2d3b74d.webp": {
+    "sha256": "0fd55d073a00fe4d09b5b357fa9c17921850e475c7db3e8dd126ff2087de3188",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-2e09a1783da28b950d8c978b.webp": {
+    "sha256": "8b66110debb010e3052f5a35ca92536276d74086b14e15dfa8b4def65c324c36",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-2f7f7c5ed7cf022afcae1257.webp": {
+    "sha256": "62007124c594161d9e3cf0c83af86aefeed5bdb9825ae9facd8c5923c10a5026",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-2f8191eb39a05b4a71600fbc.webp": {
+    "sha256": "0b83eb5d308bcbd4c97a7baadc013b231b6354bb8332b6652eb55d34e061196b",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-30a658b3707cb5903dde2094.webp": {
+    "sha256": "bd3917ee70af64714c84be7a39661731792d9b51cd2ae31fe5a5bebd0d551557",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-334dc11e2d54794c79386f3c.webp": {
+    "sha256": "2f11176397d58817f804e728934d0472001dbbef5074d972ceb92c778c70b59f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-33de2c7fb49ab408e9db394f.webp": {
+    "sha256": "58b545487309b90c6d6833b3cd12c120998900802f1cb87c74a30ebb7a93e97f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-3421b667d365ba7428768b3e.webp": {
+    "sha256": "14863b7aa8a9fe0cf108494aaa22e17d25e9723157c5a6ce83943f998f8489fd",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-35ded4bfea3834912e314db0.webp": {
+    "sha256": "bc4f8676090fb86427a6c6b7741e17a3855325c1c059a90aefd97038d67836e2",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-36c43b98a8137a24426a8915.webp": {
+    "sha256": "a4eb997e7e0143b058e4d9b9fcd34ef427c573236675c9489757cce0c4058abc",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-3787be373c5a448fc38416f6.webp": {
+    "sha256": "40ed60be00c3666a92fb8a63d5222d19b01fe3ecb0b0e339985204736179c58f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-379d0a87106175d6c52e482c.webp": {
+    "sha256": "8f5518cfe7a51850545441ad1f37f528db44316c7381da25324333254606c266",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-37ed2967793f64a87584cab6.webp": {
+    "sha256": "692e754d8a85159154a64b4c4a2a243a1e8bf8ba74f402c8e6984d12939d575e",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-384194ec57ad4302b7d5225b.webp": {
+    "sha256": "b113cef1ea49b7caa695fdacba0e6504412b70dd8f740faddd9d9679dc37c25c",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-38d837b382d77ce9ad5de72b.webp": {
+    "sha256": "3943da0849ea68f051304b2ade0df06f3581e07c9ca9ad62773233199a015228",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-3a2f170f92e14fe93fc39816.webp": {
+    "sha256": "202c8503ea0be88d5c7526c4e9fe4cbf1f68713c094307d0222bdabdf8c55c3a",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-3a6bcd228dcf635f7e5e1852.webp": {
+    "sha256": "4b1361f339bc1fdbcc16f4b2b42882390cb404d85de88099366fd69e3a58507a",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-3ac45b52717fd5ed316d98e4.webp": {
+    "sha256": "c6084cd78f3bb71a9be15139bc56fd943ed632be5e029fda635f64c5da67c3b3",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-3ae7a9a7e13a6b5add9b3755.webp": {
+    "sha256": "47d124ca4b6395e55a0e26732c109d01ca70c25a6532d6a38af1951a9919fb0f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-3b1f05cd1e42bd7d9dfb4903.webp": {
+    "sha256": "f85801f58af60d10e15eaa04886aeaaf76a67f5c166873ce62c660eb485cea10",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-3b3805142713f85aa2b7838e.webp": {
+    "sha256": "9ed1e287ac8fd8635c69720ce1ec639ef75d9901ccbaf28032da37d674295750",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-3b5e08b5d1ea757df5dc547b.webp": {
+    "sha256": "eaae09b5b9a690120a6ca5429dcd3a0b82e6f02e10fb99105b87571dee4b5486",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-3bfe9c38a6d5ef84bc2f3fa9.webp": {
+    "sha256": "dd2a020a5df37d91b340df7a1feb963ea46add2646d2b6f3c9551cb5d1f4aedd",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-3ce2321b23da33a0ea0a300d.webp": {
+    "sha256": "66b7e9698f8715e7da6eafbaacd15e4d047d50c31ce827a356816d5b1bd76030",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-3cf4c7bee38ec606566de85e.webp": {
+    "sha256": "5cb6f76929df9b0dd2f793ce0e3a785fbc4c552610b2917b9d77f0005e5c8dcf",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-3ddb533e96663992e813c419.webp": {
+    "sha256": "929dbcf650a9b42b6572ae8266d41a4a7d9762932db323c3133a97c8dccde414",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-3de72950285f5ae015fcce11.webp": {
+    "sha256": "811cb939f6520d933960f97b29741090353535dd9328d016ba6661554ddb0088",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-3e332716770b6b5842cc67c1.webp": {
+    "sha256": "fbf4ad95fe784024b358f483d251ced526a23f52063e055a9675019863ca17e2",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-3ead29fed0e61fa3326635d7.webp": {
+    "sha256": "e04e0700bbefea3994f7947eb1a5bfb18cb64aff69512e834d4b7607e98d38fb",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-3f5aebddfe037abf0e0d1dfb.webp": {
+    "sha256": "7ee0bc3be2e6db62fc57cf80ce283fc80cdb80b02fd40129d1ed5a5b2efe8ff8",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-3f7faf36517c502344fb0b98.webp": {
+    "sha256": "fa4e8c052eb799fa69d594ce1bc4e133bb6776ecd8a75c53d77d68b7035a401c",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-4011d21b880b0bc8289d00c5.webp": {
+    "sha256": "9bbda2e4d15e9e58a7b255e6faeb29a27eb1bdc48aeca90afa287455abea24ef",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-40a2a2a848a4bea1ec18ef43.webp": {
+    "sha256": "55b227f98a35988f80c949d0f09ba71fada32e32c3e1a3f232845660aa953b6b",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-40ac53622f9bd491f5db1c99.webp": {
+    "sha256": "d44f288f3bb0860b120018c072ce42c972d1f69469b81d61efd86511b5580e69",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-415d57c11553c2b13567775c.webp": {
+    "sha256": "ec4c4c15fbbe189261c779b798e9656b410c0c5c56e034db7efa8bf3e21e7d0a",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-419885ba521ca220c79cd8dd.webp": {
+    "sha256": "1ea49dc3b9955f8554520aee982afc7cf579b046674d0147c0d2adafb6c2e2fb",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-4226f95aee40abd37f2b5639.webp": {
+    "sha256": "d37b5c9701914a1e4b53011ac161e6e6d0df25ae5411d559d3c292de3280e5f5",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-43534c3d58baebf98a970f76.webp": {
+    "sha256": "85af6ad3731dec34ea5198bd95c428f2eb3532eea26983db5a968dd8ebb81f4a",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-436cda47abe5e5ac85b558a8.webp": {
+    "sha256": "2351f6b9f1bf22636f6a6cab9599e80cc5d1d1f7e4077101c620f93213eb2f45",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-438ddc94afa2aeab819c88e6.webp": {
+    "sha256": "0cf4dee7dfc3afe8caeaead5aada4e4643cf6f09d882d4ec80584a22da802329",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-44fff27a5fd9b98c98dc8b82.webp": {
+    "sha256": "2c63299d0415838b69144ceda4fd0b9f15c4c11ed7bab0c90b05504325ac3fb4",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-4513736e231c5e66ea4a94da.webp": {
+    "sha256": "f0b421786cea1d81261f341f919141fde0083bfeb7cc14b8388c0430308862fb",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-45cb2cf8f07353384cf677f1.webp": {
+    "sha256": "bfc7ef63bd9a3edcdf36ce15af3552633491c55400e9f6ab4d024c84bcab1f2a",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-46625bdc2d3c4abde564b8a9.webp": {
+    "sha256": "865944c7edd9a1d17fd8ee680c7c3ab4e34def2c35e3ffe7b261c7127c05735f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-47d4b3942e0b6c9140220733.webp": {
+    "sha256": "21985ce30915cf44b2e94e1f9671da2391f302831b729d17d19ce83da6148521",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-48a6046339b666a99f83149f.webp": {
+    "sha256": "3afa39c047daf10ae8dbb26dfa8a71d56e4c2753960ffc748312ee1acdf1b484",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-48bba30e051b2b34ca5d11ae.webp": {
+    "sha256": "0dc2adba1290b839d8e49fba5491a488d70c99929a431204898db721ac7bbc4a",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-48cb9ee29893248a42283ef2.webp": {
+    "sha256": "a88e1e00b5ac26cb291f4a5083a902126c673515f38404eeeaf085f5252bfed4",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-495db295bce94dfd76ebd37a.webp": {
+    "sha256": "96ecf7280100332fa182a6e4dfce3fe07c1ff036f00b3fb61263e195936c9ee8",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-4977ec2abf16d61b63faed3a.webp": {
+    "sha256": "89d1ef4bdbb0e08c0119eac8e40eed1a54c8e3eb561b569a08c7d651a5f6e4de",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-4a2250fe29006cb141e10177.webp": {
+    "sha256": "99b2fa3019af59b32ae0a287a0c8c483f6dc9ddcec9a73a8576ce514ac7f8da2",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-4a5d762cb50d1f71ff4458bf.webp": {
+    "sha256": "d04c113346b2684ce8c19170b18e4476914552675ae4d356d7942a771401b6b0",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-4a740f38c2f750237dfbabbb.webp": {
+    "sha256": "3b9d67da48723b5920c6a518c0045b9d01cbcf49b685b7f0fc060a4855b8e7a6",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-4af996a80c012c35c11237b0.webp": {
+    "sha256": "caa190daf8843e804429b7d342e73e5566f6430fab7109aa19ca53bc0ad5ea8e",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-4c40972a8b3bedab2be565e8.webp": {
+    "sha256": "8d76fb1122cf90d7d7892ef26749719faf2b45ea225ff5bddd46b8036502c49b",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-4dd4abf5f8659345fbb85530.webp": {
+    "sha256": "d23ed563d0846060516547f342fc6a0b7db8e952177b145518ab1ef1d8fcb68f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-4f4d3d4f91209d7b9f0a24a6.webp": {
+    "sha256": "288d5777c1aefc16ddf9439a1deb052dd9db126193274502cf611c4a44fdde39",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-4fd0d7355662c1d0c08efbd7.webp": {
+    "sha256": "6da8f5f98a50bbcf2a458515a0235cd4664686ac6468d3f06ebac464679d9689",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-50069b9f20cda0df4aeed7cd.webp": {
+    "sha256": "ead9eb9d4a0eee165504d727a82825743fc70ca28facf29956eaf9af694a7b9a",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-5018f1391855275b24aa74c6.webp": {
+    "sha256": "820a911c9a7a275feaea2de4c6a8c791b04d63f8ddefd1c650d9a10af9c846d3",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-50b4052fbda78c428493ff2a.webp": {
+    "sha256": "35d7c11e3f931bc67559f81f428a2949a0437fa47ce4e26a21150677661dd502",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-5194dd60c39a3659a5f873aa.webp": {
+    "sha256": "4d8af0272d32473390693413328016403ff6a290c71756ab7c57ffb8831ce5bc",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-51ffbb243f004acb5c5a1fab.webp": {
+    "sha256": "64bab8e1515c930910f9b1f969bd0dcdcaa8ecafef7cbb1fd1368b8f0c7a9c85",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-520561269f89446c9ac9c762.webp": {
+    "sha256": "7312ef6c3d7e9f0b6f389a27a33a7cf6a251c487b2b40347863b766e4fcf9dfa",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-5265507ec7b91e8b698ac192.webp": {
+    "sha256": "4601cb7679d27bfe26d0975402d909c53d30d41e38bd1f0bf1d4795794a9d862",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-528b9a5770965faaed2b3520.webp": {
+    "sha256": "96e684e6d197f65eb3055e9d7d13a152c958c93b3dd4b76802e71bc2b5aae608",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-52d66f4b9da8fd0aad052c49.webp": {
+    "sha256": "879eb487718d606a3d769642e6298dde6a89d0013bdff84ec25cd9fb388a0700",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-52ec594c4f2801be6877ecae.webp": {
+    "sha256": "ec28e34b8a9f19bccdc6350cc7d7bbb2d2b7a2350546c7d37466edf31f6d34e9",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-5331428c8a8623cff3bfae39.webp": {
+    "sha256": "fe1184873d01285f1268f229aab2123a61f1785fe779ae45281ed603dfdfa8a1",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-536b74967f7ba3bc75ccfe42.webp": {
+    "sha256": "ae2b3309a086f05f97c0c7e54a5a33fa73fda81ee4e28cfbf5130033b40adf98",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-557d24cb55a91b155e6d8baa.webp": {
+    "sha256": "84b935d7ca26b2fb5d456185406065c0b95d860ee401e02e8e50b8959b0c67f0",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-559b4747b2925659c4cab713.webp": {
+    "sha256": "2fb3a653070111fe3e706f5dd9de4948940556ef3dbdf1d2df4839b0faf2eb85",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-55a4d3a031fe5ecc470ba5f4.webp": {
+    "sha256": "8b9f0fb28140dbc888c07ea42dc66c62af7f751ff7a36fa793520ed46fbdd3bf",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-567b9b5dbe6c3791013b1760.webp": {
+    "sha256": "a682a78087b0108f4db049654dc437696bd2023c16a34d8f15986b1dcaf9e480",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-56c49f3326a51bde9592a7d6.webp": {
+    "sha256": "1c8897b27f483f833ddc4d762a0c9c54e4660ea79dee01149d97063c03d3a760",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-577e3a061c06a18c6b575fd4.webp": {
+    "sha256": "5dfcc7c1612c45ac46fc8f59b9345e01e4ee83e1e02c736d584df31bde3a3472",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-587e7ea466593e27e2201524.webp": {
+    "sha256": "f4f015af981e900107e6ffc80ae34d15f78c08569085f37355d7a92a7fe1f5c0",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-58b596d29106c6d8b48de4a3.webp": {
+    "sha256": "bce4ebca309b6eca42042255b4b2de0b418041604ccb96d2d4c963da6b16c93b",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-58fb1d389a214a0e88143fef.webp": {
+    "sha256": "f87f2a45db3567cda901dc2f9315f9a8e20c03d706ba5a981e0e24f0a28774ac",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-590495ff77f535be7e39856f.webp": {
+    "sha256": "abec5e532b91698b143d7f622e1935e2dedf2273c602f99ddea112d387944abb",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-5965a956812225d72f55222d.webp": {
+    "sha256": "3306429065263b05ec5ef3b7df2c666b2c3885aac87410dd5a5d481c13e6c978",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-5975389117c8cde555988209.webp": {
+    "sha256": "60c181608ebf62f6d4fb1837ae8bec4a2f13e2f09fd406e98235e71ec60ad100",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-5996e93553544fbffeb51d0d.webp": {
+    "sha256": "f1f740a9f1aedc8a575870b219f1c2870e8160f2d07de688a8f7884e7147d18f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-5a2d69bf3a958bf8b0e2baae.webp": {
+    "sha256": "aa98f04c1137a99a9f97622aaa04325fa6ed3ea20da69c053bd39faae5d69d05",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-5a3680059928dff8a31e893a.webp": {
+    "sha256": "6bba6b41afa5e370ac9f62ae2f8c9aa9f206cf281f1a72d9e450314fdfd251d2",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-5bf8d052a92d5d7800e61509.webp": {
+    "sha256": "0f6a5441f1ed594f5c171a9730704d8cb68a0807bfa6dfc0e29b5d8386bf9771",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-5c2f323d028eb0c57035f632.webp": {
+    "sha256": "42da9ec7ac820abc0049be13ed201d0a5027de2b8622415e9f0ae26bda118318",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-5c6939bf76896baf4e726a93.webp": {
+    "sha256": "0ae48e6f896193a690634a604d6e32358250c7d61ec7a1d0f6857a1cb18e711f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-5c910e9dd746ff424ac70ad6.webp": {
+    "sha256": "4e1e11160b50d312110b3daf47b59cc93a522e87244defb0e40c319e1d210713",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-5d3c509d02992d19a7805192.webp": {
+    "sha256": "510fd9ef58eaa38595dbf346b94a24640c3379fdf48be7a07b9237d1d95f63e2",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-5deb7b4b3484b68aae26c191.webp": {
+    "sha256": "d95fb5251c4f800f56ce56b9a21346e255fe8c3f7442d915ab5c7a2c1ae4ca6a",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-5e8071db8a7c880ab776e02b.webp": {
+    "sha256": "b05314a02d618e0ae797b02f3e3d6f0f7dda2f57ab3b872e218ac00c65e40f23",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-5f377dce66061af61538a379.webp": {
+    "sha256": "c4a93fd54de0a807f7580c8735570a3b61a036d1a51f68200f4dd8cf289cc42d",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-5fa7c19de82bf54b78231d22.webp": {
+    "sha256": "43a179595946ffcbc73cd7c93ea2f71689238c285a4695735e3a2e3d918c8136",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-604106b447686dd4a9be6488.webp": {
+    "sha256": "2aa74d4ed43e4e6ac1233fa875eef8c40fe1a8bbd0de5ff89cefbb75a8c6c681",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-6067c954b799d811d708781e.webp": {
+    "sha256": "23239adbe54a22ce767e83295ce581c6de6cb8ad1225a91e402f6740360ab273",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-60774c533f4197ebbea98977.webp": {
+    "sha256": "f98840aa4495da9ce2bf6aabca454f94d3af7aca242b4fef28f67d8f798acfd0",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-609333d53847cdf81da7e643.webp": {
+    "sha256": "0769a91146f4007365a3e7b92159983eaa11af94cbfafeb770ecd8d8a5574587",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-617540b0ec84096a08a03478.webp": {
+    "sha256": "d8e800f14cf03d2a3c2a026cd0bc8c46669f6530cb8781c73c07f6435318d80c",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-61a41ba31e964e62d9a111f9.webp": {
+    "sha256": "eafd7374538a7ae751ce52cfb5d340c049a432527b50ebb5864c86f6cfb035b6",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-62420b8610af9e24da0ba74d.webp": {
+    "sha256": "5d1e36897db677ce6569dce3b6c332f081f52c5f337a1c130e3c797476aa4e23",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-629b5ba8a43a57bdd4b15ac2.webp": {
+    "sha256": "151e02692fbc6d9717205c4632412d4023e79a75f1e6267bcf7a3cc2ee80139e",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-62be9d9770ec514a18e6f64c.webp": {
+    "sha256": "29814554979ca38da165192f2c3a1a58565a9628e8e9f02a896f9904dd12d760",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-6397329a3978602ce0cbe460.webp": {
+    "sha256": "da733bb87be4b87564639d47881d9a57cbe6b49c4782417a52e69a80a4402fb9",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-6407860f1734252f295a79de.webp": {
+    "sha256": "66bd6d106e4e8fb76c046df15e6e2772cb5addc7f91809d0e72ca968a595b792",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-64429e2fc5c70a4cbe0e9586.webp": {
+    "sha256": "83b492e7bff6afc86515bef5bc1b650058d9f88163953115c88aecd185aa13df",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-64998c984471763964c7a354.webp": {
+    "sha256": "7fa129588b9e748e95677e16fa30cac28a34c6838de872fd04291275b5064bb6",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-652c452b7f658204e28fcfde.webp": {
+    "sha256": "40fa650f4c4a17b7c44499e1b5ef788a9da0eaa966894131a5a5c84d09aa1a7d",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-6548575a86351c5d16581366.webp": {
+    "sha256": "8527c5845375ba7ce12a8f48a0162a475909095bb407020ca18db8755b7b22b5",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-69802fb968b126729d54eca1.webp": {
+    "sha256": "7a93cffbd44719b8969a9de7f4f3db891df015b460f740791595c54ab206cf35",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-6a7001f0807ab0cffcd38e05.webp": {
+    "sha256": "ce6eb033b974b15057337d3849966b14362076f9b277575e33f57af9401b3d6a",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-6a7b09a097d5318314746f12.webp": {
+    "sha256": "e1c07376c454b6d14391d5a81cc400a327d193238c6f4af0842e91589a13f067",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-6c5cfabd07e3ad92d23629a7.webp": {
+    "sha256": "aebb6d8cf03855cd55c62ed124ab347b93340a8b1250b4d32762cb36265e1fc9",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-6dbb7e168105d5a80d5400fd.webp": {
+    "sha256": "46f68f82bc0fefa92b0c5a2d0c4198794e0a84df266abf1637b93c81c42fc3a9",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-6de7a069be43223c8a47e2f3.webp": {
+    "sha256": "4c88037b197749438ea89e34311b4a45217e4c270dbb8166fa88d84fcf3b95ef",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-6e72f0c38b84f596b0cbb2f3.webp": {
+    "sha256": "2765773d135109d74b108b4b44f7c8532113e2d8a84873242d66f7596e4b7810",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-6efa15c30109b3d20c29deac.webp": {
+    "sha256": "9fb6ca992ab972cd8b4ea2a4c3bfe1d8cdc9edcfd602ab47f141ccf0ba0011a5",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-6f6f86a3bacbf6b879876f38.webp": {
+    "sha256": "4137e5cdb7ceb29dbfa2f37f54821577cc1024465dff9faad239592a24f064ac",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-71874b0768903f67114baed0.webp": {
+    "sha256": "b909422c903fd81bdc3fd064dee096e81adc98d8e31c554d77ed6829826eae63",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-71d9ae0339b9aadda50b6fff.webp": {
+    "sha256": "e5caac0ee620f336b71d3709a10e29d5950661ea990375da2788a0015d462328",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-71de14cc0c0823a4bd8bc3cc.webp": {
+    "sha256": "1dd256ec7ba43a48148891985f0e743e2a3e3c7fa40244c53695a7eb835648f7",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-71f4277bc6c20d340817b6f8.webp": {
+    "sha256": "c8a2b094bcf6a29ab8607f2c9e23cfc2358a36a16c29d982173e98169770f54e",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-72e0351fe0b3bb0d28f21e83.webp": {
+    "sha256": "8b3ab2fd2148b4d72c859fd5947a354601f1a2e58271bacff00e09601b373374",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-743ae251705a36a93d176c11.webp": {
+    "sha256": "49e1ead02ce355fb0714b4948d1407d10da9d77daea5831e0940ea1e4bd8dbf0",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-743b1b75f084b0fa70130cfa.webp": {
+    "sha256": "f257bb0e65007295a0e9630ae7d63059d1b43192c03b64c40e7c2e488e961c65",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-745bad3766ed48c68bb7964b.webp": {
+    "sha256": "136705f9daacc34aa23a55cca841e81cfd6c246710f5c651178305c7bbb005cf",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-755d875e1fc7725a3f65790c.webp": {
+    "sha256": "9a8077af2769bfe92ee4b819ef0ca14bb7ce69654ac630cc0df69508e1196b2e",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-7616d9470dbfa85968c80479.webp": {
+    "sha256": "e798fab2fada0c1b59803186ceb66fb20fe0895bf90edf9ac4c9fa527313122b",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-772998825a6d86e39afbe349.webp": {
+    "sha256": "be96a79ada41eff6310e0ee9c53b8db848051dcca5ebee1bab06d59157d29f3d",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-779d2787247fae729d4564e1.webp": {
+    "sha256": "bc7781d2c3818cc37cebab864d0b89f1f85411e54bad6be2a57655d8dac43b13",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-77a5e291fa0115905b54820f.webp": {
+    "sha256": "7ab859bb5d16a7430884cc94ab62d864ef0cd689bd829b6b666478b4edaf1ae9",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-77c5d28c834b46ee0ad2c315.webp": {
+    "sha256": "3b0398987f27b17e2dcfa8b4b1b9b3e2d14ca9744ce5d8fcb80928a27e104d74",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-7a32abf7bd6930c309923936.webp": {
+    "sha256": "faa1ad248eacd389c07858bb2eca562ed4728dfc195b8eec10a69880fe4cc1e6",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-7a4f023df7e27cfdf1d67edc.webp": {
+    "sha256": "10e42c7fd237eb12fa4b5dd57b6dcef33bc94b59277bb5d3c0428971c05811a7",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-7b2833629cfe79dd5aeca05b.webp": {
+    "sha256": "32c57c130b2ec4cdbd66a48af226a8ea476cd3a37d7bb3d5623b99f8f829b1b4",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-7d525e880ebc2185bb90c11a.webp": {
+    "sha256": "3903e987ecf10f739de9d09f864fdb545e7c071081757585a1c263bb994485be",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-7d670fccc9fe24a4f1cff656.webp": {
+    "sha256": "9150b21aa6b88283e16ac2d17ad9f76a8e2d96caa6675453ce6d40bf240be25f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-7e04599fbe058e3e0d4540d3.webp": {
+    "sha256": "c3d0a671ef46b416e82329ff8393ce0f430310e38652f939caaa6119368c302d",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-7e7791eff2c2a484d730eb85.webp": {
+    "sha256": "1049db0e5edba71c4e116cfcf703083a83d9f66f6dfed461ce9e2906d4f5ffd1",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-7f2cb83a8105f460e5051393.webp": {
+    "sha256": "ff0d4282800f9ab30b6f107c02166dd78350fe60afa711094dde253398d11414",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-8011ece683c78ce181b17444.webp": {
+    "sha256": "910975b6b335f2f8ef6a1b273eb3f5f01a0d8c7da3c0588d71454cfb56850f7f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-80a923d16218752bd7177330.webp": {
+    "sha256": "b54b03b68bc46d27bae81c347d7541750a28a40ad2642f009fb1a42e405b5a9f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-815c3275612d3f6fcd009fe0.webp": {
+    "sha256": "4811a29ed75c9e0d2b59b95be996cbd93d0b6670a6e58282030918095516614e",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-8185f59e92cc14b4498e2077.webp": {
+    "sha256": "179920503dcd0340f1a9ab21411d20a36fd4fd6f41e3654bd37dfa1d61c0435d",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-82950e264275e24768211636.webp": {
+    "sha256": "f85f41de772aa47707b1b350db5177d9bd55eb19ad3250eee629e7f71beb9442",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-82ea503c33e61cc4b4f8dbfc.webp": {
+    "sha256": "3f09eb75d5767a4028dd8caadcfc6eb0d7818aed1acbad8af2ca48d601679317",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-831125af360ddcff90c8ec1b.webp": {
+    "sha256": "81d15ccbb7a0b366bb5a5ec0ee3ab56f34d0538c432027362c80d840bb87a253",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-838111982ae27c72e1825147.webp": {
+    "sha256": "e36f991af8006bec934f3d451c5b713305acd73469bef053ca9d1a3b893f91f0",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-83b16918c7061345a4da5239.webp": {
+    "sha256": "f2677f8b56b1c71bd3c51576a0920d1168f033c4ae370d3b72f91fd3ccf11f6f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-83fae7df8931f433ad3dd2fe.webp": {
+    "sha256": "2aeadd66bc99e296a13535fb59834dca31d08d1c83a0ba35fe2c3f9712a51900",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-84231118860e6a547e66f420.webp": {
+    "sha256": "35daa1891eae6b8310f9eb7e5c9a1da1ba01815c9ca94c9b4a4c42002abfbe2e",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-84521292a6fe6c073c8c7770.webp": {
+    "sha256": "1ffb2dcae9ca9a2e0351cd6087a605805f2d668925c124f043eae0da673380b2",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-846b72dfc9842056d209232c.webp": {
+    "sha256": "b57a34eb3efea65d06f4b7f3a5c9d894b5baf795d5c8ffafe27eae5cbd85bf53",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-84b45ba382d9ab04d8a7eaf0.webp": {
+    "sha256": "31d8376ff35bbe138adda16b07719c1345dca0cfd7843fc7e494199588037e10",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-84f501228aeaf1baa1db1b76.webp": {
+    "sha256": "9a2c59d82a2a8dd0765110c91469a65ca44514429a875374ae16355a77302d26",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-84f5bb78046af7b6971377b6.webp": {
+    "sha256": "25a984c0a51b44ffaff50fa62f8be8acd279c06d5c43d038811684c89eaf7b9f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-86693c9449636b1e295d52dd.webp": {
+    "sha256": "a0551e7062c83b64a5de6ea9cda5c4dc8def1ffc032ec23ad4a354b6c7eb9cf4",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-87204cb8e25f9e250c74235a.webp": {
+    "sha256": "dbcaf56934aabbd8386cdfd2e9b7322cfe30da0978c3d44037bdeda56bd1f127",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-8814f8601840703e31d21135.webp": {
+    "sha256": "89d9f59bbc84fe961e3f95376848d439d45c912c62570c382227d26f12f536f2",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-8824cbccf79fbf3a90b0b425.webp": {
+    "sha256": "2faf8f3b3b25cb62294acfadcfd40ca7a8ae3ad26d9688deea9b3ef1b54444c1",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-88253c679471b8cc398b1949.webp": {
+    "sha256": "bd6121b0d51b0cf9c3f7e1e3ce402d024b61e339e9425d4f5f5118e803aa08bc",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-8841b1b92c3652bde622226f.webp": {
+    "sha256": "a93aa478d5c30eb1794155edce01f7072c282aad00ba94ed50c87d366d3e31d0",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-8859af8b38f5770eb574ab06.webp": {
+    "sha256": "f76cdabf10f4ae9178f3202ab764d81d9f79c21a6ef9cf29245b2a50cc9b9e5f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-8890e4f71a896aa5afab5f6f.webp": {
+    "sha256": "1d662a80d73f9e45e4d178e78c2185d191bd7b28ea700f96072f8ec4b90f5c95",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-88c0a04525ebc224c501f580.webp": {
+    "sha256": "cef78cb32038c85d8a2f04a9cdcd9af1c0073322a277f4f3a32de40b5e2c3abe",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-893b2b543f0e0c3aa0047e76.webp": {
+    "sha256": "01a1a2f5fab997c00fd91591e173b894b9d68cc8e86e1fd103793b66fe9171f7",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-89d9c6ebb0d3920e78d44f82.webp": {
+    "sha256": "44e34103e4c996da9e192907cae63b26fc93ed585fc8d32be4e03dbcf9da5d2b",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-89db3fd61c20af30352f402e.webp": {
+    "sha256": "488c84b7ef8239b3f4b93111a6f15c17a6c4480d4ef236b8a217780a87b2dd6f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-8a9587575bc5c7cd7e9aaed0.webp": {
+    "sha256": "9c421f6bcb8fd608af7ba94a366cc07f51533f15b244e1b9669c695aa19ede14",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-8ab6254790244df87c0fc35d.webp": {
+    "sha256": "b6cbce57f2260f2958fdba0081987e689801eae0d94c4805685fd6bb1c93df3c",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-8af2b8aba17ba510aa718a3b.webp": {
+    "sha256": "c96c7a8d3fc6171747bcc9066846a0392084196952a9e9f38fd3b2b8ddc1993a",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-8b2c6c737c8f057b9d8cae16.webp": {
+    "sha256": "dd67388848e63e7c20f8820dd924bc5d36104b8a242d4677b913d7686ef690e9",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-8c1abc402b9631f685626bd3.webp": {
+    "sha256": "dc36f4ea85cf6c7833d0972d4d93544dd443b28fbfa906b4c8a4c022b6dabcd2",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-8c8eeb1176e90713fae00520.webp": {
+    "sha256": "5c88f51954059a05f74cf4a9022e964b34840ee8847909ecf947f6a9bc91bd7e",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-8cf0284551af30d1d9bd9ba0.webp": {
+    "sha256": "a4ac1b3b6fcdc513fa3371886b6116bdf99ba055e97b0c2025a004cbfd03c305",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-8d33306707b7e24298cc2ac7.webp": {
+    "sha256": "7e172d196bef9d928f75391ed035cdda0219cd13990729d10b05c5aa26de20e3",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-8d95b500182fcc1e5be64e41.webp": {
+    "sha256": "91f71dd131e44bfc5c6ee65d8e006774724b02a54d0b1e7314d35df64eddd4b0",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-8dfa28ad956eee7b25002777.webp": {
+    "sha256": "208daff2f37dc78dbf386f7647eeec4265e5ffe23fd859a27789af3782570918",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-8e13a4e62748476975c0d27b.webp": {
+    "sha256": "0f68ed6cbb26bcc4ce491f41404dfbcb4af54c90b42135cd363e98f2b46a5d1d",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-8ec9c5df768d47448a2abea3.webp": {
+    "sha256": "98fd2f6155fdd684e97fe54d3e2fb8b0733df16c34e48eff1c544fca00f9241e",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-8f9b12ab2765756ef278580e.webp": {
+    "sha256": "391f6d8e202a0aeaf23a63f3cc71095c9a4901a9c0755b7bf27913cb0e3f9d2b",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-8ffc7e87bce3af24e955eea4.webp": {
+    "sha256": "6a0afb81f220dd91841b730acd134d492c2cc8f72d78d8bb1c3015180c0a4aab",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-908c52290f2391a64903de93.webp": {
+    "sha256": "40fae089f83b9c3f3a91212964f27579519246626fc11a661e3b4b2cdb36e6ff",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-91872f6e9b31c9b05cea9ef6.webp": {
+    "sha256": "76643f419fedff72fcfd4db5b659fdb2b7d2c85f6cd653f9ea93020f52a547b2",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-919476829253534d2b01a252.webp": {
+    "sha256": "d3474ee34a043bee1611ba13b1851858d85f83d536a067eefa87e640897833a5",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-9242f3463a8cd607d0f803b7.webp": {
+    "sha256": "4af9a07d69f82d4bbda9a97abba16ad3b80f6e719e790387cd50fb5251fb5b22",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-93788ecab2afc024340781a8.webp": {
+    "sha256": "b437c562f56573429aea02650b649d83fb89a0fedff88954e38633e40f06ae61",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-945cbe0b307db5fc4a7d271d.webp": {
+    "sha256": "2570a8521ca61f10fc21a3e9db700d6da68c6c313725533441f742db05c06dd4",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-9505e2f0ed959ce51b8e6e06.webp": {
+    "sha256": "92f472605c5e8593c4a064538bde1bf45ff95bbe4d19180694d2dc518ca06f93",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-960024d1e81fc88d5abe0433.webp": {
+    "sha256": "ad54f48f3b45c0a2d0dd6a0ac440bd7e9bf8480f12387893047f81b855ac4210",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-962f7f83d8cba9b11d7e0797.webp": {
+    "sha256": "6d19153294a7fd9613eceeb645ebb3f7dffc80bd829dc3302a788a21202a249f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-96bf5bece2425f3b8004c9e6.webp": {
+    "sha256": "673608cc2adb132435f5fb27b9c65969ed4eada826d0e0bdfd0a432090c6b8ea",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-97397060f41f7507ba0cc4ca.webp": {
+    "sha256": "83e9d70c539a0e30887c5033e6416a86188d8b3ba54b7557e3b041077997bbe4",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-97f37b216b5adc4558a005a4.webp": {
+    "sha256": "46b1f05400fab62ad4ece9137cfa0b45b1eb60ed8dee0032389af8960297bea4",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-981e61d773469d81166b8074.webp": {
+    "sha256": "0e360b3155a754e39fa6d7fbb4444bd9500012710586c8030a25313660d4e639",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-98bfe24a09bb4d6d886b40e6.webp": {
+    "sha256": "0371adc0e1d70fdb01793b3ecb0eab3a5a0cdb8eff6a5187035f0af4097578bb",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-98d59a605b44b8e49af4806d.webp": {
+    "sha256": "ee1225c64522c26c8d02233908399812a3af69c2239908aa157c3875a2b85c29",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-9a7eb236b932a29b0e14f463.webp": {
+    "sha256": "a025749b68a8986316f1a1faaa3b1be8355980dcadf1703c7e9e8e013cf515f3",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-9ae3d9fd384b35dc641c1583.webp": {
+    "sha256": "7d18378f19f082834c9052975ca7340b5e9b4cd2a21663c5b3307be281b952ca",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-9b9ecb551f4a6f2e8f67caea.webp": {
+    "sha256": "1a48f41d1a6c3711f71ed66f79165075888fcb03bb0230e809f0e279c75139a4",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-9bb223e9e1423f82adcb3ba6.webp": {
+    "sha256": "e78fe251a67d24ae3d9127f41da7db131be9dffd8a738612a20f6316969fa406",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-9ca97ee75760d6038c49a0d6.webp": {
+    "sha256": "679e6bcbe0817db05c426ea390873f298da17585b08f79d88dad2039566120c3",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-9cd349c06833bfd676600ab2.webp": {
+    "sha256": "421a9d549cbe06e5946d4561354e1d93fde544dd3fd6cf560732c6bcafed0242",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-9cfe7b08de87baf77cde89f3.webp": {
+    "sha256": "52fede665aed22da16ee7a14d8192d6056f8b26893273e9e4908f343295310d4",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-9d39eb12d10a1058a8e95349.webp": {
+    "sha256": "fb066b1e9f03c8e63265b670435bfe6217bbf65e6c12ce55299137e8508e035f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-9d498d25d210380b874f737b.webp": {
+    "sha256": "4021bf0058d9a45d978c885afd69cdde2f3eb21562d7be681e63c8b164163aa3",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-9e01a0b0f14fc08058dedca8.webp": {
+    "sha256": "aa983424f2758ba1ca1036da57e073a4105bdf8115eab55b40d88db9d2c47ee7",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-9e04c1ab2a73d2bf9f590cfd.webp": {
+    "sha256": "28820f0a924f3ea55f743bb8e2abb71b1788f22018a97efec588aa79f63f022a",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-9e2574a818298175c186e4e6.webp": {
+    "sha256": "ac2daa3c4a7861f116c5983917754891cc6ad7f336839b47df55fbcb26f268fe",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-9e3196266b8dbf4e0cff9ab6.webp": {
+    "sha256": "ccd7ce91cd9b5701a091e940c641b8ee3d89e0599ab88c5a0ad75c729244b696",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-9e9db656a62574b2bdfed524.webp": {
+    "sha256": "86de0836dc5c42e90b1a9c6176ebde0adab4881b288cbc26d7836a21fecca6c4",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-a1179eb48a74bf6f875037b7.webp": {
+    "sha256": "317d7cfec582f13106eface723ad95fa9d82fcd6ab36da0101583592bfeb7bc1",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-a224798c61efbe87fb98f7f3.webp": {
+    "sha256": "0f010edc803a6c82c6cfe65afd6f7255b9311b3627b796a399b9b0474334502b",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-a22ca22259b9717fee30f13f.webp": {
+    "sha256": "21ce4799efe891efc499004731a6f0df8ee0d3d5a99ccd6096e81b21be5d09fb",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-a3f3dcf418cc5ab5e07b589c.webp": {
+    "sha256": "ec169d7288da97595a16e06e28e50ab26e4f0131ce99e5c4efeebf7e36eadacf",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-a7254cf191f7f8063f0c00a1.webp": {
+    "sha256": "57a1494e044d9bb0bd78acc2e25ed7981fcb97420c89fde23f86f9993c715c93",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-a8d891474fefa19f62aad721.webp": {
+    "sha256": "e8571a96080d1829197e5c33581ee9dc3afad507435b3437b40bb4c1eea70b23",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-a96aaede26a191d5f2eeda15.webp": {
+    "sha256": "8f151373418f9748401b41d31035e7d105f0a825b44320781a1854501470c3bd",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-a9ed41cd0b82265a928a9968.webp": {
+    "sha256": "d7616cddd58b2cc2a22df33c3813ff35ad08512bf6709d38dbd6d73e21c28da3",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-aa140c6e0f97458cb169aaa0.webp": {
+    "sha256": "8ba817ddae1516ab9ee9e3382fe868ba46be1fe8a8f07fb2ae2ae758ca9d3d80",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-aa28a2c6469f3ce8259e61f2.webp": {
+    "sha256": "4e4a5f7b0145a4fcd02143c3197f9b29ddc3130aa15a7eafb328a43e51d6217b",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-aa914ee0e3896b36ac2f9d0a.webp": {
+    "sha256": "cf703fa927ac127934ad02b851c7396194ef7cbddcc73bdb23ecc0eb8a43904f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-ab5395d81a57d0bf8e2b1766.webp": {
+    "sha256": "074b62f08dbaf5a8a894a50653ae26a8f543df1dd351dec4f7c570ef2f9130df",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-ab53e32afc372662064aad4f.webp": {
+    "sha256": "b9300547cf543dfb12caefaf4bad6abdb76655f3fcc4cf5fd6cbb57e90fb7833",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-aba1c9dc79926ecc75298324.webp": {
+    "sha256": "b50583b3b8d3efca2b92410f8a65532457ff5d454e300efe4c07e06e43d491d0",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-acca7848c5c97673154a5077.webp": {
+    "sha256": "a1da591606df1e7dd9b82cbda18c28f1eda428064befc90ff187210672cdb101",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-ad5d180381d98806e258d000.webp": {
+    "sha256": "e4a6ef7b17a0f82661162389e8641ca92bc5987e4dd3f835c123245bbefcc754",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-adc29156757a877e1b65636e.webp": {
+    "sha256": "b479287240976d989c296b962ab8b06fdbbbcf4745ba960f83369a0a80699146",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-ae2a7601cae635dd96a499bb.webp": {
+    "sha256": "149e19b8286a102420b33174fc01808ebb64817e310d07ef9bfdf1195f00c47d",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-af905112b67478f0cf60f1a5.webp": {
+    "sha256": "065bad1b0e01c59fbec79b2c8f1102285914cf913d33a7be0f854a700e980634",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-afa98957a5aaea152de64d14.webp": {
+    "sha256": "f708d70d0071297cd5f264bdceae10924a853aa78a850c64d187f9c15c450037",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-b14cd7fc4cf76c5d33685cf9.webp": {
+    "sha256": "1e678465d93abe59a75eff7fc82d563648f604988858a16349bfe6e6c957e57c",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-b1989cee1fe7778ac9aa0053.webp": {
+    "sha256": "a33c2e11ebdb3e46121b6a7e60054ce145f95d1fdbb3b3b67d721983dbb74ba7",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-b251a2d18a909978b6eaf30e.webp": {
+    "sha256": "88c61d27fbd328d4e96261401c425abca71316e1cea91b90b6ed71e2347f9894",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-b2c54aa22caf6b2193c3940d.webp": {
+    "sha256": "5c9c0de1eceb5a2e55fcb6e3d3e5ac8163c1a8bf9204d27c5725c0937f61e8de",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-b2f073047d18571ec85dbf14.webp": {
+    "sha256": "cc0cbff745d1c508ad6761827c7098429228869166f01eb53b0edab162f60dc0",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-b308bf383e9c9fcc059577ac.webp": {
+    "sha256": "f68eb29e3caef3ec9666f0ffe6893f513f8fd399a64063e0c34b71812f7f83d0",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-b5974db57843b5881d592eef.webp": {
+    "sha256": "454339a7cfcd77cfb4275979531e3d350d494767d3a315edacf6f063bfc483dc",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-b65b85a0cbbea1c42126942d.webp": {
+    "sha256": "8c238faa1330e6fa2542e98f28a69719f95d0985e061ddf7f05920a4beb38bc4",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-b7fdb2be0bafc2da6b151d14.webp": {
+    "sha256": "5b081da30b32a7b2fff28acfac0ea07ffc72d4e2669a6116705242aa3b03c850",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-b82c0ac14506cad9a88e3721.webp": {
+    "sha256": "df97c580087c66eeebbc2a974a2be6d98b5941cdc0e401a6ea3386e52dc60a9f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-b8eb3f38a820e935d5db2d87.webp": {
+    "sha256": "1120e50a787608c363fbb3d4b19cdcb317082aa0d40d38b64b29815e11b425d3",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-ba1943dc4b82446e31cbf74a.webp": {
+    "sha256": "c379630e129e3260770b6db6f8e785dd167bc0a5ef085141150b836a8bd9bdab",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-bad0820ec09a5f7a1a41ca2b.webp": {
+    "sha256": "14db65b3bb80653f95e1a965447209ecf5bee16de5da94cbf06ec10f83bc5ea7",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-bc9813150f233d06738b735b.webp": {
+    "sha256": "407b13377d759adda6ad57fb53dbfed8a779877b2da1ce287cfb812bf89340b3",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-bcce5025ff63a6de4d9e6db4.webp": {
+    "sha256": "cf445425f992a04f33d44b8553b9b9a47d04e4e0ca26fe39ef0fe22b9cc25014",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-bcf38cab368356737c97bb40.webp": {
+    "sha256": "b093e4585feb616b249b73985e2b501ccb6b324286ffa8a2b235c272e7269bf3",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-bd067b039942d05249c4d3fd.webp": {
+    "sha256": "5c68c398930171bbd3459174367d27a0e8780953f4c29029e975d1f6d9aa58b6",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-bd0eb6a1335b060ad9d512f0.webp": {
+    "sha256": "8996aa64c9c1ead1de813686d2e0bb488d04021d78900a508a52b6f3b1240df4",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-bd75d185148f45f9a1b94b66.webp": {
+    "sha256": "ff1326c1df91daeadbe8d94ffbf226efea9cd8d4d9efd3fc2ec3b2d5a094e9e0",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-bdf3f255f412a958b69b97cc.webp": {
+    "sha256": "60c182e845da16815ae3c6dc9b7499cf9dcc42a784cd5e15ffc5cff198a2d21f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-be8813bd8d7fc45c76a548ca.webp": {
+    "sha256": "7e12fe02cd9fa5cffe32f785ec6a8010b442f78d1a47e63518cec348eeb3e87b",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-bed997b010bc6843acd29b13.webp": {
+    "sha256": "ad1edbe8d7e1ee51c8e284a47f308bdc3e118d9cd299c3d4e0d3da3ddfd8432f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-bef5328948f357f94b7ce5de.webp": {
+    "sha256": "019ca4f4433593a1730ac83d87ffdedb1230b59a0b3bc6d38bfd833a960e33d7",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-bffc211708321508fcf5366b.webp": {
+    "sha256": "24230b857e375216411795e6c11ecab499b241cdfe498fe4a8d6a83facc23833",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-c0680a977065f369b3779b50.webp": {
+    "sha256": "0e69f32b8f3e552ead6436d25e35eb83ef7f1dc6dbbd22be6f0d368b380e8c04",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-c1e0949f09479cc83094328b.webp": {
+    "sha256": "cd1937ed57b4b85d923fb8466688a98ff057504ff6b9bd5fabb49e65b179c334",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-c1e5d6791153d8335644844d.webp": {
+    "sha256": "732c32f2220a848a9c225d28c164098fd5b13d06f67d5abdec12579fabb6048d",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-c1f0976a14dc72c4b92109b9.webp": {
+    "sha256": "4562e563bb1b5076dc64a67b52648b1ad364dd250256e11036f0b598a258e8b5",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-c2220d06fda52ef8ea7ffe14.webp": {
+    "sha256": "a083c12c8704bf8bf7425242a056bd74c737d4c69f58fb33f4c61c9294fe0b8a",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-c2b24667e3da81ace082f620.webp": {
+    "sha256": "0d8de1bb2db6f36bb9d8914ed278a9b9c37d3ee47420248256e82f7dd57c2903",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-c32c7cf3744f622da5f9b006.webp": {
+    "sha256": "a1e2e9d1fb8c5e608c6e2b6adf38c9b6713745e84e65c62e0c44b7b6356c00a9",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-c42284add7c841a618f25edd.webp": {
+    "sha256": "2384e873fdafde31bbe6b797d776d1bb76f6d7b0cbb8978796061ef93f44b453",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-c47d2d3c5fbab45a7d01fc26.webp": {
+    "sha256": "e8ee9eaa7698784f36718af0bfaaaff92115607931b0af3561d371f9622b72f5",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-c642108df045f177bbf72048.webp": {
+    "sha256": "ff9ab840ed0fa2437e1d9687021be2b6d6cec8c44e30b54e4539d515b51989da",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-c69be3361fa3c61385bd8543.webp": {
+    "sha256": "33de1b064a3ec0ab118ea97fe05cb0f00cbb4c15224da6c00d381e84c958304a",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-c6cded7e5e5d16b213a57898.webp": {
+    "sha256": "17ea749c87e2fc36f0ad152a38d0309d4fff195304336239d6014ed9ff205f0a",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-c79a2f6689a40a810b6b2d83.webp": {
+    "sha256": "f7e60369cc29ec2da6caa8e683952458242e1496a465495fe1ae09ec1dd777db",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-c7e33be3fdf666b3cdb55cad.webp": {
+    "sha256": "06e7f23161a4376d6ad3dc16c48cf9fe4e18c3ef79e3259e0c658ed4f164cc2a",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-c7faa5c8c1fdd3190131f34a.webp": {
+    "sha256": "968e98b4ea9ecd6ff89cac5c65149fac76751876bbf39db6f1f75ca54c4d360f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-c8a4d55c153dd269da3d7938.webp": {
+    "sha256": "631c0a72a120fa04714c97e662b10ec2e9e111863efda84dc86f9bb8455cd6bc",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-cb06a9101ba8dbdf321445b5.webp": {
+    "sha256": "ca5c81c69b25850c2b49f41c5b0cb2b9ced320d2972c49f5707b2e5cd76afc65",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-cb8e92dd7508555986ef0a83.webp": {
+    "sha256": "73a34d16983e911045d28299df62c5b4fb103506ae92843013fd0b0cdfeb70bf",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-cb905434032661050810cd5d.webp": {
+    "sha256": "611df71fa23cb1581126923f3caf79047fc69f4a2ac8e42ee62915d75da885f4",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-cc045dde3af5facb304c6f23.webp": {
+    "sha256": "705d51aee738732541dfd9907788d0b4c6343a1da17260a2f77b7efa3eef59ba",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-cca543d722f57a1fb2e0efda.webp": {
+    "sha256": "76aa3ee17759e764978cc8fc148b0fdc2e235bcfc8881480a5b9d977ac739499",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-ccc7b8629e2bcc4e4bb9930f.webp": {
+    "sha256": "62d1530a8f432d8ee076d118d8a3bbbf1eeaffb331e7b8af4910bdadbb677cc6",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-cdbc0288f63f8328b4622720.webp": {
+    "sha256": "77f2ca144c7c2bc07c637c6e264ddbcbaf553d4991f5bb507e43101d40eb4444",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-cde790fc4aebbdabefcb9444.webp": {
+    "sha256": "53055b75905c15c6f7443e05200f4ba9c08a2fc8812abd02c879369edaaff582",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-cf084ecf48eeb49a130d7dae.webp": {
+    "sha256": "e26d88ba9efb4b519077cd46bf06099775af4c28310f78ed62120febc61ce3c4",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-cfad2ce5358c29bbb2b54796.webp": {
+    "sha256": "593df4e06a25729d79f64402df548dc4ccd44c0207f307429d17e360648197b1",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-d016c7cb8efbea94b7cfce51.webp": {
+    "sha256": "0329f1f52b86410c75029c405c335105c52ff4679fec71167b2407bac3a4fd6e",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-d0e79de6514d06251b56ebe6.webp": {
+    "sha256": "7729e9ae10546bbe87f7865319d3921ba42530f9fda9d16c7732e94bdfbeaa0e",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-d18fdbf145701599ced4dff6.webp": {
+    "sha256": "d2539978fea784793cbfbf2aab38caaca4838ce4d4ba37536e4ebb5b3ab09081",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-d1c523a9f7d4032e6b7df2e0.webp": {
+    "sha256": "56ee633fd2f7ae7ab10acecb43730360e0e455bee4df6a1cf030afa333e331c3",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-d3947db3cfd89dea49f48139.webp": {
+    "sha256": "e65dd8401595987e88d5b96ec9458233726d46ddc7044cf757a520b84be9d13a",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-d397dba79568b0d833f5d0e3.webp": {
+    "sha256": "360c691d2498fc10775ba630f1b3c70da52347cdd1fe652f924425d944ee2406",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-d545aa48c67f1f990c411352.webp": {
+    "sha256": "e9929728283f582225631a11afa65967e9c6ed83fd5f21ae57defd46f8899549",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-d61c8e87d7d5964576c41477.webp": {
+    "sha256": "a4e6108ebc508bc1d1a9b2dfc4c60acb45d97e45259c0ad4a56a357a048b38bb",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-d64820b14ca377bf1568f079.webp": {
+    "sha256": "79bc0adede791fec2d1f2a226a27286b5a16f4164d636c501a2e9673e0e93db9",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-d759ba7ea6c88e63a2098aea.webp": {
+    "sha256": "ae6e01c5fb16088ecaca7a2978db29817912d2e4b3603bea77c1fe4b70a80968",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-d773abbf4be9121b3b3ea0cd.webp": {
+    "sha256": "b888703cedc3fec3ed90fe9f69be749bf8d8d4deac49296842783cbd5125ee20",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-d79ff73a7fd09c10ace31583.webp": {
+    "sha256": "f0fb1fae1614aca2d7aa09a5af02f5f6c7936039f6a9fbae3cf16d0fe589d73a",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-d8557a0ed349f9cc57e47d4e.webp": {
+    "sha256": "c50ad8c0a2dc58d77fc5f71679fcf73b501c340acf6c6fd7ef5d1096dae4e81a",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-d8b4e27f8c08f0b8ba59e72c.webp": {
+    "sha256": "2a693db9382fc66844063f07a3cbeb3b890727c5eeea5ec3b5f2f7a4293cc3ae",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-d8dbb9242a86182e6cc582e0.webp": {
+    "sha256": "7ee5ed93e54b98251aa68c05aa1c3b7458284087dd42d45065bf0522ddf06c73",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-d919f5a014bc0191decd79d7.webp": {
+    "sha256": "2b1cfecf91d37f93beca115e5bb854c371329b484a021a2c126bf785a236f2d0",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-d9fbb73831d0548c2476be95.webp": {
+    "sha256": "c8e127c251965f866e98bb50a700b8f65ce0ee9efbd6feb3c698a62115512845",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-da031dd381513680529acc43.webp": {
+    "sha256": "281d82b207ddf2a647fe1d3160580d26b60916111111e0de0532c3d0138825a9",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-db32387ff9d9f6db7466b34b.webp": {
+    "sha256": "1e57eb691764dd9a3a66b3a1cbf549ca0e55adf4db257bb97b6e8b83c857e2c4",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-dda4a93caae06d40096d0899.webp": {
+    "sha256": "78a699c60ef77caf87e32a7992480b40b8c849e7781f105e4df4e22cb66d6f40",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-dddbf13728d741522368987a.webp": {
+    "sha256": "753f560a5b941cd84e6e25c435a6152029b90f03fd6998c5ebe197f86436f6d0",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-df1107f4d31cf6fdb138ac34.webp": {
+    "sha256": "af443ffe70d59f2b0b99fb1a4713c1941c7fdfce4d7609df3cd548757349e87d",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-dfc879f1b12b83f27a0e188c.webp": {
+    "sha256": "564711664dc3309bca5c9b2ec4c1d63f892347211970574e11880ec772a58eb2",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-e0098bf986d0092e83945315.webp": {
+    "sha256": "cb9b2f763a51b7e6b6740cba77e30656a76e9ab08a6c061b3aebf7031c414d77",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-e00a912e12ef177431410767.webp": {
+    "sha256": "efa408b448517e4a2085fc48c4a1577083a5511cb5a2fc20c580c0c947be1891",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-e0f655fcf1b6a25bbd33b969.webp": {
+    "sha256": "4ce7febc71f075f48b9e578ca72427d339a202146ee4945f82813de6197a0ac8",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-e102008844a67e1763e63d70.webp": {
+    "sha256": "8abf71b5607e5ce1d2c814496134e78e2a2728faa848c999570a378cc6df7962",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-e170b48da16c6e7594492c97.webp": {
+    "sha256": "7254ab8b6e4a38c72d8658cd6f856a52ed465c356949a87ae06025a4bd77ae42",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-e1a8b2e0a94fd168d6449e52.webp": {
+    "sha256": "c8f1dde4143e68d3d3551fb22561db3faa0bc0dcf22a050d37daa4d6396ca2a4",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-e1bcd3cea74b5cb24e4d1941.webp": {
+    "sha256": "cf2d511a14a6d18183afd7f1ff436cb442793849282f4b5925b58045383fc7dd",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-e2e27bd4d524c335def3683a.webp": {
+    "sha256": "8f4085baaca026d6ff60ff907e2a066b5a723248f41356ed5925052c6e379c42",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-e318d2271ebef476b8f9bd9e.webp": {
+    "sha256": "79a62b50934c54ac31a7742936c1b44e29eff5e3c38b858cfa9c312493a746dc",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-e40c17a2a96f11a21fb747ef.webp": {
+    "sha256": "df8846843d14522e568ac3330e3c8c0c862edadf1898d18cc41947a244d73094",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-e443987160b874757dd9141f.webp": {
+    "sha256": "7123e3f3b3d5dfe8c955a94cd5b155ea85dec33606df9782d19b4e568ddf9eda",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-e4eea9a8c23489dbd01ed08a.webp": {
+    "sha256": "b0a7b749ce276cf5d99022b970c13e549ac3ec9555a36a68ba4df06649967a62",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-e5ae522eb8a816e7a8ed380c.webp": {
+    "sha256": "4660a1fdef56cce1bc9d04bae18e16392c38743c68f9e8adc127d856c94d75fd",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-e60a5653b49bce014d5eadae.webp": {
+    "sha256": "2c28513d1be35d6d950e75d1c53e1cbffbcf194160b3b35f5daf31ec7dca7032",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-e6a71ed4afa8477be7f8d137.webp": {
+    "sha256": "ab6946b31007bab1182e3d3393f39a12f32157b984642afcaf894e8a3f066807",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-e743ce4bb430960f4b8a265e.webp": {
+    "sha256": "03f8589bbff5e4d3c5fa6514f17dde0c955d309c76d840ac0e32c616b42e3f4f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-e7e8316039a288db21e34170.webp": {
+    "sha256": "32e5765081eaa77d7a211f50e6391e276328c9ebbd8aa6fc8e9721648887ea63",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-e8288c77d5791c126152f1f2.webp": {
+    "sha256": "cb411046fb41475e4f4423a90d02845f5a2906732488750771d81db4dc8aedbe",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-ea3fcbb7788acdfd47e1ddd7.webp": {
+    "sha256": "98d789ffac480572d24a23817e58453fc7734a6a42b6363af15f6fef6069f512",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-ea487260b3f22e182e1089cc.webp": {
+    "sha256": "9fd9cd1fbf38808b4b46ffa9f47f32ccb9f5369f44257fa141d4c37e46be4d3f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-eb9b038b2640f0c9e05eb849.webp": {
+    "sha256": "ff6aab3527bf15ddc3d6c7c2226b27179352d0ee2b1c25f259842d9e25e8ab48",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-ec6649c8185666684d8695c1.webp": {
+    "sha256": "926874e82bb610fe7ae5eeb92c6f7cf68f4de14420ce1a5cc23f052c9e3cb86e",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-ec8a18dec53b3f9a1d9ab35b.webp": {
+    "sha256": "faeff543ea1f82a1bca391e06aea0ea858e2c28e9b0760dc8c6eb01d5c37f4e3",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-edad154dea32d0b4a9ab44c1.webp": {
+    "sha256": "7bea7b278af8ac7d9f5231d763f1b49fb8cc73c5ddbbe41e9698549848292190",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-ee564290f39e99ae009ff507.webp": {
+    "sha256": "86e7d294981994349549f5a8e9618a12cb867766e5be5cbb655a70bbed97f3a0",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-ef7f9243df58a9a41e095cb2.webp": {
+    "sha256": "f569b90617f0653910cfa9fd343d9ba9784b739dbea16dbbc22831750b7cb111",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-f18f27cab88eb17444e2953a.webp": {
+    "sha256": "7c7a3ed7615e80408f42497a47505bfc471ecb81c36498cb073924c6b82541fd",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-f1bbf838e0f1c95636fc73b6.webp": {
+    "sha256": "79e802376424c2073057d7a2cd83ffe4ea36afc66c94a6d8b7be7ed3d69008a1",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-f20ba993ed8622d81149f98c.webp": {
+    "sha256": "b1f4ee79b18c2eca2dcd7276b8c072e0562873363afbfd3b1813fe5846d65af4",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-f25959f0a8d5db13d0a5cf63.webp": {
+    "sha256": "3ce036a90206e147f3e3ab3c393eb0f03130a108b68784df732fdd662b8509ea",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-f296dbf07bbf8f4cfadf13c0.webp": {
+    "sha256": "532e79a87c6e3a0a09700c53f9331bb47bddf20f14fcbc252dac4dc903665bac",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-f3039022cec6260f8a049184.webp": {
+    "sha256": "738558afd40eb94896d91d152110a59c0979bd81867e3075b9d8f1cb2a50c4f1",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-f32a47c9c1e4e7189d7e24eb.webp": {
+    "sha256": "98432e2f465f41670628b44b6f02acdb3d0ceb69f2ee95ebc61b6788d7d01f6d",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-f45a3207e1b48be7576a7797.webp": {
+    "sha256": "5c3110092e5a5a90df90b77b7e942ce1d271666c144cfebf598910650f5f595e",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-f4ca55abe12b8dd014f56849.webp": {
+    "sha256": "66ba901c1886846e8458f97a84232c10f46b324591a25228d7f52c22711c5ba6",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-f4e8fca01a281d88222f049b.webp": {
+    "sha256": "622bcf7664e4b7b044f27997ab31ca9bef181370d491187a3fc7600855a5a872",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-f69551b5d61198dc11474734.webp": {
+    "sha256": "32ceb845ffd35696d181238681f555955e2185b7a75f49b9449496aacb1aa087",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-f8d074b110be81d7401af1f1.webp": {
+    "sha256": "0af5bd43aa689f86588c2836255107e94a76648363bba93822e418b5edab64ac",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-f9215f63916f0ed108ed47e6.webp": {
+    "sha256": "41f5a501f25110e63a27e9bf2abdcaf77650b5acf595e8b6a99ba43f357bc44f",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-f98ce3b207b007e9ea4a008f.webp": {
+    "sha256": "73de49e01dad3e782a156568978703719c615c9d7f00c102e6b373e0d9dbb9bb",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-fa7549891ca571eddfdaa4d5.webp": {
+    "sha256": "d2cb3b3889731c043024ccc50c94b3b48b28a0901023ab0972f80e3e20a927d1",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-fc102f3146e903a028ffc0d3.webp": {
+    "sha256": "941ad2f0c37bfd2aaa3804804f394b7e018db5fdc36b4fb7b8c5ea0e19b2974a",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-fc21113964c3de838216b66b.webp": {
+    "sha256": "d01d37808801a12deae4163a15eaac5212394791bf32f4d7a990eafa8e76a068",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-fc22432c30278ede28a75082.webp": {
+    "sha256": "de6faa9a2d20d0034ba10d1c6f562977d57077f97844e1a492d3ac0262bfae29",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-fc39d4590b511276062f64f3.webp": {
+    "sha256": "03644aacef8d1db76bbffb21004be0cda60e1c5534b2ec8b4218c34f844c06b8",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-fd1ae0697580daeb4b89a366.webp": {
+    "sha256": "7727c4ab48d32625c138f73feeee2c4d6c7abf73400efbcd45174409c3502b9d",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-fd43182058ec8ea92089cdb3.webp": {
+    "sha256": "12942a650520318075baabf3686fe97210be7c8a782d57744d3e5948e9f3f0fc",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-fd4d33b7f3b2d77741c4f9f0.webp": {
+    "sha256": "c5c4d9e352f8237f0dd0bbce6ee10686e9399605d092394d84471d420a4408f5",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-fdc523fc82d07b2e300a2dd4.webp": {
+    "sha256": "23842c351352ddf9188747a5ec9a59fabbfb921d65af40cdaa479616f371234c",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-fdd161cd1a23bca5b3eb40e9.webp": {
+    "sha256": "f7d912718277602a0089035d11ceb18e50ee9617a7625a434f20605fe9f742d1",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-fe217ca5b53708a9addf0140.webp": {
+    "sha256": "313b50cbc533245999231bae950ec9580cd9a43e9ea7496f694b87fcf9c0e17a",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-fe3eb1c0aa415fd6ede7fa84.webp": {
+    "sha256": "e8006752c9310198107a600a9cd7b51581deeb942a24be3911081351cfe60520",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-fe456d502889411bcb23f8f9.webp": {
+    "sha256": "6ac1ca9c2aa27e5246cc2ade9c6a8c1848b27dbf8eadf8fdec00e6779cefe9a9",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-feb442dc8f94fb2e88df3e9c.webp": {
+    "sha256": "9051d468178cb309be5a26a71ac7184b33ab1923d816cc7ec355cc491b67aff2",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-ff12c6c9ee3957c35711b0d5.webp": {
+    "sha256": "8a33c59e5bc4903c49ddc081660d835887df2c134d1b88ebe52474ae5eddb425",
+    "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/fl-ff4deefdfab6edc4b3829361.webp": {
+    "sha256": "db4ec568c458278cfdb67818bfa670afa2a8bb93eed71b7019ad8a1494787d91",
+    "source": "Original Blender camera image from signed native-model release"
+  },
   "building-queue/evidence/ST-01-L4-v002-front.webp": {
     "sha256": "f273c947b6348a14a3a6596fe743fa32351c271506313c6791207d04ee7dcd4d",
     "source": "Exact native building or landmark view, original Git image bytes"

@@ -5,7 +5,7 @@
   ['Roadmap',{pipeline:'World plan',orders:'Gameplay',studio:'3D Studio',desk:'Team guide',roles:'Roles',tech:'Unity',handoff:'Downloads'}],
   ['Production',{alise:'Board',activity:'Activity',renders:'Renders & QA',usage:'Runtime & cost','alise-next':'Work queue',inventory:'Inventory',batches:'Batches'}]
  ]
- const galleryLink='<a href="skykeeper-renders.html#first-light-homes">First Light Homes</a><a href="skykeeper-renders.html#studio-landmarks">3D Gallery</a>'
+ const galleryLink='<a href="skykeeper-renders.html#studio-landmarks">3D Gallery</a>'
  const byId=id=>document.getElementById(id)
  const links=pages=>Object.entries(pages).map(([id,name])=>`<a href="#${id}">${name}</a>`).join('')
  byId('primary').innerHTML=links({overview:'Overview',alise:'Production',atlas:'World',production:'Library'})

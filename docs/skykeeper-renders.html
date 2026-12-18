@@ -160,6 +160,17 @@ h2{font-size:clamp(34px,4.85vw,65px);letter-spacing:-.059em;line-height:1.02;fon
 @media(max-width:540px){.render-segments{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;padding:5px}.render-segments button{min-height:44px;padding:6px 8px;font-size:13px}.render-segment-count{font-size:11px}.render-reset{font-size:13px}}
 
 .studio-grid .card:hover img,#grid .card:hover img{transform:none}
+</style><style id="light-photo-surfaces">
+:root { color-scheme:light; }
+.hero-media,#heroImage,.card-media,.studio-grid .card-media,#detailPhoto,.lm-stage {background:#f2f2f4;}
+.hero-media img,.card-media img,#detailPhoto img {object-fit:contain;object-position:center;}
+.card:hover .card-media img,.hero-media:hover img {transform:none;}
+.card:focus-visible .card-media {outline:2px solid #0071e3;outline-offset:-3px;}
+#detail {background:#fff;max-height:calc(100dvh - 16px);}
+#detail::backdrop,.lm-dialog::backdrop {background:rgba(241,241,245,.82);backdrop-filter:blur(5px);}
+#detailPhoto {box-sizing:border-box;padding:clamp(6px,1.9vw,24px);}
+#detailPhoto img {width:auto;height:auto;max-width:100%;max-height:clamp(80px,calc(100dvh - 10rem),1000px);display:block;}
+.detail-close {min-width:44px;min-height:44px;}
 </style></head>
 <body><a class="skip" href="#studio-landmarks">Skip to the landmarks</a><header class="nav"><div class="wrap"><div class="nav-line"><a class="wordmark" href="#top">Skykeeper</a><nav aria-label="Main navigation"><a href="#studio-landmarks">Landmarks</a><a href="#browse">Renders</a><a href="#asset-catalog">Catalog</a></nav></div></div></header>
 <main class="wrap" id="top"><section class="hero-layout" aria-labelledby="title"><div class="hero-copy"><p class="hero-eyebrow">The Skykeeper gallery</p><h1 id="title">Skykeeper, up close.</h1><p class="tagline">Explore the original landmarks in 3D and browse the verified renders.</p><div class="cta-pair"><a class="cta" href="#studio-landmarks">Explore landmarks</a><a class="cta secondary-cta" href="#browse">Browse renders</a></div></div><figure class="hero-shot"><button type="button" class="hero-media" id="openHero" aria-label="View Moonreach Observatory"><img id="heroImage" alt="Moonreach Observatory, the original First Light landmark rendered against a neutral studio background" fetchpriority="high" decoding="async"></button><figcaption><span>Moonreach Observatory</span><span>First Light · Eye-level render</span></figcaption></figure></section>

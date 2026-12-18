@@ -5,10 +5,11 @@
   ['Roadmap',{pipeline:'World plan',orders:'Gameplay',studio:'3D Studio',desk:'Team guide',roles:'Roles',tech:'Unity',handoff:'Downloads'}],
   ['Production',{alise:'Board',activity:'Activity',renders:'Renders & QA',usage:'Runtime & cost','alise-next':'Work queue',inventory:'Inventory',batches:'Batches'}]
  ]
+ const galleryLink='<a href="skykeeper-renders.html#studio-landmarks">3D Gallery</a>'
  const byId=id=>document.getElementById(id)
  const links=pages=>Object.entries(pages).map(([id,name])=>`<a href="#${id}">${name}</a>`).join('')
  byId('primary').innerHTML=links({overview:'Overview',alise:'Production',atlas:'World',production:'Library'})
- byId('sections').innerHTML=groups.map(([name,pages])=>`<div><strong>${name}</strong>${links(pages)}</div>`).join('')
+ byId('sections').innerHTML=groups.map(([name,pages])=>`<div><strong>${name}</strong>${links(pages)}${name==='Library'?galleryLink:''}</div>`).join('')
  const main=byId('localLinks')
  function navigate(){
    const hash=location.hash.slice(1)||'overview'
@@ -25,7 +26,7 @@
    for(const el of document.querySelectorAll('main>section'))el.hidden=el.id!==page
    byId('regions').hidden=page!=='places'
    main.hidden=i<0||key==='activity'
-   main.innerHTML=links(pages)
+   main.innerHTML=links(pages)+(title==='Library'?galleryLink:'')
    main.querySelector(`[href="#${key}"]`).setAttribute('aria-current','page')
    const current=main.querySelector('[aria-current]')
    main.scrollLeft=current.offsetLeft-main.offsetLeft-(main.clientWidth-current.offsetWidth)/2

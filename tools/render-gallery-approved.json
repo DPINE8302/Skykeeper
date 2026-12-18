@@ -2675,6 +2675,18 @@
     "sha256": "38e9b816aa1d013b2886e6892b434e19e439fd095cb6e8e20eec6336249cd21a",
     "source": "Native Blender asset render with archived production evidence"
   },
+  "art/verified-archive/SK_PH_CygnetWing.webp": {
+    "sha256": "217279a8659ffec3a892f4d6c8e19da4ca4ba02aa2ebc86173bdec09673e2e0b",
+    "source": "Original First Light Pathway Kit LOD0 model with authored camera and original texture maps"
+  },
+  "art/verified-archive/SK_PH_HeronTerrace.webp": {
+    "sha256": "b31e7864fef93c70c95524770946b4dd5dc5f2529440e8cd2253f344fb69a159",
+    "source": "Original First Light Pathway Kit LOD0 model with authored camera and original texture maps"
+  },
+  "art/verified-archive/SK_PH_RillWall.webp": {
+    "sha256": "a660df3ef8765c5bc7a8d35144642d1958cee0998ff4da878153a4b445357e31",
+    "source": "Original First Light Pathway Kit LOD0 model with authored camera and original texture maps"
+  },
   "art/verified-archive/first-light-pathway-bankshoe.webp": {
     "sha256": "ef5d7173fc747f03f5f5145ac68fb667811dd76a4e6b2724acab88e234d765ba",
     "source": "Sealed authentic isolated camera frame for the exact original named model"
@@ -4598,6 +4610,42 @@
   "art/verified-archive/fl-ff72ac46dcfe306bb5e0ec2a.webp": {
     "sha256": "1839f2e426067a1ff26a399a2d12b39e39f081df6a269055d6654c4cb3bf354d",
     "source": "Original Blender camera image from signed native-model release"
+  },
+  "art/verified-archive/native-FG07_CygnetBridge-contrast-69054d466012.webp": {
+    "sha256": "69054d466012ce000d62b18a288403530ca80b17f1672a38b24aaf264746f0a6",
+    "source": "Original native Blender mesh and material, individually reviewed additional camera view"
+  },
+  "art/verified-archive/native-FG07_HeronSteps-opposite-0a63a0b49c85.webp": {
+    "sha256": "0a63a0b49c85b46dba950f6ba42b89fe0ae37917b8722b54be3522a53f32ee8e",
+    "source": "Original native Blender mesh and material, individually reviewed additional camera view"
+  },
+  "art/verified-archive/native-FG07_SeaGardenWall-contrast-f16e7de8324e.webp": {
+    "sha256": "f16e7de8324e2e02bd20a2b8940dea4b7d37830e1f7c0b5d1994b0ee8f12e31a",
+    "source": "Original native Blender mesh and material, individually reviewed additional camera view"
+  },
+  "art/verified-archive/native-FG12_SplitWeir-contrast-0a31b54a0f48.webp": {
+    "sha256": "0a31b54a0f484a104727237054f999b8918e03c70358627f9e3fe3783a6667b4",
+    "source": "Original native Blender mesh and material, individually reviewed additional camera view"
+  },
+  "art/verified-archive/native-IR05_AtriumPaving-contrast-5324bfc81a5c.webp": {
+    "sha256": "5324bfc81a5ccf9386d03320eb5ec63563ef52b6eeb39f260f76fb2f934d75c6",
+    "source": "Original native Blender mesh and material, individually reviewed additional camera view"
+  },
+  "art/verified-archive/native-IR05_AuricArcade-contrast-6066ea7ad354.webp": {
+    "sha256": "6066ea7ad3543c0e03aed17faf1231f0830212e207513a3b3ed18c8d4ecea5d1",
+    "source": "Original native Blender mesh and material, individually reviewed additional camera view"
+  },
+  "art/verified-archive/native-IR05_FlutedPier-contrast-9446071de1cb.webp": {
+    "sha256": "9446071de1cb71b2468e7922790ae824ccf870cb8a1ee995e3193f71690e1d06",
+    "source": "Original native Blender mesh and material, individually reviewed additional camera view"
+  },
+  "art/verified-archive/native-IR05_ParapetSpindles-contrast-64215c4e871c.webp": {
+    "sha256": "64215c4e871c841b8db4b50bfca686968d33de06b140ab3742305ba472e8149a",
+    "source": "Original native Blender mesh and material, individually reviewed additional camera view"
+  },
+  "art/verified-archive/native-IR08_WindGlass-wind-glass-front-88907c700064.webp": {
+    "sha256": "88907c700064c3483b5d54abc4eb0d2ab0d508700f886ed19e822c5d60d3baa2",
+    "source": "Original native Blender mesh and material, individually reviewed additional camera view"
   },
   "art/verified-archive/refresh-angle-agr-06-rings-a454eb59.webp": {
     "sha256": "61a42b518456f421c356f03bcee98a98245ce422bf15c97353bc7897dd0f199c",

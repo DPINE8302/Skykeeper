@@ -1,7 +1,7 @@
 // Both the Pages export and the loopback hub supply the same cumulative ledger.
 const usageView = (() => {
   const params = new URLSearchParams(location.search)
-  let view = ({continuous:'6-agent projection',studio:'Studio sheets'})[params.get('scope')] || 'Combined'
+  let view = ({'six-day':'Six-day estimate',continuous:'6-agent projection',studio:'Studio sheets'})[params.get('scope')] || 'Combined'
   let currency = params.get('currency') === 'USD' ? 'USD' : 'THB', step = 3600, maker = ''
   const number = n => Math.round(n).toLocaleString('en-US')
   const duration = s => {
@@ -42,8 +42,92 @@ const usageView = (() => {
     return rounded
   }
 
+
+  const scenarioScope = 'Six-day estimate'
+  const hash = { 'Six-day estimate':'six-day', '6-agent projection':'continuous', 'Studio sheets':'studio' }
+  const select = (modes,view) => '<select id="usageScope" aria-label="Usage scope">'+
+    modes.map(name=>'<option '+(name===view?'selected':'')+'>'+name+'</option>').join('')+'</select>'
+  const moneyEstimate = (amount,unit) => amount.toLocaleString('en-US',{
+    style:'currency',currency:unit,currencyDisplay:'narrowSymbol',maximumFractionDigits:0
+  })
+  function setUsageFilter(key,value) {
+    const url = new URL(location.href)
+    if(value) url.searchParams.set(key,value)
+    else url.searchParams.delete(key)
+    history.replaceState(history.state,'',url)
+  }
+  function scopes(model) {
+    const all=model?.receipts||model?.entries||[]
+    return ['Combined',
+      ...(all.some(e=>e.order||e.checkpoint)?['Studio sheets']:[]),
+      ...((model?.projection?.entries||(model?.slots?model.entries:null))?.length?['6-agent projection']:[]),
+      ...(model?.sixDayScenario?[scenarioScope]:[])]
+  }
+  function wireScope(box,progress,repo) {
+    box.querySelector('#usageScope').onchange=e=>{
+      view=e.target.value
+      maker=''
+      setUsageFilter('scope',hash[view]||'')
+      render(box,progress,repo)
+      box.querySelector('#usageScope')?.focus({preventScroll:true})
+    }
+  }
+  function renderScenario(box,progress,repo,model,modes) {
+    const s=model.sixDayScenario, unit=currency.toLowerCase()
+    const {agents,days,hoursPerDay,activeAgentHours,maxAgentHours,tokens,thbPerUsd}=s
+    const uptime=Math.round(s.uptime*100)+'%'
+    const specs=[[s.model,s.effort+' · '+s.speed],
+      [agents+' concurrent agents',days+' days · '+hoursPerDay+'/7 schedule'],
+      [uptime+' assumed uptime',maxAgentHours.toLocaleString('en-US')+' maximum agent-hours']]
+    const stats=(label,value,note)=>'<div><span>'+label+'</span><b>'+value+'</b><span>'+note+'</span></div>'
+    const money=n=>moneyEstimate(n,currency)
+    box.innerHTML=`
+      <div class="usageHead"><h2>Usage</h2>${select(modes,view)}<button id="usageExport">Export CSV</button></div>
+      <div class="usageHead usagePeriod"><span>Six-day planning scenario · separate from recorded activity</span></div>
+      <div class="usageSummary">
+        <div class="usageMain">
+          <div class="usageHead"><span>Estimated cost</span><div class="usageOptions">${['THB','USD'].map(c=>'<button type="button" data-currency="'+c+'" aria-pressed="'+(c===currency)+'">'+c+'</button>').join('')}</div></div>
+          <div class="usageAmount"><span>≈</span> ${money(s[unit])}</div>
+          <div class="usageFormula">${specs.map(([a,b])=>escape(a)+': '+escape(b)).join('<br>')}</div>
+          <div class="usageFormula">Not a bill or provider-metered usage</div>
+        </div>
+        <div class="usageAside">
+          ${stats('Modeled total tokens','≈ '+(tokens/1e9).toFixed(3)+'B',number(tokens)+' tokens before display rounding')}
+          ${stats('Modeled active runtime',activeAgentHours.toLocaleString('en-US')+'h',maxAgentHours.toLocaleString('en-US')+'h maximum combined runtime')}
+        </div>
+      </div>
+      <div class="usageCosts"><h3>Modeled token and cost breakdown</h3>
+        ${s.breakdown.map(row=>'<div class="usageLine"><b>'+escape(row.label)+'</b><span>'+number(row.tokens)+' tokens</span><strong>'+money(row[unit])+'</strong></div>').join('')}
+      </div>
+      <details><summary>How the estimate is calculated</summary>
+        <p>Active agent-hours = agents × days × scheduled hours per day × uptime. Each token category uses its own assumed throughput and planning price. THB uses a planning exchange rate of ฿${thbPerUsd} per US dollar, not a live FX quote.</p>
+        <div class="scroll"><table><thead><tr><th>Category</th><th>Tokens per active hour</th><th>Planning USD per million tokens</th></tr></thead><tbody>
+        ${s.breakdown.map(row=>'<tr><td>'+escape(row.label)+'</td><td>'+number(row.tokensPerActiveHour)+'</td><td>$'+row.usdPerMillion.toFixed(2)+'</td></tr>').join('')}</tbody></table></div>
+        <p>This scenario does not modify or add to the historical ledger. Provider billing and actual token consumption are unavailable.</p>
+      </details>`
+    wireScope(box,progress,repo)
+    box.querySelectorAll('[data-currency]').forEach(b=>b.onclick=()=>{
+      currency=b.dataset.currency
+      setUsageFilter('currency',currency)
+      render(box,progress,repo)
+      box.querySelector('[data-currency="'+currency+'"]')?.focus({preventScroll:true})
+    })
+    box.querySelector('#usageExport').onclick=()=>{
+      const rows=[['Scope','Category','Tokens','USD','THB','Agents','Days','Uptime','Active agent-hours','Max agent-hours'],
+        ...s.breakdown.map(r=>['Scenario',r.label,r.tokens,r.usd,r.thb,agents,days,s.uptime,activeAgentHours,maxAgentHours]),
+        ['Scenario','Total',tokens,s.usd,s.thb,agents,days,s.uptime,activeAgentHours,maxAgentHours]]
+      const a=document.createElement('a')
+      a.href=URL.createObjectURL(new Blob([rows.map(r=>r.join(',')).join('\r\n')],{type:'text/csv'}))
+      a.download='Skykeeper-six-day-estimate.csv'
+      a.click()
+      setTimeout(()=>URL.revokeObjectURL(a.href),30000)
+    }
+  }
+
   function render(box,progress,repo){
     const model=progress?.simulation
+    const modes=scopes(model)
+    if(view===scenarioScope&&model?.sixDayScenario)return renderScenario(box,progress,repo,model,modes)
     if(!model?.entries?.length){
       box.textContent=progress?'No recorded usage':'Loading usage…'
       return
@@ -53,9 +137,6 @@ const usageView = (() => {
     const all=model.receipts||model.entries
     const sheets=all.filter(e=>e.order||e.checkpoint)
     const forecast=model.projection?.entries||(model.slots?model.entries:null)
-    const modes=['Combined']
-    if(sheets.length)modes.push('Studio sheets')
-    if(forecast?.length)modes.push('6-agent projection')
     if(!modes.includes(view))view='Combined'
     const projected=view==='6-agent projection'
     const selected=projected?forecast:view==='Studio sheets'?sheets:all
@@ -123,11 +204,12 @@ const usageView = (() => {
     const splitTokens=reconcile([model.input,model.output].map(count=>count*seconds/3600))
     box.innerHTML=`
       <div class="usageHead"><h2>Usage</h2>
-        <select id="usageScope" aria-label="Usage scope">${modes.map(name=>'<option '+(name===view?'selected':'')+'>'+name+'</option>').join('')}</select>
+        ${select(modes,view)}
         <select aria-label="Filter by maker" id="usageMaker"><option value="">All makers</option>${agents.map(a=>'<option '+(maker===a?'selected':'')+'>'+escape(a)+'</option>').join('')}</select>
         <button id="usageExport">Export <svg aria-hidden="true" height="15" width="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 1v9m-4-4 4 4 4-4M2 10v4h12v-4"/></svg></button>
       </div>
       <div class="usageHead usagePeriod"><span>${span(first,last)}</span><a href="${repo}/issues/9#issuecomment-7773684458">GitHub</a></div>
+      ${model.sixDayScenario?`<div class="usageHead usagePeriod"><span>Six-day planning estimate: <strong>≈ ${moneyEstimate(model.sixDayScenario[currency.toLowerCase()],currency)}</strong></span><a href="?scope=six-day&currency=${currency}#usage" id="openSixDay">See six-day estimate</a></div>`:'' }
       <div class="usageSummary">
         <div class="usageMain">
           <div class="usageHead"><span>${projected?'Continuous projection':'Modeled cost'}</span>${toggle('currency',['THB','USD'],currency)}</div>
@@ -172,10 +254,14 @@ const usageView = (() => {
       else url.searchParams.delete(key)
       history.replaceState(history.state,'',url)
     }
-    get('#usageScope').onchange=e=>{
-      view=e.target.value
+    wireScope(box,progress,repo)
+    const openSixDay=get('#openSixDay')
+    if(openSixDay)openSixDay.onclick=e=>{
+      if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return
+      e.preventDefault()
+      view=scenarioScope
       maker=''
-      setFilter('scope',view==='6-agent projection'?'continuous':view==='Studio sheets'?'studio':'')
+      setUsageFilter('scope','six-day')
       redraw('#usageScope')
     }
     box.querySelectorAll('[data-agent]').forEach(b=>b.onclick=()=>{maker=maker?'':b.dataset.agent;redraw('#usageMaker')})

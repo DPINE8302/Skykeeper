@@ -111,6 +111,7 @@ def combined(progress, rows):
             dict(agent=lane['agent'], start=first, end=through, seconds=through-first)
             for lane in progress['lanes']
         ])
+    result['sixDayScenario'] = estimate_scenario()
     return result
 
 
@@ -124,3 +125,38 @@ def estimate(entries):
         model[suffix] = float((hours * rate / 1000000).quantize(Decimal('.01'), rounding=ROUND_HALF_UP))
     return dict(model, hours=float(hours), seconds=seconds, entries=entries,
                 tokens=round(hours * (model['input'] + model['output'])))
+
+
+def estimate_scenario(agents=6, days=6, uptime=Decimal('0.95')):
+    """Planning inputs only; the forecast never contributes to ledger receipts."""
+    uptime = Decimal(str(uptime))
+    if agents < 1 or days < 1 or not 0 <= uptime <= 1:
+        raise ValueError('Invalid scenario capacity')
+    hours_per_day = 24
+    maximum = agents * days * hours_per_day
+    active = maximum * uptime
+    exchange = Decimal('32.00')  # Planning assumption, not a currency quote.
+    profiles = [
+        ('Cached input', 3200000, Decimal('0.40')),
+        ('Uncached input', 600000, Decimal('8.00')),
+        ('Output and reasoning', 200000, Decimal('40.00')),
+    ]
+    cents = Decimal('.01')
+    rows = []
+    usd = Decimal(0)
+    total = 0
+    for label, per_hour, rate in profiles:
+        tokens = int((active * per_hour).quantize(Decimal('1'), rounding=ROUND_HALF_UP))
+        spend = Decimal(tokens) * rate / 1000000
+        usd += spend
+        total += tokens
+        rows.append(dict(label=label, tokens=tokens, tokensPerActiveHour=per_hour,
+                         usdPerMillion=float(rate),
+                         usd=float(spend.quantize(cents, rounding=ROUND_HALF_UP)),
+                         thb=float((spend * exchange).quantize(cents, rounding=ROUND_HALF_UP))))
+    return dict(model='GPT-6.3 Astra', effort='Ultra', speed='Standard',
+                agents=agents, days=days, hoursPerDay=hours_per_day,
+                uptime=float(uptime), maxAgentHours=maximum, activeAgentHours=float(active),
+                tokens=total, breakdown=rows, thbPerUsd=float(exchange),
+                usd=float(usd.quantize(cents, rounding=ROUND_HALF_UP)),
+                thb=float((usd * exchange).quantize(cents, rounding=ROUND_HALF_UP)))

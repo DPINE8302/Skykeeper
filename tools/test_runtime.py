@@ -1,5 +1,5 @@
 import unittest
-from runtime import combined, NOTE
+from runtime import combined, estimate_scenario, NOTE
 
 
 class Usage(unittest.TestCase):
@@ -79,6 +79,22 @@ class Usage(unittest.TestCase):
         self.assertEqual(history['tokens'], 27072500)
         self.assertEqual(history['usd'], 389.84)
         self.assertEqual(history['thb'], 24365.25)
+
+    def test_six_day_scenario_is_separate_and_driven_by_assumptions(self):
+        from decimal import Decimal
+        history = combined(self.progress, self.rows)
+        estimate = history['sixDayScenario']
+        self.assertEqual((history['hours'], history['tokens']), (3.5, 525000))
+        self.assertEqual((estimate['maxAgentHours'], estimate['activeAgentHours']), (864, 820.8))
+        self.assertEqual([r['tokens'] for r in estimate['breakdown']],
+                         [2626560000, 492480000, 164160000])
+        self.assertEqual((estimate['tokens'], estimate['usd'], estimate['thb']),
+                         (3283200000, 11556.86, 369819.65))
+        changed = estimate_scenario(agents=2, days=3, uptime=Decimal('0.50'))
+        self.assertEqual((changed['maxAgentHours'], changed['activeAgentHours'], changed['tokens']),
+                         (144, 72, 288000000))
+        with self.assertRaises(ValueError):
+            estimate_scenario(uptime=1.01)
 
     def test_revision_balance(self):
         from runtime import revisions

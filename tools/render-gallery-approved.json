@@ -1158,5 +1158,265 @@
   "art/verified-archive/REF-ST-35-S-12.webp": {
     "sha256": "38e9b816aa1d013b2886e6892b434e19e439fd095cb6e8e20eec6336249cd21a",
     "source": "Native Blender asset render with archived production evidence"
+  },
+  "building-queue/evidence/ST-08-v001-L1-front.webp": {
+    "sha256": "0a467611a5352c6c64061770a96072e0d4f982cb322654842ea5ed523c2f19b0",
+    "source": "Original archived Blender building study; native proof on GitHub issue #605"
+  },
+  "building-queue/evidence/ST-08-v001-L2-front.webp": {
+    "sha256": "b9025b8a2e5c78e61ce5979e72cd621f381ac0f329a413b901476e9fd8340ab1",
+    "source": "Original archived Blender building study; native proof on GitHub issue #605"
+  },
+  "building-queue/evidence/ST-08-v001-L3-front.webp": {
+    "sha256": "64773fb7403ea4a3a24d254ab33086e7240b64bb1d19f193b1cbfa5bf43edc32",
+    "source": "Original archived Blender building study; native proof on GitHub issue #605"
+  },
+  "building-queue/evidence/ST-09-L5-v001-front.webp": {
+    "sha256": "bf8a686dcf19769af1781b0678aa67996e6c75cdfc459b747cb8f9d83cb0d049",
+    "source": "Original archived Blender building study; native proof on GitHub issue #608"
+  },
+  "building-queue/evidence/ST-09-L6-v001-front.webp": {
+    "sha256": "b8233b4a0775395c6b469c3665bd4f5bf63cd43ab709d2b4469c80498df546e3",
+    "source": "Original archived Blender building study; native proof on GitHub issue #608"
+  },
+  "building-queue/evidence/ST-10-v006-B1-front.webp": {
+    "sha256": "c1b1641fb412a36b3854c1550547f28f212f0289695f7f34ff8dbf0dab7848f1",
+    "source": "Original archived Blender building study; native proof on GitHub issue #606"
+  },
+  "building-queue/evidence/ST-10-v006-B2-right.webp": {
+    "sha256": "5fbdf4c3c366aa78cd7b918a26e218c352fef9e0b1959764ad57ecb6b4ad0dfe",
+    "source": "Original archived Blender building study; native proof on GitHub issue #606"
+  },
+  "building-queue/evidence/ST-10-v006-B4-front.webp": {
+    "sha256": "a88cb26b13892e36c2b321baf80312e85da1c42ba4aa87c924618ab2f5c1d0ed",
+    "source": "Original archived Blender building study; native proof on GitHub issue #606"
+  },
+  "building-queue/evidence/ST-11-v001-B5-front.webp": {
+    "sha256": "7715283b48ef0bfc9b3be199ad51922b2090910a5d98e0696f3667cd1329424a",
+    "source": "Original archived Blender building study; native proof on GitHub issue #607"
+  },
+  "building-queue/evidence/ST-11-v001-B6-front.webp": {
+    "sha256": "53d931fc9e6f4a509e71d976df21225dcb4cb784e2dad4a5974b9e1fb42ae17a",
+    "source": "Original archived Blender building study; native proof on GitHub issue #607"
+  },
+  "building-queue/evidence/ST-12-v004.1-C1_Front.webp": {
+    "sha256": "d1d3619fa0c0e2a65a9d2218d78b62b18b25ef1101764eda7291eae0a4de1ab9",
+    "source": "Original archived Blender building study; native proof on GitHub issue #609"
+  },
+  "building-queue/evidence/ST-12-v004.1-C2_Front.webp": {
+    "sha256": "1a57b7824fbe14d277955db2d9e5ffde12ef4d0e88f33539ae4cedd274b19006",
+    "source": "Original archived Blender building study; native proof on GitHub issue #609"
+  },
+  "building-queue/evidence/ST-12-v004.1-C3_Front.webp": {
+    "sha256": "32229de1eca90ec4ef100b000d413faec39b9ab6cdaf0c72d621db7fc6133aa2",
+    "source": "Original archived Blender building study; native proof on GitHub issue #609"
+  },
+  "building-queue/evidence/ST-13-C4-v001-front.webp": {
+    "sha256": "faf9ac5facae01d981acc1720741d6ba208b8a505fc789f72d5ed384e9b26bee",
+    "source": "Original archived Blender building study; native proof on GitHub issue #604"
+  },
+  "building-queue/evidence/ST-13-C6-v001-front.webp": {
+    "sha256": "6962070c6374822fb6ad7bca14b1f4e4a4bdc81a021f56c13335d512f5952b35",
+    "source": "Original archived Blender building study; native proof on GitHub issue #604"
+  },
+  "building-queue/evidence/ST-14-v002-S1-front.webp": {
+    "sha256": "32408d5da6248f9519d6d045629b763f0334761edfd0ffc9ab61d29adf759c0e",
+    "source": "Original archived Blender building study; native proof on GitHub issue #610"
+  },
+  "building-queue/evidence/ST-14-v002-S2-front.webp": {
+    "sha256": "43419a9d360a12ec83e9846add968f36bcd31b1d2fa67718c6ca11599e774015",
+    "source": "Original archived Blender building study; native proof on GitHub issue #610"
+  },
+  "building-queue/evidence/ST-15-v006-S3-hero.webp": {
+    "sha256": "4edb3c233bc73a4a05b5a398b12face044130aaea6487f7eca3a6557fe9ede45",
+    "source": "Original archived Blender building study; native proof on GitHub issue #611"
+  },
+  "building-queue/evidence/ST-15-v006-S5-hero.webp": {
+    "sha256": "8bc69189a17d8ed883a390b83edef5836bd03380d72946a8702e9a3b9d971c9c",
+    "source": "Original archived Blender building study; native proof on GitHub issue #611"
+  },
+  "building-queue/evidence/ST-16-M1_Front.webp": {
+    "sha256": "1ec6676c76beb8575bb05d23f186baa7ec8fe1acde0919e639867ac76c912e89",
+    "source": "Original archived Blender building study; native proof on GitHub issue #612"
+  },
+  "building-queue/evidence/ST-16-M2_Front.webp": {
+    "sha256": "cc9f1ec444a16c174e673f30ebcd381c8116a58db7273a4df746a9b389bde982",
+    "source": "Original archived Blender building study; native proof on GitHub issue #612"
+  },
+  "building-queue/evidence/ST-17-M4_01.webp": {
+    "sha256": "f7c1d965661feb9f3c3f0f61ae5474c71e464745d8903951db23f329bb2f27b1",
+    "source": "Original archived Blender building study; native proof on GitHub issue #613"
+  },
+  "building-queue/evidence/ST-17-M5_01.webp": {
+    "sha256": "d28268c19d3b3ece382293584c51b15e2fb7d3fc5259290ce7b2474c564b3729",
+    "source": "Original archived Blender building study; native proof on GitHub issue #613"
+  },
+  "building-queue/evidence/ST-18-K1_Front.webp": {
+    "sha256": "b0e8ec1a820b281d00f0d76f4657f20b6ce510eec9ec31a4bd3710be4e5e312f",
+    "source": "Original archived Blender building study; native proof on GitHub issue #614"
+  },
+  "building-queue/evidence/ST-18-K2_Hero.webp": {
+    "sha256": "1021750ffcaa003e581b609ceca3c02af057d94cf074a2cdb3fecc5e9446161f",
+    "source": "Original archived Blender building study; native proof on GitHub issue #614"
+  },
+  "building-queue/evidence/ST-19-K3-Front.webp": {
+    "sha256": "ddd46f70be44e13099a38bdd5bc6d67ce042eca645f8c8c1321b0ef1e316f6e5",
+    "source": "Original archived Blender building study; native proof on GitHub issue #615"
+  },
+  "building-queue/evidence/ST-19-K5-Front.webp": {
+    "sha256": "f8c4f6395f662ef5504b34735168144896ddc2673fa8d06e4193df41e6f7b2d1",
+    "source": "Original archived Blender building study; native proof on GitHub issue #615"
+  },
+  "building-queue/evidence/ST-20_R1_08_1100px_frame1.webp": {
+    "sha256": "1a50f6e6c4bf1efed2e97d86c98d39f120d4ef61be35025eee86f6f25aeae89d",
+    "source": "Original archived Blender building study; native proof on GitHub issue #616"
+  },
+  "building-queue/evidence/ST-20_R2_08_1100px_frame1.webp": {
+    "sha256": "f824dee8460b7da22618db3a2baeabf46fa0e380a894e752f34c93bfe8f25490",
+    "source": "Original archived Blender building study; native proof on GitHub issue #616"
+  },
+  "building-queue/evidence/ST-20_R3_08_1100px_frame1.webp": {
+    "sha256": "02794a0af82e73cc874e7f77d653898ac6c4c5bfe5ab4e7f624dde4e8dc90202",
+    "source": "Original archived Blender building study; native proof on GitHub issue #616"
+  },
+  "building-queue/evidence/ST-21_R5_Hero.webp": {
+    "sha256": "98671aeaafcc6f6c7ecf307b6444788f14b37106f805a66bd73dd1fa9330b90b",
+    "source": "Original archived Blender building study; native proof on GitHub issue #617"
+  },
+  "building-queue/evidence/ST-21_R6_Hero.webp": {
+    "sha256": "fce91a55ca09fc212ef0538c5045c8fb03889c57243ef63159b6fd2a46e7d803",
+    "source": "Original archived Blender building study; native proof on GitHub issue #617"
+  },
+  "building-queue/evidence/ST-22-L-03-Front.webp": {
+    "sha256": "97ce11e3242c86055add965801efc21b78aedd3d3faf8666520252d1a8583ca0",
+    "source": "Original archived Blender building study; native proof on GitHub issue #618"
+  },
+  "building-queue/evidence/ST-22-L-06-Front.webp": {
+    "sha256": "4c9738f01a4be58992400842fbb3c90244e6f707a256e5ab8fd7328df0e303a3",
+    "source": "Original archived Blender building study; native proof on GitHub issue #618"
+  },
+  "building-queue/evidence/ST-22-L-07-Front.webp": {
+    "sha256": "3f0dead54dc07c1ef96f041fefff6e7b1cb0633d5d4ae92095b7ef340eb3ab1f",
+    "source": "Original archived Blender building study; native proof on GitHub issue #618"
+  },
+  "building-queue/evidence/ST-22-L-09-Front.webp": {
+    "sha256": "3b40363a31887f2251bd843259a7d6e6e4dadacf71b416bf0a223ad4a5f88a5d",
+    "source": "Original archived Blender building study; native proof on GitHub issue #618"
+  },
+  "building-queue/evidence/ST-22-L-V01-Front.webp": {
+    "sha256": "549d08ac23b68ddbbe8dc4b3b595c9bdc1cdd9f0db814c65357d1bdcfc4554d9",
+    "source": "Original archived Blender building study; native proof on GitHub issue #618"
+  },
+  "building-queue/evidence/st23-v001-l-02-01.webp": {
+    "sha256": "402a236d8b52589afd2ac1e04c81b30e0188421bda87e7e3005befafda8a61e6",
+    "source": "Original archived Blender building study; native proof on GitHub issue #619"
+  },
+  "building-queue/evidence/st23-v001-l-04-01.webp": {
+    "sha256": "16a0e10a2c14543fe7c6252f845a8ad8991cca456f09e30e00873f0b8e8d33d3",
+    "source": "Original archived Blender building study; native proof on GitHub issue #619"
+  },
+  "building-queue/evidence/st23-v001-l-05-01.webp": {
+    "sha256": "ec53bf79388cc3fd5d36a564e7e72764255d0484632ccfbc9952291f19ce45ed",
+    "source": "Original archived Blender building study; native proof on GitHub issue #619"
+  },
+  "building-queue/evidence/st23-v001-l-08-01.webp": {
+    "sha256": "0aa60484c9c10b782027a011b9e84a76be31362624680ad6b496f28b11eb3249",
+    "source": "Original archived Blender building study; native proof on GitHub issue #619"
+  },
+  "building-queue/evidence/st24-v001-l-10-front.webp": {
+    "sha256": "27f3b327fd233f844814c81ddcaa14e1fe2e75d9e82cf370f7b4f81b0570bb3d",
+    "source": "Original archived Blender building study; native proof on GitHub issue #620"
+  },
+  "building-queue/evidence/st24-v001-l-11-front.webp": {
+    "sha256": "36494f5429414a4af3b26093231c1f2e19cb8534f33d6e63d110cfcf11951e72",
+    "source": "Original archived Blender building study; native proof on GitHub issue #620"
+  },
+  "building-queue/evidence/st24-v001-l-12-front.webp": {
+    "sha256": "c87de0c5f348bd97eac806c82ee36133e73504b9df3b2150ad8d1f00948d25d8",
+    "source": "Original archived Blender building study; native proof on GitHub issue #620"
+  },
+  "building-queue/evidence/st24-v001-l-13-front.webp": {
+    "sha256": "800ff70721afbabdf9989c3a077fd3d1401027579dcb66b8ebc153a618571cae",
+    "source": "Original archived Blender building study; native proof on GitHub issue #620"
+  },
+  "building-queue/evidence/st25-v005-l-14-exterior.webp": {
+    "sha256": "13907f96c9054ac33ba757ef2751293680a83a8fbab52396bf959c8863a39506",
+    "source": "Original archived Blender building study; native proof on GitHub issue #621"
+  },
+  "building-queue/evidence/st25-v005-l-15-exterior.webp": {
+    "sha256": "4b55fe7d1bac7714e3cc6ccb8c2c013680237ca86b3bc04eed49eb5e15a255e0",
+    "source": "Original archived Blender building study; native proof on GitHub issue #621"
+  },
+  "building-queue/evidence/st25-v005-l-16-exterior.webp": {
+    "sha256": "8551d6a34f37bd40844e744e7ccfedf004dfe0685c2159ff8bd4c5e21259716a",
+    "source": "Original archived Blender building study; native proof on GitHub issue #621"
+  },
+  "building-queue/evidence/st26-v0034-b-03-wing-planes.webp": {
+    "sha256": "b8184743a59e3d397fd73e7686f120245ccd966be2f67882ffd8f4d9e10cf4fd",
+    "source": "Original archived Blender building study; native proof on GitHub issue #622"
+  },
+  "building-queue/evidence/st26-v0034-b-04-front.webp": {
+    "sha256": "60b4a686f02132ba158f19ec945115fbe5c1af96abfd58f4b02a723e30c47f11",
+    "source": "Original archived Blender building study; native proof on GitHub issue #622"
+  },
+  "building-queue/evidence/st26-v0034-b-05-front.webp": {
+    "sha256": "e86cf4244535c5313b8b2ec63dc00abe0d10dff4c15201269a9e436f4283a109",
+    "source": "Original archived Blender building study; native proof on GitHub issue #622"
+  },
+  "building-queue/evidence/st26-v0034-b-06-front.webp": {
+    "sha256": "fdddc885629903f1510ff65677ed1512659c311e5e0f9fd15928d2303047ce9a",
+    "source": "Original archived Blender building study; native proof on GitHub issue #622"
+  },
+  "building-queue/evidence/st26-v0034-b-v01-front.webp": {
+    "sha256": "2ef3ac5a1194bbd9a3fb417ebef8436fedd4794ad58228b6a07b1eaa34b3886d",
+    "source": "Original archived Blender building study; native proof on GitHub issue #622"
+  },
+  "building-queue/evidence/st27-v001-b07-front.webp": {
+    "sha256": "0f89b898a2abaaaffc5512a8690f08159db552f3fe8b762583ecda32231eb27e",
+    "source": "Original archived Blender building study; native proof on GitHub issue #623"
+  },
+  "building-queue/evidence/st27-v001-b08-front.webp": {
+    "sha256": "c4fa1497c3fcbf1990487f2d167148fcd4436c52a4267ffdb3d56ae784bacdb9",
+    "source": "Original archived Blender building study; native proof on GitHub issue #623"
+  },
+  "building-queue/evidence/st27-v001-b09-front.webp": {
+    "sha256": "466439e5f6f2edb4de40acd0555b0ab335abd062ab4ba98706f26b12369d75b7",
+    "source": "Original archived Blender building study; native proof on GitHub issue #623"
+  },
+  "building-queue/evidence/st27-v001-b10-front.webp": {
+    "sha256": "5ef6d408112a3d3999bba93caac2ae075c08b6f238f7e3312c70a0cb9fbfbcef",
+    "source": "Original archived Blender building study; native proof on GitHub issue #623"
+  },
+  "building-queue/evidence/st28-v001-b02-front.webp": {
+    "sha256": "2b05f9646bd53add3f640ff5ae5ea4d5bb0b7146c7dff69f7b82f52cc980690d",
+    "source": "Original archived Blender building study; native proof on GitHub issue #624"
+  },
+  "building-queue/evidence/st28-v001-b11-front.webp": {
+    "sha256": "ce213ac68388d50b8236c82b68a19e736fbb4a29539a1e08dab928c85ac62578",
+    "source": "Original archived Blender building study; native proof on GitHub issue #624"
+  },
+  "building-queue/evidence/st28-v001-b12-front.webp": {
+    "sha256": "bea87e2441782f269d5dc649f0d8ce7fa296bda461b7923ab25d43973513ac67",
+    "source": "Original archived Blender building study; native proof on GitHub issue #624"
+  },
+  "building-queue/evidence/st28-v001-b13-front.webp": {
+    "sha256": "af36682f451c8703ee7d13b7b42863705b1127a44608a8b14e75dc5838e9d31f",
+    "source": "Original archived Blender building study; native proof on GitHub issue #624"
+  },
+  "building-queue/evidence/st28-v001-b16-exterior.webp": {
+    "sha256": "1c743d9a5593a764dbc11babe3e31da9f3a4fb0ca9f5a6ddb079858c7d777fdc",
+    "source": "Original archived Blender building study; native proof on GitHub issue #624"
+  },
+  "building-queue/evidence/st32-v001-c10-front.webp": {
+    "sha256": "cdc40668d3129d70dd55ae70eec026fc4fe3533a72a6102259bf0f312f021004",
+    "source": "Original archived Blender building study; native proof on GitHub issue #628"
+  },
+  "building-queue/evidence/st32-v001-c11-front.webp": {
+    "sha256": "860a0e0cdfb44e204914be9ed82b02ddccd44d7ac26117fee7ff608d488fb9b6",
+    "source": "Original archived Blender building study; native proof on GitHub issue #628"
+  },
+  "building-queue/evidence/st32-v001-c12-front.webp": {
+    "sha256": "04e2f4531ce05d283279509383472b18a40b26bc1b93aaa7e8e61543711bc3e0",
+    "source": "Original archived Blender building study; native proof on GitHub issue #628"
   }
 }

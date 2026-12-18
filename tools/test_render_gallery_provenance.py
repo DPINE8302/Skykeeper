@@ -69,7 +69,7 @@ class RenderGalleryProvenanceTest(unittest.TestCase):
         catalog = json.loads((ROOT / "docs" / "skykeeper-catalog.json").read_text())
         self.assertEqual({r["id"] for r in catalog["entries"] if r["verifiedRender"]}, set(gallery))
         self.assertEqual(len(catalog["entries"]), 1258)
-        self.assertEqual(len(gallery), 818)
+        self.assertEqual(len(gallery), 883)
         self.assertEqual(len(production), 528)
         self.assertEqual({r["browseCategory"] for r in d["cards"]}, {"landmarks", "buildings", "assets", "vegetation"})
         self.assertLess(html.index('id="studio-landmarks"'), html.index('id="browse"'))
@@ -79,7 +79,7 @@ class RenderGalleryProvenanceTest(unittest.TestCase):
         self.assertEqual(len(d["cards"]), len(set(row["id"] for row in d["cards"])))
         for path, entry in pins.items():
             with self.subTest(path=path):
-                self.assertRegex(path, r"^art/(?:first-light/models|landmark-stills|verified-archive)/[A-Za-z0-9_-]+\.webp$")
+                self.assertRegex(path, r"^(?:art/(?:first-light/models|landmark-stills|verified-archive)|building-queue/evidence)/[A-Za-z0-9_.-]+\.webp$")
                 self.assertEqual(
                     hashlib.sha256((ROOT / "docs" / path).read_bytes()).hexdigest(),
                     entry["sha256"],

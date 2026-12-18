@@ -1,0 +1,760 @@
+{
+  "SHA256": {
+    "SK-01_LOD0.glb": "482975515f6587c4ae4993c8646e15514a6eab62f6c558333fb1e3c70a5db629",
+    "QUA-01.glb": "e99f8c2c3d3baa8c4ef57f59a4bbd835decb8580715b173b25b7a6da1c1c9de0",
+    "QUA-03.glb": "df545097538a5493e6a440f59ae67fe5a308d7a958c4d09aff6fafd6959e1290",
+    "SHP-10_Motion.glb": "ee504242ee658e6708b9785dbb70b01156ba5fcc45d467ed168881807ef32eec",
+    "SHP-10_LOD0.glb": "16364f8841b5c8817bb25d8c81c74c6f988b7b4ad7def2ebf3f2c4e96b8116ea",
+    "SHP-10_LOD1.glb": "8a4440d38ba5e94be7a14b22d67e8b0cf0226d60a353f969b9962ee7fb9fd436",
+    "SHP-10_LOD2.glb": "354bf7de02afd0b2ec097b4de41a6b6a5afa7215c58300572bfce75756ff3a04",
+    "SHP-10_Collision.glb": "22578c4a87077b1efc514726c9d27ef75c00f55ae74e466f9308a4fdb7c5bbd1",
+    "SK-01_Collision.glb": "898e10556a35d020622a45c04f95517ca696690169d4fd2a99b890ea1c70adc1",
+    "QUA-01_Collision.glb": "74ad32aff817e3964b8c5dd6a31bb8ed9074f015133ff27846dbc86eea0a7f06",
+    "QUA-03_Collision.glb": "118a5586523b36de9222a480cffa87210b75da5ae70010dd9efc0335d581a210",
+    "SHP-10_StowedCollision.glb": "a2ced57ace23e22edd76f47c3366e713891fb0c593a11bc014d45e8f54c5755d",
+    "SHP-10_Stowed.glb": "9b41fcfacd175aaacf03a430e14648a4ed3e0f352c4d96c38a4f4481e81aa00b"
+  },
+  "basis": "Vessel metres: local QUA X,Y,Z -> 3.75-Z, Y, .90+X. SHP-10 -> 2+Z, .70+Y, .90-X. +Z bow, one Cutter_WL.",
+  "motion": {
+    "curves": [
+      [
+        "Scene_A_Seat",
+        [
+          1.0,
+          61.0
+        ]
+      ],
+      [
+        "Scene_B_Lower",
+        [
+          1.0,
+          61.0
+        ]
+      ],
+      [
+        "Scene_C_Upper",
+        [
+          1.0,
+          61.0
+        ]
+      ]
+    ],
+    "frames": 61,
+    "fps": 30,
+    "seconds": 2,
+    "ignore_contact": "Environmental triangles fully <= Y .7001 ignored as floor; interleaf tests omit nothing.",
+    "start": {
+      "frame": 1,
+      "min": [
+        1.90075,
+        0.7,
+        0.15
+      ],
+      "max": [
+        2.236636,
+        1.728045,
+        1.65
+      ],
+      "size": [
+        0.335886,
+        1.028046,
+        1.5
+      ],
+      "interleaf": [
+        0,
+        0,
+        0
+      ],
+      "SK01_QUA01_QUA03": [
+        0,
+        0,
+        0
+      ]
+    },
+    "middle": {
+      "frame": 31,
+      "min": [
+        1.992972,
+        0.7,
+        0.15
+      ],
+      "max": [
+        4.274794,
+        1.472553,
+        1.65
+      ],
+      "size": [
+        2.281822,
+        0.772553,
+        1.5
+      ],
+      "interleaf": [
+        0,
+        0,
+        0
+      ],
+      "SK01_QUA01_QUA03": [
+        0,
+        0,
+        0
+      ]
+    },
+    "end": {
+      "frame": 61,
+      "min": [
+        2.0,
+        0.7,
+        0.15
+      ],
+      "max": [
+        5.0,
+        0.82,
+        1.65
+      ],
+      "size": [
+        3.0,
+        0.12,
+        1.5
+      ],
+      "interleaf": [
+        0,
+        0,
+        0
+      ],
+      "SK01_QUA01_QUA03": [
+        0,
+        0,
+        0
+      ]
+    },
+    "minY": 0.7,
+    "maxY": 1.728045,
+    "nearX": 1.90075,
+    "farX": 5.006566,
+    "world_hits": [],
+    "internal_hits": []
+  },
+  "deployed_lods": {
+    "0": {
+      "vessel_space": {
+        "min": [
+          2.0,
+          0.7,
+          0.15
+        ],
+        "max": [
+          5.0,
+          0.82,
+          1.65
+        ],
+        "size": [
+          3.0,
+          0.12,
+          1.5
+        ]
+      },
+      "triangles": 12112
+    },
+    "1": {
+      "vessel_space": {
+        "min": [
+          2.0,
+          0.7,
+          0.15
+        ],
+        "max": [
+          5.0,
+          0.82,
+          1.65
+        ],
+        "size": [
+          3.0,
+          0.12,
+          1.5
+        ]
+      },
+      "triangles": 6552
+    },
+    "2": {
+      "vessel_space": {
+        "min": [
+          2.0,
+          0.7,
+          0.15
+        ],
+        "max": [
+          5.0,
+          0.82,
+          1.65
+        ],
+        "size": [
+          3.0,
+          0.12,
+          1.5
+        ]
+      },
+      "triangles": 2972
+    }
+  },
+  "floor": {
+    "samples": 9856,
+    "unexpected": 0,
+    "examples": [],
+    "test": "2 cm grid, X 1.70..5.20 Z .35..1.45; down from 2.70 m. Compare \u00b12mm analytical grade, incl 10 mm toe lips.",
+    "slope_deg": 11.427101593945137,
+    "edge_policy": "Mesh edge itself: X2 ray selects plank; X5 selects pier; require both sides of each edge at \u00b11 mm.",
+    "edge_samples": 224,
+    "edge_max_error": 3.2786105552684575e-07
+  },
+  "clearance": {
+    "environment": [
+      {
+        "name": "SHP-01_LOD0",
+        "mode": "render",
+        "triangles": 20960,
+        "broadphase": 3,
+        "contacts": 0
+      },
+      {
+        "name": "SHP-02_LOD0",
+        "mode": "render",
+        "triangles": 22124,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "SHP-03_LOD0",
+        "mode": "render",
+        "triangles": 21548,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "QUA-01_Surface0",
+        "mode": "render",
+        "triangles": 7608,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "QUA-03_Surface0",
+        "mode": "render",
+        "triangles": 2224,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-01_Hull_0",
+        "mode": "collider",
+        "triangles": 20,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-01_Hull_1",
+        "mode": "collider",
+        "triangles": 20,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-01_Hull_2",
+        "mode": "collider",
+        "triangles": 20,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-01_Hull_3",
+        "mode": "collider",
+        "triangles": 20,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-01_Rail_-1_0_00",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-01_Rail_-1_0_01",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-01_Rail_-1_0_02",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-01_Rail_-1_0_03",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-01_Rail_-1_0_04",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-01_Rail_-1_0_05",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-01_Rail_-1_0_06",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-01_Rail_-1_0_07",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-01_Rail_-1_0_08",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-01_Rail_-1_0_09",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-01_Rail_-1_0_10",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-01_Rail_-1_0_11",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-01_Rail_1_0_00",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-01_Rail_1_0_01",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-01_Rail_1_0_02",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-01_Rail_1_0_03",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-01_Rail_1_0_04",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-01_Rail_1_0_05",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-01_Rail_1_0_06",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-01_Rail_1_1_00",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-01_Rail_1_1_01",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-01_Rail_1_1_02",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-01_Rail_1_1_03",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-01_Sill",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-01_Stop-1",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-01_Stop1",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-02_Aft",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-02_Pier-1",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-02_Pier1",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-02_Roof",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-02_Wall-1",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-02_Wall1",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_SHP-03_Deck",
+        "mode": "collider",
+        "triangles": 132,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_QUA-01_Beam00",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_QUA-01_Beam01",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_QUA-01_Beam02",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_QUA-01_Beam03",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_QUA-01_Noggin-1.0",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_QUA-01_Noggin-1.1",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_QUA-01_Noggin-1.2",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_QUA-01_Noggin1.0",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_QUA-01_Noggin1.1",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_QUA-01_Noggin1.2",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_QUA-01_Tread",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      },
+      {
+        "name": "UCX_QUA-03_Rail",
+        "mode": "collider",
+        "triangles": 12,
+        "broadphase": 0,
+        "contacts": 0
+      }
+    ],
+    "scope": "Conservative triangle AABB filter then exact six-plane polygon clip against expanded corridor X [1.40,5.50], Z [.35,1.45], Y [.704,2.62]. Unoccupied route from X 1.70 to 5.20, player centres Z .65-1.15. Plank is the intended walking surface, excluded from the environment check."
+  },
+  "stow_guard": {
+    "outside_hits": [
+      0,
+      0,
+      0
+    ],
+    "blocked_rays": 48,
+    "tested": 48,
+    "guard": {
+      "min": [
+        1.906,
+        0.71,
+        0.158
+      ],
+      "max": [
+        2.232,
+        1.722,
+        1.642
+      ],
+      "size": [
+        0.326,
+        1.012,
+        1.484
+      ]
+    },
+    "visual": {
+      "min": [
+        1.90075,
+        0.7,
+        0.15
+      ],
+      "max": [
+        2.236636,
+        1.728045,
+        1.65
+      ],
+      "size": [
+        0.335886,
+        1.028046,
+        1.5
+      ]
+    }
+  },
+  "support": {
+    "mode": "Ground sphere R .30 against actual colliders, bisection of nonpenetrating sole at 1 cm centre intervals X 1.70 to 5.20. Samples stored every .25 m. No climbing, animation, stepping or controller simulation.",
+    "lanes": [
+      {
+        "z": 0.65,
+        "n": 351,
+        "lowest": 0.7000013732910157,
+        "highest": 0.8050006103515626,
+        "step_max": 0.0022207641601562633,
+        "path": [
+          0.7,
+          0.70596,
+          0.75649,
+          0.80433,
+          0.805,
+          0.805,
+          0.805,
+          0.805,
+          0.805,
+          0.805,
+          0.805,
+          0.805,
+          0.77671,
+          0.72618,
+          0.7
+        ]
+      },
+      {
+        "z": 0.775,
+        "n": 351,
+        "lowest": 0.7000013732910157,
+        "highest": 0.8050006103515626,
+        "step_max": 0.0022207641601562633,
+        "path": [
+          0.7,
+          0.70596,
+          0.75649,
+          0.80433,
+          0.805,
+          0.805,
+          0.805,
+          0.805,
+          0.805,
+          0.805,
+          0.805,
+          0.805,
+          0.77671,
+          0.72618,
+          0.7
+        ]
+      },
+      {
+        "z": 0.9,
+        "n": 351,
+        "lowest": 0.7000013732910157,
+        "highest": 0.8050006103515626,
+        "step_max": 0.0022207641601562633,
+        "path": [
+          0.7,
+          0.70596,
+          0.75649,
+          0.80433,
+          0.805,
+          0.805,
+          0.805,
+          0.805,
+          0.805,
+          0.805,
+          0.805,
+          0.805,
+          0.77671,
+          0.72618,
+          0.7
+        ]
+      },
+      {
+        "z": 1.025,
+        "n": 351,
+        "lowest": 0.7000013732910157,
+        "highest": 0.8050006103515626,
+        "step_max": 0.0022207641601562633,
+        "path": [
+          0.7,
+          0.70596,
+          0.75649,
+          0.80433,
+          0.805,
+          0.805,
+          0.805,
+          0.805,
+          0.805,
+          0.805,
+          0.805,
+          0.805,
+          0.77671,
+          0.72618,
+          0.7
+        ]
+      },
+      {
+        "z": 1.15,
+        "n": 351,
+        "lowest": 0.7000013732910157,
+        "highest": 0.8050006103515626,
+        "step_max": 0.0022207641601562633,
+        "path": [
+          0.7,
+          0.70596,
+          0.75649,
+          0.80433,
+          0.805,
+          0.805,
+          0.805,
+          0.805,
+          0.805,
+          0.805,
+          0.805,
+          0.805,
+          0.77671,
+          0.72618,
+          0.7
+        ]
+      }
+    ]
+  }
+}

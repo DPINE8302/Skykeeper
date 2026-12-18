@@ -1,0 +1,46 @@
+{
+  "hashes": {
+    "SK-01_LOD0.glb": "482975515f6587c4ae4993c8646e15514a6eab62f6c558333fb1e3c70a5db629",
+    "QUA-03.glb": "df545097538a5493e6a440f59ae67fe5a308d7a958c4d09aff6fafd6959e1290",
+    "SK-01_Collision.glb": "898e10556a35d020622a45c04f95517ca696690169d4fd2a99b890ea1c70adc1",
+    "QUA-01_Collision.glb": "74ad32aff817e3964b8c5dd6a31bb8ed9074f015133ff27846dbc86eea0a7f06",
+    "QUA-03_Collision.glb": "118a5586523b36de9222a480cffa87210b75da5ae70010dd9efc0335d581a210"
+  },
+  "basis": "pier local X,Y,Z -> ship 3.75-Z, Y, .90+X. Waterline 0.00; level berth +.70.",
+  "contacts": [
+    {
+      "z": 0.23,
+      "hull": 2.0,
+      "fender": 2.0,
+      "offset": 0.0
+    },
+    {
+      "z": 0.5,
+      "hull": 2.0,
+      "fender": 2.0,
+      "offset": 0.0
+    },
+    {
+      "z": 0.9,
+      "hull": 2.0,
+      "fender": 2.0,
+      "offset": 0.0
+    },
+    {
+      "z": 1.35,
+      "hull": 2.0,
+      "fender": 2.0,
+      "offset": 0.0
+    },
+    {
+      "z": 1.55,
+      "hull": 2.0,
+      "fender": 2.0,
+      "offset": 0.0
+    }
+  ],
+  "total": 4233,
+  "unexpected": 0,
+  "examples": [],
+  "test": "0.02m step, Y 2.70 downward; top collider \u00b13mm"
+}

@@ -215,9 +215,7 @@ const usageView = (() => {
         <div class="usageMain">
           <div class="usageHead"><span>${headline?'Modeled cost · six-day estimate':projected?'Continuous projection':'Modeled cost'}</span>${toggle('currency',['THB','USD'],currency)}</div>
           <div class="usageAmount"><span>≈</span> ${headline?moneyEstimate(headline[currency.toLowerCase()],currency):money(cost(seconds))}</div>
-          ${headline?`<div class="usageFormula">${headline.agents} agents · ${headline.days} days · ${Math.round(headline.uptime*100)}% uptime · ${headline.activeAgentHours.toLocaleString('en-US')} active agent-hours</div>
-          <div class="usageFormula">${escape(headline.model)} · ${escape(headline.effort)} / ${escape(headline.speed)} · <a href="?scope=six-day&amp;currency=${currency}#usage" id="openSixDay">See estimate breakdown</a></div>
-          <div class="usageFormula">Historical modeled cost: ${money(cost(seconds))} · ${duration(seconds)} combined. The chart and records below are historical.</div>`:
+          ${headline?`<a href="?scope=six-day&amp;currency=${currency}#usage" id="openSixDay">Estimate details</a>`:
           `<div class="usageFormula">${projected?entries.length+' × '+duration(last-first)+' nonstop':duration(seconds)+' combined'} × ${rate}</div>
           <div class="usageFormula">Astra 6.3 Ultra · ${basis} rates</div>`}
           ${projected?'':`<div class="usageHead usageControls"><h3>Activity</h3>
@@ -237,6 +235,7 @@ const usageView = (() => {
       </div>
       ${coverage?`<div class="usageCosts"><h3>Time included</h3>${coverage}</div>`:''}
       <div class="usageCosts"><h3>${headline?'Historical cost breakdown':'Cost breakdown'}</h3>
+        ${headline?`<p>Historical modeled cost: <strong>${money(cost(seconds))}</strong> · ${duration(seconds)} combined</p>`:''}
         <div class="usageSplit" aria-hidden="true"><i style="width:${100*model.input*inputRate/(model.input*inputRate+model.output*outputRate)}%"></i></div>
         ${['Input','Output'].map((name,i)=>
           '<div class="usageLine"><b>'+name+'</b><span>'+number(splitTokens[i])+' tokens</span><strong>'+money(splitCosts[i]/100)+'</strong></div>').join('')}

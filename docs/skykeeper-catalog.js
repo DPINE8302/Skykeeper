@@ -68,7 +68,7 @@ function init(root){
   async function load(){
     const request=++ticket;retry.hidden=true;status.textContent='Loading gallery…';
     try{
-      const file=await fetch(new URL('skykeeper-catalog.json?v=native-wave-2',import.meta.url),{cache:'no-cache'});
+      const file=await fetch(new URL('skykeeper-catalog.json?v=native-wave-3',import.meta.url),{cache:'no-cache'});
       if(!file.ok)throw Error('catalog unavailable');
       const data=await file.json();
       if(data.schema!==1||!Array.isArray(data.entries)||data.summary?.count!==data.entries.length)throw Error('catalog invalid');

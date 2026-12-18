@@ -1,0 +1,222 @@
+{
+  "art/first-light/models/cherry.webp": {
+    "sha256": "1140c546b5210236b547f215e66629c9a929e8ab33184c1be118f4b1f40cb52a",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/cloudbank.webp": {
+    "sha256": "b94aca008f3e1bd931fda3d0ea025c025af9a5429d94873c71d315f0151d1037",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/continental-plate-02.webp": {
+    "sha256": "2fe6f80cf5ec7f8fe69e8b769303db0477f3fb265e4c60d6ed45638e3a56aaf3",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/continental-plate-03.webp": {
+    "sha256": "5081ab919403fb4187575e11a17cf3fa21cdf816429d3d63db21ef9acb35ee0b",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/continental-plate.webp": {
+    "sha256": "677c139f4fc0dbc788b13b08bd331f5791dc3321baea3ff0f54ea17f30767ba2",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/escarpment.webp": {
+    "sha256": "135da01df0960cc959aa2034011a825a7ccf9fd1f8d1589c94917735a1dfa8fd",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/fern.webp": {
+    "sha256": "19c7fe467b5e3c40033af87dbc2a532416ac48d5a6ccf49217e42db82606dca4",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/first-light-route-beacon.webp": {
+    "sha256": "b4c7298267602b9949fa5c5369161cd4413e3e8464abeaaa7ec28672828c3b7b",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/first-light-route-signal.webp": {
+    "sha256": "f9df0e2eb0b969a16c5c23a8d4d40d36ab9e1157a52fa497fec002449866ed32",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/flowers.webp": {
+    "sha256": "cc87fd4d8bf1c8a429adb57b7fb6b64249def508cb7e3e7dd8dff361c9614057",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/grass.webp": {
+    "sha256": "a74f5ccb4f3cfa0afacc7bed75b1b0c0b35ad78ad48d0aae3d6dbf79d0c3b7fb",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/keel.webp": {
+    "sha256": "af261bff5096fe1ded173fb042c17e85113cb2fa49f9420b67e26feac3c35e2e",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/lantern-brook-cottage.webp": {
+    "sha256": "a119e01b05c893c334c763ec9665783db10bbe4938c7ffa0cd035ba8f5505e78",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/lantern-brook-fence.webp": {
+    "sha256": "03e876dc3f4c3fc8a68d0525a46b86c55cdc05c401556dc4f14804ab5f0805a9",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/lantern-brook-lantern-post.webp": {
+    "sha256": "08b7d8989148846b501f0d8e22734e9e8160b8b1cfcec69e6704268e2b95952b",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/lantern-brook-market-stall.webp": {
+    "sha256": "b4c8827781f68b0cb30ae649383a4250c2b4bc1fd7146d5f3aadf5f481012ed8",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/lantern-brook-paving.webp": {
+    "sha256": "46933fdd707faed27e8aec1e20ef1aadc546e8fc30093d984d71cf8717b75a03",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/lantern-brook-stone-bridge.webp": {
+    "sha256": "67eeed5250294067452c4e5544f79e8049cc797723c7b6900b763ec9d7e8974a",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/lantern-brook-windmill-sails.webp": {
+    "sha256": "97b12214e2f86def2f23d9ba3c6f2f26557a76bdf493f499a0cebb6e9120c1ad",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/lantern-brook-windmill.webp": {
+    "sha256": "b58f2f18ba4f18b2817837cc7586e83aef6da376d4ea8398648f0d9b5d8781af",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/log.webp": {
+    "sha256": "dc277b272115d22fc1391a2a85ad853ff2305b959c364b3027c2a1e7c37b6d05",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/lupine.webp": {
+    "sha256": "e179b9b520fb938c9db4e06f58cc9b8c40eb95be50a096de85982d2ceec1c133",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/maythorn.webp": {
+    "sha256": "cbaeeffcf013ac139c652e7fb8714c62b6a1f011e1296c0473b594fb28dbd703",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/moss.webp": {
+    "sha256": "47903830f85dcd0b70720b15b4c855f778e5f928e11f335f335b5d4134f54f50",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/oak-a.webp": {
+    "sha256": "6f14095fd784276bd557ab0892a7391cb584f61f4561b39629ae3a6cf92ce7b2",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/oak-b.webp": {
+    "sha256": "94f54ad93a5bdb7ec4aa68dec25e208a61c7dfbcf6fa9606f27bb9b958d8351a",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/oak-far.webp": {
+    "sha256": "fd575efa41697b9a7a51d1700485e39bd77a1024a7885c4763ae4fef90d36997",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/pine-a.webp": {
+    "sha256": "71d4185cb8045cb936e6807931bedd4b651f6de15ee5a9f28061893e5e79d5a5",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/pine-b.webp": {
+    "sha256": "5a99d7f56e70b1d31a79077bdc2d9603a8a76be1fb96948f713a59d6328c8cd7",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/pine-far.webp": {
+    "sha256": "fb8050713bb85dfc12a4bfa8bb424b8827bdaa34dd7003008fcd4d7f00f38750",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/pinelet.webp": {
+    "sha256": "e2703db4ef82f123c5dd76f65068f5c47ec9a87882a97edad362515fe1fb0999",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/reeds.webp": {
+    "sha256": "ef72e2981cb9985ecc13791e9c4655fbe87cbef9d4d5ce630a329c859f0e885a",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/river.webp": {
+    "sha256": "7385758dd8798e49d0f915511da079d8c350f3226223982f730ad7e3be95fdb1",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/rock-a.webp": {
+    "sha256": "ef32cff726233b427362354521c813f6c006827f60e5a56cebcfcf890fcb664c",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/rock-b.webp": {
+    "sha256": "f65454966fa4f2b77b802abcaff60619445d23e0881ae07fafd058e33341e383",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/sapling.webp": {
+    "sha256": "864e6fba765932e9dd5bfa0c88ad9aaddac24d6f095e5b5d9386aa5efe2eb0d4",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/satellites.webp": {
+    "sha256": "0f231d2a6cafd8e6fbadd7bbe0dfa80a85945e485e8c3eb587f33a511812c866",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/sea.webp": {
+    "sha256": "7b86207e0ae1f5ad0d5054c7ddb8679df4b91ddbaa3400c0096502509b31d6b5",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/shrub.webp": {
+    "sha256": "025b88e2fd633467baf9fedc038c565ef317e47f2cf81b9345c22af44ce7b691",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/spindrift.webp": {
+    "sha256": "0ebbd8cf19964ad81c1fcb1b0c27e6948d87bfd22a8efb1b97d264d69b9d4f53",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/weir.webp": {
+    "sha256": "6eec7c0a52fd82738d7df3c31ec25ebf0453873cd37395af0bdf69ceebc4cded",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/first-light/models/willow.webp": {
+    "sha256": "2fa92a86ef11fe8a57fb7e86c8e8f79b445308765324e9359f9e88c2c38ad402",
+    "source": "Original First Light model or scene component, isolated Blender render"
+  },
+  "art/landmark-stills/LM01.webp": {
+    "sha256": "86b8bb983841cb64cdb9bccac16e97cd505c6afc7ed63d78919301e452a019b4",
+    "source": "Original Skykeeper landmark, Blender camera render"
+  },
+  "art/landmark-stills/LM02.webp": {
+    "sha256": "b843b750343c781089be18ed08a903358e73c8a66b45d3a5d93dea395d3f41c9",
+    "source": "Original Skykeeper landmark, Blender camera render"
+  },
+  "art/landmark-stills/LM03.webp": {
+    "sha256": "4af352921417cac0aba326ac465cda2a3d354bf9e7209515cd6244ac9a5745a6",
+    "source": "Original Skykeeper landmark, Blender camera render"
+  },
+  "art/landmark-stills/LM04.webp": {
+    "sha256": "c6cc9d7b57c5d2b34a8baec56a7dad274e3244b636c58e94ec8978afc0e7d71e",
+    "source": "Original Skykeeper landmark, Blender camera render"
+  },
+  "art/landmark-stills/LM05.webp": {
+    "sha256": "c26f324d4abd9cd795ebe4c4e99ad27331df5ebd3692333bdcd6ec256ac6d76b",
+    "source": "Original Skykeeper landmark, Blender camera render"
+  },
+  "art/landmark-stills/LM06.webp": {
+    "sha256": "bdfd66819a136dbb2bcf6c3d81f304a2e2cabf75951ff98152355c2b5c3b9afd",
+    "source": "Original Skykeeper landmark, Blender camera render"
+  },
+  "art/landmark-stills/ST-01.webp": {
+    "sha256": "59bd3d9d57ca5818baf674b0e01757b4322a6e04d66ed20e425eadebdd76d43f",
+    "source": "Original Skykeeper landmark, Blender camera render"
+  },
+  "art/landmark-stills/ST-02.webp": {
+    "sha256": "8d69c3f1c0b02b7d0afb6a0acd20c566c71b60ec482a26943def54c574e67328",
+    "source": "Original Skykeeper landmark, Blender camera render"
+  },
+  "art/landmark-stills/ST-03.webp": {
+    "sha256": "da64cd792816fe5be61410c0058c9e9f2378d06e0cb9031f6d8aaf2039bb538b",
+    "source": "Original Skykeeper landmark, Blender camera render"
+  },
+  "art/landmark-stills/ST-04.webp": {
+    "sha256": "2d63a5d49dcbb1a50ba00d423350de049e9c95864279fb9e15caab604a268514",
+    "source": "Original Skykeeper landmark, Blender camera render"
+  },
+  "art/landmark-stills/ST-05.webp": {
+    "sha256": "8621ae20aea25e293eec22a5da7cbf3cb26962bf041df3fc35926d65141d7d63",
+    "source": "Original Skykeeper landmark, Blender camera render"
+  },
+  "art/landmark-stills/ST-06.webp": {
+    "sha256": "2db8fa791abc25482f1212f53894e0a9f74e1e0716795d9ed0596ba5438b31ac",
+    "source": "Original Skykeeper landmark, Blender camera render"
+  },
+  "art/landmark-stills/ST-07.webp": {
+    "sha256": "56e19b120dd44ee8c2fd6c3f0f84ff90a592e8da06df7f35428eb13e672eeb18",
+    "source": "Original Skykeeper landmark, Blender camera render"
+  }
+}

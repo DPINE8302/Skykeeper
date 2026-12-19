@@ -1,0 +1,9 @@
+{
+  "connected_components": 1,
+  "solid_area_km2": 22.7086,
+  "occupied_percent_of_bounds": 67.92,
+  "nearest_site": "S3",
+  "min_site_margin_m": 243.6,
+  "min_trail_vertex_margin_m": 108.3,
+  "min_water_grid_margin_m": 164.7
+}

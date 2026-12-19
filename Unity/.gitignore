@@ -1,0 +1,12 @@
+/UserSettings/
+/obj/
+/MemoryCaptures/
+/Recordings/
+/Assets/Generated/
+/Assets/Generated.meta
+/*.csproj
+/*.sln*
+/.vs/
+/.idea/
+/ProjectSettings/PackageManager.policy
+/ProjectSettings/EditorBuildSettings.asset

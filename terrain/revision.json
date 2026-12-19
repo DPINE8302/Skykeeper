@@ -1,0 +1,9 @@
+{
+  "version": "RF-03 watershed 9",
+  "sha256": {
+    "Land.u8": "f154592138c70eeeb212ecd98a0211b219ff349996d0a5559ea0222d70634761",
+    "Relief.raw": "05ce320647c5cc348d396fa5a17e4dfbce4044361f09f21dbebcd5ef606bfbea",
+    "Water.raw": "7c0212d60b4ff1a29c88378edd4eb1d58665bc5af50894efd5451c1d3a10905c",
+    "Ground.rgb": "16b3b69674f460244cb906f0798ebadf0e7cbdb47ba5d23169dc6f4534e7724e"
+  }
+}

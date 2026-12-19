@@ -8,6 +8,10 @@
 
 **Use the latest published terrain for all placement and map work.** The atlas currently uses RF-03 Watershed 9. [How to update the terrain review](coordination/terrain-atlas.md) · [Unity study](https://github.com/DPINE8302/Skykeeper/tree/b93fbf3c78ab791d1440f6a33e4d54b570c986fb/Unity) · [Integration status](https://github.com/DPINE8302/Skykeeper/pull/577)
 
+**[Open the RF-03 Unity terrain](Unity/README.md)** · [Survey and limits](worklanes/02-world-geography/README.md) · [Ground audit](worklanes/02-world-geography/GroundSurvey.csv) · [144 tiles](terrain/tiles.csv) · [952 river sections](terrain/river_sections.csv) · [25 walks](worklanes/02-world-geography/WalkSurvey.csv) · [96 building sites](terrain/parcels.csv)
+
+Watershed 9 follows the ice basin through the Crown terraces and orchard bends to a branching inlet. In Play Mode start with **V** for the regional views, **J** for the river, **U** to expose the bed and **Y** for tile coordinates and depth. **I** inspects the corrected slopes and west rim. **N** visits the high passes, **T** the town approaches and **F** walks at eye level.
+
 [All batches and world totals · #10](https://github.com/DPINE8302/Skykeeper/issues/10) · [Inventory and orders](https://dpine8302.github.io/Skykeeper/#alise) · [Download inventory CSV](https://dpine8302.github.io/Skykeeper/progress.csv)
 
 [![Alise batch progress, tasks and reports by agent](https://dpine8302.github.io/Skykeeper/progress.svg)](https://dpine8302.github.io/Skykeeper/#alise)

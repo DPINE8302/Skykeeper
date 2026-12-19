@@ -21,3 +21,11 @@ Carry the split sun from the chipped blue tile under a hand to the ring seen fro
 The introduction, door walk and turn were run in Unity Play Mode with scripted movement through the live controller. The opening reached dry footing by Lantern Lighthouse. The cottage walk showed an empty passage in the first test. A subsequent look at the six First Light landmark assemblies exposed a steep wall behind the bell tower, an obstructed lower stair and a dry western shore. Those comparisons are retained locally. Captures are from the Unity game camera. Input checks and posed camera inspections are separate activities.
 
 The initial synchronized Lantern Isle sweep measured 500 frames after warm-up, 1920 × 1080, in Unity Editor on Apple M5 Pro. Mean 19.84 ms, median 13.88 ms, p95 39.16 ms. This includes a blocking one-pixel GPU readback and Editor work, and excludes an initial forced stream load. It is a development baseline for pass 05.
+
+### Assembly and lighting review
+
+The original views, local camera positions and measurements for passes 01 to 10 are retained under `Unity/Recordings/Continent/Development`. A fixed inspection that intersects the ground is kept as a failed view. It does not establish player access.
+
+The lantern now joins the first eight occupied stages of LM01 to the glazed chamber, brass cap, working lens and armillary of ST01. Bellwake retains the quays and broad steps of LM02. Its timber frame gave way to ST02’s piers, mosaics, wheel and separate swinging bell. LM03 leads to the smaller ST03 seed archive across the former watercourse. The First Light solar court, lakeside observatory and upper sanctuary now serve different functions from their later towers. The first generation has six landmark assemblies. The gorge is represented in its field studies.
+
+Pass 07 added individual sprays to the trees. The repeated Lantern comparison averaged 20.10 ms. The next pass added the high cloud volume, with a 19.95 ms mean on the same sweep. In pass 09 the lower half of the reflected scene appeared in the wrong place. Pass 10 was checked beside its mirror buffer at three lake and three harbour views after correcting the render projection. The cost of the corrected lake pass needs a repeat.

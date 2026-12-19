@@ -95,6 +95,7 @@ namespace Skykeeper.Voyage
             if(Lit(i)){Tell(Rounds[i][^1].reply);return false;}
             var test=Rounds[i][Stage(i)];
             if(option!=test.stop){Tell("The dial falls back against its stop. Read the other side of the wheel.",3.5f);Chime(132);return false;}
+            if(i==1)swing=7.66f;
             ledger.step[i]++;Tell(test.reply,7);Chime(330+i*44);
             if(Lit(i)){
                 beacons[i].gameObject.SetActive(true);

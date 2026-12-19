@@ -65,6 +65,11 @@ def raised(name,control,width=4,wooden=False,stairs=False,buried=False,covered=F
         if not stairs:p[:,1]=gaussian_filter1d(p[:,1],1)
     links[name]=p.tolist()
     road(p[:,[0,2]],max(3,int(width)))
+    for offset in np.arange(2.0,width/2+.1,2.):
+        for sign in (-1,1):
+            for i in range(0,len(p)-1):
+                x,y,z=p[i];dx,_,dz=p[i+1]-p[i];d=hypot(dx,dz)
+                clear.append(vec(x+dz/d*offset*sign,0,z-dx/d*offset*sign))
     x0,y0,z0=p[len(p)//2];p-=p[len(p)//2].copy()
     f=Fabric(name)
     d=np.diff(p[:,[0,2]],axis=0);d/=np.linalg.norm(d,axis=1)[:,None]

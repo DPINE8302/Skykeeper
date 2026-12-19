@@ -6,7 +6,8 @@ namespace Skykeeper.Voyage
 {
     public partial class Voyage
     {
-        Transform car;
+        Transform car, bellHead;
+        float swing;
         const float Lower=180.19f,Upper=524.22f;
         readonly Vector3 liftAxis=new(1656,0,280);
         float level=Lower, arrival=Lower, liftTime, departure;
@@ -39,9 +40,15 @@ namespace Skykeeper.Voyage
         }
         void Lift(){
             var tower=lots["L-01"];
-            var vane=Mechanism("Crest",null,tower.p+Vector3.up*65);
+            var vane=Mechanism("Crest",null,tower.p+Vector3.up*70.22f);
             vane.rotation=tower.Rotation;vane.localScale=Vector3.one*1.4f;
             Mechanism("Fireglass",vane,Vector3.zero);
+            var quay=lots["B-01"];
+            float scale=1.96f*quay.scale.x;
+            bellHead=new GameObject("Bearing of the great bell").transform;
+            bellHead.position=quay.p+Vector3.up*(quay.scale.x*18+(17.94f-5.04f)*scale);
+            bellHead.localScale=Vector3.one*scale;
+            Mechanism("ST02-Bronze",bellHead,new Vector3(0,-17.94f,-12.6f));
             car=Mechanism("Carriage",null,liftAxis+Vector3.up*Lower);
             var platform=car.gameObject.AddComponent<BoxCollider>();
             platform.size=new Vector3(8,.7f,8);platform.center=Vector3.down*.36f;
@@ -52,6 +59,11 @@ namespace Skykeeper.Voyage
             var room=Mechanism("Crest",null,new Vector3(1650,185,40));
             room.rotation=Quaternion.Euler(0,90,0);
             Mechanism("Fireglass",room,Vector3.zero);
+        }
+        void SoundBell(){
+            float angle=Mathf.Sin(Time.time*.81f)*1.15f+Mathf.Sin(swing*3.28f)*14*Mathf.Clamp01(swing*.31f);
+            bellHead.localRotation=Quaternion.Euler(angle,0,0);
+            swing=Mathf.Max(0,swing-Time.deltaTime);
         }
         bool AtLift=>Vector2.Distance(new Vector2(Foot.x,Foot.z),new Vector2(liftAxis.x,liftAxis.z))<7;
         bool TravelLift(Orders o,float dt){
@@ -101,7 +113,7 @@ namespace Skykeeper.Voyage
         void Ping(int i){
             if(i>=7||replies[i])return;
             var p=lots[Landmarks[i]];
-            var pos=p.p+Vector3.up*(new float[]{52,47,20,35,20,15,40}[i]*p.scale.y);
+            var pos=p.p+Vector3.up*(new float[]{59.51f,56,20,35,20,15,40}[i]*p.scale.y);
             replies[i]=Mechanism("Fireglass",null,pos);
             replies[i].localScale=Vector3.one*1.9f;
         }

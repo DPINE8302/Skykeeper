@@ -28,11 +28,16 @@ Shader "Skykeeper/Worn masonry" {
             #pragma multi_compile_instancing
             #include "Mineral.hlsl"
             float3 _LightDirection;
-            float4 caster(Corner i):SV_POSITION {
+            struct Shade { float4 clip:SV_POSITION; float3 bud:TEXCOORD0; };
+            Shade caster(Corner i){
                 SurfacePoint p=shape(i);
-                return TransformWorldToHClip(ApplyShadowBias(p.p,p.n,_LightDirection));
+                Shade o;o.clip=TransformWorldToHClip(ApplyShadowBias(p.p,p.n,_LightDirection));
+                o.bud=float3(p.uv,p.response.x);return o;
             }
-            half4 depth():SV_Target {return 0;}
+            half4 depth(Shade i):SV_Target {
+                if(round(i.bud.z*255)==254)clip(SAMPLE_TEXTURE2D(_Shoots,sampler_Shoots,i.bud.xy).a-.48);
+                return 0;
+            }
             ENDHLSL
         }
     }

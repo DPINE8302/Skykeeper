@@ -1,5 +1,6 @@
 #include "../Valley.hlsl"
 #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Lighting.hlsl"
+TEXTURE2D(_Shoots); SAMPLER(sampler_Shoots);
 TEXTURE2D_ARRAY(_Pigment); SAMPLER(sampler_Pigment);
 TEXTURE2D_ARRAY(_Minerals); SAMPLER(sampler_Minerals);
 float4 _WarmPool;
@@ -27,8 +28,12 @@ SurfacePoint shape(Corner v){
     o.p=TransformObjectToWorld(v.p.xyz);
     o.n=TransformObjectToWorldNormal(v.n.xyz);
     o.height=v.p.y;
-    if(v.response.x>.997){
+    if(v.response.x>.994){
         float a=dot(o.p.xz,float2(.37,.51)) + _Time.y*1.65;
+        if(v.response.x<.998){
+            float amount=frac(2*v.uv.y);
+            o.p.y+=.044*amount*sin(3.1*a+v.p.x);
+        }
         o.p.xz+=float2(.066,.044)*saturate(v.p.y)*(.66*sin(a)+.34*sin(2.32*a+v.p.z));
     }
     o.clip=TransformWorldToHClip(o.p);
@@ -49,9 +54,15 @@ float4 cover(SurfacePoint i,FRONT_FACE_TYPE isFront:FRONT_FACE_SEMANTIC):SV_Targ
     float3 color=SRGBToLinear(i.tint.rgb);
     float ao=i.tint.a, metallic=i.response.g, rough=i.response.b, lamp=i.response.a;
     float k=round(i.response.x*255);
-    float leaf=step(254.5,k);
+    float leaf=step(253.5,k);
     float2 du=ddx(i.uv),dv=ddy(i.uv);
     float2 bump=0;
+    if(k==254){
+        float4 bud=SAMPLE_TEXTURE2D_GRAD(_Shoots,sampler_Shoots,i.uv,du,dv);
+        clip(bud.a-.45);
+        color*=.45+bud.r*1.27;
+        n=normalize(n+float3(bud.g-.5,.07,.5-bud.b)*.92);
+    }
     if(k>.5 && k<253.5){
         float3 a=SAMPLE_TEXTURE2D_ARRAY_GRAD(_Pigment,sampler_Pigment,i.uv,k-1,du,dv).rgb;
         float4 data=SAMPLE_TEXTURE2D_ARRAY_GRAD(_Minerals,sampler_Minerals,i.uv,k-1,du,dv);
@@ -60,7 +71,7 @@ float4 cover(SurfacePoint i,FRONT_FACE_TYPE isFront:FRONT_FACE_SEMANTIC):SV_Targ
         metallic*=data.a;rough*=data.b;
     }
     n=perturb(n,i.p,i.uv,bump);
-    if(dot(n,V)<0)n=-n;
+    if(dot(n,V)<0 && leaf<.5)n=-n;
     float3 H=normalize(SunDir+V);
     float NoV=saturate(dot(n,V));
     float grazing=pow(1-NoV,5);
@@ -83,6 +94,12 @@ float4 cover(SurfacePoint i,FRONT_FACE_TYPE isFront:FRONT_FACE_SEMANTIC):SV_Targ
     rough=clamp(rough+.09*mottling,.19,.93);
     float shadow=MainLightRealtimeShadow(TransformWorldToShadowCoord(i.p+n*.025));
     float sun=saturate(dot(n,SunDir));
+    if(leaf>.5){
+        float spots=field(xy*8.6+field(xy*2.75)*2.8)+.34*field(xy*16);
+        color*=.68+.53*spots;
+        sun=lerp(sun,.17+.75*sun,.72);
+        metallic=0;
+    }
     float3 fill=lerp(float3(.46,.314,.196),float3(.40,.55,.745),saturate(n.y*.67+.54));
     float3 direct=float3(1.7,1.46,1.07)*sun*shadow;
     float3 diffuse=color*(fill*lerp(.34,1.09,ao)+direct)*(1-.88*metallic);
@@ -98,7 +115,9 @@ float4 cover(SurfacePoint i,FRONT_FACE_TYPE isFront:FRONT_FACE_SEMANTIC):SV_Targ
     float3 lit=diffuse+specular;
     // Roll bright plaster off softly while keeping the brass highlights.
     lit=lit/(1+max(0,lit-.63)*.79);
-    lit+=leaf*color*(.19+.54*pow(saturate(dot(-V,SunDir)),3))*shadow;
+    lit+=leaf*color*float3(1.24,1.13,.72)*(.115+.75*pow(saturate(dot(-V,SunDir)),3))*shadow;
+    if(k==254)lit+=color*float3(.161,.194,.097)*ao;
+    if(k==255)lit*=.8;
     float pool=saturate(1-length(i.p-_WarmPool.xyz)*_WarmPool.w);
     lit+=color*float3(.91,.49,.18)*pool*pool*_LanternPower;
     float3 glow=lamp*(.31*color+float3(1,.392,.069))*(.94+_Moonlight*.89);

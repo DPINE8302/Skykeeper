@@ -55,7 +55,7 @@ def write(name,v,opaque,glass,layers=(),dim=0):
         v[used].tofile(f);ix.tofile(f)
         for layer in layers:layer.tofile(f)
 
-def build(name,source):
+def build(name,source,select=None):
     g,offset=load(source)
     raw=source.read_bytes()
     hero=name.startswith('ST')
@@ -74,7 +74,13 @@ def build(name,source):
         im=Image.open(io.BytesIO(view(g['images'][k]['bufferView']))).convert('RGB')
         return np.array(im.resize((dim,dim),Image.Resampling.LANCZOS))
     layers=[];cache={};mats=[]
+    include=None
+    if select:
+        include={p.get('material',0) for node,_,prims in instances(g) if select(node.get('name','').lower()) for p in prims}
     for mi,m in enumerate(g['materials']):
+        if include!=None and mi not in include:
+            mats.append(None)
+            continue
         p=m.get('pbrMetallicRoughness',{});mat=m.get('name','').lower()
         metal=p.get('metallicFactor',1);rough=p.get('roughnessFactor',1)
         base=np.array(p.get('baseColorFactor',[1,1,1,1])[:3])
@@ -97,6 +103,7 @@ def build(name,source):
     vs=[];groups=[[],[]];hit=[];far=[];start=0
     for node,m,primitives in instances(g):
         label=node.get('name','').lower()
+        if select and not select(label):continue
         if re.search('removable ceramic|studio sweep|studio ground|photography only|non-export cyc|stage only|^ucx_|^col_|collision only|mannequin|scale reference|test figure',label):continue
         m[2,:]*=-1
         # The turnarounds close paired doors for display. Open each real leaf

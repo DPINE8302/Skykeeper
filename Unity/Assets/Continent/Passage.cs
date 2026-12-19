@@ -82,6 +82,7 @@ namespace Skykeeper.Voyage
             stage=0;
             if(!water.Raycast(new Ray(new Vector3(p.x,1800,p.z),Vector3.down),out var hit,2200))return false;
             stage=hit.point.y;
+            if(Mathf.Abs(stage-Bellwake)<.06 || Mathf.Abs(stage-Moonreach)<.06)stage+=Swell(p,Time.time);
             return stage>land.SampleHeight(p)+.12f;
         }
         float Floor(Vector3 p){

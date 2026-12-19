@@ -1,5 +1,6 @@
 """Assemble the playable edition of Watershed 9 from the two local production libraries."""
 from gardens import *
+from fittings import assembly
 from relief import shape,shelf,commit_terrain,patch,fade
 import struct
 
@@ -21,7 +22,7 @@ def retreat():
     monument('Everwatch','LM06','The upper sanctuary','K4',1456,713,1182,0,-78.6,95)
     # One unbroken way to each dais. The tide observatory is approached over water.
     raised('M5-Lens',[pt('M5'),(1335,404.85,-1077),(1334,404.99,-1059.8)],5.1)
-    raised('S2-Meridian',[pt('S2'),(-1149,673,1434),(-1137,684,1457),(-1129.45,694,1481.7)],8,stairs=True)
+    raised('S2-Meridian',[pt('S2'),(-1151,672.6,1426),(-1140,684,1447),(-1134,694,1466),(-1129.45,694,1481.7)],8,stairs=True)
     for t in [-1,1]:
         raised('Sanctuary-'+str(t),[(1456+t*52,670,1018),(1456+t*54,671,1052),(1456+t*46,688,1088),(1456+t*36,713,1128),(1456+t*15,713,1120)],6.3,stairs=True)
     raised('K3-Procession',[(1456,624.8,832),(1456,625,844),(1456,643,878),(1456,643,890),(1456,663,931),(1456,663,948),(1456,670,967),(1456,670.08,976)],16,stairs=True)
@@ -36,7 +37,7 @@ def retreat():
 def build():
     brook,fall=shape()
     watercourse('Sill',brook);watercourse('Breath',fall)
-    fit();construct(False);build_roads();retreat();decorate()
+    fit();construct(False);build_roads();retreat();assembly();decorate()
     commit_terrain()
     finish();save()
 if __name__=='__main__':build()

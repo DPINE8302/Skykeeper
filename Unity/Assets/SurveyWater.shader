@@ -14,6 +14,7 @@ Shader "Skykeeper/Survey Water"
             #pragma vertex vert
             #pragma fragment frag
             #include "Valley.hlsl"
+            #include "Continent/Lake.hlsl"
             TEXTURE2D(_Catchment); SAMPLER(sampler_Catchment);
             TEXTURE2D(_SurfaceHeight); SAMPLER(sampler_SurfaceHeight);
             // Estimate the reflected bank from this reach of the river.
@@ -37,6 +38,7 @@ Shader "Skykeeper/Survey Water"
             V vert(Input v)
             {
                 V o; o.p=TransformObjectToWorld(v.pos);o.depth=v.depth.x;
+                if(_Voyage>.5 && (abs(o.p.y-364)<.04 || abs(o.p.y-402)<.04))o.p.y+=swell(o.p.xz)*smoothstep(.04,1.5,o.depth);
                 o.clipPos=TransformWorldToHClip(o.p);o.n=TransformObjectToWorldNormal(v.n);
                 return o;
             }
@@ -120,7 +122,10 @@ Shader "Skykeeper/Survey Water"
                 deep+=.12*(1-smoothstep(.2,1.6,i.depth))*float3(.63,1,.86);
                 deep=lerp(deep,float3(.21,.665,.87),glacial*.77+rapids*.19);
                 color=lerp(color,deep*(.51+.65*light)+foam*.56,plan*.82);
-                return half4(air(color,p),1);
+                color=air(color,p);
+                if(_Voyage>.5 && _MirrorLevel>0 && abs(p.y-_MirrorLevel)<.19)
+                    color=lakeImage(color,p,view,wave,i.clipPos.xy);
+                return half4(color,1);
             }
             ENDHLSL
         }

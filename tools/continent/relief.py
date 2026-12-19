@@ -29,6 +29,12 @@ def shelf(x,z,y,w,d,feather=12,yaw=0,ellipse=False):
     else:dist=np.maximum(abs(a)-w,abs(b)-d)
     h+=(y-h)*(1-fade(dist/feather))
 def mountain(x,z,y,w,d,turn,lean,aspect):
+    # The distant serrations share the same limestone bedding, with their
+    # flatter ledges facing the basin. Preserve a sliver of air above every tower.
+    base=height(x,z,original)
+    prominence=.46 if x<-1800 else .41 if x<-400 else .40 if z>1080 else .35
+    y=base+prominence*(y-base)
+    w*=1.16;d*=1.11
     span=hypot(w,d);a,b,h,weight=patch(x,z,span,span,buffer)
     a,b=rot(a,b,turn);u=a/w;v=b/d
     # A dipping bedding plane, one broken face, a fan of spurs and
@@ -41,8 +47,8 @@ def mountain(x,z,y,w,d,turn,lean,aspect):
     knife=shoulder+talus*(flutes-.03)+.026*np.sin((u+.47*v)*81)*np.sin(47*v)*talus
     face=np.maximum(0,1-knife)
     scar=(np.floor(face*13)-face*13)*.033*talus
-    base=height(x,z,original)-.28*(y-height(x,z,original))
-    peak=base+(y-base)*(face**.87+scar)
+    base=h-.19*np.maximum(0,y-h)
+    peak=base+(y-base)*(face**1.15+scar)
     h+=(np.maximum(h,peak)-h)*fade((1-shoulder)*4)*fade((h-140)*.012)*weight
 def move(id,x,y,z,angle):
     b=plans[id];b['doorXZ']=[x,z];b['y']=y;b['yawIn']=angle
@@ -89,8 +95,8 @@ def shape():
     for p in [(-3390,-86,685,310,214,-24,.12,2),(-2950,39,821,338,146,27,.45,1),
               (-2610,6,936,415,190,15,-.3,1),(-2395,-24,802,311,168,22,-.11,4),
               (-2270,210,1079,413,300,28,.13,5),(-2100,382,926,392,294,34,.4,8),
-              (-3250,932,934,351,260,-39,-.17,2),(-2920,1074,1198,471,381,-11,-.24,1),
-              (-2640,1109,1009,473,313,27,.17,5),(-1874,472,973,248,196,-33,-.23,4),
+              (-3250,932,934,351,260,-39,-.17,2),(-3076,1117,896,305,234,-11,-.24,1),
+              (-2640,1109,789,345,310,27,.17,5),(-1874,472,973,248,196,-33,-.23,4),
               (-1394,803,1130,349,253,13,.09,6),(-937,815,1006,322,265,19,-.31,9),
               (-451,559,1050,210,270,-32,.05,5),(-325,1645,1248,271,352,46,.12,1),
               (-59,1832,1393,405,336,31,.08,4),(307,1618,1382,328,404,18,.23,3),
@@ -106,10 +112,10 @@ def shape():
         if id not in marks:shelf(x,z,y,b['width']/2+2,b['depth']/2+3,9,b['yawIn'])
     for x,z,y,w,d,blend,turn in [
         (-3502,-984,355,26,34,11,285),(-2947,637,373,32,38,13,0),
-        (-1016,457,477,22,19,6,0),(-761,1672,732,27,34,9,90),
+        (-1016,457,477,22,19,6,0),(-1057,426,469,16,15,9,-19),(-761,1672,732,27,34,9,90),
         (-813,1672,727,8,10,9,90),(1172,-702,432,22,29,7,15),
         (1456,1031,670,65,57,18,0),(1456,947,663,58,14,12,0),
-        (1568,-286,191,21,25,5,0),(-1109,1558,694,47,91,19,15),
+        (1568,-286,191,21,25,5,0),(-1111,1550,694,45,92,16,15),
         (1334,-1036,404.9,23,25,12,0),(1456,1164,713,88,66,31,0)]:shelf(x,z,y,w,d,blend,turn)
     # Wine terraces west of the mill, built along the contour.
     for i,(x,z,y,w,d) in enumerate([(-2610,-562,321,31,13),(-2654,-521,324,24,11),(-2702,-479,329,35,13),(-2760,-439,336,47,14),(-2832,-406,345,56,13)]):
@@ -124,8 +130,28 @@ def shape():
     # Crown's three terraces share an unbroken ceremonial ascent.
     for z,y in [(839,625),(884,643),(938,663),(1023,670)]:
         shelf(1456,z,y,62 if z<960 else 69,16 if z<960 else 53,15)
+    # Carve continuous, even grades beneath and alongside the ceremonial stair.
+    for control,w,blend in [
+        ([(1255,619,779),(1286,621,794),(1360,620,803),(1410,622,814),(1456,624,825)],16,38),
+        ([(1456,624.56,817),(1456,624.6,844),(1456,642.65,878),(1456,642.68,890),(1456,662.59,931),(1456,662.8,948),(1456,669.7,967),(1456,669.74,976)],12,10),
+        ([(-1152,671.74,1424),(-1151,672.35,1426),(-1140,683.67,1447),(-1134,693.71,1466)],7,12),
+        ([(-1016,474,420),(-1016,477,434),(-1016,477,448)],7,6),
+        ([(-818,727,1672),(-810,727,1672),(-804,727.7,1672),(-795,731.7,1672),(-793,732,1672)],8,7)]:
+        incline(control,w,blend)
     commit_terrain()
     return a,b
+def incline(control,width,blend):
+    xx,yy,zz=np.asarray(control).T
+    mx,mz=xx.mean(),zz.mean()
+    u,v,h,_=patch(mx,mz,np.abs(xx-mx).max()+width+blend,np.abs(zz-mz).max()+width+blend)
+    dx=u+mx;dz=v+mz;nearest=np.full_like(dx,1e9);alt=h.copy()
+    for a,b in zip(control[:-1],control[1:]):
+        x,y,z=a;du,dy,dv=np.subtract(b,a)
+        t=np.clip(((dx-x)*du+(dz-z)*dv)/(du*du+dv*dv),0,1)
+        d=np.hypot(dx-x-t*du,dz-z-t*dv)
+        alt=np.where(d<nearest,y+t*dy,alt)
+        nearest=np.minimum(nearest,d)
+    h+=(alt-h)*(1-fade((nearest-width)/blend))
 def commit_terrain():
     ground[:]=np.clip(ground,0,1597)
     (ground/1600).astype('<f4').tofile(ROOT/'relief.f32')

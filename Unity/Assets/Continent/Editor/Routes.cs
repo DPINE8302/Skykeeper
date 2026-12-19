@@ -35,6 +35,7 @@ namespace Skykeeper.Voyage.Editor
                 at.y=Mathf.Max(Terrain.activeTerrain.SampleHeight(at),b.entrance.y)+1.66f;
                 target=b.p+Vector3.up*(job=="K-01"?28:job=="L-02"?2.6f:job=="C-09"?7:12);
             }
+            v.eye.aspect=16f/9f;
             v.Look(at,target);
             v.GetComponent<SurveyCamera>().field.Refresh(at);
             Debug.Log($"Review {job} • {at} to {target} FOV {v.eye.fieldOfView}");

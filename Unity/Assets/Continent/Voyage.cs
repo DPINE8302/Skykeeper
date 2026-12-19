@@ -51,6 +51,9 @@ namespace Skykeeper.Voyage
         void Climate(){
             float lake=1-Mathf.SmoothStep(0,1,Mathf.InverseLerp(370,950,Vector3.Distance(At,anchors["M3"])));
             float deep=At.x>1450 && At.z<290 ? Mathf.SmoothStep(0,1,Mathf.InverseLerp(-258,-193,At.z))*(1-Mathf.InverseLerp(193,315,At.y)):0;
+            float Zone(string id,float near,float far)=>1-Mathf.SmoothStep(0,1,Mathf.InverseLerp(near,far,Vector3.Distance(At,anchors[id])));
+            Shader.SetGlobalFloat("_Eventide",Mathf.Max(Zone("B2",420,1360),Zone("K4",215,1080))*(1-lake));
+            Shader.SetGlobalFloat("_Cloudwood",Zone("C4",316,783));
             Shader.SetGlobalFloat("_Moonlight",night?1:lake);
             Shader.SetGlobalFloat("_Hollow",deep);
             Shader.SetGlobalVector("_WarmPool",new Vector4(At.x,At.y,At.z,.19f));
@@ -58,14 +61,17 @@ namespace Skykeeper.Voyage
         }
         void Update(){
             if(!IsReview)InputFrame();
+            SoundBell();
             Shader.SetGlobalFloat("_Squall",opening?Mathf.SmoothStep(0,1,Mathf.InverseLerp(445,805,Vector3.Distance(ship.position,anchors["L4"]))):0);
             Climate();
             stream.Refresh(At);
         }
         void OnDestroy(){
             if(Active==this)Active=null;
-            foreach(var key in new[]{"_Moonlight","_Hollow","_Voyage","_Squall","_LanternPower"})Shader.SetGlobalFloat(key,0);
-            foreach(var g in gardens.Values)g.art.Dispose();
+            ClearMirror();
+            foreach(var key in new[]{"_Moonlight","_Hollow","_Voyage","_Squall","_LanternPower","_Cloudwood","_Eventide"})Shader.SetGlobalFloat(key,0);
+            foreach(var g in gardens.Values){g.art.Dispose();g.tips?.Dispose();}
+            if(leaves)Destroy(leaves);
             if(streets)Destroy(streets);
             foreach(var waterMesh in rivers)Destroy(waterMesh);
             if(!IsReview){Cursor.visible=true;Cursor.lockState=CursorLockMode.None;}

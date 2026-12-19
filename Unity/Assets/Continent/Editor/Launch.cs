@@ -91,6 +91,14 @@ namespace Skykeeper.Voyage.Editor
             int w=1600,h=900;
             var target=RenderTexture.GetTemporary(w,h,24);
             var previous=RenderTexture.active;var old=camera.targetTexture;
+            if(Environment.GetEnvironmentVariable("REFLECTIONS")=="1" && Shader.GetGlobalTexture("_ShoreReflection") is RenderTexture mirror){
+                var check=new Texture2D(mirror.width,mirror.height,TextureFormat.RGB24,false);
+                RenderTexture.active=mirror;
+                check.ReadPixels(new Rect(0,0,mirror.width,mirror.height),0,0);check.Apply();
+                RenderTexture.active=previous;
+                File.WriteAllBytes(Path.Combine(folder,name+"-mirror.png"),check.EncodeToPNG());
+                UnityEngine.Object.DestroyImmediate(check);
+            }
             var image=new Texture2D(w,h,TextureFormat.RGB24,false);
             try{
                 camera.targetTexture=target;camera.Render();RenderTexture.active=target;

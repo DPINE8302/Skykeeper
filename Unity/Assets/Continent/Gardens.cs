@@ -11,8 +11,8 @@ namespace Skykeeper.Voyage
     {
         class Garden
         {
-            public Art art;
-            public Matrix4x4[] draw;
+            public Art art, tips;
+            public Matrix4x4[] draw, branches;
             public readonly List<Dressing> items=new();
             public readonly List<Matrix4x4> matrices=new();
         }
@@ -26,27 +26,37 @@ namespace Skykeeper.Voyage
                 if(x*x+z*z<=d*d)paving.Add(Cell(p.x,p.z)+x+z*8192);
         }
         public bool IsLot(float x,float z,float margin)=>paving.Contains(Cell(x,z));
+        Texture2D leaves;
         void Gardens(){
+            leaves=new Texture2D(1024,1024,TextureFormat.RGBA32,true,true){wrapMode=TextureWrapMode.Clamp,filterMode=FilterMode.Trilinear};
+            var bytes=File.ReadAllBytes(Path.Combine(Art.Root,"shoots.rgba"));
+            leaves.SetPixelData(bytes,0);leaves.Apply(true,true);
+            Shader.SetGlobalTexture("_Shoots",leaves);
             foreach(var p in data.buildings)if(!p.staticMesh)Reserve(p.p,p.radius);
             foreach(var q in data.clear)Reserve(q,2.7f);
             foreach(var p in data.props){
                 if(!gardens.TryGetValue(p.model,out var patch)){
                     patch=new Garden();
                     gardens.Add(p.model,patch);
+                    string tips=Path.Combine(Art.Root,"Twig-"+p.model+".meshdata");
+                    if(File.Exists(tips))patch.tips=new Art(File.ReadAllBytes(tips),p.model+" • leaf tips",stone,glass);
                     string id="FL-"+p.model;
                     patch.art=new Art(File.ReadAllBytes(Path.Combine(Art.Root,id+".meshdata")),id,stone,glass);
                 }
                 patch.items.Add(p);
                 patch.matrices.Add(Matrix4x4.TRS(p.p,Quaternion.Euler(p.angles),p.scale));
             }
-            foreach(var g in gardens.Values)g.draw=new Matrix4x4[Mathf.Min(1000,g.items.Count)];
+            foreach(var g in gardens.Values){
+                g.draw=new Matrix4x4[Mathf.Min(1000,g.items.Count)];
+                if(g.tips!=null)g.branches=new Matrix4x4[g.draw.Length];
+            }
         }
         void LateUpdate(){
             GeometryUtility.CalculateFrustumPlanes(eye,frustum);
             foreach(var g in gardens.Values){
                 var mesh=g.art.mesh;
                 var rp=new RenderParams(stone){shadowCastingMode=ShadowCastingMode.On,receiveShadows=true,layer=0};
-                int n=0;
+                int n=0,nt=0;
                 for(int j=0;j<g.items.Count;j++){
                     var p=g.items[j];float d=(p.p-At).sqrMagnitude;
                     if(d>p.radius*p.radius)continue;
@@ -67,13 +77,21 @@ namespace Skykeeper.Voyage
                         }
                         if(p.motion!="bob")m=Matrix4x4.TRS(p.p,Quaternion.Euler(a),p.scale);
                     }
+                    if(g.tips!=null && d<16900){
+                        g.branches[nt++]=m;
+                        if(nt==g.branches.Length){
+                            Graphics.RenderMeshInstanced(rp,g.tips.mesh,0,g.branches,nt);nt=0;
+                        }
+                    }
                     g.draw[n++]=m;
                     if(n==g.draw.Length){
                         Graphics.RenderMeshInstanced(rp,mesh,0,g.draw,n);n=0;
                     }
                 }
+                if(nt>0)Graphics.RenderMeshInstanced(rp,g.tips.mesh,0,g.branches,nt);
                 if(n>0)Graphics.RenderMeshInstanced(rp,mesh,0,g.draw,n);
             }
+            ReflectBank();
         }
     }
 }

@@ -22,6 +22,7 @@ Shader "Skykeeper/Horizon"
             {
                 return SAMPLE_TEXTURE3D_LOD(_CloudNoise,sampler_CloudNoise,q/64,0).r;
             }
+            #include "Continent/HighCloud.hlsl"
             float bank(float3 p)
             {
                 float3 q=p/545;
@@ -68,6 +69,7 @@ Shader "Skykeeper/Horizon"
                 float3 sky=skyColor(d)*lerp(1,float3(.15,.185,.292),_Squall);
                 if(d.y<-.012)
                     return float4(lerp(sky,sea(d)*lerp(1,float3(.11,.16,.35),max(_Moonlight,_Squall)),smoothstep(.015,.153,-d.y)),1);
+                if(_Voyage>.5)return float4(cumulus(d,sky,i.clipPos.xy),1);
                 float2 uv=(_WorldSpaceCameraPos.xz+d.xz*2900/max(.035,d.y))/2450;
                 uv+=_Time.y*float2(.0021,-.0012);uv+=fbm(uv*.66+51)*.67;
                 float mass=fbm(uv);

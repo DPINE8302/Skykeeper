@@ -5,9 +5,9 @@
 // world space. At grazing angles stop in haze before reaching the far side.
 float stack(float3 p)
 {
-    float3 q=p*.00125;
+    float3 q=p*float3(.00131,.000978,.00134);
     q.x+=_Time.y*.0027;
-    q.z+=q.y*.34;
+    q.z+=q.y*.19;
     float w=.57*noise3(q)+.28*noise3(q.yzx*2.23+19)+.15*noise3(q.zxy*4.92);
     float core=.11+smoothstep(.41,.68,noise3(q*.43+21.8))*.22;
     float h=saturate((p.y-1575)/1490);
@@ -22,8 +22,8 @@ float3 cumulus(float3 d,float3 sky,float2 pixel)
     float start=max(10,(1575-eye.y)/d.y);
     float stop=min(17900,(3065-eye.y)/d.y);
     if(stop<=start)return sky;
-    float stepLength=(stop-start)/31;
-    float dist=start+stepLength*(.23+.56*hash21(pixel));
+    float stepLength=(stop-start)/38;
+    float dist=start+stepLength*(.405+.19*hash21(pixel));
     float T=1;
     float3 result=0;
     float sun=saturate(dot(SunDir,d));
@@ -31,7 +31,7 @@ float3 cumulus(float3 d,float3 sky,float2 pixel)
     float3 snow=lerp(float3(1.025,.981,.938),float3(1.32,.612,.27),_Eventide);
     float3 shade=lerp(float3(.268,.385,.611),float3(.293,.174,.306),_Eventide);
     float3 skyLight=lerp(float3(.225,.313,.544),float3(.296,.114,.179),_Eventide);
-    [loop]for(int k=0;k<31;k++){
+    [loop]for(int k=0;k<38;k++){
         float3 p=eye+d*dist;
         float coarse=stack(p);
         if(coarse>-.057){

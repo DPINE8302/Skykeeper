@@ -35,8 +35,19 @@ namespace Skykeeper.Voyage
             sculpt.SetHoles(0,0,holes);
             terrain.terrainData=sculpt;
             terrain.GetComponent<TerrainCollider>().terrainData=sculpt;
-            terrain.heightmapPixelError=2;
+            terrain.heightmapPixelError=1;
             terrain.Flush();
+            // Clear talus struck by the gallery cut, including its old collision.
+            var cut=new Bounds(new Vector3(1568,193.5f,-238),new Vector3(18,15,38));
+            foreach(string group in new[]{"Blue Arch • exposed beds","Waterline • exposed stone"}){
+                var stones=GameObject.Find(group);
+                if(!stones)continue;
+                foreach(var r in stones.GetComponentsInChildren<MeshRenderer>()){
+                    if(r.bounds.size.y>=34 || !r.bounds.Intersects(cut))continue;
+                    if(IsReview)Debug.Log($"Cut passage through {r.name} {r.bounds}");
+                    r.gameObject.SetActive(false);
+                }
+            }
         }
         void Lift(){
             var tower=lots["L-01"];

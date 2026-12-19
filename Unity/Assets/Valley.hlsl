@@ -3,7 +3,13 @@
 #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Core.hlsl"
 float _Eventide, _Cloudwood, _SurveyMode, _Moonlight, _Squall, _Hollow, _Voyage;
 // Production key comes across the south-facing civic fronts.
-#define SunDir (lerp(float3(-.8865,.4226,.1884),float3(-.567,.559,-.605),_Voyage))
+#define SunDir (lerp(float3(-.8865,.4226,.1884),float3(-.852,.443,-.276),_Voyage))
+TEXTURE2D(_DivideLight); SAMPLER(sampler_DivideLight);
+float2 divideUV(float3 p){return (p.xz/float2(4,2.25)+1024.5)/2049;}
+float inSun(float3 p,float4 terrain){
+    float separation=terrain.r*1600-p.y;
+    return 1-smoothstep(.43,4.69,separation);
+}
 float hash21(float2 p)
 {
     float3 q=frac(p.xyx*float3(.1031,.1030,.0973));
@@ -41,7 +47,13 @@ float3 air(float3 color,float3 p)
     float deep=smoothstep(0,1,_Hollow);
     scatter=lerp(scatter,float3(.034,.108,.178),deep);
     color*=lerp(1,float3(.26,.56,.78),deep);
-    optical+=length(delta)*(_Voyage*(.000241+.000153*horizon+_Cloudwood*.0014)+deep*.009+_Squall*.00148);
+    // Integral of an exponential density along the view ray. The haze
+    // concentrates in the low valleys and thins above the inversion.
+    float y0=max(0,min(_WorldSpaceCameraPos.y,p.y)-320);
+    float y1=max(0,max(_WorldSpaceCameraPos.y,p.y)-320);
+    float rise=max(.019,(y1-y0)*.00275);
+    float mass=exp(-.00275*y0)*(1-exp(-rise))/rise;
+    optical+=length(delta)*(_Voyage*(.000005+(.000216+.000127*horizon)*mass+_Cloudwood*.0014)+deep*.009+_Squall*.00148);
     float3 tone=lerp(float3(1,1,1),float3(1.135,.90,.781),_Eventide);
     color*=tone;
     float3 lit=lerp(color,scatter,1-exp(-optical));

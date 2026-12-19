@@ -11,8 +11,11 @@ wood='#784627';cedar='#a66636';oak='#583321';tile='#b9552e';slate='#4b6478';ligh
 green='#607640';water='#369799';pearl='#eee1b6'
 @lru_cache(None)
 def pigment(c):return tuple(bytes.fromhex(c[1:]))
+finish={ash:253,sand:253,basalt:253,milk:249,chalk:249,pearl:249,blue:251,cobalt:251,wood:250,oak:250,cedar:250,tile:248}
 def tone(c,t):
-    return '#%02x%02x%02x'%tuple(max(0,min(255,int(v*t)))for v in pigment(c))
+    dye='#%02x%02x%02x'%tuple(max(0,min(255,int(v*t)))for v in pigment(c))
+    if c in finish:finish.setdefault(dye,finish[c])
+    return dye
 class Fabric:
     def __init__(self,name):
         self.name=name;self.rng=random.Random(name)
@@ -85,10 +88,11 @@ class Fabric:
         name=name or self.name
         colors=[];pts=[];ids=[];hit=[];alpha=[]
         for poly,c,solid in self.polys:
-            n=len(pts);pts.extend(poly);colors.extend([c]*len(poly))
+            n=len(pts);pts.extend(poly);colors.extend([c or ash]*len(poly))
             quads=alpha if c==glass else ids
             for i in range(2,len(poly)):
-                tri=[n,n+i-1,n+i];quads.extend(tri)
+                tri=[n,n+i-1,n+i]
+                if c is not None:quads.extend(tri)
                 if solid:hit.extend(tri)
         v=np.zeros(len(pts),DT);v['p']=pts
         buf=v['p'];start=np.cumsum([0]+[len(p[0])for p in self.polys[:-1]])
@@ -102,6 +106,7 @@ class Fabric:
         v['pbr'][c==light]=[0,32,91,232]
         v['pbr'][c==water]=[0,65,83,42]
         v['pbr'][c==blue]=[0,58,88,0]
+        v['pbr'][:,0]=[finish.get(col,0)for col in colors]
         op=np.array(ids,'u4');gl=np.array(alpha,'u4')
         if baked:bake(v,op,14)
         write(name+'-0',v,op,gl)

@@ -35,7 +35,10 @@ namespace Skykeeper.Voyage.Editor
                 at.y=Mathf.Max(Terrain.activeTerrain.SampleHeight(at),b.entrance.y)+1.66f;
                 target=b.p+Vector3.up*(job=="K-01"?28:job=="L-02"?2.6f:job=="C-09"?7:12);
             }
+            v.eye.fieldOfView=stops.TryGetValue(job,out var lens)&&lens.Length>6?lens[6]:59;
             v.eye.aspect=16f/9f;
+            if(at.y<Terrain.activeTerrain.SampleHeight(at)-.11f)
+                Debug.LogWarning("Below surface inspection "+job+" • interior or failed placement at "+at);
             v.Look(at,target);
             v.GetComponent<SurveyCamera>().field.Refresh(at);
             Debug.Log($"Review {job} • {at} to {target} FOV {v.eye.fieldOfView}");
@@ -46,7 +49,7 @@ namespace Skykeeper.Voyage.Editor
             bool film=Environment.GetEnvironmentVariable("FILM")=="1";
             int count=job=="arrival"?850:job=="quay"?460:320;
             if(tick==0){
-                if(job=="arrival")v.Arrival();
+                if(job=="arrival" || job=="bank")v.Arrival();
                 else if(job=="quay"){
                     v.Arrival();v.ship.position=new Vector3(-2900,364.2f,360);
                 }else{
@@ -58,7 +61,13 @@ namespace Skykeeper.Voyage.Editor
                 ms.Clear();watch.Restart();
             }
             var o=new Voyage.Orders();
-            if(job=="arrival"){
+            if(job=="bank"){
+                o.move.y=.9f;
+                o.move.x=tick>90&&tick<164?-.57f:0;
+                o.look.x=tick<75?-.84f:tick>180&&tick<255?.84f:0;
+                o.look.y=tick<57?.185f:0;
+                o.deck=tick==263;
+            }else if(job=="arrival"){
                 if(!v.Guided && v.Aboard)o.board=true;
             }else if(job=="quay"){
                 o.move.y=1;o.higher=tick>=96;o.deck=tick==204;
@@ -68,7 +77,7 @@ namespace Skykeeper.Voyage.Editor
             }
             v.Advance(o,1f/30);
             if(tick%30==0)Debug.Log($"Input {job} frame {tick} eye={v.At} ship={v.ship.position} body={v.Foot} guided={v.Guided} flying={v.Aboard} grounded={v.body.isGrounded}");
-            if(film || tick%120==20 || tick==count-1)Capture(v.eye,job+"-"+tick.ToString("D4"));
+            if(film || (job=="bank" && tick%38==2) || tick%120==20 || tick==count-1)Capture(v.eye,job+"-"+tick.ToString("D4"));
             if(++tick>=count){
                 Debug.Log($"Input {job} • {tick} steps at 30 Hz, wall seconds {watch.Elapsed.TotalSeconds:0.0}");
                 tick=0;shot++;

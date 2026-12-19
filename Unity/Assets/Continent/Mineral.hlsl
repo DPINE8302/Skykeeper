@@ -1,4 +1,5 @@
 #include "../Valley.hlsl"
+#include "Finishes.hlsl"
 #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Lighting.hlsl"
 TEXTURE2D(_Shoots); SAMPLER(sampler_Shoots);
 TEXTURE2D_ARRAY(_Pigment); SAMPLER(sampler_Pigment);
@@ -21,13 +22,14 @@ struct SurfacePoint {
     float2 uv:TEXCOORD2;
     half4 response:TEXCOORD3;
     half height:TEXCOORD4;
+    float3 local:TEXCOORD5;
 };
 SurfacePoint shape(Corner v){
     UNITY_SETUP_INSTANCE_ID(v);
     SurfacePoint o;
     o.p=TransformObjectToWorld(v.p.xyz);
     o.n=TransformObjectToWorldNormal(v.n.xyz);
-    o.height=v.p.y;
+    o.height=v.p.y;o.local=v.p.xyz;
     if(v.response.x>.994){
         float a=dot(o.p.xz,float2(.37,.51)) + _Time.y*1.65;
         if(v.response.x<.998){
@@ -63,7 +65,7 @@ float4 cover(SurfacePoint i,FRONT_FACE_TYPE isFront:FRONT_FACE_SEMANTIC):SV_Targ
         color*=.45+bud.r*1.27;
         n=normalize(n+float3(bud.g-.5,.07,.5-bud.b)*.92);
     }
-    if(k>.5 && k<253.5){
+    if(k>.5 && k<244.5){
         float3 a=SAMPLE_TEXTURE2D_ARRAY_GRAD(_Pigment,sampler_Pigment,i.uv,k-1,du,dv).rgb;
         float4 data=SAMPLE_TEXTURE2D_ARRAY_GRAD(_Minerals,sampler_Minerals,i.uv,k-1,du,dv);
         color*=a;
@@ -86,6 +88,7 @@ float4 cover(SurfacePoint i,FRONT_FACE_TYPE isFront:FRONT_FACE_SEMANTIC):SV_Targ
     float2 xy=i.p.xz+i.p.y*float2(.55,.89);
     float distanceToEye=length(_WorldSpaceCameraPos-i.p);
     float fine=1-smoothstep(6,65,distanceToEye);
+    if(k==245 || (k>=248 && k<=253))dressed(k,i.p,distanceToEye,color,n,rough,metallic);
     float grain=field(xy*46)-.5;
     float mottling=field(xy*1.78)+.52*field(xy*7.6)-.76;
     float damp=(1-smoothstep(-.08,.65,i.height+.42*mottling))*(1-leaf);
@@ -93,6 +96,7 @@ float4 cover(SurfacePoint i,FRONT_FACE_TYPE isFront:FRONT_FACE_SEMANTIC):SV_Targ
     color*=lerp(1,float3(.63,.71,.62),damp*.68);
     rough=clamp(rough+.09*mottling,.19,.93);
     float shadow=MainLightRealtimeShadow(TransformWorldToShadowCoord(i.p+n*.025));
+    shadow*=inSun(i.p,SAMPLE_TEXTURE2D_LOD(_DivideLight,sampler_DivideLight,divideUV(i.p),0));
     float sun=saturate(dot(n,SunDir));
     if(leaf>.5){
         float spots=field(xy*8.6+field(xy*2.75)*2.8)+.34*field(xy*16);
@@ -112,6 +116,7 @@ float4 cover(SurfacePoint i,FRONT_FACE_TYPE isFront:FRONT_FACE_SEMANTIC):SV_Targ
     float3 reflection=reflect(-V,n);
     float3 dome=lerp(float3(.29,.18,.11),float3(.39,.58,.92),smoothstep(-.08,.54,reflection.y));
     specular+=lerp(F0,1,grazing)*dome*ao*(1-.72*rough);
+    specular*=1-.89*leaf;
     float3 lit=diffuse+specular;
     // Roll bright plaster off softly while keeping the brass highlights.
     lit=lit/(1+max(0,lit-.63)*.79);
@@ -121,6 +126,14 @@ float4 cover(SurfacePoint i,FRONT_FACE_TYPE isFront:FRONT_FACE_SEMANTIC):SV_Targ
     float pool=saturate(1-length(i.p-_WarmPool.xyz)*_WarmPool.w);
     lit+=color*float3(.91,.49,.18)*pool*pool*_LanternPower;
     float3 glow=lamp*(.31*color+float3(1,.392,.069))*(.94+_Moonlight*.89);
-    return float4(air(lit,i.p)+glow*exp(-distanceToEye*.0022),1);
+    // Brass on the great instruments catches the warm sky below the horizon.
+    float3 lightAtEye=air(lit,i.p)+glow*exp(-distanceToEye*.0022);
+    if(k==246){
+        float3 gilt=color*(.52+.88*sun*shadow)+specular;
+        float3 reflectedSun=float3(1,.476,.083)*pow(saturate(1-abs(dot(reflection,float3(.13,.947,-.294)))),13);
+        lightAtEye=air(gilt+reflectedSun*.53,i.p)+color*.19*exp(-.00022*distanceToEye);
+    }
+    if(k==247)lightAtEye+=float3(7.6,3.88,1.4)*exp(-.00018*distanceToEye);
+    return float4(lightAtEye,1);
 #endif
 }

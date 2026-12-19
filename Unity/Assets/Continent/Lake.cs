@@ -20,6 +20,29 @@ namespace Skykeeper.Voyage
             return .049f*Mathf.Sin(p.x*.52f+p.z*.22f+time*1.29f)+.022f*Mathf.Sin(p.x*.29f-p.z*.78f+time*1.9f)
                 +.021f*Mathf.Sin(p.z*.43f-time*.88f);
         }
+        void DredgedBasin(){
+            const int nx=152,nz=184;
+            var verts=new Vector3[nx*nz];
+            var uv=new Vector2[nx*nz];var tri=new int[(nx-1)*(nz-1)*6];
+            for(int j=0;j<nz;j++)
+            for(int i=0;i<nx;i++){
+                int k=i+j*nx;
+                var p=new Vector3(-3068+i*1.67f,Bellwake+.042f,269+j*1.64f);
+                verts[k]=p;uv[k]=new Vector2(Mathf.Max(.16f,p.y-land.SampleHeight(p)),0);
+                if(i==0||j==0)continue;
+                int t=((j-1)*(nx-1)+i-1)*6;
+                tri[t]=k-1-nx;tri[t+1]=k-1;tri[t+2]=k;
+                tri[t+3]=k;tri[t+4]=k-nx;tri[t+5]=k-1-nx;
+            }
+            var mesh=new Mesh{name="Bellwake • upper dock"};
+            mesh.vertices=verts;mesh.uv=uv;mesh.triangles=tri;
+            mesh.RecalculateNormals();mesh.RecalculateBounds();rivers.Add(mesh);
+            var go=new GameObject("Bellwake • sheltered water"){layer=4};
+            go.AddComponent<MeshFilter>().sharedMesh=mesh;
+            var r=go.AddComponent<MeshRenderer>();r.sharedMaterial=water.GetComponent<MeshRenderer>().sharedMaterial;
+            r.shadowCastingMode=ShadowCastingMode.Off;
+            go.AddComponent<MeshCollider>().sharedMesh=mesh;
+        }
         void SetMirror(){
             mirror=new GameObject("Reflections of the Divide").AddComponent<Camera>();
             mirror.enabled=false;
@@ -49,7 +72,7 @@ namespace Skykeeper.Voyage
             if(!mirror)SetMirror();
             mirror.CopyFrom(eye);mirror.enabled=false;
             mirror.cullingMask=eye.cullingMask & ~(1<<4);
-            mirror.useOcclusionCulling=false;mirror.allowMSAA=false;
+            mirror.allowMSAA=false;
             mirror.targetTexture=specular;
             mirror.aspect=eye.aspect;
             mirror.farClipPlane=4800;

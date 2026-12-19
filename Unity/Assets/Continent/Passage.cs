@@ -50,6 +50,7 @@ namespace Skykeeper.Voyage
             ship=Mechanism("Cutter",null,Vector3.zero);
             port=Mechanism("Port",ship,new Vector3(-1.68f,.97f,.25f));
             starboard=Mechanism("Starboard",ship,new Vector3(1.68f,.97f,.25f));
+            RigCutter();
             body.enabled=false;
             berth=anchors["L6"]+new Vector3(5,5,14);
             ship.position=berth;
@@ -80,7 +81,7 @@ namespace Skykeeper.Voyage
         }
         bool Sea(Vector3 p,out float stage){
             stage=0;
-            if(!water.Raycast(new Ray(new Vector3(p.x,1800,p.z),Vector3.down),out var hit,2200))return false;
+            if(!Physics.Raycast(new Vector3(p.x,1800,p.z),Vector3.down,out var hit,2200,1<<4,QueryTriggerInteraction.Ignore))return false;
             stage=hit.point.y;
             if(Mathf.Abs(stage-Bellwake)<.06 || Mathf.Abs(stage-Moonreach)<.06)stage+=Swell(p,Time.time);
             return stage>land.SampleHeight(p)+.12f;
@@ -112,7 +113,12 @@ namespace Skykeeper.Voyage
             if(!SafeLand(p,out var next)){Tell("Seek a clear patch of ground or a quay within reach.");return;}
             berth=ship.position;
             if((berth-next).magnitude<8)berth=next-ship.forward*9+Vector3.up*6;
-            Stand(next,heading);Tell("On foot   •   F calls the cutter    E operates a station");
+            var home=Destination=="L4" && (next-anchors["L4"]).sqrMagnitude<28*28;
+            // An incoming crew follows the light back to the leading door.
+            // Let the cutter drift to the clear side of the approach after alighting.
+            if(home)berth=next+new Vector3(12,17,8);
+            Stand(next,home?lots["L-01"].yaw:heading,home?-15:0);
+            Tell("On foot   •   F calls the cutter    E operates a station");
         }
         void Board(){
             if(flying){Dock();return;}
@@ -163,18 +169,12 @@ namespace Skykeeper.Voyage
                 recall-=dt;ship.position=berth+Vector3.up*(Mathf.Max(0,recall)*Mathf.Max(0,recall)*7.79f);
                 if(recall<=0 && (Foot-berth).sqrMagnitude<729)Board();
             }
-            else ship.position=berth+Vector3.up*.18f*Mathf.Sin(Time.time);
+            else {
+                var target=berth+Vector3.up*.18f*Mathf.Sin(Time.time);
+                ship.position=Vector3.MoveTowards(ship.position,target,dt*6);
+            }
         }
-        void CameraShip(float dt){
-            float t=Time.time;
-            float flap=4+Mathf.Sin(t*1.29f)*3+Mathf.Sin(t*2.88f)*.68f;
-            port.localRotation=Quaternion.Euler(-3,0,-flap);
-            starboard.localRotation=Quaternion.Euler(-3,0,flap);
-            var q=Quaternion.Euler(pitch,heading+cameraTurn,-bank*.14f);
-            var pos=firstPerson?ship.TransformPoint(1.22f,3.23f,-4.86f):ship.position+Vector3.up*4.38f-q*Vector3.forward*23.7f;
-            if(!firstPerson)pos.y=Mathf.Max(pos.y,Floor(pos)+2.6f);
-            transform.SetPositionAndRotation(pos,q);
-        }
+        void CameraShip(float dt)=>ViewCutter(dt);
         void Fly(Orders o,float dt){
             if(o.deck)firstPerson=!firstPerson;
             cameraTurn+=o.look.x;pitch=Mathf.Clamp(pitch-o.look.y,firstPerson?-75:-27,firstPerson?78:66);
@@ -216,7 +216,10 @@ namespace Skykeeper.Voyage
                 next=p;cruise=0;targetHeight=p.y+dt*24;
             }
             next.y=targetHeight;
-            ship.SetPositionAndRotation(next,Quaternion.Euler((p.y-next.y)*3,heading,bank));
+            float availableRoll=onLake?Mathf.SmoothStep(8,18,Mathf.Clamp01((next.y-lake)/4.5f)):18;
+            float heel=bank*(availableRoll/18);
+            float trim=Mathf.Clamp((p.y-next.y)*.1f/Mathf.Max(.001f,dt),-5,5);
+            ship.SetPositionAndRotation(next,Quaternion.Euler(trim,heading,heel));
             yaw=heading;CameraShip(dt);
         }
         static Orders ReadOrders(float dt){
@@ -248,6 +251,7 @@ namespace Skykeeper.Voyage
             if(o.board && !passenger)Board();
             if(flying)Fly(o,dt);
             else Walk(o,dt);
+            if(!flying)RestCutter(dt);
             Interact(o);
         }
     }

@@ -62,6 +62,7 @@ namespace Skykeeper.Voyage
                     row++;
                 }
                 GUI.Label(new Rect(0,458,w,40),Chapter[tab]+"    /    "+Stage(tab)+" of "+Rounds[tab].Length+" stops",centered);
+                GUI.Label(new Rect(0,616,w,25),"Alpine relief derived from swissALTI3D   ·   Source swisstopo    /    Sierra survey   ·   USGS 3DEP",small);
                 GUI.Label(new Rect(0,505,w,82),"WASD  walk or steer      Shift  run or full sail      Ctrl  slow      Mouse  look      F  call, board or land\nSpace  jump, glide or climb      Q  descend or turn the dial      E  use      C  deck      T  follow bearing\nH  hide instruments      R  recover footing or level helm      Esc  release pointer",small);
                 if(GUI.Button(new Rect(c-112,612,224,33),"Fly the approach again",centered)){
                     chart=false;Cursor.visible=false;Cursor.lockState=CursorLockMode.Locked;Arrival();

@@ -42,6 +42,14 @@ def belfry():
     plinth('LM02',19.38,'LM02-Quay')
     build('ST02-Tower',CACHE/'ST-02.glb',lambda s:bool(re.match(r'^(11|12|13|14|15|22|25|26|27|34|47)\s',s)))
     build('ST02-Bronze',CACHE/'ST-02.glb',lambda s:bool(re.match(r'^(23|24)\s',s)))
+def clock():
+    src=CACHE/'ST-06.glb'
+    build('ST06-City',src,lambda label:not label.startswith('imp •'))
+    alloy={'k4 • gold wire':[255,186,66],'k4 • burnished edges':[255,222,136],
+           'k4 • sun bronze':[205,115,35],'k4 • fire gilding':[246,157,46]}
+    for i in (1,2,3):
+        build('ST06-Orbit'+str(i),src,lambda label:label.startswith('imp • 0'+str(i)),(0,33.28,19.2),alloy)
 if __name__=='__main__':
     if len(sys.argv)==1 or 'optics' in sys.argv:optics()
     if len(sys.argv)==1 or 'belfry' in sys.argv:belfry()
+    if len(sys.argv)==1 or 'clock' in sys.argv:clock()

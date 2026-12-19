@@ -154,7 +154,7 @@ namespace Skykeeper.Voyage
                 l.wanted=p.staticMesh ? (d<980?0:3) :
                     d < (hero?86:41)+(l.level==0?10:0)?0:
                     d < (hero?460:228)+(l.level==1?28:0)?1:
-                    d < (hero?3600:1350)?2:3;
+                    d < (hero?18000:p.radius>=7?12200:1430)?2:3;
                 if(l.job!=null)inflight++;
                 if(l.solid){
                     if(!l.solid.sharedMesh && d<64){

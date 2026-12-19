@@ -29,3 +29,19 @@ The original views, local camera positions and measurements for passes 01 to 10 
 The lantern now joins the first eight occupied stages of LM01 to the glazed chamber, brass cap, working lens and armillary of ST01. Bellwake retains the quays and broad steps of LM02. Its timber frame gave way to ST02’s piers, mosaics, wheel and separate swinging bell. LM03 leads to the smaller ST03 seed archive across the former watercourse. The First Light solar court, lakeside observatory and upper sanctuary now serve different functions from their later towers. The first generation has six landmark assemblies. The gorge is represented in its field studies.
 
 Pass 07 added individual sprays to the trees. The repeated Lantern comparison averaged 20.10 ms. The next pass added the high cloud volume, with a 19.95 ms mean on the same sweep. In pass 09 the lower half of the reflected scene appeared in the wrong place. Pass 10 was checked beside its mirror buffer at three lake and three harbour views after correcting the render projection. The cost of the corrected lake pass needs a repeat.
+
+## Current post-Fracture landscape and flight
+
+One ongoing game scene uses the existing 39 Watershed 9 sites. The painterly intact continent informs topography and the former flow of traffic only. The severed high aqueduct, redirected river, falls, deep channel and lower workings remain part of this same world.
+
+### Visual checks 11–22
+
+* On the first full-altitude flight, haze hiding most of the terrain proved to be a distance error. Integrating the density between eye and ground revealed both basins.
+* The first new ridge was rejected in its entirety. Pass 15 restores the original heights around the western harbour. A trial behind the eastern ice basin in pass 17 produced a wall and was discarded. The retained fold detail is computed relative to local means inside the existing high basin. The sun rays and slope exposure are calculated from that final surface. At ground level the warm lit cliff and cool far snow still need refinement.
+* The Clock House and quays are now embedded in neighbouring streets. Individual crane walks and stocked rooms have further dressing and access reviews pending. The near-white shipwright shed needed restoration of material graphs with no exported colour. The bell is suspended inside the new frame.
+* Seven moving meshes make the cutter. Pass 16 exposed a shroud cutting the sail under load, limited forward vision and the poor orientation on disembarking. Passes 20–22 used active flight, turns, first-person helm, lake rise and the full automated opening followed by landing. The first view on foot faces the lantern. At the Rift, five old scree blocks intersecting the gallery cut were removed from play. The tunnel, lift and route still need full movement trials.
+* Session 14 at the quay recorded 24.94 ms mean, 40.95 ms p95 and 860 MiB Unity allocations. The pass 19 snow approach ran in 20.81 ms mean, 25.88 ms p95 and 798 MiB. Both are 500 synchronized Editor frames after warmup. These are different scenes and conditions. Both are provisional.
+
+### Elevation data
+
+High alpine folds are derived from [swissALTI3D](https://www.swisstopo.admin.ch/en/height-model-swissalti3d), source swisstopo, and the retained Sierra reference in the Watershed 9 survey uses USGS 3DEP. The alpine script reads only two 2 m windows in LV95, caches their checksums outside Git, and derives local offsets above the existing watershed. [Source credit guidance](https://www.swisstopo.admin.ch/en/conditions-geodata) applies to captures and builds. The chart carries the source credit.

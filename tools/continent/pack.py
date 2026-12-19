@@ -1,5 +1,6 @@
 """Bake private Refresh GLBs into bounded, streamable meshes. Run at repository root."""
 from glb import load,instances
+from pigments import recover
 import io,os,ctypes,json,sys,re,struct,hashlib
 from pathlib import Path
 import numpy as np
@@ -55,7 +56,7 @@ def write(name,v,opaque,glass,layers=(),dim=0):
         v[used].tofile(f);ix.tofile(f)
         for layer in layers:layer.tofile(f)
 
-def build(name,source,select=None):
+def build(name,source,select=None,pivot=None,alloy=None):
     g,offset=load(source)
     raw=source.read_bytes()
     hero=name.startswith('ST')
@@ -87,6 +88,11 @@ def build(name,source,select=None):
         glow=max(m.get('emissiveFactor',[0]))*m.get('extensions',{}).get('KHR_materials_emissive_strength',{}).get('emissiveStrength',1)
         transparent='KHR_materials_transmission' in m.get('extensions',{}) or m.get('alphaMode')=='BLEND' or bool(re.search(r'cobalt glass|thin glazing|thin glass|window glass',mat))
         keys=[p.get('baseColorTexture'),m.get('normalTexture'),p.get('metallicRoughnessTexture')]
+        pigment=recover(mat) if not keys[0] and 'baseColorFactor' not in p and 'emissiveFactor' not in m else None
+        if pigment:
+            col,order,metal,rough=pigment
+            mats.append((np.array(col,dtype='u1'),0,[order,metal*255,rough*255,0],transparent or 'glazing' in mat,np.ones(3)))
+            continue
         ids=tuple(t['index'] if t else -1 for t in keys)
         k=0;avg=np.ones(3)
         if max(ids)>=0:
@@ -98,8 +104,13 @@ def build(name,source,select=None):
                 layers.append(tex)
                 cache[ids]=(len(layers),np.mean(tex[0,:,:,:3],axis=(0,1))/255)
             k,avg=cache[ids]
+        # Refitted clockwork has its own fired and polished alloys.
+        if alloy and mat in alloy:
+            metal,rough=.81,.258
+            mats.append((np.array(alloy[mat],dtype='u1'),0,[246,metal*255,rough*255,0],False,avg))
+            continue
         mats.append((rgb(base),k,np.clip([k,metal*255,rough*255,min(1,glow*.55)*255],0,255),transparent,avg))
-    assert len(layers)<255
+    assert len(layers)<245
     vs=[];groups=[[],[]];hit=[];far=[];start=0
     for node,m,primitives in instances(g):
         label=node.get('name','').lower()
@@ -133,7 +144,7 @@ def build(name,source,select=None):
             if 'TEXCOORD_0' in attr:v['uv']=read(attr['TEXCOORD_0'])
             col,k,pbr,glass,avg=mats[prim.get('material',0)]
             v['color'][:,:3]=col;v['pbr']=pbr
-            if 'COLOR_0' in attr:
+            if 'COLOR_0' in attr and not alloy:
                 a=read(attr['COLOR_0'])[:,:3]
                 if a.dtype.kind=='u':a=a.astype('f')/np.iinfo(a.dtype).max
                 v['color'][:,:3]=col*(rgb(a)/255)
@@ -148,6 +159,7 @@ def build(name,source,select=None):
             if not re.search('leaves|petals|blossom|vine|wisteria|waterfall|spray|chain drop|mist |ivy |runoff|overflow skin|spindrift|pollen|flowing water|puddle',label):hit.append(ix)
             groups[int(glass)].append(ix);vs.append(v);start+=len(v)
     v=np.concatenate(vs);del vs
+    if pivot is not None:v['p']-=np.array(pivot,dtype='f')
     xyz=np.ascontiguousarray(v['p']);ix,glass=[np.concatenate(a) if a else np.empty(0,'<u4') for a in groups]
     print(name, 'bounds',xyz.min(0).round(2), xyz.max(0).round(2),'tri',ix.size//3,'glass',glass.size//3,'textures',len(layers),flush=True)
     assert np.abs(xyz).max()<125
@@ -155,7 +167,7 @@ def build(name,source,select=None):
     write(name+'-0',v,ix,glass,layers,dim)
     collider(name,xyz,np.concatenate(hit))
     v['color'][:,:3]=np.concatenate(far)
-    v['pbr'][:,0]=0
+    v['pbr'][v['pbr'][:,0]<245,0]=0
     for level,target in [(1,92000 if hero else 29000),(2,10500 if hero else 2600)]:
         write(name+'-'+str(level),v,reduced(ix,xyz,target),reduced(glass,xyz,max(120,target//18)))
     return dict(sha256=hashlib.sha256(raw).hexdigest(),lo=xyz.min(0).tolist(),hi=xyz.max(0).tolist(),tri=(ix.size+glass.size)//3)

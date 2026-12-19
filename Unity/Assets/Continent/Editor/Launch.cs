@@ -36,6 +36,7 @@ namespace Skykeeper.Voyage.Editor
                 AssetDatabase.CreateAsset(mat,"Assets/Generated/"+name+".mat");
                 return mat;
             }
+            v.cutterFinish=Save("Cutter","Skykeeper/Cloud cutter");
             v.stone=Save("Ivory and brass","Skykeeper/Worn masonry");
             v.glass=Save("Observatory glazing","Skykeeper/Cobalt glazing");
             v.streamWater=Save("Falls","Skykeeper/Falling spring");
@@ -78,7 +79,7 @@ namespace Skykeeper.Voyage.Editor
                 var v=Voyage.Active;if(!v)return;
                 if(shot==jobs.Length){Debug.Log("Continent • complete "+shot);Finish(0);return;}
                 var job=jobs[shot];
-                if(job=="arrival"||job=="quay"||job.StartsWith("walk_")){Movement(v,job);return;}
+                if(job=="arrival"||job=="bank"||job=="quay"||job.StartsWith("walk_")){Movement(v,job);return;}
                 if(job.StartsWith("time_")){Timing(v,job);return;}
                 if(tick==0)Inspect(v,job);
                 if(++tick==6){

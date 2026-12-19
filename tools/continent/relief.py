@@ -28,28 +28,6 @@ def shelf(x,z,y,w,d,feather=12,yaw=0,ellipse=False):
     if ellipse:dist=(np.sqrt((a/w)**2+(b/d)**2)-1)*min(w,d)
     else:dist=np.maximum(abs(a)-w,abs(b)-d)
     h+=(y-h)*(1-fade(dist/feather))
-def mountain(x,z,y,w,d,turn,lean,aspect):
-    # The distant serrations share the same limestone bedding, with their
-    # flatter ledges facing the basin. Preserve a sliver of air above every tower.
-    base=height(x,z,original)
-    prominence=.46 if x<-1800 else .41 if x<-400 else .40 if z>1080 else .35
-    y=base+prominence*(y-base)
-    w*=1.16;d*=1.11
-    span=hypot(w,d);a,b,h,weight=patch(x,z,span,span,buffer)
-    a,b=rot(a,b,turn);u=a/w;v=b/d
-    # A dipping bedding plane, one broken face, a fan of spurs and
-    # separate couloirs cut into each chosen massif.
-    u+=.057*np.sin(9*v+lean)+.017*np.cos(26*v+13*u)
-    v+=.044*np.sin(u*9+aspect)+.021*np.sin(26*u+aspect*4)
-    shoulder=np.maximum.reduce([.91*np.abs(u+lean*v)+.58*np.abs(v),np.abs(v)-.2*u,.73*np.abs(u)-.86*v])
-    flutes=.071*np.abs(np.sin(u*13+v*4)+.45*np.sin(u*31+v*8))+.02*np.cos(v*51+u*63)
-    talus=fade((shoulder-.03)*3)
-    knife=shoulder+talus*(flutes-.03)+.026*np.sin((u+.47*v)*81)*np.sin(47*v)*talus
-    face=np.maximum(0,1-knife)
-    scar=(np.floor(face*13)-face*13)*.033*talus
-    base=h-.19*np.maximum(0,y-h)
-    peak=base+(y-base)*(face**1.15+scar)
-    h+=(np.maximum(h,peak)-h)*fade((1-shoulder)*4)*fade((h-140)*.012)*weight
 def move(id,x,y,z,angle):
     b=plans[id];b['doorXZ']=[x,z];b['y']=y;b['yawIn']=angle
     b['centre']=list(pos(x,z,angle,b['width']/2-b['doorX'],b['depth']/2))
@@ -91,21 +69,8 @@ brook=[(-2506,320,-385,3),(-2481,319,-411,6),(-2430,317,-450,9),(-2444,315,-491,
 cataract=[(-1015,477,451,4),(-1001,475,434,5),(-997,474,410,7),(-990,473.7,396,8),(-987,459,389,10),(-995,458.4,356,12),(-974,457.8,320,8),(-965,457.3,296,9),(-958,443.8,289,10),(-940,442.2,258,12),(-936,440.8,217,9),(-927,439.2,185,13),(-952,438.15,149,12)]
 def shape():
     relocate()
-    # Outlying limestone teeth in the west and a cold spine beyond the Crown.
-    for p in [(-3390,-86,685,310,214,-24,.12,2),(-2950,39,821,338,146,27,.45,1),
-              (-2610,6,936,415,190,15,-.3,1),(-2395,-24,802,311,168,22,-.11,4),
-              (-2270,210,1079,413,300,28,.13,5),(-2100,382,926,392,294,34,.4,8),
-              (-3250,932,934,351,260,-39,-.17,2),(-3076,1117,896,305,234,-11,-.24,1),
-              (-2640,1109,789,345,310,27,.17,5),(-1874,472,973,248,196,-33,-.23,4),
-              (-1394,803,1130,349,253,13,.09,6),(-937,815,1006,322,265,19,-.31,9),
-              (-451,559,1050,210,270,-32,.05,5),(-325,1645,1248,271,352,46,.12,1),
-              (-59,1832,1393,405,336,31,.08,4),(307,1618,1382,328,404,18,.23,3),
-              (769,1658,1512,493,461,-21,.17,5),(944,1539,1365,358,422,-43,-.24,1),
-              (1190,1617,1483,458,369,-28,.2,6),(1457,1776,1548,536,368,42,.18,9),
-              (1887,1558,1460,419,541,-48,-.17,3),(2276,1848,1591,566,401,0,.25,2),
-              (2380,725,1295,435,371,-21,.28,6),(775,-510,982,307,298,38,-.31,7),
-              (1032,-289,941,319,201,10,.12,1),(1778,-741,1094,327,292,34,.29,3),
-              (2063,-901,976,370,226,21,.14,5)]:mountain(*p)
+    from divide import cirques
+    cirques()
     for id,b in plans.items():
         x,z=b['centre'];y=b['y']
         if b['site'] in ('R5','M5','L5','C3'):continue

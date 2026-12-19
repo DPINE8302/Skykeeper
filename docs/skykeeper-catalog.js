@@ -8,7 +8,7 @@ function init(root){
   const limit=36, unlisted=':edition-not-listed'; let records=[], page=0, category='', ticket=0;
   const payload=JSON.parse(document.getElementById('data').textContent);
   const images=new Map(payload.cards.map(card=>[card.id,card]));
-  const originImage=value=>typeof value==='string'&&/^(?:art\/(?:first-light\/models|landmark-stills|verified-archive)|building-queue\/evidence|renders)\/[A-Za-z0-9_.-]+\.webp$/.test(value);
+  const originImage=value=>typeof value==='string'&&(value==='art/first-light/hearth-lounge.webp'||/^(?:art\/(?:first-light\/models|landmark-stills|verified-archive)|building-queue\/evidence|renders)\/[A-Za-z0-9_.-]+\.webp$/.test(value));
   const approved=card=>card&&originImage(card.image)&&(!card.thumb||originImage(card.thumb));
   const element=(name,cls,text)=>{const e=document.createElement(name);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;};
   function group(entry,card){
@@ -81,7 +81,7 @@ function init(root){
   async function load(){
     const request=++ticket;retry.hidden=true;status.textContent='Loading gallery…';
     try{
-      const file=await fetch(new URL('skykeeper-catalog.json?v=native-wave-4',import.meta.url),{cache:'no-cache'});
+      const file=await fetch(new URL('skykeeper-catalog.json?v=hearth-lounge',import.meta.url),{cache:'no-cache'});
       if(!file.ok)throw Error('catalog unavailable');
       const data=await file.json();
       if(data.schema!==1||!Array.isArray(data.entries)||data.summary?.count!==data.entries.length)throw Error('catalog invalid');

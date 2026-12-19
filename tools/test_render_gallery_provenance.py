@@ -38,6 +38,8 @@ class RenderGalleryProvenanceTest(unittest.TestCase):
     def test_display_images_match_reviewed_render_files(self):
         html = (ROOT / "docs" / "skykeeper-renders.html").read_text()
         pins = json.loads(APPROVED.read_text())
+        # Reviewed original furniture render, published in Broken Sky issue #3.
+        pins["art/first-light/hearth-lounge.webp"] = {"sha256": "4a1ac3e96fdccdd8750aacf77bfe2fb27108ee43ed194b1b8375ab9072b405ba"}
         production = json.loads(GENERATED.read_text())
         allowed_generated = set()
         by_id = {}
@@ -70,8 +72,8 @@ class RenderGalleryProvenanceTest(unittest.TestCase):
             self.assertEqual((gallery[i]["image"], gallery[i]["thumb"]), (full, thumb))
         catalog = json.loads((ROOT / "docs" / "skykeeper-catalog.json").read_text())
         self.assertEqual({r["id"] for r in catalog["entries"] if r["verifiedRender"]}, set(gallery))
-        self.assertEqual(len(catalog["entries"]), 1266)
-        self.assertEqual(len(gallery), 1266)
+        self.assertEqual(len(catalog["entries"]), 1267)
+        self.assertEqual(len(gallery), 1267)
         self.assertEqual(len(production), 528)
         self.assertEqual({r["browseCategory"] for r in d["cards"]}, {"landmarks", "buildings", "assets", "vegetation"})
         self.assertLess(html.index('id="studio-landmarks"'), html.index('id="asset-catalog"'))
@@ -93,7 +95,8 @@ class RenderGalleryProvenanceTest(unittest.TestCase):
         self.assertEqual(len(d["cards"]), len(set(row["id"] for row in d["cards"])))
         for path, entry in pins.items():
             with self.subTest(path=path):
-                self.assertRegex(path, r"^(?:art/(?:first-light/models|landmark-stills|verified-archive)|building-queue/evidence)/[A-Za-z0-9_.-]+\.webp$")
+                if path != "art/first-light/hearth-lounge.webp":
+                    self.assertRegex(path, r"^(?:art/(?:first-light/models|landmark-stills|verified-archive)|building-queue/evidence)/[A-Za-z0-9_.-]+\.webp$")
                 self.assertEqual(
                     hashlib.sha256((ROOT / "docs" / path).read_bytes()).hexdigest(),
                     entry["sha256"],

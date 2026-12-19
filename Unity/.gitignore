@@ -10,3 +10,6 @@
 /.idea/
 /ProjectSettings/PackageManager.policy
 /ProjectSettings/EditorBuildSettings.asset
+
+/Assets/StreamingAssets/Continent/
+/Assets/StreamingAssets/Continent.meta

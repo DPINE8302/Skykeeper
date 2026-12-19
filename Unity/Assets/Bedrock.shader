@@ -40,6 +40,7 @@ Shader "Skykeeper/Bedrock"
             #pragma multi_compile _ _MAIN_LIGHT_SHADOWS _MAIN_LIGHT_SHADOWS_CASCADE
             #pragma multi_compile_fragment _ _SHADOWS_SOFT
             #include "Valley.hlsl"
+            #include "Continent/Streets.hlsl"
             #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Lighting.hlsl"
             TEXTURE2D(_Walk);
             TEXTURE2D(_Bathymetry);
@@ -256,6 +257,7 @@ Shader "Skykeeper/Bedrock"
                 base=lerp(base,gravel,bank*(1-.7*snow));
                 if(_SurveyMode>.5) base=float3(.53,.50,.46);
                 else n=normalize(n+microN*(1-.88*snow));
+                if(_Voyage>.5)base=paving(base,p,n,i.normal.y);
                 float shadow=MainLightRealtimeShadow(TransformWorldToShadowCoord(p));
                 if(_SurveyMode<.5 && _ForestActive>.5)
                     shadow*=SAMPLE_TEXTURE2D(_CanopyLight,sampler_CanopyLight,uv).r;

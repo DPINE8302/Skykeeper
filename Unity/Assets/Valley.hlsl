@@ -1,8 +1,9 @@
 #ifndef SKYKEEPER_VALLEY
 #define SKYKEEPER_VALLEY
 #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Core.hlsl"
-float _SurveyMode;
-static const float3 SunDir = float3(-.8865,.4226,.1884);
+float _SurveyMode, _Moonlight, _Squall, _Hollow, _Voyage;
+// Production key comes across the south-facing civic fronts.
+#define SunDir (lerp(float3(-.8865,.4226,.1884),float3(-.567,.559,-.605),_Voyage))
 float hash21(float2 p)
 {
     float3 q=frac(p.xyx*float3(.1031,.1030,.0973));
@@ -35,13 +36,27 @@ float3 air(float3 color,float3 p)
     float optical=length(delta)*(.000004+.000058*horizon*horizon+.000012*low)*lerp(.29,1,oblique);
     float warm=saturate(dot(normalize(delta),SunDir));
     float3 scatter=lerp(float3(.23,.374,.69),float3(.99,.755,.51),warm*warm);
-    return lerp(color,scatter,1-exp(-optical));
+    float deep=smoothstep(0,1,_Hollow);
+    scatter=lerp(scatter,float3(.034,.108,.178),deep);
+    color*=lerp(1,float3(.26,.56,.78),deep);
+    optical+=length(delta)*(_Voyage*.000094+deep*.007+_Squall*.0013);
+    float3 lit=lerp(color,scatter,1-exp(-optical));
+    float3 grade=lerp(1,float3(.138,.193,.405),_Moonlight);
+    return lit*grade*lerp(1,float3(.21,.316,.51),_Squall);
 }
 float3 skyColor(float3 d)
 {
     float sun=saturate(dot(d,SunDir));
-    float3 sky=lerp(float3(.96,.763,.647),float3(.054,.295,.795),pow(saturate(d.y*1.64),.58));
+    float3 sky=lerp(float3(.87,.776,.733),float3(.025,.169,.561),pow(saturate(d.y*1.64),.58));
     sky+=float3(1,.74,.44)*(.37*pow(sun,12)+.75*pow(sun,340)+smoothstep(.99991,.99996,sun));
-    return sky;
+    float3 night=lerp(float3(.159,.184,.402),float3(.007,.013,.081),smoothstep(-.1,.51,d.y));
+    float3 moon=normalize(float3(-.58,.39,.77));
+    float m=length(d-moon);
+    night+=float3(.67,.76,1)*(.18*exp(-m*9)+1.7*(1-smoothstep(.024,.0258,m)));
+    float2 q=d.xz/max(.04,d.y+.37)*174;
+    float2 cell=floor(q);
+    float star=hash21(cell);
+    night+=float3(.83,.89,1.16)*smoothstep(.967,1,star)*(1-smoothstep(.01,.21,length(frac(q)-.5)))*smoothstep(.01,.19,d.y);
+    return lerp(sky,night,_Moonlight);
 }
 #endif

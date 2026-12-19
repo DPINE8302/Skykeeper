@@ -151,6 +151,7 @@ namespace Skykeeper
                 float x=cell.x*Span+R(0,Span),z=cell.y*Span+R(0,Span);
                 float u=.5f+x/8192,v=.5f+z/4608;
                 if(u<0 || u>1 || v<0 || v>1)continue;
+                if(Voyage.Voyage.Active && Voyage.Voyage.Active.IsLot(x,z,0))continue;
                 float y=terrain.GetInterpolatedHeight(u,v);
                 if(y<100 || y>1200)continue;
                 float grade=terrain.GetInterpolatedNormal(u,v).y;

@@ -82,6 +82,7 @@ namespace Skykeeper
                         if(Mathf.PerlinNoise(509+x*.029f,710+z*.029f)<.48f)continue;
                         if(System.Array.Exists(starts,p=>Mathf.Abs(p.position.x-x)<10 && Mathf.Abs(p.position.z-z)<10))continue;
                     }
+                    if(Voyage.Voyage.Active && Voyage.Voyage.Active.IsLot(x,z,7))continue;
                     if(paths.Contains(new Vector2Int(Mathf.FloorToInt(x/4),Mathf.FloorToInt(z/4))))continue;
                     float y=data.GetInterpolatedHeight(u,v);
                     if(y<(bank?144.8f:150) || y>(bank?630:819) || data.GetInterpolatedNormal(u,v).y<.79f) continue;

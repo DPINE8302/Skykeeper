@@ -65,17 +65,18 @@ Shader "Skykeeper/Horizon"
             float4 frag(V i):SV_Target
             {
                 float3 d=normalize(i.dir);
-                float3 sky=skyColor(d);
+                float3 sky=skyColor(d)*lerp(1,float3(.15,.185,.292),_Squall);
                 if(d.y<-.012)
-                    return float4(lerp(sky,sea(d),smoothstep(.015,.153,-d.y)),1);
+                    return float4(lerp(sky,sea(d)*lerp(1,float3(.11,.16,.35),max(_Moonlight,_Squall)),smoothstep(.015,.153,-d.y)),1);
                 float2 uv=(_WorldSpaceCameraPos.xz+d.xz*2900/max(.035,d.y))/2450;
-                uv+=fbm(uv*.66+51)*.67;
+                uv+=_Time.y*float2(.0021,-.0012);uv+=fbm(uv*.66+51)*.67;
                 float mass=fbm(uv);
                 float swirls=fbm(uv*5.35+mass*2.8);
                 float density=mass*.64+swirls*.36;
                 float light=saturate(.5+3*(density-fbm(uv+SunDir.xz*.21)));
                 float3 cloud=lerp(float3(.315,.448,.69),float3(1.14,.978,.902),light);
-                float opacity=smoothstep(.496,.627,density);
+                cloud*=lerp(1,float3(.081,.124,.245),max(_Moonlight,_Squall));
+                float opacity=smoothstep(.496,.627,density)* (1-.66*_Moonlight);
                 return float4(lerp(sky,cloud,opacity*smoothstep(.015,.19,d.y)),1);
             }
             ENDHLSL

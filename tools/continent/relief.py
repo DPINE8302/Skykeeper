@@ -103,7 +103,6 @@ def shape():
         ([(-1016,474,420),(-1016,477,434),(-1016,477,448)],7,6),
         ([(-818,727,1672),(-810,727,1672),(-804,727.7,1672),(-795,731.7,1672),(-793,732,1672)],8,7)]:
         incline(control,w,blend)
-    commit_terrain()
     return a,b
 def incline(control,width,blend):
     xx,yy,zz=np.asarray(control).T
@@ -120,4 +119,4 @@ def incline(control,width,blend):
 def commit_terrain():
     ground[:]=np.clip(ground,0,1597)
     (ground/1600).astype('<f4').tofile(ROOT/'relief.f32')
-if __name__=='__main__':shape()
+if __name__=='__main__':shape();commit_terrain()

@@ -110,7 +110,7 @@ def build(name,source,select=None,pivot=None,alloy=None):
             mats.append((np.array(alloy[mat],dtype='u1'),0,[246,metal*255,rough*255,0],False,avg))
             continue
         mats.append((rgb(base),k,np.clip([k,metal*255,rough*255,min(1,glow*.55)*255],0,255),transparent,avg))
-    assert len(layers)<245
+    assert len(layers)<226
     vs=[];groups=[[],[]];hit=[];far=[];start=0
     for node,m,primitives in instances(g):
         label=node.get('name','').lower()

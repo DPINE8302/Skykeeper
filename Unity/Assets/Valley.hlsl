@@ -3,12 +3,21 @@
 #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Core.hlsl"
 float _Eventide, _Cloudwood, _SurveyMode, _Moonlight, _Squall, _Hollow, _Voyage;
 // Production key comes across the south-facing civic fronts.
-#define SunDir (lerp(float3(-.8865,.4226,.1884),float3(-.852,.443,-.276),_Voyage))
+float3 _WeatherSun, _PierGlass;
+float _CloudCover, _Redirected, _Inspection;
+#define SunDir (lerp(float3(-.8865,.4226,.1884),_WeatherSun,_Voyage))
+float3 lamplight(float3 p,float3 n) {
+    float3 ray=_PierGlass-p;
+    float r2=dot(ray,ray);
+    float cone=saturate(dot(ray,n)*rsqrt(max(.01,r2)));
+    return float3(1,.458,.136)*cone*(.15+.88*_Eventide+3.7*_Moonlight)
+        *saturate(1-r2/48)/(.79+r2);
+}
 TEXTURE2D(_DivideLight); SAMPLER(sampler_DivideLight);
 float2 divideUV(float3 p){return (p.xz/float2(4,2.25)+1024.5)/2049;}
 float inSun(float3 p,float4 terrain){
     float separation=terrain.r*1600-p.y;
-    return 1-smoothstep(.43,4.69,separation);
+    return lerp(1-smoothstep(.43,4.69,separation),1,_Redirected);
 }
 float hash21(float2 p)
 {
@@ -85,6 +94,7 @@ float3 skyColor(float3 d)
     float2 micro=d.xz/(d.y+.83)*453;
     float dotSize=hash21(floor(micro));
     night+=float3(.48,.65,1.13)*smoothstep(.875,1,dotSize)*(1-smoothstep(.0,.263,length(frac(micro)-.5)))*smoothstep(.017,.28,d.y);
+    sky=lerp(sky,lerp(float3(.76,.788,.83),float3(.306,.412,.55),saturate(d.y)),_CloudCover);
     return lerp(sky,night,_Moonlight);
 }
 #endif

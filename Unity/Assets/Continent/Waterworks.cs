@@ -39,11 +39,18 @@ namespace Skykeeper.Voyage
             terrain.Flush();
             // Clear talus struck by the gallery cut, including its old collision.
             var cut=new Bounds(new Vector3(1568,193.5f,-238),new Vector3(18,15,38));
+            // These four original escarpment pieces cut across the new switchback.
+            // Retain the adjoining overhangs and their shadow on the stone gallery.
+            Vector3[] encroachments={
+                new(993.4f,379.6f,-26.2f),new(994.6f,428.6f,-14.6f),
+                new(1099.7f,374.4f,-55.3f),new(1221.9f,320.2f,-67.5f)};
             foreach(string group in new[]{"Blue Arch • exposed beds","Waterline • exposed stone"}){
                 var stones=GameObject.Find(group);
                 if(!stones)continue;
                 foreach(var r in stones.GetComponentsInChildren<MeshRenderer>()){
-                    if(r.bounds.size.y>=34 || !r.bounds.Intersects(cut))continue;
+                    bool across=r.bounds.size.y<34 && r.bounds.Intersects(cut);
+                    foreach(var p in encroachments)if((r.transform.position-p).sqrMagnitude<.25f)across=true;
+                    if(!across)continue;
                     if(IsReview)Debug.Log($"Cut passage through {r.name} {r.bounds}");
                     r.gameObject.SetActive(false);
                 }

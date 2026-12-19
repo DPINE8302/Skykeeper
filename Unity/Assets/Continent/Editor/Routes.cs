@@ -25,6 +25,7 @@ namespace Skykeeper.Voyage.Editor
             }
         }
         static void Inspect(Voyage v,string job){
+            job=Lens(v,job);
             Vector3 at,target;
             if(stops.TryGetValue(job,out var p)){
                 at=new Vector3(p[0],p[1],p[2]);target=new Vector3(p[3],p[4],p[5]);
@@ -36,7 +37,7 @@ namespace Skykeeper.Voyage.Editor
                 target=b.p+Vector3.up*(job=="K-01"?28:job=="L-02"?2.6f:job=="C-09"?7:12);
             }
             v.eye.fieldOfView=stops.TryGetValue(job,out var lens)&&lens.Length>6?lens[6]:59;
-            v.eye.aspect=16f/9f;
+            v.eye.aspect=job=="Waylight"?1.6f:16f/9f;
             if(at.y<Terrain.activeTerrain.SampleHeight(at)-.11f)
                 Debug.LogWarning("Below surface inspection "+job+" • interior or failed placement at "+at);
             v.Look(at,target);
@@ -105,7 +106,7 @@ namespace Skykeeper.Voyage.Editor
                 RenderTexture.ReleaseTemporary(measure);
                 File.WriteAllLines(Path.Combine(folder,job+".csv"),ms.Select(t=>t.ToString("F4")));
                 ms.Sort();
-                Debug.Log($"Frame test {job} • Editor 1920x1080 {ms.Count} rendered frame gaps including GPU synchronisation mean={ms.Average():F2} ms p50={ms[250]:F2} p95={ms[475]:F2}  {1000/ms.Average():F1} fps   memory={UnityEngine.Profiling.Profiler.GetTotalAllocatedMemoryLong()/1048576} MiB");
+                Debug.Log($"Frame test {job} • Editor 1920x1080 {ms.Count} rendered frame gaps including GPU synchronisation mean={ms.Average():F2} ms p50={ms[250]:F2} p95={ms[475]:F2}  {1000/ms.Average():F1} fps   memory={UnityEngine.Profiling.Profiler.GetTotalAllocatedMemoryLong()/1048576} MiB, {v.stream.Live} rendered assemblies sharing {v.stream.MeshCount} variants, {v.stream.ShapeCount} active hulls");
                 shot++;tick=0;
             }
         }

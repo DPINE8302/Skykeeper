@@ -39,8 +39,19 @@ def build():
     excavate()
     watercourse('Sill',brook);watercourse('Breath',fall)
     fit();construct(False);build_roads();retreat();assembly();quay();decorate()
+    from orchard import orchard, bake_lane
+    from yard import bake_yard
+    from homestead import bake_home
+    from homestead_scion import bake_reader
+    from daylight import bounce
+    from roads import mask
+    bake_home();bake_reader();bake_yard();bake_lane()
+    orchard(mask)
+    from plants import herbarium
+    herbarium()
     commit_terrain()
     from divide import exposure
     exposure(ROOT)
     finish();save()
+    bounce()
 if __name__=='__main__':build()

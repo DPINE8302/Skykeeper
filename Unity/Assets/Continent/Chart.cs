@@ -14,6 +14,7 @@ namespace Skykeeper.Voyage
         void InputFrame(){
             var k=Keyboard.current;
             if(k!=null){
+                if(k.nKey.wasPressedThisFrame){SetSky((SkyState)(((int)weather+1)%5));Tell(weather.ToString(),2);}
                 if(k.hKey.wasPressedThisFrame)hud=!hud;
                 if(k.escapeKey.wasPressedThisFrame||k.tabKey.wasPressedThisFrame||k.mKey.wasPressedThisFrame){
                     chart=!chart;

@@ -65,6 +65,7 @@ Shader "Skykeeper/Bedrock"
             TEXTURE2D(_BedN); TEXTURE2D(_Turf); TEXTURE2D(_TurfN);
             TEXTURE2D(_TerrainHolesTexture); SAMPLER(sampler_TerrainHolesTexture);
             TEXTURE2D(_Catchment); SAMPLER(sampler_Catchment);
+            #include "Continent/Pasture.hlsl"
             struct Input { float3 pos:POSITION; float3 normal:NORMAL; };
             struct V {float4 clipPos:SV_POSITION; float3 p:TEXCOORD0;float3 normal:TEXCOORD1;};
             V vert(Input v)
@@ -80,7 +81,8 @@ Shader "Skykeeper/Bedrock"
                 float4 info=SAMPLE_TEXTURE2D(_Catchment,sampler_Catchment,(uv*2048+.5)/2049);
                 float op=SAMPLE_TEXTURE2D(_SkyView,sampler_Catchment,uv).r;
                 float4 earth=SAMPLE_TEXTURE2D_LOD(_DivideLight,sampler_DivideLight,divideUV(p),0);
-                if(_Voyage>.5){op=earth.g;info.a=inSun(p,earth);}
+                UNITY_BRANCH if(_Voyage>.5)
+                    return hillside(p,normalize(i.normal),info,earth,divideUV(p));
                 float trail=SAMPLE_TEXTURE2D(_Walk,sampler_Catchment,uv).r*8;
                 float3 n=normalize(i.normal);
                 float3 face=normalize(cross(ddy(p),ddx(p)));
@@ -259,64 +261,17 @@ Shader "Skykeeper/Bedrock"
                 base=lerp(base,gravel,bank*(1-.7*snow));
                 if(_SurveyMode>.5) base=float3(.53,.50,.46);
                 else n=normalize(n+microN*(1-.88*snow));
-                if(_Voyage>.5){
-                    float alpineBand=smoothstep(633,894,p.y)*smoothstep(-539,363,p.x);
-                    // Snow stays in chutes, avalanches away from the lees of steep ribs,
-                    // and leaves hard cold edges along ribs exposed to the wind.
-                    float spine=earth.b;
-                    float firn=(.49+earth.a*.38-spine*.44)*.135;
-                    float altitude=p.y+glacier*129+frost*72+iceRun*102+lee*40;
-                    float crust=altitude-relief*414+firn*814+(scar-.5)*94+(cut-.51)*106;
-                    float cap=smoothstep(823,883,crust);
-                    float slip=.166+firn+max(0,altitude-905)*.00021;
-                    float pitch=1-saturate(lerp(i.normal.y,n.y,.11));
-                    cap*=1-smoothstep(slip-.043,slip+.042,pitch+.058*(grain-.5)+.09*(facets-.48));
-                    cap=max(cap,smoothstep(930,1082,p.y)*(1-spine)*.56);
-                    float frame=saturate(.17+.52*scar+.26*cut+.16*facets+.26*(spine-.46));
-                    float3 shale=lerp(float3(.024,.048,.091),float3(.267,.232,.214),frame);
-                    shale*=.25+.58*stoneMap.g+.438*grain+.26*spine;
-                    float fault=1-smoothstep(.018,.093,abs(facets-.34*cut-.167));
-                    shale*=1-fault*.37;
-                    float3 mantle=lerp(float3(.187,.382,.731),float3(.918,.96,.989),saturate(.23+spine+.18*grain+.196*(cut-.6)));
-                    float snowline=smoothstep(718,842,altitude);
-                    float lithic=saturate(rock+.66*snowline);
-                    float3 color=lerp(lerp(base,shale,lithic),mantle*(.841+.218*patch+.11*grain),cap);
-                    base=lerp(base,color,alpineBand);
-                    n=normalize(lerp(n,face,alpineBand*.31));
-                    snow=lerp(snow,cap,alpineBand);
-                    base=paving(base,p,n,i.normal.y);
-                }
                 float shadow=MainLightRealtimeShadow(TransformWorldToShadowCoord(p));
                 if(_SurveyMode<.5 && _ForestActive>.5)
                     shadow*=SAMPLE_TEXTURE2D(_CanopyLight,sampler_CanopyLight,uv).r;
-                float sun=saturate(dot(n,SunDir))*info.a*shadow;
+                if(_Inspection==1)return float4(saturate(base),1);
+                if(_Inspection==2)return float4(SRGBToLinear(.5+n*.5),1);
+                if(_Inspection==3)return float4(roughness,0,op,1);
+                float sun=saturate(dot(n,SunDir))*info.a*shadow*(1-.977*_CloudCover);
                 float3 halfDir=normalize(SunDir+normalize(_WorldSpaceCameraPos-p));
                 float glint=pow(saturate(dot(n,halfDir)),lerp(92,7,roughness))*sun;
                 float3 ambient=float3(.159,.252,.482)*(.58+.42*n.y)*(.18+.99*op);
                 float3 lit=base*(ambient+float3(2.29,1.94,1.36)*sun);
-                if(_Voyage>.5){
-                    float ice=smoothstep(695,930,p.y)*smoothstep(-469,378,p.x);
-                    float3 sky=lerp(float3(.243,.342,.508),float3(.073,.183,.413),ice);
-                    float3 bounce=sky*(.574+.46*n.y)*(.149+.98*op);
-                    float3 sunlight=lerp(float3(2.34,1.99,1.39),float3(2.08,1.47,1.029),ice);
-                    lit=base*(sunlight*sun+bounce);
-                    lit+=float3(.039,.083,.142)*ice*saturate(.98-sun)*(.14+.76*op);
-                }
-                if(_SurveyMode<.5)
-                {
-                    // Light catches south-facing limestone ledges at altitude.
-                    lit+=rock*(1-snow)*saturate(.68+op*.42)*pow(saturate(dot(n,SunDir)),2)
-                        *float3(.121,.073,.041)*info.a;
-                    float flight=smoothstep(364,1960,length(p-_WorldSpaceCameraPos));
-                    lit*=1+flight*(.33*(op-.7)+.18*(patch-.48));
-                    lit=lerp(lit,lit*float3(1.13,1.064,1.02),flight);
-                    lit+=glint*(.014+.065*info.b);
-                    // Compress the sunlit snow shoulder before the framebuffer clips.
-                    float peak=max(lit.r,max(lit.g,lit.b));
-                    float roll=.69+.31*(1-exp(-max(0,peak-.69)/.31));
-                    lit*=min(1,roll/max(.001,peak));
-                }
-
                 if(_SurveyMode>1.5)
                 {
                     float contour=abs(frac(p.y/10+.5)-.5);

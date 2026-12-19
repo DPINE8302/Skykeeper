@@ -80,12 +80,21 @@ namespace Skykeeper.Voyage
                 var l=lots[Landmarks[i]];
                 var p=l.entrance+l.Rotation*new Vector3(i==6?3.1f:1.9f,0,-3.8f);
                 p.y=Mathf.Max(land.SampleHeight(p),p.y-.11f)+.01f;
+                // The returning Keeper reads the graft register on its old
+                // sill. Keep the restored rain channel free of a pedestal.
+                if(i==7)p=l.entrance+l.Rotation*new Vector3(-3.42f,-.063f,-1.56f);
                 controls[i]=p;
-                var plinth=Mechanism("Reader",null,p);plinth.rotation=l.Rotation;
+                string family=i==7?"Scion":"";
+                var plinth=Mechanism(family+"Reader",null,p);
+                plinth.rotation=i==7?l.Rotation*Quaternion.Euler(0,-22,0):l.Rotation;
                 var collider=plinth.gameObject.AddComponent<BoxCollider>();
                 collider.size=new Vector3(.88f,1.15f,.88f);collider.center=new Vector3(0,.58f,0);
-                dials[i]=Mechanism("Wheel",plinth,new Vector3(0,1.39f,0));
-                beacons[i]=Mechanism("Reply",plinth,new Vector3(0,1.39f,-.12f));
+                if(i==7){
+                    collider.size=new Vector3(1.02f,1.91f,.83f);
+                    collider.center=new Vector3(0,.951f,.038f);
+                }
+                dials[i]=Mechanism(family+"Wheel",plinth,new Vector3(0,1.39f,0));
+                beacons[i]=Mechanism(family+"Reply",plinth,new Vector3(0,1.39f,-.12f));
                 beacons[i].gameObject.SetActive(Lit(i));
             }
         }

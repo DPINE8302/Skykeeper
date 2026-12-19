@@ -2,6 +2,7 @@
 from pack import ROOT,CACHE,DT,write,np,Path,json,struct
 from math import radians,sin,cos,sqrt,atan2,degrees,hypot
 from collections import defaultdict
+from nursery import NURSERY,canopy
 import csv,random
 
 data=json.load(open('docs/data/blueprint.json'))
@@ -34,7 +35,7 @@ def place(id,model,site,title,p,yaw=0,entrance=None,scale=1,radius=15,solid=True
     places.append(dict(id=id,model=model,site=site,title=title,p=vec(*p),scale=vec(*(scale if isinstance(scale,tuple) else (scale,)*3)),yaw=yaw,entrance=vec(*entry),radius=radius,solid=solid,staticMesh=static))
     entries[id]=places[-1]
 def prop(name,x,y,z,yaw=0,s=1,dist=150,motion='',roll=0,pitch=0):
-    assert name in profiles,name
+    assert name in profiles or name in NURSERY,name
     props.append(dict(model=name,p=vec(x,y,z),scale=vec(*(s if type(s)==tuple else [s]*3)),angles=vec(pitch,yaw,roll),radius=dist,motion=motion))
 def plant(name,x,z,yaw=0,s=1,dist=220):
     prop(name,x,height(x,z)-.02,z,yaw,s,dist)
@@ -66,6 +67,9 @@ def fit():
         place(model,model,site,sites[site]['name'],p,yaw)
 def firstlight():
     for model in set(q['model'] for q in props):
+        if model in NURSERY:
+            canopy(model)
+            continue
         path=Path('../../Assets/3D/Production/First Light/Library/Models')/(model+'.bin')
         dt=np.dtype([('p','3f'),('n','3f'),('t','4u1')])
         with open(path,'rb') as f:

@@ -27,6 +27,15 @@ namespace Skykeeper.Voyage
         }
         public bool IsLot(float x,float z,float margin)=>paving.Contains(Cell(x,z));
         Texture2D leaves;
+        GameObject trunks;
+        void RegisterTrunk(Dressing p){
+            if(p.bole<=0 || p.rise<=0)return;
+            if(!trunks)trunks=new GameObject("Nursery • stems");
+            var trunk=trunks.AddComponent<CapsuleCollider>();
+            trunk.radius=p.bole;
+            trunk.height=p.rise+.27f;
+            trunk.center=p.p+Vector3.up*(p.rise*.5f-.135f);
+        }
         void Gardens(){
             leaves=new Texture2D(1024,1024,TextureFormat.RGBA32,true,true){wrapMode=TextureWrapMode.Clamp,filterMode=FilterMode.Trilinear};
             var bytes=File.ReadAllBytes(Path.Combine(Art.Root,"shoots.rgba"));
@@ -43,6 +52,7 @@ namespace Skykeeper.Voyage
                     string id="FL-"+p.model;
                     patch.art=new Art(File.ReadAllBytes(Path.Combine(Art.Root,id+".meshdata")),id,stone,glass);
                 }
+                RegisterTrunk(p);
                 patch.items.Add(p);
                 patch.matrices.Add(Matrix4x4.TRS(p.p,Quaternion.Euler(p.angles),p.scale));
             }
@@ -91,7 +101,7 @@ namespace Skykeeper.Voyage
                 if(nt>0)Graphics.RenderMeshInstanced(rp,g.tips.mesh,0,g.branches,nt);
                 if(n>0)Graphics.RenderMeshInstanced(rp,mesh,0,g.draw,n);
             }
-            ReflectBank();
+            Blossom();ReflectBank();
         }
     }
 }

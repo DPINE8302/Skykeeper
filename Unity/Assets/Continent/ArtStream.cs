@@ -12,14 +12,14 @@ namespace Skykeeper.Voyage
     {
         public string id, model, title, site;
         public Vector3 p, scale, entrance;
-        public float yaw, radius;
+        public float yaw, radius, spin, reach;
         public bool staticMesh, solid;
         public Quaternion Rotation => Quaternion.Euler(0,yaw,0);
     }
     [Serializable] public class Dressing {
         public string model, motion;
         public Vector3 p, scale, angles;
-        public float radius;
+        public float radius, bole, rise;
     }
     [Serializable] public class District {
         public string id, title;
@@ -40,6 +40,7 @@ namespace Skykeeper.Voyage
         public Material finish, glazing;
         Texture2DArray paint, relief;
         bool owns;
+        Material[] materials;
         public static string Root => Path.Combine(Application.streamingAssetsPath,"Continent");
         static readonly VertexAttributeDescriptor[] Layout = {
             new(VertexAttribute.Position,VertexAttributeFormat.Float32,3),
@@ -97,8 +98,8 @@ namespace Skykeeper.Voyage
         }
         public void Show(MeshFilter f,MeshRenderer r){
             f.sharedMesh=mesh;
-            if(mesh.subMeshCount>1)r.sharedMaterials=new[]{finish,glazing};
-            else r.sharedMaterial=finish;
+            materials??=mesh.subMeshCount>1?new[]{finish,glazing}:new[]{finish};
+            r.sharedMaterials=materials;
             r.enabled=true;
         }
         public void Dispose(){
@@ -107,25 +108,54 @@ namespace Skykeeper.Voyage
         }
     }
 
+    // A loaded variant has one GPU mesh, paint array and material pair, shared
+    // across all its lots. Keep the old variant until its successor is resident.
     public sealed class ArtStream : IDisposable
     {
-        class Lot
+        sealed class Variant
         {
-            public Place place;
+            public Art art;
+            public Task<byte[]> read;
+            public bool requested;
+            public int users;
+        }
+        sealed class Hull
+        {
+            public Mesh mesh;
+            public int users;
+        }
+        sealed class Lot
+        {
+            public Place p;
             public MeshFilter filter;
             public MeshRenderer renderer;
             public MeshCollider solid;
-            public Art current;
-            public int level=3, wanted=3, loading;
-            public Task<byte[]> job;
-            public void Clear(){renderer.enabled=false;filter.sharedMesh=null;current?.Dispose();current=null;level=3;}
+            public Variant current;
+            public int level=3,wanted=3;
+            public bool monument;
+            public float range;
+            public void Clear(){
+                if(current==null)return;
+                renderer.enabled=false;filter.sharedMesh=null;
+                current.users--;current=null;level=3;
+            }
+            public void Apply(Variant next,int step){
+                Clear();
+                current=next;next.users++;
+                next.art.Show(filter,renderer);level=step;
+            }
         }
-        readonly List<Lot> lots=new();
+        readonly List<Lot> lots=new(),requests=new();
+        readonly Dictionary<(string,int),Variant> variants=new();
+        readonly Dictionary<string,Hull> hulls=new();
+        readonly List<(string,int)> retire=new();
         readonly Material stone,glass;
         readonly string root=Art.Root;
         public int Pending {get;private set;}
         public int Near {get;private set;}
         public int Live {get;private set;}
+        public int MeshCount=>variants.Count;
+        public int ShapeCount=>hulls.Count;
         public ArtStream(Place[] places,Material stone,Material glass,Transform owner){
             this.stone=stone;this.glass=glass;
             foreach(var p in places){
@@ -133,63 +163,100 @@ namespace Skykeeper.Voyage
                 go.transform.SetParent(owner,false);
                 go.transform.SetPositionAndRotation(p.p,p.Rotation);
                 go.transform.localScale=p.scale;
-                var l=new Lot{place=p,filter=go.AddComponent<MeshFilter>(),renderer=go.AddComponent<MeshRenderer>()};
+                var l=new Lot{p=p,filter=go.AddComponent<MeshFilter>(),renderer=go.AddComponent<MeshRenderer>(),
+                              monument=p.model.StartsWith("ST",StringComparison.Ordinal)||p.model.StartsWith("LM",StringComparison.Ordinal)};
                 l.renderer.enabled=false;
                 l.renderer.shadowCastingMode=ShadowCastingMode.TwoSided;
-                if(p.solid) l.solid=go.AddComponent<MeshCollider>();
+                if(p.solid)l.solid=go.AddComponent<MeshCollider>();
                 lots.Add(l);
             }
         }
-        void Switch(Lot l,int level,byte[] data){
-            l.Clear();l.current=new Art(data,l.place.id,stone,glass);
-            l.current.Show(l.filter,l.renderer);l.level=level;
+        void Collide(Lot l,float d){
+            var s=l.solid;
+            if(!s)return;
+            var id=l.p.model;
+            if(!s.sharedMesh && d<64){
+                if(!hulls.TryGetValue(id,out var h)){
+                    h=new Hull{mesh=Art.Collision(File.ReadAllBytes(Path.Combine(root,id+".hull")),id)};
+                    hulls.Add(id,h);
+                }
+                h.users++;s.sharedMesh=h.mesh;
+            }else if(s.sharedMesh && d>105){
+                s.sharedMesh=null;
+                var h=hulls[id];
+                if(--h.users==0){Destroy(h.mesh);hulls.Remove(id);}
+            }
+        }
+        static int Priority(Lot a,Lot b){
+            int compare=a.wanted.CompareTo(b.wanted);
+            return compare==0?a.range.CompareTo(b.range):compare;
         }
         public void Refresh(Vector3 eye,bool immediate=false){
-            int inflight=0,uploads=0;
-            Near=Live=Pending=0;
+            Near=Live=Pending=0;requests.Clear();
             foreach(var l in lots){
-                var p=l.place;
+                var p=l.p;
                 float d=Vector3.Distance(p.p,eye)-p.radius;
-                bool hero=p.model.StartsWith("ST",StringComparison.Ordinal)||p.model.StartsWith("LM",StringComparison.Ordinal);
-                l.wanted=p.staticMesh ? (d<980?0:3) :
-                    d < (hero?86:41)+(l.level==0?10:0)?0:
-                    d < (hero?460:228)+(l.level==1?28:0)?1:
-                    d < (hero?18000:p.radius>=7?12200:1430)?2:3;
-                if(l.job!=null)inflight++;
-                if(l.solid){
-                    if(!l.solid.sharedMesh && d<64){
-                        var data=File.ReadAllBytes(Path.Combine(root,p.model+".hull"));
-                        l.solid.sharedMesh=Art.Collision(data,p.id);
-                    }
-                    else if(l.solid.sharedMesh && d>105){
-                        Destroy(l.solid.sharedMesh);l.solid.sharedMesh=null;
-                    }
+                l.range=d;
+                if(p.spin!=0)l.filter.transform.localRotation=p.Rotation*Quaternion.AngleAxis(Time.time*p.spin,Vector3.forward);
+                l.wanted=p.staticMesh ? (d<(p.reach>0?p.reach:980)?0:3) :
+                    d < (l.monument?86:41)+(l.level==0?10:0)?0:
+                    d < (l.monument?460:228)+(l.level==1?28:0)?1:
+                    d < (p.reach>0?p.reach:l.monument?18000:p.radius>=7?12200:1430)?2:3;
+                Collide(l,d);
+                if(l.wanted!=l.level){
+                    if(l.wanted==3)l.Clear();
+                    else requests.Add(l);
                 }
                 if(l.level==0)Near++;
                 if(l.level<3)Live++;
             }
-            // Nearest missing content wins. Keep last visible LOD until replacement arrives.
-            for(int pass=0;pass<4;pass++)
-            foreach(var l in lots){
-                if(l.wanted!=pass)continue;
-                if(l.job!=null){
-                    if(!immediate && (!l.job.IsCompleted || uploads>=4)){Pending++;continue;}
-                    var b=l.job.GetAwaiter().GetResult(); l.job=null;inflight--;
-                    if(l.loading==pass){Switch(l,pass,b);uploads+=pass==0?4:1;}
-                }
-                if(pass==l.level)continue;
-                if(pass==3){l.Clear();continue;}
-                string path=Path.Combine(root,l.place.model+"-"+pass+".meshdata");
-                if(immediate) Switch(l,pass,File.ReadAllBytes(path));
-                else {
-                    Pending++;
-                    if(inflight>=3)continue;
-                    l.loading=pass;l.job=Task.Run(()=>File.ReadAllBytes(path));inflight++;
-                }
+            if(requests.Count>1)requests.Sort(Priority);
+            int inflight=0,uploads=0;
+            foreach(var asset in variants.Values){
+                asset.requested=false;
+                if(asset.read!=null)inflight++;
             }
+            foreach(var l in requests){
+                var id=l.p.model;int step=l.wanted;
+                var key=(id,step);
+                if(!variants.TryGetValue(key,out var asset)){
+                    if(inflight>=4 && !immediate){Pending++;continue;}
+                    variants[key]=asset=new Variant();
+                    if(!immediate){
+                        string path=Path.Combine(root,id+"-"+step+".meshdata");
+                        asset.read=Task.Run(()=>File.ReadAllBytes(path));inflight++;
+                    }
+                }
+                asset.requested=true;
+                if(asset.art==null){
+                    if(!immediate && (uploads>=4 || !asset.read.IsCompleted)){Pending++;continue;}
+                    byte[] bytes;
+                    if(asset.read!=null){
+                        bytes=asset.read.GetAwaiter().GetResult();asset.read=null;inflight--;
+                    }else bytes=File.ReadAllBytes(Path.Combine(root,id+"-"+step+".meshdata"));
+                    asset.art=new Art(bytes,id,stone,glass);
+                    uploads+=step==0?4:1;
+                }
+                l.Apply(asset,step);
+            }
+            // An abandoned read after a sharp turn must release its buffer even
+            // when that object is no longer in the visible request queue.
+            retire.Clear();
+            foreach(var pair in variants){
+                var asset=pair.Value;
+                if(asset.users>0)continue;
+                if(asset.read!=null){
+                    if(asset.requested || !asset.read.IsCompleted)continue;
+                    if(asset.read.IsFaulted)throw asset.read.Exception;
+                }
+                asset.art?.Dispose();retire.Add(pair.Key);
+            }
+            foreach(var key in retire)variants.Remove(key);
         }
         public void Dispose(){
-            foreach(var l in lots){l.current?.Dispose();if(l.solid && l.solid.sharedMesh)Destroy(l.solid.sharedMesh);}
+            foreach(var a in variants.Values)a.art?.Dispose();
+            foreach(var a in hulls.Values)Destroy(a.mesh);
+            hulls.Clear();variants.Clear();
         }
     }
 }

@@ -40,12 +40,13 @@ namespace Skykeeper.Voyage
                 name="Ice and light",wrapMode=TextureWrapMode.Clamp,filterMode=FilterMode.Trilinear};
             horizon.SetPixelData(File.ReadAllBytes(Path.Combine(Art.Root,"light.rgba64")),0);
             horizon.Apply(true,true);Shader.SetGlobalTexture("_DivideLight",horizon);
+            OpenQuarry();Meadow();ReadDaylight();
             Landscape();River("Sill");River("Breath");
-            Gardens();
+            Gardens();PlantBeds();
             stream=new ArtStream(data.buildings,stone,glass,new GameObject("Settlements and roads").transform);
             Shader.SetGlobalFloat("_Voyage",1);
-            RenderSettings.sun.transform.rotation=Quaternion.LookRotation(new Vector3(.852f,-.443f,.276f));
-            RenderSettings.sun.shadowBias=.38f;RenderSettings.sun.shadowNormalBias=.44f;
+            OrchardLight();SetSky(SkyState.Sun);
+            RenderSettings.sun.shadowBias=.31f;RenderSettings.sun.shadowNormalBias=.387f;
             if(!Application.isBatchMode && score){
                 var song=gameObject.AddComponent<AudioSource>();song.clip=score;song.volume=.37f;song.loop=true;song.Play();
             }
@@ -57,12 +58,12 @@ namespace Skykeeper.Voyage
             lake*=Mathf.SmoothStep(0,1,Mathf.InverseLerp(-440,-740,At.z));
             float deep=At.x>1450 && At.z<290 ? Mathf.SmoothStep(0,1,Mathf.InverseLerp(-258,-193,At.z))*(1-Mathf.InverseLerp(193,315,At.y)):0;
             float Zone(string id,float near,float far)=>1-Mathf.SmoothStep(0,1,Mathf.InverseLerp(near,far,Vector3.Distance(At,anchors[id])));
-            Shader.SetGlobalFloat("_Eventide",Mathf.Max(Zone("B2",420,1360),Zone("K4",215,1080))*(1-lake));
+            Shader.SetGlobalFloat("_Eventide",weather==SkyState.Sunset?1:Mathf.Max(Zone("B2",420,1360),Zone("K4",215,1080))*(1-lake));
             Shader.SetGlobalFloat("_Cloudwood",Zone("C4",316,783));
             Shader.SetGlobalFloat("_Moonlight",night?1:lake);
             Shader.SetGlobalFloat("_Hollow",deep);
             Shader.SetGlobalVector("_WarmPool",new Vector4(At.x,At.y,At.z,.19f));
-            Shader.SetGlobalFloat("_LanternPower",.6f+deep);
+            Shader.SetGlobalFloat("_LanternPower",deep+(night?.24f:0));
         }
         void Update(){
             if(!IsReview)InputFrame();
@@ -73,10 +74,12 @@ namespace Skykeeper.Voyage
         }
         void OnDestroy(){
             if(Active==this)Active=null;
+            Harvest();CloseQuarry();CloseMeadow();CloseDaylight();
             ClearMirror();ShutdownOptics();
-            foreach(var key in new[]{"_Moonlight","_Hollow","_Voyage","_Squall","_LanternPower","_Cloudwood","_Eventide"})Shader.SetGlobalFloat(key,0);
+            foreach(var key in new[]{"_Moonlight","_Hollow","_Voyage","_Squall","_LanternPower","_Cloudwood","_Eventide","_CloudCover","_Redirected","_Inspection"})Shader.SetGlobalFloat(key,0);
             foreach(var g in gardens.Values){g.art.Dispose();g.tips?.Dispose();}
             if(leaves)Destroy(leaves);
+            if(trunks)Destroy(trunks);
             if(streets)Destroy(streets);
             if(horizon)Destroy(horizon);
             foreach(var waterMesh in rivers)Destroy(waterMesh);

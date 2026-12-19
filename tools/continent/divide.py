@@ -66,11 +66,12 @@ def exposure(out):
     Surface point and horizon heights are in metres. The sky is occluded below the ray.
     """
     h=ground.astype('f')
-    front=h.T.copy()
-    # A ray advances a fraction of a 2.25 m row for every 4 m column.
-    dx=.276/.852*4/2.25;dy=.443/.852*4
-    for i in range(1,len(h)):
-        now=front[i];last=front[i-1]
+    front=h.copy()
+    # The daylight key reaches Lantern Isle obliquely from the north-west.
+    # Follow the ray to the next northern row, sampling fractional X.
+    dx=.420799/.941063*2.25/4;dy=1.10/.941063*2.25
+    for i in range(len(h)-2,-1,-1):
+        now=front[i];last=front[i+1]
         now[1:]=np.maximum(now[1:],last[1:]*(1-dx)+last[:-1]*dx-dy)
     def bowl(r):
         # Downsample before a wide blur. Ignore empty space beyond the cliffs.
@@ -82,5 +83,5 @@ def exposure(out):
         return cv2.resize(low,h.shape,interpolation=cv2.INTER_LINEAR)-h
     b1,b2,b3=bowl(13),bowl(54),bowl(179)
     openSky=.89-.24*np.tanh(b1/6)-.17*np.tanh(b2/22)-.14*np.tanh(b3/61)
-    sky=np.dstack([front.T/1600,openSky,.5-.48*np.tanh(b1/7+.35*b2/31),.5+.5*np.tanh(b2/25+b3/150)])
+    sky=np.dstack([front/1600,openSky,.5-.48*np.tanh(b1/7+.35*b2/31),.5+.5*np.tanh(b2/25+b3/150)])
     np.clip(65535*sky,0,65535).astype('<u2').tofile(out/'light.rgba64')

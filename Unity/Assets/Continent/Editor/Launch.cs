@@ -21,6 +21,14 @@ namespace Skykeeper.Voyage.Editor
         public static void Build(){
             if(!Application.isBatchMode && !EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo())return;
             if(!File.Exists(WorldStudy.ScenePath))WorldStudy.Build();
+            var renderer=AssetDatabase.LoadAssetAtPath<UniversalRendererData>("Assets/RefreshRenderer.asset");
+            if(!renderer.postProcessData){
+                renderer.postProcessData=AssetDatabase.LoadAssetAtPath<PostProcessData>(
+                    "Packages/com.unity.render-pipelines.universal/Runtime/Data/PostProcessData.asset");
+                if(!renderer.postProcessData)throw new IOException("URP post processing resources unavailable");
+                renderer.SetDirty();
+                EditorUtility.SetDirty(renderer);
+            }
             var scene=EditorSceneManager.OpenScene(WorldStudy.ScenePath);
             var camera=Camera.main;
             var survey=camera.GetComponent<SurveyCamera>();
@@ -38,6 +46,7 @@ namespace Skykeeper.Voyage.Editor
             }
             v.cutterFinish=Save("Cutter","Skykeeper/Cloud cutter");
             v.stone=Save("Ivory and brass","Skykeeper/Worn masonry");
+            v.blossoms=Save("Botanic collection","Skykeeper/First Light flora");
             v.glass=Save("Observatory glazing","Skykeeper/Cobalt glazing");
             v.streamWater=Save("Falls","Skykeeper/Falling spring");
             var track="Assets/Generated/Between.mp3";
@@ -79,6 +88,7 @@ namespace Skykeeper.Voyage.Editor
                 var v=Voyage.Active;if(!v)return;
                 if(shot==jobs.Length){Debug.Log("Continent • complete "+shot);Finish(0);return;}
                 var job=jobs[shot];
+                if(job=="GardenWalk"||job=="UpHill"){Footsteps(v,job);return;}
                 if(job=="arrival"||job=="bank"||job=="quay"||job.StartsWith("walk_")){Movement(v,job);return;}
                 if(job.StartsWith("time_")){Timing(v,job);return;}
                 if(tick==0)Inspect(v,job);
@@ -89,7 +99,8 @@ namespace Skykeeper.Voyage.Editor
             } catch(Exception ex){Debug.LogException(ex);Finish(1);}
         }
         static void Capture(Camera camera,string name){
-            int w=1600,h=900;
+            bool lens=name=="Waylight"||name.EndsWith("--Waylight",StringComparison.Ordinal);
+            int w=lens?1280:1600,h=lens?800:900;
             var target=RenderTexture.GetTemporary(w,h,24);
             var previous=RenderTexture.active;var old=camera.targetTexture;
             if(Environment.GetEnvironmentVariable("REFLECTIONS")=="1" && Shader.GetGlobalTexture("_ShoreReflection") is RenderTexture mirror){
@@ -102,7 +113,11 @@ namespace Skykeeper.Voyage.Editor
             }
             var image=new Texture2D(w,h,TextureFormat.RGB24,false);
             try{
-                camera.targetTexture=target;camera.Render();RenderTexture.active=target;
+                camera.targetTexture=target;
+                var oldLines=GL.wireframe;
+                try{GL.wireframe=wire;camera.Render();}
+                finally{GL.wireframe=oldLines;}
+                RenderTexture.active=target;
                 image.ReadPixels(new Rect(0,0,w,h),0,0);image.Apply();
                 File.WriteAllBytes(Path.Combine(folder,name+".png"),image.EncodeToPNG());
             }finally{

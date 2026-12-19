@@ -5,7 +5,7 @@ function init(root){
   const status=find('[data-status]'), retry=find('[data-retry]'), nav=find('[data-pages]'), prev=find('[data-prev]'), next=find('[data-next]'), pageLabel=find('[data-page]');
   const chips=[...root.querySelectorAll('[data-group]')], number=new Intl.NumberFormat('en-US');
   const format=n=>number.format(n), norm=s=>String(s??'').normalize('NFKD').replace(/\p{M}+/gu,'').toLowerCase().trim();
-  const limit=36; let records=[], page=0, category='', ticket=0;
+  const limit=36, unlisted=':edition-not-listed'; let records=[], page=0, category='', ticket=0;
   const payload=JSON.parse(document.getElementById('data').textContent);
   const images=new Map(payload.cards.map(card=>[card.id,card]));
   const originImage=value=>typeof value==='string'&&/^(?:art\/(?:first-light\/models|landmark-stills|verified-archive)|building-queue\/evidence|renders)\/[A-Za-z0-9_.-]+\.webp$/.test(value);
@@ -45,7 +45,20 @@ function init(root){
   }
   function paint(scroll=false){
     const q=norm(field.value).split(/\s+/).filter(Boolean);
-    const matching=records.filter(r=>(!edition.value||edition.value===r.edition)&&q.every(x=>r.words.includes(x)));
+    const searched=records.filter(r=>q.every(x=>r.words.includes(x)));
+    const editionCounts=new Map();
+    let editionTotal=0;
+    for(const r of searched){
+      if(category&&r.group!==category)continue;
+      const key=r.edition||unlisted;
+      editionCounts.set(key,(editionCounts.get(key)||0)+1);
+      editionTotal++;
+    }
+    for(const opt of edition.options){
+      const count=opt.value?editionCounts.get(opt.value)||0:editionTotal;
+      opt.textContent=opt.dataset.label+' ('+format(count)+')';
+    }
+    const matching=searched.filter(r=>!edition.value||edition.value===(r.edition||unlisted));
     const counts=new Map();
     for(const r of matching){const n=counts.get(r.group)||{all:0,withImage:0};n.all++;if(r.render)n.withImage++;counts.set(r.group,n);}
     for(const b of chips){b.setAttribute('aria-pressed',String(category===b.dataset.group));b.querySelector('[data-total]').textContent=format(counts.get(b.dataset.group)?.all||0);}
@@ -85,7 +98,10 @@ function init(root){
         (a.group==='buildings'?Number(b.id.startsWith('FL-MODEL-'))-Number(a.id.startsWith('FL-MODEL-')):0)||a.i-b.i);
       if(records.length!==[...images.values()].filter(approved).length)throw Error('render catalog mismatch');
       const names=[...new Set(records.map(r=>r.edition).filter(Boolean))].sort();
-      edition.replaceChildren(new Option('All editions',''),...names.map(n=>new Option(n,n)));
+      const options=[new Option('All editions',''),...names.map(n=>new Option(n,n))];
+      if(records.some(r=>!r.edition)) options.push(new Option('Edition not listed',unlisted));
+      for(const opt of options) opt.dataset.label=opt.textContent;
+      edition.replaceChildren(...options);
       paint();
     }catch(e){
       if(request!==ticket)return;

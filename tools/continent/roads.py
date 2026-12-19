@@ -3,7 +3,6 @@ Raised walks have their own continuous deck and a load path to the valley floor.
 from houses import *
 import cv2
 from scipy.ndimage import gaussian_filter1d
-mask=np.zeros(ground.shape,dtype='u1')
 mask=np.zeros((4608,8192),dtype='u1')
 links={}
 def pixel(x,z):return int(round(x+4095.5)),int(round(z+2303.5))
@@ -136,10 +135,10 @@ def foundation(id):
     if id in plans:
         b=plans[id];x,z=b['centre'];y=b['y'];w=b['width']+.36;d=b['depth']+.36
     else:w,d=24,14
-    if id=='B-01':x,z=pos(x,z,yaw,5,12);w,d=29,41
+    if id in ('C-09','L-01'):return
     if id in marks:
         x,y,z=anchor(q['p']);s=q['scale']['x']
-        w,d,h,v={'L-01':(26.4,12.7,2.42,2),'B-01':(18.33,27.19,.13,13.48),'S-01':(36.6,36.6,3.86,0),
+        w,d,h,v={'L-01':(34,46,.18,-8),'B-01':(55,61,.09,-19.5),'S-01':(36.6,36.6,3.86,0),
                  'K-01':(61,56,.09,2),'M-01':(22,21,.09,-1.7),'C-09':(19,16,.16,1.9),'R-01':(26,30,1.6,7)}[id]
         w*=s;d*=s;x,z=pos(x,z,yaw,0,v*s);y-=h*s
     low=min(height(*pos(x,z,yaw,k*w,j*d)) for k in [-.5,0,.5] for j in [-.5,0,.5])
@@ -156,7 +155,7 @@ def build_roads():
     trail_pass()
     for q in places.copy():
         if q['id'] not in ('R-04','R-08'):foundation(q['id'])
-    raised('B5-B1',[pt('B5'),(-2876,366,527),(-2926,366,422),(-2977,366,354),(-3056,367,288)],6.3,True)
+    raised('B5-B1',[pt('B5'),(-2894,366,554),(-2934,366,527),(-2987,366,479),(-3018,366,408),(-3024,366,330),(-3056,367,288)],6.3,True)
     raised('B3-B5',[pt('B3'),(-2915,373,619),(-2888,370,598),pt('B5')],4.3)
     raised('C2-C3',[pt('C2'),(-1389,453,157),(-1272,442,121),(-1208,440,108),pt('C3')],3.6)
     raised('C3-C4',[pt('C3'),(-1090,436,124),(-1018,444,173),pt('C4')],4.1)

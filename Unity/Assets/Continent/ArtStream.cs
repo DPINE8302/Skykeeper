@@ -150,7 +150,7 @@ namespace Skykeeper.Voyage
             foreach(var l in lots){
                 var p=l.place;
                 float d=Vector3.Distance(p.p,eye)-p.radius;
-                bool hero=p.model.StartsWith("ST",StringComparison.Ordinal);
+                bool hero=p.model.StartsWith("ST",StringComparison.Ordinal)||p.model.StartsWith("LM",StringComparison.Ordinal);
                 l.wanted=p.staticMesh ? (d<980?0:3) :
                     d < (hero?86:41)+(l.level==0?10:0)?0:
                     d < (hero?460:228)+(l.level==1?28:0)?1:

@@ -10,7 +10,7 @@ namespace Skykeeper.Voyage.Editor
 {
     [InitializeOnLoad]
     [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
-    public static class Launch
+    public static partial class Launch
     {
         public const string Scene="Assets/Generated/Continent.unity";
         const string Key="Skykeeper.Continent.Review";
@@ -38,6 +38,7 @@ namespace Skykeeper.Voyage.Editor
             }
             v.stone=Save("Ivory and brass","Skykeeper/Worn masonry");
             v.glass=Save("Observatory glazing","Skykeeper/Cobalt glazing");
+            v.streamWater=Save("Falls","Skykeeper/Falling spring");
             var track="Assets/Generated/Between.mp3";
             var imp=AssetImporter.GetAtPath(track) as AudioImporter;
             if(imp!=null){
@@ -62,7 +63,7 @@ namespace Skykeeper.Voyage.Editor
             EditorApplication.delayCall+=()=>EditorApplication.EnterPlaymode();
         }
         static void Start(){
-            tick=shot=0;
+            tick=shot=0;SurveyPoints();
             folder=Environment.GetEnvironmentVariable("SHOTS")??"Library/ContinentReview";
             Directory.CreateDirectory(folder);
             jobs=(Environment.GetEnvironmentVariable("ROUTE")??"L-01 B-01 C-09 S-01 M-01 K-01 R-01 L-02").Split(' ');
@@ -72,20 +73,14 @@ namespace Skykeeper.Voyage.Editor
         static void Finish(int code){SessionState.SetBool(Key,false);EditorApplication.update-=Tick;EditorApplication.Exit(code);}
         static void Tick(){
             try {
-                if(EditorApplication.timeSinceStartup-since>480)throw new TimeoutException();
+                if(EditorApplication.timeSinceStartup-since>1800)throw new TimeoutException();
                 if(!Application.isPlaying || Time.frameCount<7)return;
                 var v=Voyage.Active;if(!v)return;
                 if(shot==jobs.Length){Debug.Log("Continent • complete "+shot);Finish(0);return;}
                 var job=jobs[shot];
-                if(tick==0){
-                    var b=v.lots[job];float back=job=="K-01"?46:job=="L-02"?13:26;
-                    var at=b.entrance+b.Rotation*new Vector3(-back*.163f,0,-back);
-                    at.y=Mathf.Max(Terrain.activeTerrain.SampleHeight(at),b.entrance.y)+1.66f;
-                    var target=b.p+Vector3.up*(job=="K-01"?28:job=="L-02"?2.6f:job=="C-09"?7:12);
-                    v.Look(at,target);
-                    v.GetComponent<SurveyCamera>().field.Refresh(at);
-                    Debug.Log($"Review {job} • {at} to {target} FOV {v.eye.fieldOfView}");
-                }
+                if(job=="arrival"||job=="quay"||job.StartsWith("walk_")){Movement(v,job);return;}
+                if(job.StartsWith("time_")){Timing(v,job);return;}
+                if(tick==0)Inspect(v,job);
                 if(++tick==6){
                     Capture(v.eye,job);
                     shot++;tick=0;

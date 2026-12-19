@@ -7,7 +7,7 @@ from scipy.spatial import cKDTree
 def court(id):
     b=entries[id];x,y,z=anchor(b['entrance']);angle=b['yaw'];site=b['site']
     f=Fabric('Court-'+id);rng=f.rng;reg=id[0]
-    width,length={'L':(3.4,29),'B':(4,28),'C':(2.6,29),'S':(4.15,43),'M':(4.8,29),'K':(7.2,51),'R':(3.62,23)}[reg]
+    width,length={'L':(4.7,24),'B':(5.5,25),'C':(2.6,29),'S':(4.15,43),'M':(4.8,29),'K':(7.2,51),'R':(3.62,23)}[reg]
     def groundAt(u,v):return height(*pos(x,z,angle,u,v))-y
     def add(m,u,v,s=1,turn=0,dist=160,dy=0,move=''):
         a,c=pos(x,z,angle,u,v)
@@ -58,25 +58,19 @@ def court(id):
             f.box(u,g+1.13,v-.7,.064,1,.03,polish,False)
             f.lamp(u,g+2.08,v,1.36)
     if reg=='L':
-        for u,v,name,s in [(-8,-12,'RibbonFig',1.56),(7,-12,'SunOlive',1.77),(12,-23,'BellOak',1.3),(-7,-24,'ArchLinden',1.32),(6,-31,'RibbonFig',1.76),(-14,-18,'PetalCrown',1.6)]:
+        for u,v,name,s in [(-8,-12,'RibbonFig',1.56),(7,-12,'SunOlive',1.77),(12,-23,'BellOak',1.3),(-13,-26,'ArchLinden',1.12),(6,-31,'RibbonFig',1.76),(-14,-18,'PetalCrown',1.6)]:
             add(name,u,v,s,rng.random()*360,355,-.12)
         for m,u,v,t in [('RussetBushel',-2.77,-6,0),('HessianSack',-2.54,-6.96,36),('StoneBench',2.76,-20,94),('SundialSettee',-4.88,-10,74),('OrchardGold',6,-17,12)]:add(m,u,v,1.15,t)
     if reg=='B':
         for j in range(4):
-            add('HarborCanopy',-5,-3-j*7,1.28,90);add('QuartermastersCask',-3.76,-5-j*7,1.16)
-            add('MerchantsCase',-4.47,-5.5-j*7,1,-6)
+            add('QuartermastersCask',-6.4,-5-j*6,1.16)
+            add('MerchantsCase',-7.48,-5.5-j*6,1,-6)
         add('BellwakeHoist',14,-12,1.7,-10)
         add('HawserCoil',2.75,-12);add('IndigoSailBolt',2.98,-12.96)
     if reg=='C':
-        # The master is deliberately cut at its crown socket. Continue the
-        # old tree above the archive without blocking the vestibule below.
-        p=b['p'];u,v=pos(p['x'],p['z'],angle,1.1,4.85)
-        prop('OldListener',u,p['y']+17.6,v,182,2.45,1650)
-        for u,v,h,s in [(-9,18,28,2.8),(13,22,32,2.84),(-17,19,40,2.47),(2,14,51,2.93),(0,7,38,2.8),(19,14,39,2.37),(-23,9,32,1.81)]:
-            a,c=pos(x,z,angle,u,v);prop('SunCanopy',a,y+h,c,u*13,s,950)
         for j in range(35):
             side=1 if j%2 else -1
-            add(rng.choice(['BlackAlder','BellOak','ArchLinden','KneeCypress','RainWillow']),side*rng.uniform(9,49),rng.uniform(-43,22),rng.uniform(1.3,2.89),rng.random()*360,550,-.4)
+            add(rng.choice(['BlackAlder','BellOak','ArchLinden','KneeCypress','RainWillow']),side*rng.uniform(9,49),rng.uniform(-43,22),rng.uniform(1.03,2.03),rng.random()*360,550,-.4)
         for j in range(23):
             add(rng.choice(['BankRoot','MossLip','WatchFern','SkyRoot']),rng.choice([-1,1])*rng.uniform(5,18),rng.uniform(-25,5),rng.uniform(.7,2.15),rng.random()*360)
     if reg=='S':
